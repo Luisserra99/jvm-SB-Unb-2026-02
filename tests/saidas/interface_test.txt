@@ -1,0 +1,252 @@
+================================================================================
+ LEITOR-EXIBIDOR DE ARQUIVOS .CLASS
+ arquivo : exemplos_leitor_bytecode/interface_test.class
+ tamanho : 578 bytes
+================================================================================
+
+--------------------------------------------------------------------------------
+ INFORMACOES GERAIS
+--------------------------------------------------------------------------------
+  magic               : 0xCAFEBABE
+  minor_version       : 0
+  major_version       : 52 [Java 8]
+  constant_pool_count : 44
+  access_flags        : 0x0020 [super]
+  this_class          : #13 <interface_test>
+  super_class         : #14 <java/lang/Object>
+  interfaces_count    : 0
+  fields_count        : 0
+  methods_count       : 2
+  attributes_count    : 1
+  declaracao (Java)   : class interface_test extends java.lang.Object
+
+--------------------------------------------------------------------------------
+ CONSTANT POOL (constant_pool_count = 44, entradas #1 a #43)
+--------------------------------------------------------------------------------
+  [ 1] CONSTANT_Methodref_info
+          class_index         : #14 <java/lang/Object>
+          name_and_type_index : #23 <<init> : ()V>
+  [ 2] CONSTANT_Class_info
+          name_index : #24 <soma_certo>
+  [ 3] CONSTANT_Methodref_info
+          class_index         : #2 <soma_certo>
+          name_and_type_index : #23 <<init> : ()V>
+  [ 4] CONSTANT_Class_info
+          name_index : #25 <soma_errado>
+  [ 5] CONSTANT_Methodref_info
+          class_index         : #4 <soma_errado>
+          name_and_type_index : #23 <<init> : ()V>
+  [ 6] CONSTANT_Fieldref_info
+          class_index         : #26 <java/lang/System>
+          name_and_type_index : #27 <out : Ljava/io/PrintStream;>
+  [ 7] CONSTANT_InterfaceMethodref_info
+          class_index         : #9 <Somar>
+          name_and_type_index : #28 <somar : (II)I>
+  [ 8] CONSTANT_Methodref_info
+          class_index         : #29 <java/io/PrintStream>
+          name_and_type_index : #30 <println : (I)V>
+  [ 9] CONSTANT_Class_info
+          name_index : #31 <Somar>
+  [10] CONSTANT_Double_info
+          high_bytes : 0x400921CA
+          low_bytes  : 0xC083126F
+          valor      : 3.1415
+  [11] (large numeric continued)
+  [12] CONSTANT_Methodref_info
+          class_index         : #29 <java/io/PrintStream>
+          name_and_type_index : #32 <println : (D)V>
+  [13] CONSTANT_Class_info
+          name_index : #33 <interface_test>
+  [14] CONSTANT_Class_info
+          name_index : #34 <java/lang/Object>
+  [15] CONSTANT_Utf8_info
+          length : 6
+          bytes  : "<init>"
+  [16] CONSTANT_Utf8_info
+          length : 3
+          bytes  : "()V"
+  [17] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "Code"
+  [18] CONSTANT_Utf8_info
+          length : 15
+          bytes  : "LineNumberTable"
+  [19] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "main"
+  [20] CONSTANT_Utf8_info
+          length : 22
+          bytes  : "([Ljava/lang/String;)V"
+  [21] CONSTANT_Utf8_info
+          length : 10
+          bytes  : "SourceFile"
+  [22] CONSTANT_Utf8_info
+          length : 19
+          bytes  : "interface_test.java"
+  [23] CONSTANT_NameAndType_info
+          name_index       : #15 <<init>>
+          descriptor_index : #16 <()V>
+  [24] CONSTANT_Utf8_info
+          length : 10
+          bytes  : "soma_certo"
+  [25] CONSTANT_Utf8_info
+          length : 11
+          bytes  : "soma_errado"
+  [26] CONSTANT_Class_info
+          name_index : #35 <java/lang/System>
+  [27] CONSTANT_NameAndType_info
+          name_index       : #36 <out>
+          descriptor_index : #37 <Ljava/io/PrintStream;>
+  [28] CONSTANT_NameAndType_info
+          name_index       : #38 <somar>
+          descriptor_index : #39 <(II)I>
+  [29] CONSTANT_Class_info
+          name_index : #40 <java/io/PrintStream>
+  [30] CONSTANT_NameAndType_info
+          name_index       : #41 <println>
+          descriptor_index : #42 <(I)V>
+  [31] CONSTANT_Utf8_info
+          length : 5
+          bytes  : "Somar"
+  [32] CONSTANT_NameAndType_info
+          name_index       : #41 <println>
+          descriptor_index : #43 <(D)V>
+  [33] CONSTANT_Utf8_info
+          length : 14
+          bytes  : "interface_test"
+  [34] CONSTANT_Utf8_info
+          length : 16
+          bytes  : "java/lang/Object"
+  [35] CONSTANT_Utf8_info
+          length : 16
+          bytes  : "java/lang/System"
+  [36] CONSTANT_Utf8_info
+          length : 3
+          bytes  : "out"
+  [37] CONSTANT_Utf8_info
+          length : 21
+          bytes  : "Ljava/io/PrintStream;"
+  [38] CONSTANT_Utf8_info
+          length : 5
+          bytes  : "somar"
+  [39] CONSTANT_Utf8_info
+          length : 5
+          bytes  : "(II)I"
+  [40] CONSTANT_Utf8_info
+          length : 19
+          bytes  : "java/io/PrintStream"
+  [41] CONSTANT_Utf8_info
+          length : 7
+          bytes  : "println"
+  [42] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "(I)V"
+  [43] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "(D)V"
+
+--------------------------------------------------------------------------------
+ INTERFACES (interfaces_count = 0)
+--------------------------------------------------------------------------------
+  (nenhuma)
+
+--------------------------------------------------------------------------------
+ FIELDS (fields_count = 0)
+--------------------------------------------------------------------------------
+  (nenhum campo)
+
+--------------------------------------------------------------------------------
+ METHODS (methods_count = 2)
+--------------------------------------------------------------------------------
+
+  [0] <init> ()V
+        name_index        : #15 <<init>>
+        descriptor_index  : #16 <()V>
+        access_flags      : 0x0000 []
+        declaracao (Java) : interface_test()
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #17 <Code>
+              attribute_length     : 29
+              max_stack            : 1
+              max_locals           : 1
+              code_length          : 5
+              bytecode:
+                  0: aload_0
+                  1: invokespecial #1 <java/lang/Object.<init> : ()V>
+                  4: return
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #18 <LineNumberTable>
+                    attribute_length         : 6
+                    line_number_table_length : 1
+                      Nr.  start_pc  line_number
+                      [0]         0            1
+
+  [1] main ([Ljava/lang/String;)V
+        name_index        : #19 <main>
+        descriptor_index  : #20 <([Ljava/lang/String;)V>
+        access_flags      : 0x0009 [public static]
+        declaracao (Java) : public static void main(java.lang.String[])
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #17 <Code>
+              attribute_length     : 110
+              max_stack            : 4
+              max_locals           : 4
+              code_length          : 58
+              bytecode:
+                  0: new #2 <soma_certo>
+                  3: dup
+                  4: invokespecial #3 <soma_certo.<init> : ()V>
+                  7: astore_1
+                  8: new #4 <soma_errado>
+                 11: dup
+                 12: invokespecial #5 <soma_errado.<init> : ()V>
+                 15: astore_2
+                 16: aload_1
+                 17: astore_3
+                 18: getstatic #6 <java/lang/System.out : Ljava/io/PrintStream;>
+                 21: aload_3
+                 22: iconst_2
+                 23: iconst_2
+                 24: invokeinterface #7 <Somar.somar : (II)I> count 3
+                 29: invokevirtual #8 <java/io/PrintStream.println : (I)V>
+                 32: aload_2
+                 33: astore_3
+                 34: getstatic #6 <java/lang/System.out : Ljava/io/PrintStream;>
+                 37: aload_3
+                 38: iconst_2
+                 39: iconst_2
+                 40: invokeinterface #7 <Somar.somar : (II)I> count 3
+                 45: invokevirtual #8 <java/io/PrintStream.println : (I)V>
+                 48: getstatic #6 <java/lang/System.out : Ljava/io/PrintStream;>
+                 51: ldc2_w #10 <3.1415>
+                 54: invokevirtual #12 <java/io/PrintStream.println : (D)V>
+                 57: return
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #18 <LineNumberTable>
+                    attribute_length         : 34
+                    line_number_table_length : 8
+                      Nr.  start_pc  line_number
+                      [0]         0            3
+                      [1]         8            4
+                      [2]        16            6
+                      [3]        18            7
+                      [4]        32            8
+                      [5]        34            9
+                      [6]        48           10
+                      [7]        57           11
+
+--------------------------------------------------------------------------------
+ ATTRIBUTES (attributes_count = 1)
+--------------------------------------------------------------------------------
+  [0] SourceFile
+        attribute_name_index : #21 <SourceFile>
+        attribute_length     : 2
+        sourcefile_index     : #22 <interface_test.java>
+
+================================================================================

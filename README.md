@@ -29,6 +29,7 @@ exibidor para que ele seja reaproveitado.
 ```sh
 make            # gera bin/jvm
 make teste      # roda bin/jvm nos 20 exemplos e confere os códigos de saída (shell POSIX)
+make teste-javap # compila, roda os exemplos e compara a saida com o javap (ASAN=1 usa o binario com sanitizers)
 ```
 
 ### Windows 10/11 (MinGW-w64)

@@ -1,0 +1,222 @@
+================================================================================
+ LEITOR-EXIBIDOR DE ARQUIVOS .CLASS
+ arquivo : exemplos_leitor_bytecode/double_aritmetica.class
+ tamanho : 504 bytes
+================================================================================
+
+--------------------------------------------------------------------------------
+ INFORMACOES GERAIS
+--------------------------------------------------------------------------------
+  magic               : 0xCAFEBABE
+  minor_version       : 0
+  major_version       : 46 [Java 1.2]
+  constant_pool_count : 31
+  access_flags        : 0x0021 [public super]
+  this_class          : #8 <double_aritmetica>
+  super_class         : #9 <java/lang/Object>
+  interfaces_count    : 0
+  fields_count        : 0
+  methods_count       : 2
+  attributes_count    : 1
+  declaracao (Java)   : public class double_aritmetica extends java.lang.Object
+
+--------------------------------------------------------------------------------
+ CONSTANT POOL (constant_pool_count = 31, entradas #1 a #30)
+--------------------------------------------------------------------------------
+  [ 1] CONSTANT_Methodref_info
+          class_index         : #9 <java/lang/Object>
+          name_and_type_index : #18 <<init> : ()V>
+  [ 2] CONSTANT_Double_info
+          high_bytes : 0x40588F5C
+          low_bytes  : 0x28F5C28F
+          valor      : 98.24
+  [ 3] (large numeric continued)
+  [ 4] CONSTANT_Double_info
+          high_bytes : 0x4060DBD7
+          low_bytes  : 0x0A3D70A4
+          valor      : 134.87
+  [ 5] (large numeric continued)
+  [ 6] CONSTANT_Fieldref_info
+          class_index         : #19 <java/lang/System>
+          name_and_type_index : #20 <out : Ljava/io/PrintStream;>
+  [ 7] CONSTANT_Methodref_info
+          class_index         : #21 <java/io/PrintStream>
+          name_and_type_index : #22 <println : (D)V>
+  [ 8] CONSTANT_Class_info
+          name_index : #23 <double_aritmetica>
+  [ 9] CONSTANT_Class_info
+          name_index : #24 <java/lang/Object>
+  [10] CONSTANT_Utf8_info
+          length : 6
+          bytes  : "<init>"
+  [11] CONSTANT_Utf8_info
+          length : 3
+          bytes  : "()V"
+  [12] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "Code"
+  [13] CONSTANT_Utf8_info
+          length : 15
+          bytes  : "LineNumberTable"
+  [14] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "main"
+  [15] CONSTANT_Utf8_info
+          length : 22
+          bytes  : "([Ljava/lang/String;)V"
+  [16] CONSTANT_Utf8_info
+          length : 10
+          bytes  : "SourceFile"
+  [17] CONSTANT_Utf8_info
+          length : 22
+          bytes  : "double_aritmetica.java"
+  [18] CONSTANT_NameAndType_info
+          name_index       : #10 <<init>>
+          descriptor_index : #11 <()V>
+  [19] CONSTANT_Class_info
+          name_index : #25 <java/lang/System>
+  [20] CONSTANT_NameAndType_info
+          name_index       : #26 <out>
+          descriptor_index : #27 <Ljava/io/PrintStream;>
+  [21] CONSTANT_Class_info
+          name_index : #28 <java/io/PrintStream>
+  [22] CONSTANT_NameAndType_info
+          name_index       : #29 <println>
+          descriptor_index : #30 <(D)V>
+  [23] CONSTANT_Utf8_info
+          length : 17
+          bytes  : "double_aritmetica"
+  [24] CONSTANT_Utf8_info
+          length : 16
+          bytes  : "java/lang/Object"
+  [25] CONSTANT_Utf8_info
+          length : 16
+          bytes  : "java/lang/System"
+  [26] CONSTANT_Utf8_info
+          length : 3
+          bytes  : "out"
+  [27] CONSTANT_Utf8_info
+          length : 21
+          bytes  : "Ljava/io/PrintStream;"
+  [28] CONSTANT_Utf8_info
+          length : 19
+          bytes  : "java/io/PrintStream"
+  [29] CONSTANT_Utf8_info
+          length : 7
+          bytes  : "println"
+  [30] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "(D)V"
+
+--------------------------------------------------------------------------------
+ INTERFACES (interfaces_count = 0)
+--------------------------------------------------------------------------------
+  (nenhuma)
+
+--------------------------------------------------------------------------------
+ FIELDS (fields_count = 0)
+--------------------------------------------------------------------------------
+  (nenhum campo)
+
+--------------------------------------------------------------------------------
+ METHODS (methods_count = 2)
+--------------------------------------------------------------------------------
+
+  [0] <init> ()V
+        name_index        : #10 <<init>>
+        descriptor_index  : #11 <()V>
+        access_flags      : 0x0001 [public]
+        declaracao (Java) : public double_aritmetica()
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #12 <Code>
+              attribute_length     : 29
+              max_stack            : 1
+              max_locals           : 1
+              code_length          : 5
+              bytecode:
+                  0: aload_0
+                  1: invokespecial #1 <java/lang/Object.<init> : ()V>
+                  4: return
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #13 <LineNumberTable>
+                    attribute_length         : 6
+                    line_number_table_length : 1
+                      Nr.  start_pc  line_number
+                      [0]         0            6
+
+  [1] main ([Ljava/lang/String;)V
+        name_index        : #14 <main>
+        descriptor_index  : #15 <([Ljava/lang/String;)V>
+        access_flags      : 0x0009 [public static]
+        declaracao (Java) : public static void main(java.lang.String[])
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #12 <Code>
+              attribute_length     : 118
+              max_stack            : 5
+              max_locals           : 5
+              code_length          : 62
+              bytecode:
+                  0: ldc2_w #2 <98.24>
+                  3: dstore_1
+                  4: ldc2_w #4 <134.87>
+                  7: dstore_3
+                  8: getstatic #6 <java/lang/System.out : Ljava/io/PrintStream;>
+                 11: dload_1
+                 12: dload_3
+                 13: dadd
+                 14: invokevirtual #7 <java/io/PrintStream.println : (D)V>
+                 17: getstatic #6 <java/lang/System.out : Ljava/io/PrintStream;>
+                 20: dload_1
+                 21: dload_3
+                 22: dsub
+                 23: invokevirtual #7 <java/io/PrintStream.println : (D)V>
+                 26: getstatic #6 <java/lang/System.out : Ljava/io/PrintStream;>
+                 29: dload_1
+                 30: dload_3
+                 31: dmul
+                 32: invokevirtual #7 <java/io/PrintStream.println : (D)V>
+                 35: getstatic #6 <java/lang/System.out : Ljava/io/PrintStream;>
+                 38: dload_1
+                 39: dload_3
+                 40: ddiv
+                 41: invokevirtual #7 <java/io/PrintStream.println : (D)V>
+                 44: getstatic #6 <java/lang/System.out : Ljava/io/PrintStream;>
+                 47: dload_1
+                 48: dneg
+                 49: invokevirtual #7 <java/io/PrintStream.println : (D)V>
+                 52: getstatic #6 <java/lang/System.out : Ljava/io/PrintStream;>
+                 55: dload_3
+                 56: dload_1
+                 57: drem
+                 58: invokevirtual #7 <java/io/PrintStream.println : (D)V>
+                 61: return
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #13 <LineNumberTable>
+                    attribute_length         : 38
+                    line_number_table_length : 9
+                      Nr.  start_pc  line_number
+                      [0]         0            8
+                      [1]         4            9
+                      [2]         8           10
+                      [3]        17           11
+                      [4]        26           12
+                      [5]        35           13
+                      [6]        44           14
+                      [7]        52           15
+                      [8]        61           16
+
+--------------------------------------------------------------------------------
+ ATTRIBUTES (attributes_count = 1)
+--------------------------------------------------------------------------------
+  [0] SourceFile
+        attribute_name_index : #16 <SourceFile>
+        attribute_length     : 2
+        sourcefile_index     : #17 <double_aritmetica.java>
+
+================================================================================

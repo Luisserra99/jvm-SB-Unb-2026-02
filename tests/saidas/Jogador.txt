@@ -1,0 +1,517 @@
+================================================================================
+ LEITOR-EXIBIDOR DE ARQUIVOS .CLASS
+ arquivo : exemplos_leitor_bytecode/Jogador.class
+ tamanho : 1089 bytes
+================================================================================
+
+--------------------------------------------------------------------------------
+ INFORMACOES GERAIS
+--------------------------------------------------------------------------------
+  magic               : 0xCAFEBABE
+  minor_version       : 0
+  major_version       : 46 [Java 1.2]
+  constant_pool_count : 52
+  access_flags        : 0x0021 [public super]
+  this_class          : #12 <Jogador>
+  super_class         : #13 <java/lang/Object>
+  interfaces_count    : 0
+  fields_count        : 4
+  methods_count       : 5
+  attributes_count    : 1
+  declaracao (Java)   : public class Jogador extends java.lang.Object
+
+--------------------------------------------------------------------------------
+ CONSTANT POOL (constant_pool_count = 52, entradas #1 a #51)
+--------------------------------------------------------------------------------
+  [ 1] CONSTANT_Methodref_info
+          class_index         : #13 <java/lang/Object>
+          name_and_type_index : #35 <<init> : ()V>
+  [ 2] CONSTANT_Fieldref_info
+          class_index         : #12 <Jogador>
+          name_and_type_index : #36 <nome : Ljava/lang/String;>
+  [ 3] CONSTANT_Fieldref_info
+          class_index         : #12 <Jogador>
+          name_and_type_index : #37 <cardCounter : I>
+  [ 4] CONSTANT_Class_info
+          name_index : #38 <Carta>
+  [ 5] CONSTANT_Fieldref_info
+          class_index         : #12 <Jogador>
+          name_and_type_index : #39 <cartas : [LCarta;>
+  [ 6] CONSTANT_String_info
+          string_index : #40 <>
+  [ 7] CONSTANT_Methodref_info
+          class_index         : #4 <Carta>
+          name_and_type_index : #41 <<init> : (ILjava/lang/String;I)V>
+  [ 8] CONSTANT_Fieldref_info
+          class_index         : #12 <Jogador>
+          name_and_type_index : #42 <pontuacao : I>
+  [ 9] CONSTANT_Fieldref_info
+          class_index         : #4 <Carta>
+          name_and_type_index : #43 <naipe : I>
+  [10] CONSTANT_Methodref_info
+          class_index         : #12 <Jogador>
+          name_and_type_index : #44 <primeiroJogador : ()LCarta;>
+  [11] CONSTANT_Fieldref_info
+          class_index         : #4 <Carta>
+          name_and_type_index : #45 <valor : I>
+  [12] CONSTANT_Class_info
+          name_index : #46 <Jogador>
+  [13] CONSTANT_Class_info
+          name_index : #47 <java/lang/Object>
+  [14] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "nome"
+  [15] CONSTANT_Utf8_info
+          length : 18
+          bytes  : "Ljava/lang/String;"
+  [16] CONSTANT_Utf8_info
+          length : 9
+          bytes  : "pontuacao"
+  [17] CONSTANT_Utf8_info
+          length : 1
+          bytes  : "I"
+  [18] CONSTANT_Utf8_info
+          length : 11
+          bytes  : "cardCounter"
+  [19] CONSTANT_Utf8_info
+          length : 6
+          bytes  : "cartas"
+  [20] CONSTANT_Utf8_info
+          length : 8
+          bytes  : "[LCarta;"
+  [21] CONSTANT_Utf8_info
+          length : 6
+          bytes  : "<init>"
+  [22] CONSTANT_Utf8_info
+          length : 21
+          bytes  : "(Ljava/lang/String;)V"
+  [23] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "Code"
+  [24] CONSTANT_Utf8_info
+          length : 15
+          bytes  : "LineNumberTable"
+  [25] CONSTANT_Utf8_info
+          length : 8
+          bytes  : "addCarta"
+  [26] CONSTANT_Utf8_info
+          length : 10
+          bytes  : "(LCarta;)V"
+  [27] CONSTANT_Utf8_info
+          length : 15
+          bytes  : "primeiroJogador"
+  [28] CONSTANT_Utf8_info
+          length : 9
+          bytes  : "()LCarta;"
+  [29] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "play"
+  [30] CONSTANT_Utf8_info
+          length : 10
+          bytes  : "(I)LCarta;"
+  [31] CONSTANT_Utf8_info
+          length : 12
+          bytes  : "ganheiRodada"
+  [32] CONSTANT_Utf8_info
+          length : 11
+          bytes  : "([LCarta;)V"
+  [33] CONSTANT_Utf8_info
+          length : 10
+          bytes  : "SourceFile"
+  [34] CONSTANT_Utf8_info
+          length : 12
+          bytes  : "Jogador.java"
+  [35] CONSTANT_NameAndType_info
+          name_index       : #21 <<init>>
+          descriptor_index : #48 <()V>
+  [36] CONSTANT_NameAndType_info
+          name_index       : #14 <nome>
+          descriptor_index : #15 <Ljava/lang/String;>
+  [37] CONSTANT_NameAndType_info
+          name_index       : #18 <cardCounter>
+          descriptor_index : #17 <I>
+  [38] CONSTANT_Utf8_info
+          length : 5
+          bytes  : "Carta"
+  [39] CONSTANT_NameAndType_info
+          name_index       : #19 <cartas>
+          descriptor_index : #20 <[LCarta;>
+  [40] CONSTANT_Utf8_info
+          length : 0
+          bytes  : ""
+  [41] CONSTANT_NameAndType_info
+          name_index       : #21 <<init>>
+          descriptor_index : #49 <(ILjava/lang/String;I)V>
+  [42] CONSTANT_NameAndType_info
+          name_index       : #16 <pontuacao>
+          descriptor_index : #17 <I>
+  [43] CONSTANT_NameAndType_info
+          name_index       : #50 <naipe>
+          descriptor_index : #17 <I>
+  [44] CONSTANT_NameAndType_info
+          name_index       : #27 <primeiroJogador>
+          descriptor_index : #28 <()LCarta;>
+  [45] CONSTANT_NameAndType_info
+          name_index       : #51 <valor>
+          descriptor_index : #17 <I>
+  [46] CONSTANT_Utf8_info
+          length : 7
+          bytes  : "Jogador"
+  [47] CONSTANT_Utf8_info
+          length : 16
+          bytes  : "java/lang/Object"
+  [48] CONSTANT_Utf8_info
+          length : 3
+          bytes  : "()V"
+  [49] CONSTANT_Utf8_info
+          length : 23
+          bytes  : "(ILjava/lang/String;I)V"
+  [50] CONSTANT_Utf8_info
+          length : 5
+          bytes  : "naipe"
+  [51] CONSTANT_Utf8_info
+          length : 5
+          bytes  : "valor"
+
+--------------------------------------------------------------------------------
+ INTERFACES (interfaces_count = 0)
+--------------------------------------------------------------------------------
+  (nenhuma)
+
+--------------------------------------------------------------------------------
+ FIELDS (fields_count = 4)
+--------------------------------------------------------------------------------
+
+  [0] nome Ljava/lang/String;
+        name_index        : #14 <nome>
+        descriptor_index  : #15 <Ljava/lang/String;>
+        access_flags      : 0x0001 [public]
+        declaracao (Java) : public java.lang.String nome
+        attributes_count  : 0
+
+  [1] pontuacao I
+        name_index        : #16 <pontuacao>
+        descriptor_index  : #17 <I>
+        access_flags      : 0x0001 [public]
+        declaracao (Java) : public int pontuacao
+        attributes_count  : 0
+
+  [2] cardCounter I
+        name_index        : #18 <cardCounter>
+        descriptor_index  : #17 <I>
+        access_flags      : 0x0001 [public]
+        declaracao (Java) : public int cardCounter
+        attributes_count  : 0
+
+  [3] cartas [LCarta;
+        name_index        : #19 <cartas>
+        descriptor_index  : #20 <[LCarta;>
+        access_flags      : 0x0001 [public]
+        declaracao (Java) : public Carta[] cartas
+        attributes_count  : 0
+
+--------------------------------------------------------------------------------
+ METHODS (methods_count = 5)
+--------------------------------------------------------------------------------
+
+  [0] <init> (Ljava/lang/String;)V
+        name_index        : #21 <<init>>
+        descriptor_index  : #22 <(Ljava/lang/String;)V>
+        access_flags      : 0x0001 [public]
+        declaracao (Java) : public Jogador(java.lang.String)
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #23 <Code>
+              attribute_length     : 116
+              max_stack            : 7
+              max_locals           : 3
+              code_length          : 60
+              bytecode:
+                  0: aload_0
+                  1: invokespecial #1 <java/lang/Object.<init> : ()V>
+                  4: aload_0
+                  5: aload_1
+                  6: putfield #2 <Jogador.nome : Ljava/lang/String;>
+                  9: aload_0
+                 10: iconst_0
+                 11: putfield #3 <Jogador.cardCounter : I>
+                 14: aload_0
+                 15: bipush 13
+                 17: anewarray #4 <Carta>
+                 20: putfield #5 <Jogador.cartas : [LCarta;>
+                 23: iconst_0
+                 24: istore_2
+                 25: iload_2
+                 26: bipush 13
+                 28: if_icmpge 54 (+26)
+                 31: aload_0
+                 32: getfield #5 <Jogador.cartas : [LCarta;>
+                 35: iload_2
+                 36: new #4 <Carta>
+                 39: dup
+                 40: iconst_1
+                 41: ldc #6 <>
+                 43: iconst_1
+                 44: invokespecial #7 <Carta.<init> : (ILjava/lang/String;I)V>
+                 47: aastore
+                 48: iinc 2 by 1
+                 51: goto 25 (-26)
+                 54: aload_0
+                 55: iconst_0
+                 56: putfield #8 <Jogador.pontuacao : I>
+                 59: return
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #24 <LineNumberTable>
+                    attribute_length         : 38
+                    line_number_table_length : 9
+                      Nr.  start_pc  line_number
+                      [0]         0           15
+                      [1]         4           16
+                      [2]         9           17
+                      [3]        14           18
+                      [4]        23           19
+                      [5]        31           20
+                      [6]        48           19
+                      [7]        54           22
+                      [8]        59           23
+
+  [1] addCarta (LCarta;)V
+        name_index        : #25 <addCarta>
+        descriptor_index  : #26 <(LCarta;)V>
+        access_flags      : 0x0001 [public]
+        declaracao (Java) : public void addCarta(Carta)
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #23 <Code>
+              attribute_length     : 53
+              max_stack            : 3
+              max_locals           : 2
+              code_length          : 21
+              bytecode:
+                  0: aload_0
+                  1: getfield #5 <Jogador.cartas : [LCarta;>
+                  4: aload_0
+                  5: getfield #3 <Jogador.cardCounter : I>
+                  8: aload_1
+                  9: aastore
+                 10: aload_0
+                 11: dup
+                 12: getfield #3 <Jogador.cardCounter : I>
+                 15: iconst_1
+                 16: iadd
+                 17: putfield #3 <Jogador.cardCounter : I>
+                 20: return
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #24 <LineNumberTable>
+                    attribute_length         : 14
+                    line_number_table_length : 3
+                      Nr.  start_pc  line_number
+                      [0]         0           25
+                      [1]        10           26
+                      [2]        20           27
+
+  [2] primeiroJogador ()LCarta;
+        name_index        : #27 <primeiroJogador>
+        descriptor_index  : #28 <()LCarta;>
+        access_flags      : 0x0001 [public]
+        declaracao (Java) : public Carta primeiroJogador()
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #23 <Code>
+              attribute_length     : 119
+              max_stack            : 5
+              max_locals           : 3
+              code_length          : 63
+              bytecode:
+                  0: new #4 <Carta>
+                  3: dup
+                  4: iconst_1
+                  5: ldc #6 <>
+                  7: iconst_1
+                  8: invokespecial #7 <Carta.<init> : (ILjava/lang/String;I)V>
+                 11: astore_1
+                 12: iconst_0
+                 13: istore_2
+                 14: iload_2
+                 15: bipush 13
+                 17: if_icmpge 61 (+44)
+                 20: aload_0
+                 21: getfield #5 <Jogador.cartas : [LCarta;>
+                 24: iload_2
+                 25: aaload
+                 26: ifnull 55 (+29)
+                 29: aload_0
+                 30: getfield #5 <Jogador.cartas : [LCarta;>
+                 33: iload_2
+                 34: aaload
+                 35: astore_1
+                 36: aload_0
+                 37: dup
+                 38: getfield #3 <Jogador.cardCounter : I>
+                 41: iconst_1
+                 42: isub
+                 43: putfield #3 <Jogador.cardCounter : I>
+                 46: aload_0
+                 47: getfield #5 <Jogador.cartas : [LCarta;>
+                 50: iload_2
+                 51: aconst_null
+                 52: aastore
+                 53: aload_1
+                 54: areturn
+                 55: iinc 2 by 1
+                 58: goto 14 (-44)
+                 61: aconst_null
+                 62: areturn
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #24 <LineNumberTable>
+                    attribute_length         : 38
+                    line_number_table_length : 9
+                      Nr.  start_pc  line_number
+                      [0]         0           30
+                      [1]        12           31
+                      [2]        20           32
+                      [3]        29           33
+                      [4]        36           34
+                      [5]        46           35
+                      [6]        53           36
+                      [7]        55           31
+                      [8]        61           39
+
+  [3] play (I)LCarta;
+        name_index        : #29 <play>
+        descriptor_index  : #30 <(I)LCarta;>
+        access_flags      : 0x0001 [public]
+        declaracao (Java) : public Carta play(int)
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #23 <Code>
+              attribute_length     : 145
+              max_stack            : 5
+              max_locals           : 4
+              code_length          : 85
+              bytecode:
+                  0: new #4 <Carta>
+                  3: dup
+                  4: iconst_1
+                  5: ldc #6 <>
+                  7: iconst_1
+                  8: invokespecial #7 <Carta.<init> : (ILjava/lang/String;I)V>
+                 11: astore_2
+                 12: iconst_0
+                 13: istore_3
+                 14: iload_3
+                 15: aload_0
+                 16: getfield #5 <Jogador.cartas : [LCarta;>
+                 19: arraylength
+                 20: if_icmpge 80 (+60)
+                 23: aload_0
+                 24: getfield #5 <Jogador.cartas : [LCarta;>
+                 27: iload_3
+                 28: aaload
+                 29: ifnonnull 35 (+6)
+                 32: goto 74 (+42)
+                 35: aload_0
+                 36: getfield #5 <Jogador.cartas : [LCarta;>
+                 39: iload_3
+                 40: aaload
+                 41: getfield #9 <Carta.naipe : I>
+                 44: iload_1
+                 45: if_icmpne 74 (+29)
+                 48: aload_0
+                 49: getfield #5 <Jogador.cartas : [LCarta;>
+                 52: iload_3
+                 53: aaload
+                 54: astore_2
+                 55: aload_0
+                 56: getfield #5 <Jogador.cartas : [LCarta;>
+                 59: iload_3
+                 60: aconst_null
+                 61: aastore
+                 62: aload_0
+                 63: dup
+                 64: getfield #3 <Jogador.cardCounter : I>
+                 67: iconst_1
+                 68: isub
+                 69: putfield #3 <Jogador.cardCounter : I>
+                 72: aload_2
+                 73: areturn
+                 74: iinc 3 by 1
+                 77: goto 14 (-63)
+                 80: aload_0
+                 81: invokevirtual #10 <Jogador.primeiroJogador : ()LCarta;>
+                 84: areturn
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #24 <LineNumberTable>
+                    attribute_length         : 42
+                    line_number_table_length : 10
+                      Nr.  start_pc  line_number
+                      [0]         0           42
+                      [1]        12           43
+                      [2]        23           44
+                      [3]        35           45
+                      [4]        48           46
+                      [5]        55           47
+                      [6]        62           48
+                      [7]        72           49
+                      [8]        74           43
+                      [9]        80           53
+
+  [4] ganheiRodada ([LCarta;)V
+        name_index        : #31 <ganheiRodada>
+        descriptor_index  : #32 <([LCarta;)V>
+        access_flags      : 0x0001 [public]
+        declaracao (Java) : public void ganheiRodada(Carta[])
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #23 <Code>
+              attribute_length     : 65
+              max_stack            : 4
+              max_locals           : 3
+              code_length          : 29
+              bytecode:
+                  0: iconst_0
+                  1: istore_2
+                  2: iload_2
+                  3: iconst_4
+                  4: if_icmpge 28 (+24)
+                  7: aload_0
+                  8: dup
+                  9: getfield #8 <Jogador.pontuacao : I>
+                 12: aload_1
+                 13: iload_2
+                 14: aaload
+                 15: getfield #11 <Carta.valor : I>
+                 18: iadd
+                 19: putfield #8 <Jogador.pontuacao : I>
+                 22: iinc 2 by 1
+                 25: goto 2 (-23)
+                 28: return
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #24 <LineNumberTable>
+                    attribute_length         : 18
+                    line_number_table_length : 4
+                      Nr.  start_pc  line_number
+                      [0]         0           57
+                      [1]         7           58
+                      [2]        22           57
+                      [3]        28           60
+
+--------------------------------------------------------------------------------
+ ATTRIBUTES (attributes_count = 1)
+--------------------------------------------------------------------------------
+  [0] SourceFile
+        attribute_name_index : #33 <SourceFile>
+        attribute_length     : 2
+        sourcefile_index     : #34 <Jogador.java>
+
+================================================================================

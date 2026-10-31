@@ -764,6 +764,43 @@ static void exibirListaAtributos(const ConstantPool& cp, const std::vector<Attri
 }
 
 /**
+ * @brief Associa um bit de access_flags à palavra-chave Java de campo e de método.
+ */
+struct ModificadorJava {
+    u2 bit;              /**< Máscara do bit (por exemplo 0x0008). */
+    const char* campo;   /**< Palavra-chave num campo, ou nullptr se não existe. */
+    const char* metodo;  /**< Palavra-chave num método, ou nullptr se não existe. */
+};
+
+/**
+ * @brief Modificadores Java de um campo ou método, para a linha "declaracao (Java)".
+ * @param[in] flags access_flags do membro.
+ * @param[in] ehMetodo true para method_info, false para field_info.
+ * @return por exemplo "public static final"; vazio se não houver modificador.
+ * @details Só entram as flags que são palavras-chave do código-fonte, na ordem da
+ * JVMS; ACC_STRICT vira "strictfp". bridge, varargs, synthetic, enum e bits
+ * desconhecidos não são modificadores Java e continuam visíveis na linha access_flags.
+ */
+static std::string modificadoresJava(u2 flags, bool ehMetodo) {
+    static const ModificadorJava TABELA[] = {
+        {0x0001, "public", "public"},  {0x0002, "private", "private"},
+        {0x0004, "protected", "protected"}, {0x0008, "static", "static"},
+        {0x0010, "final", "final"},    {0x0020, nullptr, "synchronized"},
+        {0x0040, "volatile", nullptr}, {0x0080, "transient", nullptr},
+        {0x0100, nullptr, "native"},   {0x0400, nullptr, "abstract"},
+        {0x0800, nullptr, "strictfp"}};
+    std::string r;
+    for (std::size_t i = 0; i < sizeof(TABELA) / sizeof(TABELA[0]); ++i) {
+        const char* nome = ehMetodo ? TABELA[i].metodo : TABELA[i].campo;
+        if (nome != nullptr && (flags & TABELA[i].bit) != 0) {
+            r += (r.empty() ? "" : " ");
+            r += nome;
+        }
+    }
+    return r;
+}
+
+/**
  * @brief Exibe a seção "FIELDS" ou "METHODS".
  * @param[in] cf arquivo .class.
  * @param[in] membros fields ou methods.
@@ -789,7 +826,7 @@ static void exibirMembros(const ClassFile& cf, const std::vector<MemberInfo>& me
         const std::string nome = cp.resolverUtf8(m.nameIndex);
         const std::string descritor = cp.resolverUtf8(m.descriptorIndex);
         const ContextoFlags contexto = ehMetodo ? FLAGS_METODO : FLAGS_CAMPO;
-        const std::string flags = nomesFlags(m.accessFlags, contexto);
+        const std::string flags = modificadoresJava(m.accessFlags, ehMetodo);
         std::string declaracao;
         if (ehMetodo) {
             if (nome == "<clinit>") {

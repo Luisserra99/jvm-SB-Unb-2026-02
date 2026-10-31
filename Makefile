@@ -9,6 +9,8 @@
 #   make cppcheck                 analise estatica
 #   make docs                     site Doxygen em docs/site/html/index.html
 #   make teste                    roda bin/jvm em todos os exemplos e confere os codigos de saida (shell POSIX)
+#   make teste-javap              tests/rodar_testes.sh: codigos de saida, tests/saidas/*.txt e comparacao
+#                                 com o javap (tests/reference/javap/); com ASAN=1 tambem roda bin/jvm_asan
 #   make clean                    apaga bin/, build/ e docs/site/
 #
 # Compilacao direta, sem make (Linux ou Windows/MinGW-w64):
@@ -61,7 +63,7 @@ OBJ_RELEASE := $(patsubst src/%.cpp,build/release/%.o,$(SRC))
 OBJ_DEBUG   := $(patsubst src/%.cpp,build/debug/%.o,$(SRC))
 OBJ_ASAN    := $(patsubst src/%.cpp,build/asan/%.o,$(SRC))
 
-.PHONY: all debug asan fuzz fuzz-run cppcheck docs teste clean help
+.PHONY: all debug asan fuzz fuzz-run cppcheck docs teste teste-javap clean help
 
 all: $(JVM)
 
@@ -121,10 +123,14 @@ teste: $(JVM)
 	    else echo "ok: $$f (codigo $$rc)"; fi; \
 	done; exit $$falhas
 
+# Regressao completa (exige python3): ver tests/rodar_testes.sh e tests/RELATORIO_TESTES.md.
+teste-javap:
+	ASAN=$(ASAN) sh tests/rodar_testes.sh
+
 clean:
 	$(call RMDIR,$(BIN))
 	$(call RMDIR,build)
 	$(call RMDIR,docs/site)
 
 help:
-	@echo "Alvos: all debug asan fuzz fuzz-run cppcheck docs teste clean"
+	@echo "Alvos: all debug asan fuzz fuzz-run cppcheck docs teste teste-javap clean"

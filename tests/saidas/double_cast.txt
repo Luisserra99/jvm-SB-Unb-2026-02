@@ -1,0 +1,212 @@
+================================================================================
+ LEITOR-EXIBIDOR DE ARQUIVOS .CLASS
+ arquivo : exemplos_leitor_bytecode/double_cast.class
+ tamanho : 468 bytes
+================================================================================
+
+--------------------------------------------------------------------------------
+ INFORMACOES GERAIS
+--------------------------------------------------------------------------------
+  magic               : 0xCAFEBABE
+  minor_version       : 0
+  major_version       : 46 [Java 1.2]
+  constant_pool_count : 35
+  access_flags        : 0x0021 [public super]
+  this_class          : #8 <double_cast>
+  super_class         : #9 <java/lang/Object>
+  interfaces_count    : 0
+  fields_count        : 0
+  methods_count       : 2
+  attributes_count    : 1
+  declaracao (Java)   : public class double_cast extends java.lang.Object
+
+--------------------------------------------------------------------------------
+ CONSTANT POOL (constant_pool_count = 35, entradas #1 a #34)
+--------------------------------------------------------------------------------
+  [ 1] CONSTANT_Methodref_info
+          class_index         : #9 <java/lang/Object>
+          name_and_type_index : #18 <<init> : ()V>
+  [ 2] CONSTANT_Double_info
+          high_bytes : 0x40592666
+          low_bytes  : 0x66666666
+          valor      : 100.6
+  [ 3] (large numeric continued)
+  [ 4] CONSTANT_Fieldref_info
+          class_index         : #19 <java/lang/System>
+          name_and_type_index : #20 <out : Ljava/io/PrintStream;>
+  [ 5] CONSTANT_Methodref_info
+          class_index         : #21 <java/io/PrintStream>
+          name_and_type_index : #22 <println : (F)V>
+  [ 6] CONSTANT_Methodref_info
+          class_index         : #21 <java/io/PrintStream>
+          name_and_type_index : #23 <println : (I)V>
+  [ 7] CONSTANT_Methodref_info
+          class_index         : #21 <java/io/PrintStream>
+          name_and_type_index : #24 <println : (J)V>
+  [ 8] CONSTANT_Class_info
+          name_index : #25 <double_cast>
+  [ 9] CONSTANT_Class_info
+          name_index : #26 <java/lang/Object>
+  [10] CONSTANT_Utf8_info
+          length : 6
+          bytes  : "<init>"
+  [11] CONSTANT_Utf8_info
+          length : 3
+          bytes  : "()V"
+  [12] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "Code"
+  [13] CONSTANT_Utf8_info
+          length : 15
+          bytes  : "LineNumberTable"
+  [14] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "main"
+  [15] CONSTANT_Utf8_info
+          length : 22
+          bytes  : "([Ljava/lang/String;)V"
+  [16] CONSTANT_Utf8_info
+          length : 10
+          bytes  : "SourceFile"
+  [17] CONSTANT_Utf8_info
+          length : 16
+          bytes  : "double_cast.java"
+  [18] CONSTANT_NameAndType_info
+          name_index       : #10 <<init>>
+          descriptor_index : #11 <()V>
+  [19] CONSTANT_Class_info
+          name_index : #27 <java/lang/System>
+  [20] CONSTANT_NameAndType_info
+          name_index       : #28 <out>
+          descriptor_index : #29 <Ljava/io/PrintStream;>
+  [21] CONSTANT_Class_info
+          name_index : #30 <java/io/PrintStream>
+  [22] CONSTANT_NameAndType_info
+          name_index       : #31 <println>
+          descriptor_index : #32 <(F)V>
+  [23] CONSTANT_NameAndType_info
+          name_index       : #31 <println>
+          descriptor_index : #33 <(I)V>
+  [24] CONSTANT_NameAndType_info
+          name_index       : #31 <println>
+          descriptor_index : #34 <(J)V>
+  [25] CONSTANT_Utf8_info
+          length : 11
+          bytes  : "double_cast"
+  [26] CONSTANT_Utf8_info
+          length : 16
+          bytes  : "java/lang/Object"
+  [27] CONSTANT_Utf8_info
+          length : 16
+          bytes  : "java/lang/System"
+  [28] CONSTANT_Utf8_info
+          length : 3
+          bytes  : "out"
+  [29] CONSTANT_Utf8_info
+          length : 21
+          bytes  : "Ljava/io/PrintStream;"
+  [30] CONSTANT_Utf8_info
+          length : 19
+          bytes  : "java/io/PrintStream"
+  [31] CONSTANT_Utf8_info
+          length : 7
+          bytes  : "println"
+  [32] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "(F)V"
+  [33] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "(I)V"
+  [34] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "(J)V"
+
+--------------------------------------------------------------------------------
+ INTERFACES (interfaces_count = 0)
+--------------------------------------------------------------------------------
+  (nenhuma)
+
+--------------------------------------------------------------------------------
+ FIELDS (fields_count = 0)
+--------------------------------------------------------------------------------
+  (nenhum campo)
+
+--------------------------------------------------------------------------------
+ METHODS (methods_count = 2)
+--------------------------------------------------------------------------------
+
+  [0] <init> ()V
+        name_index        : #10 <<init>>
+        descriptor_index  : #11 <()V>
+        access_flags      : 0x0001 [public]
+        declaracao (Java) : public double_cast()
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #12 <Code>
+              attribute_length     : 29
+              max_stack            : 1
+              max_locals           : 1
+              code_length          : 5
+              bytecode:
+                  0: aload_0
+                  1: invokespecial #1 <java/lang/Object.<init> : ()V>
+                  4: return
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #13 <LineNumberTable>
+                    attribute_length         : 6
+                    line_number_table_length : 1
+                      Nr.  start_pc  line_number
+                      [0]         0            4
+
+  [1] main ([Ljava/lang/String;)V
+        name_index        : #14 <main>
+        descriptor_index  : #15 <([Ljava/lang/String;)V>
+        access_flags      : 0x0009 [public static]
+        declaracao (Java) : public static void main(java.lang.String[])
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #12 <Code>
+              attribute_length     : 69
+              max_stack            : 3
+              max_locals           : 3
+              code_length          : 29
+              bytecode:
+                  0: ldc2_w #2 <100.6>
+                  3: dstore_1
+                  4: getstatic #4 <java/lang/System.out : Ljava/io/PrintStream;>
+                  7: dload_1
+                  8: d2f
+                  9: invokevirtual #5 <java/io/PrintStream.println : (F)V>
+                 12: getstatic #4 <java/lang/System.out : Ljava/io/PrintStream;>
+                 15: dload_1
+                 16: d2i
+                 17: invokevirtual #6 <java/io/PrintStream.println : (I)V>
+                 20: getstatic #4 <java/lang/System.out : Ljava/io/PrintStream;>
+                 23: dload_1
+                 24: d2l
+                 25: invokevirtual #7 <java/io/PrintStream.println : (J)V>
+                 28: return
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #13 <LineNumberTable>
+                    attribute_length         : 22
+                    line_number_table_length : 5
+                      Nr.  start_pc  line_number
+                      [0]         0            6
+                      [1]         4            9
+                      [2]        12           11
+                      [3]        20           13
+                      [4]        28           15
+
+--------------------------------------------------------------------------------
+ ATTRIBUTES (attributes_count = 1)
+--------------------------------------------------------------------------------
+  [0] SourceFile
+        attribute_name_index : #16 <SourceFile>
+        attribute_length     : 2
+        sourcefile_index     : #17 <double_cast.java>
+
+================================================================================

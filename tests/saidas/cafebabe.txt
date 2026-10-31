@@ -1,0 +1,1 @@
+jvm: erro de formato em 'exemplos_leitor_bytecode/cafebabe.class': offset 0x00000000 (0): magic invalido: 0x4D5A9000 (esperado 0xCAFEBABE); o arquivo nao e um .class

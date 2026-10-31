@@ -1,0 +1,639 @@
+================================================================================
+ LEITOR-EXIBIDOR DE ARQUIVOS .CLASS
+ arquivo : exemplos_leitor_bytecode/vetor_8.class
+ tamanho : 1279 bytes
+================================================================================
+
+--------------------------------------------------------------------------------
+ INFORMACOES GERAIS
+--------------------------------------------------------------------------------
+  magic               : 0xCAFEBABE
+  minor_version       : 0
+  major_version       : 52 [Java 8]
+  constant_pool_count : 53
+  access_flags        : 0x0020 [super]
+  this_class          : #12 <vetor_8>
+  super_class         : #13 <java/lang/Object>
+  interfaces_count    : 0
+  fields_count        : 0
+  methods_count       : 2
+  attributes_count    : 1
+  declaracao (Java)   : class vetor_8 extends java.lang.Object
+
+--------------------------------------------------------------------------------
+ CONSTANT POOL (constant_pool_count = 53, entradas #1 a #52)
+--------------------------------------------------------------------------------
+  [ 1] CONSTANT_Methodref_info
+          class_index         : #13 <java/lang/Object>
+          name_and_type_index : #29 <<init> : ()V>
+  [ 2] CONSTANT_Float_info
+          bytes : 0x40400000
+          valor : 3.0
+  [ 3] CONSTANT_Float_info
+          bytes : 0xC0A00000
+          valor : -5.0
+  [ 4] CONSTANT_Integer_info
+          bytes : 0x00620E86
+          valor : 6426246
+  [ 5] CONSTANT_Integer_info
+          bytes : 0xFFF963A6
+          valor : -433242
+  [ 6] CONSTANT_Integer_info
+          bytes : 0x000186A0
+          valor : 100000
+  [ 7] CONSTANT_Fieldref_info
+          class_index         : #30 <java/lang/System>
+          name_and_type_index : #31 <out : Ljava/io/PrintStream;>
+  [ 8] CONSTANT_Methodref_info
+          class_index         : #32 <java/io/PrintStream>
+          name_and_type_index : #33 <println : (I)V>
+  [ 9] CONSTANT_Methodref_info
+          class_index         : #32 <java/io/PrintStream>
+          name_and_type_index : #34 <println : ()V>
+  [10] CONSTANT_Methodref_info
+          class_index         : #32 <java/io/PrintStream>
+          name_and_type_index : #35 <println : (F)V>
+  [11] CONSTANT_Methodref_info
+          class_index         : #32 <java/io/PrintStream>
+          name_and_type_index : #36 <println : (C)V>
+  [12] CONSTANT_Class_info
+          name_index : #37 <vetor_8>
+  [13] CONSTANT_Class_info
+          name_index : #38 <java/lang/Object>
+  [14] CONSTANT_Utf8_info
+          length : 6
+          bytes  : "<init>"
+  [15] CONSTANT_Utf8_info
+          length : 3
+          bytes  : "()V"
+  [16] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "Code"
+  [17] CONSTANT_Utf8_info
+          length : 15
+          bytes  : "LineNumberTable"
+  [18] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "main"
+  [19] CONSTANT_Utf8_info
+          length : 22
+          bytes  : "([Ljava/lang/String;)V"
+  [20] CONSTANT_Utf8_info
+          length : 13
+          bytes  : "StackMapTable"
+  [21] CONSTANT_Class_info
+          name_index : #39 <[Ljava/lang/String;>
+  [22] CONSTANT_Class_info
+          name_index : #40 <[I>
+  [23] CONSTANT_Class_info
+          name_index : #41 <[F>
+  [24] CONSTANT_Class_info
+          name_index : #42 <[B>
+  [25] CONSTANT_Class_info
+          name_index : #43 <[C>
+  [26] CONSTANT_Class_info
+          name_index : #44 <[S>
+  [27] CONSTANT_Utf8_info
+          length : 10
+          bytes  : "SourceFile"
+  [28] CONSTANT_Utf8_info
+          length : 12
+          bytes  : "vetor_8.java"
+  [29] CONSTANT_NameAndType_info
+          name_index       : #14 <<init>>
+          descriptor_index : #15 <()V>
+  [30] CONSTANT_Class_info
+          name_index : #45 <java/lang/System>
+  [31] CONSTANT_NameAndType_info
+          name_index       : #46 <out>
+          descriptor_index : #47 <Ljava/io/PrintStream;>
+  [32] CONSTANT_Class_info
+          name_index : #48 <java/io/PrintStream>
+  [33] CONSTANT_NameAndType_info
+          name_index       : #49 <println>
+          descriptor_index : #50 <(I)V>
+  [34] CONSTANT_NameAndType_info
+          name_index       : #49 <println>
+          descriptor_index : #15 <()V>
+  [35] CONSTANT_NameAndType_info
+          name_index       : #49 <println>
+          descriptor_index : #51 <(F)V>
+  [36] CONSTANT_NameAndType_info
+          name_index       : #49 <println>
+          descriptor_index : #52 <(C)V>
+  [37] CONSTANT_Utf8_info
+          length : 7
+          bytes  : "vetor_8"
+  [38] CONSTANT_Utf8_info
+          length : 16
+          bytes  : "java/lang/Object"
+  [39] CONSTANT_Utf8_info
+          length : 19
+          bytes  : "[Ljava/lang/String;"
+  [40] CONSTANT_Utf8_info
+          length : 2
+          bytes  : "[I"
+  [41] CONSTANT_Utf8_info
+          length : 2
+          bytes  : "[F"
+  [42] CONSTANT_Utf8_info
+          length : 2
+          bytes  : "[B"
+  [43] CONSTANT_Utf8_info
+          length : 2
+          bytes  : "[C"
+  [44] CONSTANT_Utf8_info
+          length : 2
+          bytes  : "[S"
+  [45] CONSTANT_Utf8_info
+          length : 16
+          bytes  : "java/lang/System"
+  [46] CONSTANT_Utf8_info
+          length : 3
+          bytes  : "out"
+  [47] CONSTANT_Utf8_info
+          length : 21
+          bytes  : "Ljava/io/PrintStream;"
+  [48] CONSTANT_Utf8_info
+          length : 19
+          bytes  : "java/io/PrintStream"
+  [49] CONSTANT_Utf8_info
+          length : 7
+          bytes  : "println"
+  [50] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "(I)V"
+  [51] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "(F)V"
+  [52] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "(C)V"
+
+--------------------------------------------------------------------------------
+ INTERFACES (interfaces_count = 0)
+--------------------------------------------------------------------------------
+  (nenhuma)
+
+--------------------------------------------------------------------------------
+ FIELDS (fields_count = 0)
+--------------------------------------------------------------------------------
+  (nenhum campo)
+
+--------------------------------------------------------------------------------
+ METHODS (methods_count = 2)
+--------------------------------------------------------------------------------
+
+  [0] <init> ()V
+        name_index        : #14 <<init>>
+        descriptor_index  : #15 <()V>
+        access_flags      : 0x0000 []
+        declaracao (Java) : vetor_8()
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #16 <Code>
+              attribute_length     : 29
+              max_stack            : 1
+              max_locals           : 1
+              code_length          : 5
+              bytecode:
+                  0: aload_0
+                  1: invokespecial #1 <java/lang/Object.<init> : ()V>
+                  4: return
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #17 <LineNumberTable>
+                    attribute_length         : 6
+                    line_number_table_length : 1
+                      Nr.  start_pc  line_number
+                      [0]         0           26
+
+  [1] main ([Ljava/lang/String;)V
+        name_index        : #18 <main>
+        descriptor_index  : #19 <([Ljava/lang/String;)V>
+        access_flags      : 0x0009 [public static]
+        declaracao (Java) : public static void main(java.lang.String[])
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #16 <Code>
+              attribute_length     : 781
+              max_stack            : 4
+              max_locals           : 9
+              code_length          : 481
+              bytecode:
+                  0: bipush 10
+                  2: newarray 10 (int)
+                  4: dup
+                  5: iconst_0
+                  6: iconst_0
+                  7: iastore
+                  8: dup
+                  9: iconst_1
+                 10: iconst_0
+                 11: iastore
+                 12: dup
+                 13: iconst_2
+                 14: iconst_0
+                 15: iastore
+                 16: dup
+                 17: iconst_3
+                 18: iconst_0
+                 19: iastore
+                 20: dup
+                 21: iconst_4
+                 22: iconst_0
+                 23: iastore
+                 24: dup
+                 25: iconst_5
+                 26: iconst_0
+                 27: iastore
+                 28: dup
+                 29: bipush 6
+                 31: iconst_0
+                 32: iastore
+                 33: dup
+                 34: bipush 7
+                 36: iconst_0
+                 37: iastore
+                 38: dup
+                 39: bipush 8
+                 41: iconst_0
+                 42: iastore
+                 43: dup
+                 44: bipush 9
+                 46: iconst_0
+                 47: iastore
+                 48: astore_1
+                 49: iconst_3
+                 50: newarray 6 (float)
+                 52: dup
+                 53: iconst_0
+                 54: fconst_2
+                 55: fastore
+                 56: dup
+                 57: iconst_1
+                 58: ldc #2 <3.0>
+                 60: fastore
+                 61: dup
+                 62: iconst_2
+                 63: ldc #3 <-5.0>
+                 65: fastore
+                 66: astore_2
+                 67: iconst_4
+                 68: newarray 10 (int)
+                 70: dup
+                 71: iconst_0
+                 72: bipush -5
+                 74: iastore
+                 75: dup
+                 76: iconst_1
+                 77: iconst_3
+                 78: iastore
+                 79: dup
+                 80: iconst_2
+                 81: ldc #4 <6426246>
+                 83: iastore
+                 84: dup
+                 85: iconst_3
+                 86: ldc #5 <-433242>
+                 88: iastore
+                 89: astore_3
+                 90: iconst_3
+                 91: newarray 6 (float)
+                 93: dup
+                 94: iconst_0
+                 95: fconst_2
+                 96: fastore
+                 97: dup
+                 98: iconst_1
+                 99: ldc #2 <3.0>
+                101: fastore
+                102: dup
+                103: iconst_2
+                104: ldc #3 <-5.0>
+                106: fastore
+                107: astore 4
+                109: iconst_3
+                110: newarray 8 (byte)
+                112: dup
+                113: iconst_0
+                114: bipush -2
+                116: bastore
+                117: dup
+                118: iconst_1
+                119: iconst_4
+                120: bastore
+                121: dup
+                122: iconst_2
+                123: iconst_0
+                124: bastore
+                125: astore 5
+                127: iconst_3
+                128: newarray 5 (char)
+                130: dup
+                131: iconst_0
+                132: bipush 97
+                134: castore
+                135: dup
+                136: iconst_1
+                137: bipush 48
+                139: castore
+                140: dup
+                141: iconst_2
+                142: bipush 41
+                144: castore
+                145: astore 6
+                147: iconst_3
+                148: newarray 9 (short)
+                150: dup
+                151: iconst_0
+                152: bipush 15
+                154: sastore
+                155: dup
+                156: iconst_1
+                157: sipush 1000
+                160: sastore
+                161: dup
+                162: iconst_2
+                163: bipush -2
+                165: sastore
+                166: astore 7
+                168: iconst_0
+                169: istore 8
+                171: iload 8
+                173: bipush 10
+                175: if_icmpge 190 (+15)
+                178: aload_1
+                179: iload 8
+                181: iload 8
+                183: iastore
+                184: iinc 8 by 1
+                187: goto 171 (-16)
+                190: aload_1
+                191: iconst_0
+                192: dup2
+                193: iaload
+                194: ldc #6 <100000>
+                196: iadd
+                197: iastore
+                198: iconst_0
+                199: istore 8
+                201: iload 8
+                203: bipush 10
+                205: if_icmpge 224 (+19)
+                208: getstatic #7 <java/lang/System.out : Ljava/io/PrintStream;>
+                211: aload_1
+                212: iload 8
+                214: iaload
+                215: invokevirtual #8 <java/io/PrintStream.println : (I)V>
+                218: iinc 8 by 1
+                221: goto 201 (-20)
+                224: getstatic #7 <java/lang/System.out : Ljava/io/PrintStream;>
+                227: aload_1
+                228: arraylength
+                229: invokevirtual #8 <java/io/PrintStream.println : (I)V>
+                232: getstatic #7 <java/lang/System.out : Ljava/io/PrintStream;>
+                235: invokevirtual #9 <java/io/PrintStream.println : ()V>
+                238: iconst_0
+                239: istore 8
+                241: iload 8
+                243: iconst_3
+                244: if_icmpge 263 (+19)
+                247: getstatic #7 <java/lang/System.out : Ljava/io/PrintStream;>
+                250: aload_2
+                251: iload 8
+                253: faload
+                254: invokevirtual #10 <java/io/PrintStream.println : (F)V>
+                257: iinc 8 by 1
+                260: goto 241 (-19)
+                263: getstatic #7 <java/lang/System.out : Ljava/io/PrintStream;>
+                266: aload_2
+                267: arraylength
+                268: invokevirtual #8 <java/io/PrintStream.println : (I)V>
+                271: getstatic #7 <java/lang/System.out : Ljava/io/PrintStream;>
+                274: invokevirtual #9 <java/io/PrintStream.println : ()V>
+                277: iconst_0
+                278: istore 8
+                280: iload 8
+                282: iconst_4
+                283: if_icmpge 302 (+19)
+                286: getstatic #7 <java/lang/System.out : Ljava/io/PrintStream;>
+                289: aload_3
+                290: iload 8
+                292: iaload
+                293: invokevirtual #8 <java/io/PrintStream.println : (I)V>
+                296: iinc 8 by 1
+                299: goto 280 (-19)
+                302: getstatic #7 <java/lang/System.out : Ljava/io/PrintStream;>
+                305: aload_3
+                306: arraylength
+                307: invokevirtual #8 <java/io/PrintStream.println : (I)V>
+                310: getstatic #7 <java/lang/System.out : Ljava/io/PrintStream;>
+                313: invokevirtual #9 <java/io/PrintStream.println : ()V>
+                316: iconst_0
+                317: istore 8
+                319: iload 8
+                321: iconst_3
+                322: if_icmpge 342 (+20)
+                325: getstatic #7 <java/lang/System.out : Ljava/io/PrintStream;>
+                328: aload 4
+                330: iload 8
+                332: faload
+                333: invokevirtual #10 <java/io/PrintStream.println : (F)V>
+                336: iinc 8 by 1
+                339: goto 319 (-20)
+                342: getstatic #7 <java/lang/System.out : Ljava/io/PrintStream;>
+                345: aload 4
+                347: arraylength
+                348: invokevirtual #8 <java/io/PrintStream.println : (I)V>
+                351: getstatic #7 <java/lang/System.out : Ljava/io/PrintStream;>
+                354: invokevirtual #9 <java/io/PrintStream.println : ()V>
+                357: iconst_0
+                358: istore 8
+                360: iload 8
+                362: iconst_3
+                363: if_icmpge 383 (+20)
+                366: getstatic #7 <java/lang/System.out : Ljava/io/PrintStream;>
+                369: aload 5
+                371: iload 8
+                373: baload
+                374: invokevirtual #8 <java/io/PrintStream.println : (I)V>
+                377: iinc 8 by 1
+                380: goto 360 (-20)
+                383: getstatic #7 <java/lang/System.out : Ljava/io/PrintStream;>
+                386: aload 5
+                388: arraylength
+                389: invokevirtual #8 <java/io/PrintStream.println : (I)V>
+                392: getstatic #7 <java/lang/System.out : Ljava/io/PrintStream;>
+                395: invokevirtual #9 <java/io/PrintStream.println : ()V>
+                398: iconst_0
+                399: istore 8
+                401: iload 8
+                403: iconst_3
+                404: if_icmpge 424 (+20)
+                407: getstatic #7 <java/lang/System.out : Ljava/io/PrintStream;>
+                410: aload 6
+                412: iload 8
+                414: caload
+                415: invokevirtual #11 <java/io/PrintStream.println : (C)V>
+                418: iinc 8 by 1
+                421: goto 401 (-20)
+                424: getstatic #7 <java/lang/System.out : Ljava/io/PrintStream;>
+                427: aload 6
+                429: arraylength
+                430: invokevirtual #8 <java/io/PrintStream.println : (I)V>
+                433: getstatic #7 <java/lang/System.out : Ljava/io/PrintStream;>
+                436: invokevirtual #9 <java/io/PrintStream.println : ()V>
+                439: iconst_0
+                440: istore 8
+                442: iload 8
+                444: iconst_3
+                445: if_icmpge 465 (+20)
+                448: getstatic #7 <java/lang/System.out : Ljava/io/PrintStream;>
+                451: aload 7
+                453: iload 8
+                455: saload
+                456: invokevirtual #8 <java/io/PrintStream.println : (I)V>
+                459: iinc 8 by 1
+                462: goto 442 (-20)
+                465: getstatic #7 <java/lang/System.out : Ljava/io/PrintStream;>
+                468: aload 7
+                470: arraylength
+                471: invokevirtual #8 <java/io/PrintStream.println : (I)V>
+                474: getstatic #7 <java/lang/System.out : Ljava/io/PrintStream;>
+                477: invokevirtual #9 <java/io/PrintStream.println : ()V>
+                480: return
+              exception_table_length : 0
+              attributes_count : 2
+              [0] LineNumberTable
+                    attribute_name_index     : #17 <LineNumberTable>
+                    attribute_length         : 190
+                    line_number_table_length : 47
+                      Nr.  start_pc  line_number
+                      [0]         0           29
+                      [1]        49           30
+                      [2]        67           31
+                      [3]        90           32
+                      [4]       109           33
+                      [5]       127           34
+                      [6]       147           35
+                      [7]       168           37
+                      [8]       178           38
+                      [9]       184           37
+                      [10]      190           40
+                      [11]      198           41
+                      [12]      208           42
+                      [13]      218           41
+                      [14]      224           44
+                      [15]      232           45
+                      [16]      238           48
+                      [17]      247           49
+                      [18]      257           48
+                      [19]      263           51
+                      [20]      271           52
+                      [21]      277           54
+                      [22]      286           55
+                      [23]      296           54
+                      [24]      302           57
+                      [25]      310           58
+                      [26]      316           60
+                      [27]      325           61
+                      [28]      336           60
+                      [29]      342           63
+                      [30]      351           64
+                      [31]      357           66
+                      [32]      366           67
+                      [33]      377           66
+                      [34]      383           69
+                      [35]      392           70
+                      [36]      398           72
+                      [37]      407           73
+                      [38]      418           72
+                      [39]      424           75
+                      [40]      433           76
+                      [41]      439           78
+                      [42]      448           79
+                      [43]      459           78
+                      [44]      465           81
+                      [45]      474           82
+                      [46]      480           83
+              [1] StackMapTable
+                    attribute_name_index : #20 <StackMapTable>
+                    attribute_length     : 86
+                    number_of_entries    : 16
+                      [0] full_frame (frame_type = 255)
+                            offset_delta : 171 (pc 171)
+                            locals (9):
+                              [0] class #21 <[Ljava/lang/String;>
+                              [1] class #22 <[I>
+                              [2] class #23 <[F>
+                              [3] class #22 <[I>
+                              [4] class #23 <[F>
+                              [5] class #24 <[B>
+                              [6] class #25 <[C>
+                              [7] class #26 <[S>
+                              [8] int
+                            stack (0) : []
+                      [1] chop_frame (frame_type = 250)
+                            offset_delta     : 18 (pc 190)
+                            locais removidos : 1
+                      [2] append_frame (frame_type = 252)
+                            offset_delta : 10 (pc 201)
+                            locals (1):
+                              [0] int
+                      [3] chop_frame (frame_type = 250)
+                            offset_delta     : 22 (pc 224)
+                            locais removidos : 1
+                      [4] append_frame (frame_type = 252)
+                            offset_delta : 16 (pc 241)
+                            locals (1):
+                              [0] int
+                      [5] chop_frame (frame_type = 250)
+                            offset_delta     : 21 (pc 263)
+                            locais removidos : 1
+                      [6] append_frame (frame_type = 252)
+                            offset_delta : 16 (pc 280)
+                            locals (1):
+                              [0] int
+                      [7] chop_frame (frame_type = 250)
+                            offset_delta     : 21 (pc 302)
+                            locais removidos : 1
+                      [8] append_frame (frame_type = 252)
+                            offset_delta : 16 (pc 319)
+                            locals (1):
+                              [0] int
+                      [9] chop_frame (frame_type = 250)
+                            offset_delta     : 22 (pc 342)
+                            locais removidos : 1
+                      [10] append_frame (frame_type = 252)
+                            offset_delta : 17 (pc 360)
+                            locals (1):
+                              [0] int
+                      [11] chop_frame (frame_type = 250)
+                            offset_delta     : 22 (pc 383)
+                            locais removidos : 1
+                      [12] append_frame (frame_type = 252)
+                            offset_delta : 17 (pc 401)
+                            locals (1):
+                              [0] int
+                      [13] chop_frame (frame_type = 250)
+                            offset_delta     : 22 (pc 424)
+                            locais removidos : 1
+                      [14] append_frame (frame_type = 252)
+                            offset_delta : 17 (pc 442)
+                            locals (1):
+                              [0] int
+                      [15] chop_frame (frame_type = 250)
+                            offset_delta     : 22 (pc 465)
+                            locais removidos : 1
+
+--------------------------------------------------------------------------------
+ ATTRIBUTES (attributes_count = 1)
+--------------------------------------------------------------------------------
+  [0] SourceFile
+        attribute_name_index : #27 <SourceFile>
+        attribute_length     : 2
+        sourcefile_index     : #28 <vetor_8.java>
+
+================================================================================
