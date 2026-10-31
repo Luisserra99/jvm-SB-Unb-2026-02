@@ -1,0 +1,178 @@
+Classfile /home/luis/unb/jvm-SB-Unb-2026-02/exemplos_leitor_bytecode/method_test.class
+  Last modified Jan 4, 2018; size 1027 bytes
+  SHA-256 checksum aff1dc6fa728d8e52edd092eb388fab721e086e4584e8ed0867b9547d9a4d25a
+  Compiled from "method_test.java"
+public class method_test
+  minor version: 0
+  major version: 46
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #25                         // method_test
+  super_class: #26                        // java/lang/Object
+  interfaces: 0, fields: 0, methods: 6, attributes: 1
+Constant pool:
+   #1 = Methodref          #26.#40        // java/lang/Object."<init>":()V
+   #2 = Fieldref           #41.#42        // java/lang/System.out:Ljava/io/PrintStream;
+   #3 = Methodref          #25.#43        // method_test.Soma:(II)I
+   #4 = Methodref          #44.#45        // java/io/PrintStream.println:(I)V
+   #5 = String             #46            // ab
+   #6 = String             #47            // cd
+   #7 = Methodref          #25.#48        // method_test.Soma:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+   #8 = Methodref          #44.#49        // java/io/PrintStream.println:(Ljava/lang/String;)V
+   #9 = Double             35.35d
+  #11 = Double             30.35d
+  #13 = Methodref          #25.#50        // method_test.Soma:(DD)D
+  #14 = Methodref          #44.#51        // java/io/PrintStream.println:(D)V
+  #15 = Long               300000000l
+  #17 = Long               700000000l
+  #19 = Methodref          #25.#52        // method_test.Soma:(JJ)J
+  #20 = Methodref          #44.#53        // java/io/PrintStream.println:(J)V
+  #21 = Class              #54            // java/lang/StringBuffer
+  #22 = Methodref          #21.#40        // java/lang/StringBuffer."<init>":()V
+  #23 = Methodref          #21.#55        // java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+  #24 = Methodref          #21.#56        // java/lang/StringBuffer.toString:()Ljava/lang/String;
+  #25 = Class              #57            // method_test
+  #26 = Class              #58            // java/lang/Object
+  #27 = Utf8               <init>
+  #28 = Utf8               ()V
+  #29 = Utf8               Code
+  #30 = Utf8               LineNumberTable
+  #31 = Utf8               main
+  #32 = Utf8               ([Ljava/lang/String;)V
+  #33 = Utf8               Soma
+  #34 = Utf8               (II)I
+  #35 = Utf8               (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #36 = Utf8               (DD)D
+  #37 = Utf8               (JJ)J
+  #38 = Utf8               SourceFile
+  #39 = Utf8               method_test.java
+  #40 = NameAndType        #27:#28        // "<init>":()V
+  #41 = Class              #59            // java/lang/System
+  #42 = NameAndType        #60:#61        // out:Ljava/io/PrintStream;
+  #43 = NameAndType        #33:#34        // Soma:(II)I
+  #44 = Class              #62            // java/io/PrintStream
+  #45 = NameAndType        #63:#64        // println:(I)V
+  #46 = Utf8               ab
+  #47 = Utf8               cd
+  #48 = NameAndType        #33:#35        // Soma:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #49 = NameAndType        #63:#65        // println:(Ljava/lang/String;)V
+  #50 = NameAndType        #33:#36        // Soma:(DD)D
+  #51 = NameAndType        #63:#66        // println:(D)V
+  #52 = NameAndType        #33:#37        // Soma:(JJ)J
+  #53 = NameAndType        #63:#67        // println:(J)V
+  #54 = Utf8               java/lang/StringBuffer
+  #55 = NameAndType        #68:#69        // append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+  #56 = NameAndType        #70:#71        // toString:()Ljava/lang/String;
+  #57 = Utf8               method_test
+  #58 = Utf8               java/lang/Object
+  #59 = Utf8               java/lang/System
+  #60 = Utf8               out
+  #61 = Utf8               Ljava/io/PrintStream;
+  #62 = Utf8               java/io/PrintStream
+  #63 = Utf8               println
+  #64 = Utf8               (I)V
+  #65 = Utf8               (Ljava/lang/String;)V
+  #66 = Utf8               (D)V
+  #67 = Utf8               (J)V
+  #68 = Utf8               append
+  #69 = Utf8               (Ljava/lang/String;)Ljava/lang/StringBuffer;
+  #70 = Utf8               toString
+  #71 = Utf8               ()Ljava/lang/String;
+{
+  public method_test();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 10: 0
+
+  public static void main(java.lang.String[]);
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=5, locals=1, args_size=1
+         0: getstatic     #2                  // Field java/lang/System.out:Ljava/io/PrintStream;
+         3: iconst_2
+         4: iconst_3
+         5: invokestatic  #3                  // Method Soma:(II)I
+         8: invokevirtual #4                  // Method java/io/PrintStream.println:(I)V
+        11: getstatic     #2                  // Field java/lang/System.out:Ljava/io/PrintStream;
+        14: ldc           #5                  // String ab
+        16: ldc           #6                  // String cd
+        18: invokestatic  #7                  // Method Soma:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+        21: invokevirtual #8                  // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        24: getstatic     #2                  // Field java/lang/System.out:Ljava/io/PrintStream;
+        27: ldc2_w        #9                  // double 35.35d
+        30: ldc2_w        #11                 // double 30.35d
+        33: invokestatic  #13                 // Method Soma:(DD)D
+        36: invokevirtual #14                 // Method java/io/PrintStream.println:(D)V
+        39: getstatic     #2                  // Field java/lang/System.out:Ljava/io/PrintStream;
+        42: ldc2_w        #15                 // long 300000000l
+        45: ldc2_w        #17                 // long 700000000l
+        48: invokestatic  #19                 // Method Soma:(JJ)J
+        51: invokevirtual #20                 // Method java/io/PrintStream.println:(J)V
+        54: return
+      LineNumberTable:
+        line 12: 0
+        line 13: 11
+        line 14: 24
+        line 15: 39
+        line 16: 54
+
+  public static int Soma(int, int);
+    descriptor: (II)I
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: iload_0
+         1: iload_1
+         2: iadd
+         3: ireturn
+      LineNumberTable:
+        line 18: 0
+
+  public static java.lang.String Soma(java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: new           #21                 // class java/lang/StringBuffer
+         3: dup
+         4: invokespecial #22                 // Method java/lang/StringBuffer."<init>":()V
+         7: aload_0
+         8: invokevirtual #23                 // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+        11: aload_1
+        12: invokevirtual #23                 // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+        15: invokevirtual #24                 // Method java/lang/StringBuffer.toString:()Ljava/lang/String;
+        18: areturn
+      LineNumberTable:
+        line 22: 0
+
+  public static double Soma(double, double);
+    descriptor: (DD)D
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=4, locals=4, args_size=2
+         0: dload_0
+         1: dload_2
+         2: dadd
+         3: dreturn
+      LineNumberTable:
+        line 26: 0
+
+  public static long Soma(long, long);
+    descriptor: (JJ)J
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=4, locals=4, args_size=2
+         0: lload_0
+         1: lload_2
+         2: lsub
+         3: lreturn
+      LineNumberTable:
+        line 30: 0
+}
+SourceFile: "method_test.java"

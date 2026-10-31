@@ -1,0 +1,195 @@
+Classfile /home/luis/unb/jvm-SB-Unb-2026-02/exemplos_leitor_bytecode/Carta.class
+  Last modified Jan 4, 2018; size 904 bytes
+  SHA-256 checksum 45cdd88ce31be1e6d0f5ec8cac8dcff89cc5caa69e6a3a0ef138ac09f934c6bf
+  Compiled from "Carta.java"
+public class Carta
+  minor version: 0
+  major version: 46
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #18                         // Carta
+  super_class: #19                        // java/lang/Object
+  interfaces: 0, fields: 3, methods: 2, attributes: 1
+Constant pool:
+   #1 = Methodref          #19.#33        // java/lang/Object."<init>":()V
+   #2 = Fieldref           #18.#34        // Carta.naipe:I
+   #3 = Fieldref           #18.#35        // Carta.nome:Ljava/lang/String;
+   #4 = Fieldref           #18.#36        // Carta.valor:I
+   #5 = Class              #37            // java/lang/String
+   #6 = Methodref          #5.#33         // java/lang/String."<init>":()V
+   #7 = String             #38            // Paus
+   #8 = String             #39            // Ouros
+   #9 = String             #40            // Copas
+  #10 = String             #41            // Espadas
+  #11 = Fieldref           #42.#43        // java/lang/System.out:Ljava/io/PrintStream;
+  #12 = String             #44            // O Naipe da carta e:
+  #13 = Methodref          #45.#46        // java/io/PrintStream.println:(Ljava/lang/String;)V
+  #14 = String             #47            // \n
+  #15 = String             #48            // O valor da carta e:
+  #16 = Methodref          #45.#49        // java/io/PrintStream.println:(I)V
+  #17 = String             #50            // O nome da carta e:
+  #18 = Class              #51            // Carta
+  #19 = Class              #52            // java/lang/Object
+  #20 = Utf8               naipe
+  #21 = Utf8               I
+  #22 = Utf8               nome
+  #23 = Utf8               Ljava/lang/String;
+  #24 = Utf8               valor
+  #25 = Utf8               <init>
+  #26 = Utf8               (ILjava/lang/String;I)V
+  #27 = Utf8               Code
+  #28 = Utf8               LineNumberTable
+  #29 = Utf8               printOut
+  #30 = Utf8               ()V
+  #31 = Utf8               SourceFile
+  #32 = Utf8               Carta.java
+  #33 = NameAndType        #25:#30        // "<init>":()V
+  #34 = NameAndType        #20:#21        // naipe:I
+  #35 = NameAndType        #22:#23        // nome:Ljava/lang/String;
+  #36 = NameAndType        #24:#21        // valor:I
+  #37 = Utf8               java/lang/String
+  #38 = Utf8               Paus
+  #39 = Utf8               Ouros
+  #40 = Utf8               Copas
+  #41 = Utf8               Espadas
+  #42 = Class              #53            // java/lang/System
+  #43 = NameAndType        #54:#55        // out:Ljava/io/PrintStream;
+  #44 = Utf8               O Naipe da carta e:
+  #45 = Class              #56            // java/io/PrintStream
+  #46 = NameAndType        #57:#58        // println:(Ljava/lang/String;)V
+  #47 = Utf8               \n
+  #48 = Utf8               O valor da carta e:
+  #49 = NameAndType        #57:#59        // println:(I)V
+  #50 = Utf8               O nome da carta e:
+  #51 = Utf8               Carta
+  #52 = Utf8               java/lang/Object
+  #53 = Utf8               java/lang/System
+  #54 = Utf8               out
+  #55 = Utf8               Ljava/io/PrintStream;
+  #56 = Utf8               java/io/PrintStream
+  #57 = Utf8               println
+  #58 = Utf8               (Ljava/lang/String;)V
+  #59 = Utf8               (I)V
+{
+  public int naipe;
+    descriptor: I
+    flags: (0x0001) ACC_PUBLIC
+
+  public java.lang.String nome;
+    descriptor: Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+
+  public int valor;
+    descriptor: I
+    flags: (0x0001) ACC_PUBLIC
+
+  public Carta(int, java.lang.String, int);
+    descriptor: (ILjava/lang/String;I)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=4, args_size=4
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: aload_0
+         5: iload_1
+         6: putfield      #2                  // Field naipe:I
+         9: aload_0
+        10: aload_2
+        11: putfield      #3                  // Field nome:Ljava/lang/String;
+        14: aload_0
+        15: iload_3
+        16: putfield      #4                  // Field valor:I
+        19: return
+      LineNumberTable:
+        line 12: 0
+        line 13: 4
+        line 14: 9
+        line 15: 14
+        line 16: 19
+
+  public void printOut();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=1
+         0: new           #5                  // class java/lang/String
+         3: dup
+         4: invokespecial #6                  // Method java/lang/String."<init>":()V
+         7: astore_1
+         8: aload_0
+         9: getfield      #2                  // Field naipe:I
+        12: ifne          21
+        15: ldc           #7                  // String Paus
+        17: astore_1
+        18: goto          60
+        21: aload_0
+        22: getfield      #2                  // Field naipe:I
+        25: iconst_1
+        26: if_icmpne     35
+        29: ldc           #8                  // String Ouros
+        31: astore_1
+        32: goto          60
+        35: aload_0
+        36: getfield      #2                  // Field naipe:I
+        39: iconst_2
+        40: if_icmpne     49
+        43: ldc           #9                  // String Copas
+        45: astore_1
+        46: goto          60
+        49: aload_0
+        50: getfield      #2                  // Field naipe:I
+        53: iconst_3
+        54: if_icmpne     60
+        57: ldc           #10                 // String Espadas
+        59: astore_1
+        60: getstatic     #11                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        63: ldc           #12                 // String O Naipe da carta e:
+        65: invokevirtual #13                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        68: getstatic     #11                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        71: aload_1
+        72: invokevirtual #13                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        75: getstatic     #11                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        78: ldc           #14                 // String \n
+        80: invokevirtual #13                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        83: getstatic     #11                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        86: ldc           #15                 // String O valor da carta e:
+        88: invokevirtual #13                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        91: getstatic     #11                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        94: aload_0
+        95: getfield      #4                  // Field valor:I
+        98: invokevirtual #16                 // Method java/io/PrintStream.println:(I)V
+       101: getstatic     #11                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       104: ldc           #14                 // String \n
+       106: invokevirtual #13                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       109: getstatic     #11                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       112: ldc           #17                 // String O nome da carta e:
+       114: invokevirtual #13                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       117: getstatic     #11                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       120: aload_0
+       121: getfield      #3                  // Field nome:Ljava/lang/String;
+       124: invokevirtual #13                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       127: getstatic     #11                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       130: ldc           #14                 // String \n
+       132: invokevirtual #13                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       135: return
+      LineNumberTable:
+        line 18: 0
+        line 19: 8
+        line 20: 15
+        line 22: 21
+        line 23: 29
+        line 25: 35
+        line 26: 43
+        line 28: 49
+        line 29: 57
+        line 31: 60
+        line 32: 68
+        line 33: 75
+        line 34: 83
+        line 35: 91
+        line 36: 101
+        line 37: 109
+        line 38: 117
+        line 39: 127
+        line 40: 135
+}
+SourceFile: "Carta.java"

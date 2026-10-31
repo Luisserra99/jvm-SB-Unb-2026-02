@@ -1,0 +1,23 @@
+# bin/jvm_asan (g++ -fsanitize=address,undefined -fno-sanitize-recover=all -D_GLIBCXX_ASSERTIONS)
+# ASAN_OPTIONS=detect_leaks=1:abort_on_error=1
+# 2026-10-31T16:52:38-03:00
+exemplos_leitor_bytecode/Belote.class         rc=0 sanitizer_errors=0 
+exemplos_leitor_bytecode/cafebabe.class       rc=1 sanitizer_errors=0 jvm: erro de formato em 'exemplos_leitor_bytecode/cafebabe.class': offset 0x00000000 (0): magic invalido: 0x4D5A9000 (es
+exemplos_leitor_bytecode/Carta.class          rc=0 sanitizer_errors=0 
+exemplos_leitor_bytecode/double_aritmetica.class rc=0 sanitizer_errors=0 
+exemplos_leitor_bytecode/double_cast.class    rc=0 sanitizer_errors=0 
+exemplos_leitor_bytecode/double_logico.class  rc=0 sanitizer_errors=0 
+exemplos_leitor_bytecode/fatorial.class       rc=0 sanitizer_errors=0 
+exemplos_leitor_bytecode/fibonacci.class      rc=0 sanitizer_errors=0 
+exemplos_leitor_bytecode/FibonacciRec.class   rc=0 sanitizer_errors=0 
+exemplos_leitor_bytecode/interface_test.class rc=0 sanitizer_errors=0 
+exemplos_leitor_bytecode/Jogador.class        rc=0 sanitizer_errors=0 
+exemplos_leitor_bytecode/lookupswitch.class   rc=0 sanitizer_errors=0 
+exemplos_leitor_bytecode/method_test.class    rc=0 sanitizer_errors=0 
+exemplos_leitor_bytecode/multi.class          rc=0 sanitizer_errors=0 
+exemplos_leitor_bytecode/soma_certo.class     rc=0 sanitizer_errors=0 
+exemplos_leitor_bytecode/soma_errado.class    rc=0 sanitizer_errors=0 
+exemplos_leitor_bytecode/Somar.class          rc=0 sanitizer_errors=0 
+exemplos_leitor_bytecode/tableswitch.class    rc=0 sanitizer_errors=0 
+exemplos_leitor_bytecode/vetor2.class         rc=0 sanitizer_errors=0 
+exemplos_leitor_bytecode/vetor_8.class        rc=0 sanitizer_errors=0 

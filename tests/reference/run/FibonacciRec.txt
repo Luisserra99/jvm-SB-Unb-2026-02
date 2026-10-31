@@ -1,0 +1,18 @@
+# arquivo: FibonacciRec.class
+# classe (this_class): FibonacciRec
+# JVM: openjdk version "25.0.4.1" 2026-08-18 OpenJDK 64-Bit Server VM (build 25.0.4.1+1-1-26.04.4-Ubuntu, mixed mode, sharing)
+# comando: cd <dir> && timeout 10 java -Xverify:none -cp <dir> FibonacciRec </dev/null
+#   <dir> = diretório com os 19 .class válidos, cada um com nome de arquivo = this_class (nenhum usa pacote)
+# dependências: nenhuma (só classes da API Java)
+# exit code: 0
+# stdout: 82 bytes, 0 quebras de linha; termina com \n? NÃO (a saída termina sem quebra de linha)
+# conferência: sem -Xverify:none (verificador ligado) stdout e exit code idênticos? sim; stderr nesse caso: 0 bytes
+# stdout exato (bytes) também em: FibonacciRec.stdout
+
+=== STDOUT ===
+Serie De Fibonacci: 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 
+<<sem \n final>>
+=== STDERR ===
+OpenJDK 64-Bit Server VM warning: Options -Xverify:none and -noverify were deprecated in JDK 13 and will likely be removed in a future release.
+=== EXIT CODE ===
+0

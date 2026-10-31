@@ -1,0 +1,52 @@
+# arquivo: vetor2.class
+# classe (this_class): vetor2
+# JVM: openjdk version "25.0.4.1" 2026-08-18 OpenJDK 64-Bit Server VM (build 25.0.4.1+1-1-26.04.4-Ubuntu, mixed mode, sharing)
+# comando: cd <dir> && timeout 10 java -Xverify:none -cp <dir> vetor2 </dev/null
+#   <dir> = diretório com os 19 .class válidos, cada um com nome de arquivo = this_class (nenhum usa pacote)
+# dependências: nenhuma (só classes da API Java)
+# exit code: 0
+# stdout: 103 bytes, 36 quebras de linha; termina com \n? sim
+# conferência: sem -Xverify:none (verificador ligado) stdout e exit code idênticos? sim; stderr nesse caso: 0 bytes
+# stdout exato (bytes) também em: vetor2.stdout
+
+=== STDOUT ===
+100000
+1
+2
+3
+4
+5
+6
+7
+8
+9
+
+2.0
+3.0
+-5.0
+
+-5
+3
+6426246
+-433242
+
+2.0
+3.0
+-5.0
+
+-2
+4
+0
+
+a
+0
+)
+
+15
+1000
+-2
+
+=== STDERR ===
+OpenJDK 64-Bit Server VM warning: Options -Xverify:none and -noverify were deprecated in JDK 13 and will likely be removed in a future release.
+=== EXIT CODE ===
+0

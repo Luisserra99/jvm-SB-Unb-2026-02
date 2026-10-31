@@ -1,0 +1,143 @@
+Classfile /home/luis/unb/jvm-SB-Unb-2026-02/exemplos_leitor_bytecode/fibonacci.class
+  Last modified Jan 4, 2018; size 614 bytes
+  SHA-256 checksum e4cacaeea6fa7e4cd681660bc7b56bb7c25db900b57e61deb55cda594d48e456
+  Compiled from "fibonacci.java"
+public class fibonacci
+  minor version: 0
+  major version: 46
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #5                          // fibonacci
+  super_class: #6                         // java/lang/Object
+  interfaces: 0, fields: 1, methods: 3, attributes: 1
+Constant pool:
+   #1 = Methodref          #6.#21         // java/lang/Object."<init>":()V
+   #2 = Methodref          #5.#22         // fibonacci.fib:(I)I
+   #3 = Fieldref           #23.#24        // java/lang/System.out:Ljava/io/PrintStream;
+   #4 = Methodref          #25.#26        // java/io/PrintStream.println:(F)V
+   #5 = Class              #27            // fibonacci
+   #6 = Class              #28            // java/lang/Object
+   #7 = Utf8               TOTAL
+   #8 = Utf8               I
+   #9 = Utf8               ConstantValue
+  #10 = Integer            8
+  #11 = Utf8               <init>
+  #12 = Utf8               ()V
+  #13 = Utf8               Code
+  #14 = Utf8               LineNumberTable
+  #15 = Utf8               main
+  #16 = Utf8               ([Ljava/lang/String;)V
+  #17 = Utf8               fib
+  #18 = Utf8               (I)I
+  #19 = Utf8               SourceFile
+  #20 = Utf8               fibonacci.java
+  #21 = NameAndType        #11:#12        // "<init>":()V
+  #22 = NameAndType        #17:#18        // fib:(I)I
+  #23 = Class              #29            // java/lang/System
+  #24 = NameAndType        #30:#31        // out:Ljava/io/PrintStream;
+  #25 = Class              #32            // java/io/PrintStream
+  #26 = NameAndType        #33:#34        // println:(F)V
+  #27 = Utf8               fibonacci
+  #28 = Utf8               java/lang/Object
+  #29 = Utf8               java/lang/System
+  #30 = Utf8               out
+  #31 = Utf8               Ljava/io/PrintStream;
+  #32 = Utf8               java/io/PrintStream
+  #33 = Utf8               println
+  #34 = Utf8               (F)V
+{
+  public static final int TOTAL = 8;
+    descriptor: I
+    flags: (0x0019) ACC_PUBLIC, ACC_STATIC, ACC_FINAL
+    ConstantValue: int 8
+
+  public fibonacci();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 1: 0
+
+  public static void main(java.lang.String[]);
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=3, locals=3, args_size=1
+         0: bipush        8
+         2: newarray       float
+         4: astore_1
+         5: iconst_0
+         6: istore_2
+         7: iload_2
+         8: bipush        8
+        10: if_icmpge     27
+        13: aload_1
+        14: iload_2
+        15: iload_2
+        16: invokestatic  #2                  // Method fib:(I)I
+        19: i2f
+        20: fastore
+        21: iinc          2, 1
+        24: goto          7
+        27: iconst_0
+        28: istore_2
+        29: iload_2
+        30: bipush        8
+        32: if_icmpge     50
+        35: getstatic     #3                  // Field java/lang/System.out:Ljava/io/PrintStream;
+        38: aload_1
+        39: iload_2
+        40: faload
+        41: invokevirtual #4                  // Method java/io/PrintStream.println:(F)V
+        44: iinc          2, 1
+        47: goto          29
+        50: return
+      LineNumberTable:
+        line 6: 0
+        line 7: 5
+        line 8: 13
+        line 7: 21
+        line 10: 27
+        line 11: 35
+        line 10: 44
+        line 12: 50
+
+  public static int fib(int);
+    descriptor: (I)I
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=3, locals=1, args_size=1
+         0: iload_0
+         1: iconst_1
+         2: if_icmpge     7
+         5: iconst_0
+         6: ireturn
+         7: iload_0
+         8: iconst_1
+         9: if_icmpeq     17
+        12: iload_0
+        13: iconst_2
+        14: if_icmpne     19
+        17: iconst_1
+        18: ireturn
+        19: iload_0
+        20: iconst_2
+        21: isub
+        22: invokestatic  #2                  // Method fib:(I)I
+        25: iload_0
+        26: iconst_1
+        27: isub
+        28: invokestatic  #2                  // Method fib:(I)I
+        31: iadd
+        32: ireturn
+      LineNumberTable:
+        line 16: 0
+        line 17: 5
+        line 18: 7
+        line 19: 17
+        line 21: 19
+}
+SourceFile: "fibonacci.java"
