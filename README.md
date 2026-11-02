@@ -15,11 +15,14 @@ exibidor para que ele seja reaproveitado.
 
 ## Compilador e opções de compilação
 
-- Desenvolvido e testado com **GCC 15.2** (`g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0`) no Linux x86-64.
+- Desenvolvido e testado com **GCC 15.2** (`g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0`) no Linux x86-64
+  e com **GCC 16.2.0** (`g++ (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0`,
+  pacote WinLibs) no Windows 11.
 - Padrão: **`-std=c++11`** (nada de C++14 ou posterior), apenas a biblioteca padrão.
 - Opções do build oficial (`make`):
   `g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -O2 -Iinclude`
-  O código compila **sem nenhum warning** com essas opções.
+  O código compila **sem nenhum warning** com essas opções, nos dois compiladores.
+  No Windows o link acrescenta **`-static`** (veja a seção do Windows abaixo).
 - Única dependência de plataforma: no Windows, `SetConsoleOutputCP(CP_UTF8)` (dentro de
   `#ifdef _WIN32`) para que strings não-ASCII do constant pool apareçam corretamente no console.
   Os rótulos da saída são ASCII sem acentos.
@@ -34,7 +37,9 @@ make teste-javap # compila, roda os exemplos e compara a saida com o javap (ASAN
 
 ### Windows 10/11 (MinGW-w64)
 
-Com o MinGW-w64 (por exemplo WinLibs ou MSYS2 UCRT64) no `PATH`:
+Com o MinGW-w64 (por exemplo WinLibs ou MSYS2 UCRT64) no `PATH`. Para instalar o WinLibs:
+`winget install BrechtSanders.WinLibs.POSIX.UCRT` (abra um terminal novo depois, para o `PATH`
+ser atualizado).
 
 ```bat
 mingw32-make            REM gera bin\jvm.exe (o Makefile detecta Windows_NT e o cmd.exe)
@@ -43,19 +48,30 @@ mingw32-make            REM gera bin\jvm.exe (o Makefile detecta Windows_NT e o 
 ou, sem make, a partir da raiz do repositório:
 
 ```bat
-g++ -std=c++11 -O2 -Iinclude src/*.cpp -o jvm.exe
+g++ -std=c++11 -O2 -Iinclude -static src/*.cpp -o jvm.exe
 ```
 
-Se o seu g++ não expandir o curinga `src/*.cpp` no `cmd.exe`, rode o mesmo comando num terminal
-MSYS2/Git Bash/PowerShell ou liste os arquivos:
+Se o seu g++ não expandir o curinga `src/*.cpp`, rode o mesmo comando num terminal
+MSYS2/Git Bash ou liste os arquivos:
 
 ```bat
-g++ -std=c++11 -O2 -Iinclude src\atributos.cpp src\class_file.cpp src\constant_pool.cpp src\desmontador.cpp src\exibidor.cpp src\formatacao.cpp src\leitor_bytes.cpp src\main.cpp src\numeros_java.cpp src\opcodes.cpp src\tipos.cpp src\utf8_modificado.cpp -o jvm.exe
+g++ -std=c++11 -O2 -Iinclude -static src\atributos.cpp src\class_file.cpp src\constant_pool.cpp src\desmontador.cpp src\exibidor.cpp src\formatacao.cpp src\leitor_bytes.cpp src\main.cpp src\numeros_java.cpp src\opcodes.cpp src\tipos.cpp src\utf8_modificado.cpp -o jvm.exe
 ```
 
-O build no Windows não pôde ser testado no ambiente em que este código foi escrito (não havia
-MinGW disponível); o código usa só a biblioteca padrão, abre os arquivos em modo binário e aceita
-caminhos com `/` ou `\`.
+**Por que `-static`.** Sem ele, o `jvm.exe` depende de DLLs do MinGW (`libstdc++-6.dll`,
+`libgcc_s_seh-1.dll`, `libwinpthread-1.dll`) e o Windows usa a primeira que encontrar no `PATH`. Se
+outro programa instalado trouxer uma cópia diferente (por exemplo o gnuplot, ou outra versão do GCC)
+e ela vier antes da do MinGW, o programa **encerra ao abrir o `.class`, sem imprimir nada nem criar
+o arquivo de `-o`** (violação de acesso, código de saída `-1073741819`, ou `0xC0000005`); só o
+`--help` ainda funciona. O `Makefile` já passa `-static` no Windows, e o executável resultante não
+precisa de nenhuma DLL do MinGW nem do MinGW instalado. Se você compilar por conta própria e o
+programa não imprimir nada, recompile com `-static`.
+
+**Teste no Windows 11** (GCC 16.2.0, WinLibs): `mingw32-make` compila sem warnings; o
+`bin\jvm.exe` roda no PowerShell, no `cmd.exe` e no Git Bash; e os 20 exemplos de
+`exemplos_leitor_bytecode/` dão o código de saída esperado (`mingw32-make teste` num terminal com
+`sh`, como o Git Bash). O código usa só a biblioteca padrão, abre os arquivos em modo binário e
+aceita caminhos com `/` ou `\`.
 
 ## Como rodar
 
@@ -78,6 +94,13 @@ bin/jvm -e exemplos_leitor_bytecode/fatorial.class
 bin/jvm -cp exemplos_leitor_bytecode tableswitch          # mesmo que .../tableswitch.class
 bin/jvm -e -cp exemplos_leitor_bytecode Belote.class -o belote.txt
 bin/jvm exemplos_leitor_bytecode/cafebabe.class           # erro: magic invalido, codigo 1
+```
+
+No Windows (PowerShell ou `cmd.exe`) o executável é `bin\jvm.exe`:
+
+```bat
+bin\jvm.exe -e exemplos_leitor_bytecode\fatorial.class
+bin\jvm.exe -e exemplos_leitor_bytecode\Belote.class -o belote.txt
 ```
 
 Códigos de saída: **0** sucesso; **1** erro de formato do `.class` ou de leitura/escrita;

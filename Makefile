@@ -13,8 +13,10 @@
 #                                 com o javap (tests/reference/javap/); com ASAN=1 tambem roda bin/jvm_asan
 #   make clean                    apaga bin/, build/ e docs/site/
 #
-# Compilacao direta, sem make (Linux ou Windows/MinGW-w64):
-#   g++ -std=c++11 -O2 -Iinclude src/*.cpp -o jvm.exe
+# Compilacao direta, sem make:
+#   Linux:                g++ -std=c++11 -O2 -Iinclude src/*.cpp -o jvm
+#   Windows (MinGW-w64):  g++ -std=c++11 -O2 -Iinclude -static src/*.cpp -o jvm.exe
+# No Windows o -static e importante: ver o comentario de LDFLAGS abaixo.
 
 CXX      = g++
 CLANGXX  ?= clang++
@@ -43,8 +45,15 @@ FUZZ_TEMPO ?= 60
 # (mingw32-make sem MSYS no PATH), os comandos de diretorio sao os do cmd.
 # ---------------------------------------------------------------------------
 EXE :=
+LDFLAGS :=
 ifeq ($(OS),Windows_NT)
   EXE := .exe
+  # No Windows o executavel e linkado de forma estatica (libstdc++, libgcc e winpthread
+  # embutidas). Sem isso o jvm.exe depende de DLLs do MinGW (libstdc++-6.dll etc.) e o Windows
+  # carrega a primeira que achar no PATH: se for de outro programa (gnuplot, Git, Strawberry
+  # Perl...) ou de outra versao do GCC, o programa falha ao iniciar (violacao de acesso
+  # 0xC0000005) sem imprimir nada. Estatico, roda em qualquer maquina, sem o MinGW instalado.
+  LDFLAGS += -static
   ifeq ($(wildcard $(SHELL)),)
     MKDIR = if not exist "$(subst /,\,$(1))" mkdir "$(subst /,\,$(1))"
     RMDIR = if exist "$(subst /,\,$(1))" rmdir /s /q "$(subst /,\,$(1))"
@@ -74,10 +83,10 @@ asan: $(JVM_ASAN)
 fuzz: $(FUZZER)
 
 $(JVM): $(OBJ_RELEASE) | $(BIN)
-	$(CXX) $(CXXFLAGS_RELEASE) $(OBJ_RELEASE) -o $@
+	$(CXX) $(CXXFLAGS_RELEASE) $(OBJ_RELEASE) $(LDFLAGS) -o $@
 
 $(JVM_DEBUG): $(OBJ_DEBUG) | $(BIN)
-	$(CXX) $(CXXFLAGS_DEBUG) $(OBJ_DEBUG) -o $@
+	$(CXX) $(CXXFLAGS_DEBUG) $(OBJ_DEBUG) $(LDFLAGS) -o $@
 
 $(JVM_ASAN): $(OBJ_ASAN) | $(BIN)
 	$(CXX) $(CXXFLAGS_ASAN) $(OBJ_ASAN) -o $@
