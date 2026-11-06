@@ -18,7 +18,6 @@
   fields_count        : 0
   methods_count       : 2
   attributes_count    : 1
-  declaracao (Java)   : class vetor2 extends java.lang.Object
 
 --------------------------------------------------------------------------------
  CONSTANT POOL (constant_pool_count = 88, entradas #1 a #87)

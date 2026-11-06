@@ -288,7 +288,7 @@ private:
      * @param[in,out] e entrada a preencher (tag e offset já definidos).
      * @details Um switch por tag lê os campos na ordem da JVMS 4.4. Utf8 lê
      * length e os bytes e os decodifica com utf8ModificadoParaUtf8(). Uma tag
-     * fora da tabela 4.4-A (inclusive 2, 13, 14, 17 e as do Java 9+) é erro de formato.
+     * fora da tabela 4.4-A (inclusive 2, 13, 14 e 17) é erro de formato.
      * @exception ClassFormatError se a tag for desconhecida ou faltarem bytes.
      */
     static void lerEntrada(LeitorBytes& leitor, CpInfo& e);

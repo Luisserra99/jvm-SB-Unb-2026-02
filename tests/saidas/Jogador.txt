@@ -18,7 +18,6 @@
   fields_count        : 4
   methods_count       : 5
   attributes_count    : 1
-  declaracao (Java)   : public class Jogador extends java.lang.Object
 
 --------------------------------------------------------------------------------
  CONSTANT POOL (constant_pool_count = 52, entradas #1 a #51)

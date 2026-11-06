@@ -115,7 +115,7 @@ static bool releIgual(std::uint64_t mantissa, int expoente10, double alvo, bool 
  * arredondado e, se ele não servir, os vizinhos de mesma quantidade de dígitos
  * (mantissa + 1 e mantissa - 1), que cobrem os casos em que o intervalo de
  * arredondamento é assimétrico (potências de 2). O primeiro p que funciona é
- * o mais curto. Seguindo a especificação do Java (JDK 19+), quando o mais
+ * o mais curto. Seguindo o algoritmo de Double.toString, quando o mais
  * curto tem só 1 dígito também se considera o de 2 dígitos mais próximo do
  * valor (por isso Double.MIN_VALUE é "4.9E-324" e não "5.0E-324").
  */

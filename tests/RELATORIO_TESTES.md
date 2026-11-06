@@ -12,8 +12,8 @@ foram repetidos aqui. O cppcheck só foi rodado de novo para validar a correçã
 | SO | Linux 7.0.0-38-generic x86_64 (Ubuntu), `/bin/sh` = dash |
 | Compilador | g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0, flags do `Makefile` (`-std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion`) |
 | Sanitizers | `bin/jvm_asan`: g++ `-fsanitize=address,undefined -fno-sanitize-recover=all -D_GLIBCXX_ASSERTIONS`, `ASAN_OPTIONS=detect_leaks=1` |
-| Gabarito | javap 21.0.12.1 (`/home/luis/.local/opt/jvm-sb-tools/bin/javap`), saídas em `tests/reference/javap/` |
-| Classes extras | javac 21 com `--release 8` |
+| Gabarito | javap (`/home/luis/.local/opt/jvm-sb-tools/bin/javap`), saídas em `tests/reference/javap/` |
+| Classes extras | javac com `--release 8` (bytecode Java 8) |
 | Outras | cppcheck 2.19.0, clang++ 21.1.8 (não usado aqui), Python 3.14.4 |
 
 ## 2. Como rodar
@@ -63,7 +63,7 @@ Cada diferença cai numa categoria:
 - **atributos**: LineNumberTable, LocalVariableTable, LocalVariableTypeTable, exception_table,
   StackMapTable (frame_type, offset_delta, pc absoluto, locals, stack), Exceptions, ConstantValue,
   SourceFile.
-- **classe**: versões, flags, this/super, contagens, declaração da classe, seção INTERFACES,
+- **classe**: versões, flags, this/super, contagens, seção INTERFACES,
   flags/descritores/declaração de cada campo e método.
 
 Tolerância única, documentada no script: o javap corta espaços no fim da linha. Por isso um Utf8
@@ -109,7 +109,7 @@ de sanitizer e nenhum vazamento. Colunas do javap: **P** = pool, **I** = instru�
 | multi | 0 | OK | OK | OK | OK | OK | 34 / 2 / 47 / 11 / 43 | 241 | `multianewarray #2 <[[Ljava/lang/String;> dim 2`, `aaload`/`aastore` |
 | soma_certo | 0 | OK | OK | OK | OK | OK | 16 / 2 / 7 / 1 / 21 | 145 | `implements Somar` (INTERFACES `[0] #4 <Somar>`), `2: iadd` |
 | soma_errado | 0 | OK | OK | OK | OK | OK | 16 / 2 / 7 / 1 / 21 | 145 | `diff` com soma_certo: além dos nomes/tamanho, a única diferença no bytecode é `2: iadd` → `2: isub` |
-| Somar | 0 | OK | OK | OK | OK | OK | 12 / 1 / 0 / 0 / 12 | 102 | `0x0600 [interface abstract]`, declaração `interface Somar`; método `0x0401 [public abstract]` com `attributes_count : 0` (sem Code); ConstantValue `pi` = `#6 <3.1415>` (Double, #7 continuação); SourceFile `somar.java` (≠ nome da classe) |
+| Somar | 0 | OK | OK | OK | OK | OK | 12 / 1 / 0 / 0 / 12 | 102 | `0x0600 [interface abstract]`; método `0x0401 [public abstract]` com `attributes_count : 0` (sem Code); ConstantValue `pi` = `#6 <3.1415>` (Double, #7 continuação); SourceFile `somar.java` (≠ nome da classe) |
 | tableswitch | 0 | OK | OK | OK | OK | OK | 35 / 3 / 37 / 19 / 60 | 267 | `tableswitch 0 to 2` no pc 1: casos 0/1/2 → 28/30/32, `default` → 34, com relativos; padding de 2 bytes conferido pelo pc seguinte (1+1+2+12+3·4 = 28) |
 | vetor2 | 0 | OK | OK | OK | OK | OK | 80 / 2 / 213 / 39 / 140 | 661 | major 50 → Java 6; `newarray` de 7 tipos (int, double, long, float, byte, char, short); LocalVariableTable (16 entradas em main, `this` em `<init>`); StackMapTable 1 full_frame + 15 same_frame com `offset_delta` e `pc` absoluto; Long/Double negativos (`-5`, `-433242`, `-5.0`) |
 | vetor_8 | 0 | OK | OK | OK | OK | OK | 52 / 2 / 285 / 50 / 105 | 639 | major 52; `newarray` (int, float, byte, char, short); StackMapTable 1 full_frame + 7 append_frame + 8 chop_frame ("locais removidos : 1"); `arraylength` |
@@ -165,7 +165,7 @@ repositório.
 | Conjunto | Arquivos | Resultado javap | O que exercita |
 |---|---|---|---|
 | `impl/java8/` (javac `--release 8`) | Abstrata, Extras, Extras$1, Extras$Aninhada, Extras$Interna, Grande | **6/6 OK**: 1271 entradas de pool, 26 métodos, 20916 instruções | `invokedynamic` (2) com BootstrapMethods/MethodHandle; `wide iinc` (4), `wide iload` (6453), `wide istore` (3047); `goto_w` (2); `ldc_w` (177); exception_table com catch_type e `any`; Exceptions (throws); InnerClasses (com `#0` permitido); EnclosingMethod; Signature/LocalVariableTypeTable; MethodParameters; `monitorenter`/`monitorexit`, `athrow`, `checkcast`, `instanceof`; StackMapTable append/chop/same_locals_1_stack_item; métodos bridge/synthetic/varargs/native |
-| `impl/sint/ok/` (sintéticos com javap) | Switches, Versao45, Versao65 | **3/3 OK** | switches sintéticos; major 45 (`Java 1.1`, "fora do escopo Java 2-8") e 65 (`Java 21`, com aviso) |
+| `impl/sint/ok/` (sintéticos com javap) | Switches, Versao45, Versao65 | **3/3 OK** | switches sintéticos; major 45 (`Java 1.1`, "fora do escopo Java 2-8") e major acima de 52 (versão "desconhecida", com aviso) |
 | `testes/novas/` (criadas neste teste) | Cor (enum), Marca (`@interface`), Filha (interface que estende 3, com `default` e `static`), Final (`final strictfp`, ConstantValue byte/short/char/long MIN/float NaN/double +Inf/MAX/1.0E-5/1.0E7f, String com `\u0001 \u007f \u0085 é 中 😀 \u0000 ' "`, lookupswitch com chaves negativas e `Integer.MAX_VALUE`, tableswitch -3..-1, `long[1][2][]`, try/catch múltiplo) | antes da correção: **1/4** (só Marca); depois: **4/4 OK** (178 entradas de pool, 15 métodos, 86 instruções) | ver bug 7.1 |
 | `impl/sint/*.class` (robustez) | AttrGrande, LongFim, PoolZero, SoMagic, TagRuim, Vazio | código 1 com mensagem de formato e offset | entradas inválidas |
 | idem | OpInvalido, Truncado, Sintetico | código 0, com `<ERRO: ...>`/`AVISO` no método afetado | opcode inválido, instruções truncadas, switch inválido, atributos desconhecidos |

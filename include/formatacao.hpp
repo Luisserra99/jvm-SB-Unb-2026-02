@@ -58,10 +58,10 @@ std::string hex(u4 valor, int digitos);
 /**
  * @brief Nome da versão do Java correspondente ao major_version.
  * @param[in] major major_version do arquivo.
- * @return por exemplo "Java 1.2" (46), "Java 6" (50), "Java 8" (52) ou
- *         "Java 21" (65); "desconhecida" se major < 45.
+ * @return por exemplo "Java 1.2" (46), "Java 6" (50) ou "Java 8" (52);
+ *         "desconhecida" fora da faixa 45 a 52.
  * @details 45 -> 1.1, 46 -> 1.2, 47 -> 1.3, 48 -> 1.4, 49 -> 5, 50 -> 6,
- * 51 -> 7, 52 -> 8 e, a partir de 53, Java (major - 44).
+ * 51 -> 7 e 52 -> 8.
  */
 std::string nomeVersaoJava(u2 major);
 

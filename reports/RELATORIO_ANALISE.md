@@ -38,7 +38,7 @@ cppcheck --enable=all --std=c++11 --inline-suppr --suppress=missingIncludeSystem
 
 - Alvo: [fuzz/fuzz_classfile.cpp](../fuzz/fuzz_classfile.cpp) — `parseClassFile()` + `displayClassFile()` num `ostream` nulo; só `ClassFormatError` é esperada.
 - Build: `clang++ -std=c++11 -g -O1 -fsanitize=fuzzer,address,undefined -fno-sanitize-recover=all` (`make fuzz`). O libFuzzer só existe no clang; o build entregue continua sendo GCC.
-- Corpus inicial (37 arquivos; o libFuzzer contou 36 entradas distintas): os 19 `.class` válidos, 17 classes extras compiladas com `javac --release 8` (lambdas/`invokedynamic`, classes internas, exceções, `wide`, `ldc_w`, `goto_w`, switches sintéticos) e os primeiros 4 KB de `cafebabe.class`.
+- Corpus inicial (37 arquivos; o libFuzzer contou 36 entradas distintas): os 19 `.class` válidos, 17 classes extras compiladas com bytecode Java 8 (`--release 8`) (lambdas/`invokedynamic`, classes internas, exceções, `wide`, `ldc_w`, `goto_w`, switches sintéticos) e os primeiros 4 KB de `cafebabe.class`.
 - Dicionário: [fuzz/classfile.dict](../fuzz/classfile.dict) (43 tokens: magic, versões, nomes de atributos, tags do pool, opcodes especiais).
 - Comando:
 

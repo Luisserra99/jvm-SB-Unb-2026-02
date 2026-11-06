@@ -120,10 +120,7 @@ std::string nomeVersaoJava(u2 major) {
     case 52: return "Java 8";
     default: break;
     }
-    if (major < 45) {
-        return "desconhecida";
-    }
-    return "Java " + texto(static_cast<unsigned long long>(major) - 44u);
+    return "desconhecida";
 }
 
 bool versaoNoEscopo(u2 major) {

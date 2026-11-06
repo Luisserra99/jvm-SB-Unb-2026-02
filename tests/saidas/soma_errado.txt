@@ -18,7 +18,6 @@
   fields_count        : 0
   methods_count       : 2
   attributes_count    : 1
-  declaracao (Java)   : class soma_errado extends java.lang.Object implements Somar
 
 --------------------------------------------------------------------------------
  CONSTANT POOL (constant_pool_count = 17, entradas #1 a #16)

@@ -18,7 +18,6 @@
   fields_count        : 0
   methods_count       : 2
   attributes_count    : 1
-  declaracao (Java)   : class interface_test extends java.lang.Object
 
 --------------------------------------------------------------------------------
  CONSTANT POOL (constant_pool_count = 44, entradas #1 a #43)

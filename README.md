@@ -243,9 +243,22 @@ e não altera nenhum fonte.
 ## O que não está implementado
 
 - **Interpretador** (`-i`): será a próxima entrega.
-- Atributos de anotações (`RuntimeVisibleAnnotations` etc.), `AnnotationDefault` e os
-  atributos do Java 9+ são exibidos como atributos desconhecidos (nome, tamanho e hexadecimal).
-- Tags do constant pool do Java 9+ (Module, Package) e do Java 11+ (Dynamic) são recusadas como
-  tag desconhecida, como pede o escopo Java 2-8.
+- Atributos de anotações (`RuntimeVisibleAnnotations` etc.) e `AnnotationDefault` são exibidos
+  como atributos desconhecidos (nome, tamanho e hexadecimal).
+- Tags do constant pool fora da tabela 4.4-A da JVMS SE 8 são recusadas como tag desconhecida,
+  como pede o escopo Java 2-8.
 - O exibidor não faz a verificação de bytecode da JVM (tipos na pilha, destinos de desvio
   coerentes etc.); ele apenas aponta destinos fora do code[] e tipos de pool inesperados.
+
+## Projeto lógico do interpretador (próxima entrega)
+
+O plano de opcodes saiu de uma análise automática dos 19 `.class` válidos de
+`exemplos_leitor_bytecode/` (desmontador próprio, conferido contra o javap: 1616 instruções em 52
+métodos). Relatório completo e scripts: [scripts/analise_opcodes/ANALISE_OPCODES.md](scripts/analise_opcodes/ANALISE_OPCODES.md)
+(`python -X utf8 scripts/analise_opcodes/analise.py` regenera).
+
+| Etapa | Opcodes | O que roda |
+|---|---|---|
+| 1 (80%) | 88 | 11 programas com `main`, que cobrem 16 dos 19 `.class` (fora: `method_test`, `vetor2`, `vetor_8`) |
+| 2 (100%) | +22 = 110 | os 19 `.class` válidos |
+| 3 (Java 8) | +81 = 191 | as 188 instruções do Java 8 fora das vermelhas e amarelas de `INSTRUCOES_JVM.md`, mais `pop`, `dup` e `dup2`, que os exemplos usam |

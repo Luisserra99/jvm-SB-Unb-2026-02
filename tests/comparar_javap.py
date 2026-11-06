@@ -5,7 +5,7 @@ Por que existe
 --------------
 O formato da nossa saida (estilo jclasslib) nao e o do javap, entao um diff de texto nao serve.
 Este script le as duas saidas, extrai os *valores* (indices e conteudo do constant pool, flags,
-descritores, bytecode, tabelas de atributos) e compara valor a valor. O javap (JDK 21) e o
+descritores, bytecode, tabelas de atributos) e compara valor a valor. O javap e o
 gabarito: as saidas dele ficam em tests/reference/javap/<arquivo>.txt, geradas por
 tests/reference/gerar_referencias.sh com `javap -v -p -c -l -s -constants`.
 
@@ -38,8 +38,8 @@ O que e comparado (cada diferenca cai numa categoria; as 4 primeiras viram colun
   atributos   LineNumberTable, LocalVariableTable, LocalVariableTypeTable, exception_table,
               StackMapTable (frame_type, offset_delta, pc absoluto, locals, stack), Exceptions
               (throws), ConstantValue, SourceFile.
-  classe      minor/major_version, access_flags, this_class, super_class, contagens; declaracao
-              da classe e a secao INTERFACES (nomes, na ordem); nome+flags+descritor de campos e
+  classe      minor/major_version, access_flags, this_class, super_class, contagens; a secao
+              INTERFACES (nomes, na ordem, contra o "implements" do javap); nome+flags+descritor de campos e
               metodos; linha "declaracao (Java)" igual a declaracao do javap, descontada a palavra
               "default" que o javap deduz para metodos nao abstratos de interface (nao e flag). Quando o membro tem Signature (genericos) ou e varargs, o javap mostra
               a forma generica/"...", que o exibidor nao reconstitui: conta so como "nao comparada".
@@ -587,7 +587,7 @@ def comparar(jvm, classe, javap_txt):
                  (saida.returncode, saida.stderr.decode('utf-8', 'replace').strip()))], st
     if saida.stderr:
         erro('classe', 'stderr nao vazio: %r' % saida.stderr[:200])
-    texto_nosso = saida.stdout.decode('utf-8')
+    texto_nosso = saida.stdout.decode('utf-8').replace('\r\n', '\n')  # Windows: stdout em modo texto
     nosso = ler_nosso(texto_nosso)
     with open(javap_txt, encoding='utf-8') as f:
         ref = ler_javap(f.read())
@@ -609,10 +609,6 @@ def comparar(jvm, classe, javap_txt):
         ifs_ref = [x.replace('.', '/') for x in ifs_ref]
         if ifs_ref != nosso['classe'].get('interfaces', []):
             erro('classe', 'secao INTERFACES: javap=%r nosso=%r' % (ifs_ref, nosso['classe'].get('interfaces', [])))
-        decl_nossa = (nosso['classe'].get('decl') or '').replace(' extends java.lang.Object', '')
-        if decl_ref != decl_nossa:
-            erro('classe', 'declaracao da classe (inclui interfaces): javap=%r nosso=%r' %
-                 (decl_ref, nosso['classe'].get('decl')))
     cont = nosso['classe'].get('cont', {})
     nc = tuple(cont.get(k) for k in ('interfaces_count', 'fields_count', 'methods_count', 'attributes_count'))
     if ref['classe'].get('contagens') != nc:

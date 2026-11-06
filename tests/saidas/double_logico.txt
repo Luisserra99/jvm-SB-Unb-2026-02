@@ -18,7 +18,6 @@
   fields_count        : 0
   methods_count       : 2
   attributes_count    : 1
-  declaracao (Java)   : public class double_logico extends java.lang.Object
 
 --------------------------------------------------------------------------------
  CONSTANT POOL (constant_pool_count = 32, entradas #1 a #31)

@@ -163,44 +163,12 @@ static std::string nomeComPontos(const std::string& nomeInterno) {
 }
 
 /**
- * @brief Monta a declaração Java da classe ("public class X extends Y implements Z").
- * @param[in] cf arquivo .class.
- * @return a declaração em uma linha.
- * @details Usa as flags public/final/abstract, a flag interface para escolher
- * entre "class" e "interface", e resolve super_class e as interfaces.
- */
-static std::string declaracaoClasse(const ClassFile& cf) {
-    const ConstantPool& cp = cf.constantPool;
-    std::string r;
-    const bool ehInterface = (cf.accessFlags & 0x0200) != 0;
-    if ((cf.accessFlags & 0x0001) != 0) {
-        r += "public ";
-    }
-    if ((cf.accessFlags & 0x0010) != 0) {
-        r += "final ";
-    }
-    if ((cf.accessFlags & 0x0400) != 0 && !ehInterface) {
-        r += "abstract ";
-    }
-    r += ehInterface ? "interface " : "class ";
-    r += nomeComPontos(cp.resolverClasse(cf.thisClass));
-    if (cf.superClass != 0 && !ehInterface) {
-        r += " extends " + nomeComPontos(cp.resolverClasse(cf.superClass));
-    }
-    for (std::size_t i = 0; i < cf.interfaces.size(); ++i) {
-        r += (i == 0) ? (ehInterface ? " extends " : " implements ") : ", ";
-        r += nomeComPontos(cp.resolverClasse(cf.interfaces[i]));
-    }
-    return r;
-}
-
-/**
  * @brief Exibe o cabeçalho e a seção "INFORMACOES GERAIS".
  * @param[in] cf arquivo .class.
  * @param[out] out fluxo de saída.
  * @details Mostra a origem, o tamanho, magic, versões (com o nome do Java),
- * constant_pool_count, flags, this/super (índice + nome), contagens, a
- * declaração equivalente em Java e os avisos da leitura.
+ * constant_pool_count, flags, this/super (índice + nome), contagens e os
+ * avisos da leitura.
  */
 static void exibirInformacoesGerais(const ClassFile& cf, std::ostream& out) {
     const ConstantPool& cp = cf.constantPool;
@@ -229,8 +197,7 @@ static void exibirInformacoesGerais(const ClassFile& cf, std::ostream& out) {
         .adicionar("interfaces_count", texto(cf.interfaces.size()))
         .adicionar("fields_count", texto(cf.fields.size()))
         .adicionar("methods_count", texto(cf.methods.size()))
-        .adicionar("attributes_count", texto(cf.attributes.size()))
-        .adicionar("declaracao (Java)", declaracaoClasse(cf));
+        .adicionar("attributes_count", texto(cf.attributes.size()));
     b.escrever(out, 2);
     for (std::size_t i = 0; i < cf.avisos.size(); ++i) {
         out << "  AVISO: " << cf.avisos[i] << '\n';

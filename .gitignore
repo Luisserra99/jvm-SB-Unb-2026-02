@@ -22,3 +22,5 @@ fuzz/artifacts/
 # Cache do Python (tests/comparar_javap.py)
 __pycache__/
 *.pyc
+
+arquivos_entrega_1/*
