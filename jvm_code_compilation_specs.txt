@@ -1,3 +1,0 @@
-- Linguagem de programação: C++
-- análise dinâmica do código: libfuzzer
-- analise estática do código: cppcheck
