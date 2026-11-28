@@ -62,8 +62,3 @@ O grupo foi dividido em duas duplas, e cada dupla ficou responsável por um exer
 - **Testes:** execução do modo interativo e do modo `--test`, incluindo entradas inválidas e com mais de 16 dígitos.
 - **Avaliação:** avaliação da interface C/Assembly e da documentação de uso do exercício.
 
-## Como gerar o PDF deste arquivo
-
-```sh
-pandoc DESCRICAO_GRUPO.md -o Grupo_XX.pdf
-```
