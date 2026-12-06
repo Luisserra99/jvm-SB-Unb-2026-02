@@ -15,7 +15,9 @@
  * | 2  | u2 | objeto: id da classe; array: id da classe-base do elemento (String para String[] e String[][]; CLASSE_NENHUMA se a base é primitiva) |
  * | 4  | u4 | objeto: quantidade de slots; array: comprimento (arraylength) |
  * | 8  | u4 | hash de identidade (hashCode() de Object) |
- * | 12 | u4 | array: dimensões do tipo do elemento (0 = elemento não é array); objeto: reservado |
+ * | 12 | 2 bytes | reservado |
+ * | 14 | u1 | array: tipo-base (inclusive em arrays multidimensionais vazios) |
+ * | 15 | u1 | array: dimensões do tipo do elemento (0 = elemento não é array) |
  * | 16 | ... | objeto: slots de 8 bytes (mesmo formato dos frames); array: elementos com o
  *               tamanho natural (1 byte para byte/boolean, 2 para char/short, 4 para
  *               int/float/referência, 8 para long/double), big-endian |
@@ -127,6 +129,10 @@ public:
      * @exception ErroExecucao se não for array.
      */
     u1 dimensoesElemento(u4 ref);
+    /** @brief Tipo primitivo ou de referência na base do array, inclusive multidimensional. */
+    u1 tipoBase(u4 ref);
+    /** @brief Define o tipo-base de um array de componentes que também são arrays. */
+    void definirTipoBase(u4 ref, u1 tipo);
     /**
      * @brief Comprimento de um array (arraylength).
      * @param[in] ref referência para array.

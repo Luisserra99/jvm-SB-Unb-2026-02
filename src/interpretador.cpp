@@ -347,6 +347,14 @@ void Interpretador::lancarExcecao(const char* nomeClasse, const char* mensagem) 
     excecao_ = ref;
 }
 
+void Interpretador::lancarReferencia(u4 ref) {
+    if (ref == REFERENCIA_NULA) {
+        lancarExcecao(EXC_PONTEIRO_NULO, nullptr);
+        return;
+    }
+    excecao_ = ref;
+}
+
 bool Interpretador::excecaoPendente() const {
     return excecao_ != 0u;
 }

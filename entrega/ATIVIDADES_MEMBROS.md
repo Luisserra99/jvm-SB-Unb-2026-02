@@ -26,12 +26,10 @@
 
 ## Bytecodes não implementados
 
-A JVM implementa **190** instruções: as 187 marcadas em branco/creme na tabela da disciplina,
-mais `pop`, `dup` e `dup2`. Ficaram de fora:
+A JVM implementa **199** instruções: as 187 marcadas em branco/creme na tabela da disciplina,
+mais operações de pilha e as instruções `athrow`, `checkcast` e `instanceof`. Ficaram de fora:
 
-- **Amarelas:** `pop2` (0x58), `dup_x1` (0x5A), `dup_x2` (0x5B), `dup2_x1` (0x5D),
-  `dup2_x2` (0x5E), `swap` (0x5F), `athrow` (0xBF), `checkcast` (0xC0), `instanceof` (0xC1),
-  `monitorenter` (0xC2), `monitorexit` (0xC3).
+- **Amarelas:** `monitorenter` (0xC2) e `monitorexit` (0xC3).
 - **`invokedynamic`** (0xBA).
 - **Vermelhas / reservadas:** `breakpoint` (0xCA), `impdep1` (0xFE), `impdep2` (0xFF).
 
@@ -62,7 +60,7 @@ interpretador encontrar um desses, ele para com a mensagem
   - integração do protótipo de frames;
   - memória da JVM em arquivos (pilha de frames, objetos, arrays e estáticos);
   - área de métodos;
-  - tabela de 190 classes de opcode;
+  - tabela de classes de opcode (atualmente 199 instruções);
   - exceções, inicialização de classes e API Java simulada.
 - Testes do interpretador (`tests/rodar_interpretador.sh`, `tests/java/`), compilação para
   Windows e documentação Doxygen (página principal com os diagramas de comunicação).

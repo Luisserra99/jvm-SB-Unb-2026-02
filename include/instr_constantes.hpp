@@ -1,6 +1,6 @@
 /**
  * @file instr_constantes.hpp
- * @brief Família "constantes e pilha": nop, constantes, bipush/sipush, ldc* e pop/dup/dup2.
+ * @brief Família "constantes e pilha": nop, constantes, bipush/sipush, ldc* e operações de pilha.
  *
  * Opcodes desta família (JVMS SE 8, cap. 6):
  *
@@ -18,14 +18,17 @@
  * | 0x13 | ldc_w | LdcW | ... -> ..., value |
  * | 0x14 | ldc2_w | Ldc2W | ... -> ..., value (long/double) |
  * | 0x57 | pop | Pop | ..., value -> ... |
+ * | 0x58 | pop2 | Pop2 | descarta dois slots |
  * | 0x59 | dup | Dup | ..., value -> ..., value, value |
+ * | 0x5A-0x5B | dup_x1, dup_x2 | DupX1, DupX2 | duplica e insere abaixo |
  * | 0x5C | dup2 | Dup2 | ver a classe |
+ * | 0x5D-0x5E | dup2_x1, dup2_x2 | Dup2X1, Dup2X2 | duplica dois slots e insere abaixo |
+ * | 0x5F | swap | Swap | troca dois valores de categoria 1 |
  *
  * As constantes implícitas de cada tipo compartilham uma classe-base intermediária
  * (InstrucaoConstanteInt, InstrucaoConstanteLong, InstrucaoConstanteFloat,
  * InstrucaoConstanteDouble) que guarda o valor a empilhar; cada opcode continua sendo uma
- * classe concreta própria. Os demais opcodes de manipulação da pilha (pop2, dup_x1, dup_x2,
- * dup2_x1, dup2_x2, swap) não são implementados, por decisão do grupo.
+ * classe concreta própria. As operações de pilha respeitam as categorias dos valores.
  */
 #ifndef JVM_INSTR_CONSTANTES_HPP
 #define JVM_INSTR_CONSTANTES_HPP
@@ -414,6 +417,48 @@ public:
      * @exception ErroExecucao se a pilha estiver vazia ou o topo for long/double
      *            (bytecode inválido: o compilador usaria pop2).
      */
+    void executar(Interpretador& vm, Frame& frame) const override;
+};
+
+/** @brief pop2 (0x58): remove um valor de categoria 2 ou dois de categoria 1. */
+class Pop2 : public Instrucao {
+public:
+    Pop2();
+    void executar(Interpretador& vm, Frame& frame) const override;
+};
+
+/** @brief dup_x1 (0x5A): duplica o topo de categoria 1 abaixo de outro valor de categoria 1. */
+class DupX1 : public Instrucao {
+public:
+    DupX1();
+    void executar(Interpretador& vm, Frame& frame) const override;
+};
+
+/** @brief dup_x2 (0x5B): duplica o topo de categoria 1 abaixo de dois slots válidos. */
+class DupX2 : public Instrucao {
+public:
+    DupX2();
+    void executar(Interpretador& vm, Frame& frame) const override;
+};
+
+/** @brief dup2_x1 (0x5D): duplica os dois slots do topo abaixo de um valor de categoria 1. */
+class Dup2X1 : public Instrucao {
+public:
+    Dup2X1();
+    void executar(Interpretador& vm, Frame& frame) const override;
+};
+
+/** @brief dup2_x2 (0x5E): duplica os dois slots do topo abaixo de outros dois slots válidos. */
+class Dup2X2 : public Instrucao {
+public:
+    Dup2X2();
+    void executar(Interpretador& vm, Frame& frame) const override;
+};
+
+/** @brief swap (0x5F): troca os dois valores de categoria 1 do topo. */
+class Swap : public Instrucao {
+public:
+    Swap();
     void executar(Interpretador& vm, Frame& frame) const override;
 };
 

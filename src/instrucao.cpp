@@ -3,6 +3,7 @@
  * @brief Implementação da classe base Instrucao e da tabela de despacho.
  */
 #include "instrucao.hpp"
+#include "instr_tipos.hpp"
 
 #include <cstdio>
 
@@ -59,6 +60,8 @@ void registrarTodasInstrucoes(TabelaInstrucoes& tabela) {
     registrarDesvios(tabela);
     registrarArrays(tabela);
     registrarObjetos(tabela);
+    registrarTipos(tabela);
+    registrarExcecoes(tabela);
 }
 
 } // namespace jvm

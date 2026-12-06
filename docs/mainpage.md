@@ -41,7 +41,7 @@ escrita em **C++11** (GCC, `-std=c++11`, apenas a biblioteca padrão). O program
 | Área de métodos | area_metodos.hpp, area_metodos.cpp | jvm::AreaMetodos: carga de classes, hierarquia, busca de métodos e campos, estáticos |
 | Área de objetos | area_objetos.hpp, area_objetos.cpp | jvm::AreaObjetos: objetos e arrays no arquivo de objetos (referência = offset) |
 | Instruções | instrucao.hpp, instrucao.cpp | jvm::Instrucao (base) e jvm::TabelaInstrucoes (256 entradas) |
-| Opcodes por família | instr_constantes, instr_locais, instr_aritmetica, instr_conversoes, instr_desvios, instr_arrays, instr_objetos (.hpp/.cpp) | uma classe por opcode (190 no total) |
+| Opcodes por família | instr_constantes, instr_locais, instr_aritmetica, instr_conversoes, instr_desvios, instr_arrays, instr_objetos, instr_excecoes e instr_tipos | uma classe por opcode (199 no total) |
 | Interpretador | interpretador.hpp, interpretador.cpp | jvm::Interpretador: laço de execução, invocação, retorno, exceções, inicialização de classes |
 | API simulada | nativos.hpp, nativos.cpp | `System.out.print/println`, String, StringBuilder, Math, boxes, Throwable (sem a API Java real) |
 | CLI | main.cpp | flags `-e`, `-i`, `-cp`, `-o`, `-h`, opções do interpretador e códigos de saída |
@@ -231,7 +231,7 @@ digraph interpretador {
     main   [label="main.cpp\nexecutarInterpretador", fillcolor="#fde9d9"];
     vm     [label="Interpretador\nexecutarLaco", URL="\ref jvm::Interpretador"];
     tabela [label="TabelaInstrucoes\n256 ponteiros", URL="\ref jvm::TabelaInstrucoes"];
-    instr  [label="190 classes Instrucao\n(7 familias)", URL="\ref jvm::Instrucao"];
+    instr  [label="199 classes Instrucao\n(9 familias)", URL="\ref jvm::Instrucao"];
     pilha  [label="FrameStack / Frame", URL="\ref jvm::FrameStack"];
     met    [label="AreaMetodos\nClasseRuntime[256]", URL="\ref jvm::AreaMetodos"];
     obj    [label="AreaObjetos", URL="\ref jvm::AreaObjetos"];
@@ -299,10 +299,9 @@ digraph ciclo {
    métodos Java **não** usam recursão em C++: `invoke*` apenas empilha um frame novo e o laço
    continua nele; `*return` desempilha e empurra o valor de retorno no chamador.
 2. **Opcodes**: cada um é uma classe (por exemplo jvm::Iadd, jvm::Invokevirtual,
-   jvm::Tableswitch), agrupada em sete famílias. Estão implementados os 187 opcodes marcados
-   em branco/creme na tabela da disciplina e mais `pop`, `dup` e `dup2` (190). Os demais
-   (`pop2`, `dup_x1`, `dup_x2`, `dup2_x1`, `dup2_x2`, `swap`, `athrow`, `checkcast`,
-   `instanceof`, `monitorenter`, `monitorexit`, `invokedynamic` e os reservados) terminam a
+   jvm::Tableswitch), agrupada em nove famílias. Estão implementados 199 opcodes, incluindo
+   as operações de pilha, `athrow`, `checkcast` e `instanceof`. Os demais
+   (`monitorenter`, `monitorexit`, `invokedynamic` e os reservados) terminam a
    execução com a mensagem `opcode 0xNN (mnemônico) nao implementado por esta JVM`.
 3. **Exceções Java**: uma instrução que falha chama jvm::Interpretador::lancarExcecao(), que
    cria o objeto da exceção (`ArithmeticException`, `NullPointerException`,

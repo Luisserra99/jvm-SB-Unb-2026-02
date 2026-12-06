@@ -10,14 +10,14 @@ A diagonal fica em branco: ninguém avalia a si mesmo.
 
 Cada linha é de quem avalia; cada coluna é de quem é avaliado.
 
-| Avaliador ↓ / Avaliado → | Luis Serra | Henrique França | PREENCHER | PREENCHER | PREENCHER |
+| Avaliador ↓ / Avaliado → | Luis Serra | Henrique França | Moisés Gabriel | Michele Nakagomi | 
 |---|---|---|---|---|---|
-| **Luis Serra** | — | PREENCHER | PREENCHER | PREENCHER | PREENCHER |
-| **Henrique França** | PREENCHER | — | PREENCHER | PREENCHER | PREENCHER |
-| **PREENCHER** | PREENCHER | PREENCHER | — | PREENCHER | PREENCHER |
-| **PREENCHER** | PREENCHER | PREENCHER | PREENCHER | — | PREENCHER |
-| **PREENCHER** | PREENCHER | PREENCHER | PREENCHER | PREENCHER | — |
-| **Média recebida** | | | | | |
+| **Luis Serra** | —  |     —     | PREENCHER | PREENCHER | PREENCHER |
+| **Henrique França** | PREENCHER |     —     | PREENCHER | PREENCHER |
+| **Moisés Gabriel**  | PREENCHER | PREENCHER |     —     | PREENCHER |
+| **Michele Nakagomi**| PREENCHER | PREENCHER | PREENCHER |     —     |
+
+| **Média recebida**  |           |           |           |           |           
 
 Se o grupo tiver menos de 5 membros, apaguem as linhas e colunas que sobrarem.
 
@@ -27,7 +27,8 @@ Uma ou duas frases por nota ajudam o professor quando as notas divergem.
 
 - **Luis Serra** avalia:
 - **Henrique França** avalia:
-- **PREENCHER** avalia:
+- **Moisés Gabriel** avalia:
+- **Michele Nakagomi** avalia:
 
 ## Alternativa: avaliações separadas
 

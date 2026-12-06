@@ -55,13 +55,14 @@ O script copia essa pasta para o segundo zip.
 make clean && make           # precisa compilar sem nenhum warning
 make teste                   # leitor: 20 exemplos com o código de saída esperado
 make teste-javap             # leitor comparado com o javap
-make teste-interpretador     # interpretador: 26/26 (14 exemplos idênticos à JVM real + extras)
+make teste-interpretador     # interpretador: exemplos, programas extras e testes unitários
 ```
 
 ### 2. Testar num Windows de verdade (obrigatório antes de enviar)
 
-O professor vai rodar no Windows 10/11. O interpretador até agora só foi testado no Windows
-pelo Wine, a partir de uma compilação cruzada. Num Windows com o MinGW-w64 (WinLibs ou MSYS2):
+O professor vai rodar no Windows 10/11. A versão atual foi compilada com GCC 16.2 no Windows
+e passou na bateria do interpretador (29/29). Antes de enviar, repitam os testes na máquina
+usada para gravar, com o MinGW-w64 (WinLibs ou MSYS2):
 
 ```bat
 mingw32-make
@@ -85,6 +86,19 @@ tudo o que o plano de ensino pede:
 - o diagrama de comunicação entre as funções principais;
 - o ciclo de execução do interpretador;
 - as principais estruturas de dados.
+
+Nesta cópia do projeto, o Doxygen e o Graphviz foram instalados de forma portátil em
+`.local-tools/`, e o site foi gerado em `docs/site/html/`. As duas pastas são ignoradas pelo
+Git, portanto outra pessoa que clonar o repositório precisará instalar as ferramentas e
+gerar o site novamente. Para regenerá-lo nesta máquina pelo PowerShell, na raiz do projeto:
+
+```powershell
+$env:PATH = (Join-Path (Get-Location) '.local-tools\graphviz\Graphviz-16.1.2-win64\bin') + ';' + $env:PATH
+.\.local-tools\doxygen\doxygen.exe Doxyfile
+```
+
+O aviso sobre `DOT_MULTI_TARGETS` indica uma opção obsoleta nesta versão do Doxygen; a
+geração testada foi concluída e os diagramas da página inicial foram criados.
 
 Cada função tem uma página com nome, objetivo, parâmetros de entrada e saída, descrição do
 algoritmo e os grafos e links de quem ela chama e de quem a chama.

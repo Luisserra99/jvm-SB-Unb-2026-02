@@ -66,7 +66,7 @@ Se o seu g++ não expandir o curinga `src/*.cpp`, rode o mesmo comando num termi
 MSYS2/Git Bash ou liste os arquivos:
 
 ```bat
-g++ -std=c++11 -O2 -Iinclude -static src\area_metodos.cpp src\area_objetos.cpp src\atributos.cpp src\class_file.cpp src\constant_pool.cpp src\desmontador.cpp src\exibidor.cpp src\formatacao.cpp src\frame.cpp src\instr_aritmetica.cpp src\instr_arrays.cpp src\instr_constantes.cpp src\instr_conversoes.cpp src\instr_desvios.cpp src\instr_locais.cpp src\instr_objetos.cpp src\instrucao.cpp src\interpretador.cpp src\leitor_bytes.cpp src\main.cpp src\memoria_arquivo.cpp src\nativos.cpp src\numeros_java.cpp src\opcodes.cpp src\tipos.cpp src\utf8_modificado.cpp src\value.cpp -o jvm.exe
+g++ -std=c++11 -O2 -Iinclude -static src\area_metodos.cpp src\area_objetos.cpp src\atributos.cpp src\class_file.cpp src\constant_pool.cpp src\desmontador.cpp src\exibidor.cpp src\formatacao.cpp src\frame.cpp src\instr_aritmetica.cpp src\instr_arrays.cpp src\instr_constantes.cpp src\instr_conversoes.cpp src\instr_desvios.cpp src\instr_excecoes.cpp src\instr_locais.cpp src\instr_objetos.cpp src\instr_tipos.cpp src\instrucao.cpp src\interpretador.cpp src\leitor_bytes.cpp src\main.cpp src\memoria_arquivo.cpp src\nativos.cpp src\numeros_java.cpp src\opcodes.cpp src\tipos.cpp src\utf8_modificado.cpp src\value.cpp -o jvm.exe
 ```
 
 **Por que `-static`.** Sem ele, o `jvm.exe` depende de DLLs do MinGW (`libstdc++-6.dll`,
@@ -93,6 +93,9 @@ O código do interpretador usa só `fopen`/`fseek`/`fread`/`fwrite` em modo bin�
 chamadas específicas de sistema. Os arquivos de memória gravam os valores em big-endian, por
 isso têm o mesmo conteúdo nos dois sistemas. Para rodar os testes no Windows, use um terminal
 com `sh` (Git Bash):
+
+Na versão atual, uma compilação nativa com GCC 16.2 no Windows passou na bateria ampliada do
+interpretador (29/29); as comparações de texto normalizam quebras de linha.
 
 ```sh
 JVM=bin/jvm.exe sh tests/rodar_interpretador.sh
@@ -266,10 +269,10 @@ main.cpp -> Interpretador::executar
               '- executarLaco: opcode -> TabelaInstrucoes[opcode]->executar(vm, frame)
 ```
 
-- **Uma classe por opcode.** Cada uma das 190 instruções é uma classe C++ (`Iadd`,
+- **Uma classe por opcode.** Cada uma das 199 instruções é uma classe C++ (`Iadd`,
   `Invokevirtual`, `Tableswitch`, ...). As classes são registradas numa tabela de 256 ponteiros e
-  agrupadas em 7 famílias (`instr_constantes`, `instr_locais`, `instr_aritmetica`,
-  `instr_conversoes`, `instr_desvios`, `instr_arrays`, `instr_objetos`).
+  agrupadas em famílias (`instr_constantes`, `instr_locais`, `instr_aritmetica`,
+  `instr_conversoes`, `instr_desvios`, `instr_arrays`, `instr_objetos`, `instr_excecoes` e `instr_tipos`).
 - **Sem recursão em C++ para chamadas Java.** `invoke*` empilha um frame e o laço continua nele;
   `*return` desempilha. `StackOverflowError` ao passar de 4096 frames.
 - **Exceções Java.** `ArithmeticException` (`/ by zero`), `NullPointerException`,
@@ -311,8 +314,8 @@ O armazenamento passou para o arquivo, e os testes dele foram adaptados em `test
 
 ### Opcodes
 
-**Implementados (190).** Os 187 opcodes marcados em branco/creme em `INSTRUCOES_JVM.md`, mais
-`pop`, `dup` e `dup2`, que os exemplos usam:
+**Implementados (199).** Os 187 opcodes marcados em branco/creme em `INSTRUCOES_JVM.md`, mais
+`pop`, `dup`, `dup2`, as demais operações de pilha, `athrow`, `checkcast` e `instanceof`:
 - constantes, `ldc`/`ldc_w`/`ldc2_w`;
 - loads/stores (inclusive `wide`);
 - aritmética int/long/float/double, conversões e comparações;
@@ -321,8 +324,7 @@ O armazenamento passou para o arquivo, e os testes dele foram adaptados em `test
 - todos os `*return`.
 
 **Fora do escopo:**
-- os amarelos `pop2`, `dup_x1`, `dup_x2`, `dup2_x1`, `dup2_x2`, `swap`, `athrow`, `checkcast`,
-  `instanceof`, `monitorenter` e `monitorexit`;
+- os amarelos `monitorenter` e `monitorexit`;
 - `invokedynamic`;
 - os vermelhos `breakpoint`, `impdep1` e `impdep2`.
 
@@ -360,7 +362,7 @@ os mesmos objetos em arquivo:
   - aritmética de long/float/double com casos-limite;
   - um método com 300 locais (`wide`), `goto_w`, `ldc_w` e `StackOverflowError`.
 - **Testes unitários** de Frame/FrameStack: com e sem cache.
-- **Outras configurações:** os mesmos testes (26/26) passam com ASan/UBSan
+- **Outras configurações:** a bateria anterior (26/26) passou com ASan/UBSan
   (`ASAN=1 make teste-interpretador`), com `OPCOES_JVM=--sem-cache` e com o `jvm.exe` no
   Windows (Wine).
 - **Build e análise:** `make` sem warnings, `make cppcheck` sem achados.
@@ -432,6 +434,6 @@ métodos). Relatório completo e scripts: [scripts/analise_opcodes/ANALISE_OPCOD
 | 2 (100%) | +22 = 110 | os 19 `.class` válidos |
 | 3 (Java 8) | +81 = 191 | as 188 instruções do Java 8 fora das vermelhas e amarelas de `INSTRUCOES_JVM.md`, mais `pop`, `dup` e `dup2`, que os exemplos usam |
 
-Na implementação o `invokedynamic` ficou fora do escopo (decisão do grupo), por isso a versão
-final tem **190** opcodes. O projeto lógico também previa uma heap em RAM; ela foi substituída
+Na implementação o `invokedynamic` ficou fora do escopo (decisão do grupo). Depois foram adicionados
+outros nove opcodes, totalizando **199**. O projeto lógico também previa uma heap em RAM; ela foi substituída
 pelos arquivos de memória descritos acima.

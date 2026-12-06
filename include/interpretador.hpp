@@ -157,6 +157,12 @@ public:
      */
     void lancarExcecao(const char* nomeClasse, const char* mensagem);
     /**
+     * @brief Lança uma exceção já existente, como na instrução athrow.
+     * @param[in] ref referência ao objeto Throwable; null provoca NullPointerException.
+     * @details Preserva a identidade do objeto para os tratadores de exceção.
+     */
+    void lancarReferencia(u4 ref);
+    /**
      * @brief Diz se há exceção pendente.
      * @return true entre o lançamento e o tratamento.
      * @details Consultada pelo laço após cada instrução.

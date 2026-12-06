@@ -159,6 +159,94 @@ void Dup2::executar(Interpretador&, Frame& frame) const {
     frame.push(value1);
 }
 
+namespace {
+
+// Um grupo ocupa dois slots, mas pode conter um ou dois valores.
+struct GrupoDoisSlots {
+    Value inferior;
+    Value superior;
+    bool doisValores;
+};
+
+Value tirarCategoria1(Frame& frame, const char* instrucao) {
+    if (frame.topIsCategory2()) {
+        throw ErroExecucao(std::string(instrucao) + ": esperado valor de categoria 1");
+    }
+    return frame.pop();
+}
+
+GrupoDoisSlots tirarDoisSlots(Frame& frame, const char* instrucao) {
+    GrupoDoisSlots grupo;
+    grupo.superior = frame.pop();
+    grupo.doisValores = !grupo.superior.isCategory2();
+    if (grupo.doisValores) {
+        grupo.inferior = tirarCategoria1(frame, instrucao);
+    }
+    return grupo;
+}
+
+void empilharGrupo(Frame& frame, const GrupoDoisSlots& grupo) {
+    if (grupo.doisValores) frame.push(grupo.inferior);
+    frame.push(grupo.superior);
+}
+
+} // namespace
+
+Pop2::Pop2() : Instrucao(0x58u, "pop2") {}
+
+void Pop2::executar(Interpretador&, Frame& frame) const {
+    (void)tirarDoisSlots(frame, "pop2");
+}
+
+DupX1::DupX1() : Instrucao(0x5Au, "dup_x1") {}
+
+void DupX1::executar(Interpretador&, Frame& frame) const {
+    const Value topo = tirarCategoria1(frame, "dup_x1");
+    const Value inferior = tirarCategoria1(frame, "dup_x1");
+    frame.push(topo);
+    frame.push(inferior);
+    frame.push(topo);
+}
+
+DupX2::DupX2() : Instrucao(0x5Bu, "dup_x2") {}
+
+void DupX2::executar(Interpretador&, Frame& frame) const {
+    const Value topo = tirarCategoria1(frame, "dup_x2");
+    const GrupoDoisSlots inferior = tirarDoisSlots(frame, "dup_x2");
+    frame.push(topo);
+    empilharGrupo(frame, inferior);
+    frame.push(topo);
+}
+
+Dup2X1::Dup2X1() : Instrucao(0x5Du, "dup2_x1") {}
+
+void Dup2X1::executar(Interpretador&, Frame& frame) const {
+    const GrupoDoisSlots topo = tirarDoisSlots(frame, "dup2_x1");
+    const Value inferior = tirarCategoria1(frame, "dup2_x1");
+    empilharGrupo(frame, topo);
+    frame.push(inferior);
+    empilharGrupo(frame, topo);
+}
+
+Dup2X2::Dup2X2() : Instrucao(0x5Eu, "dup2_x2") {}
+
+void Dup2X2::executar(Interpretador&, Frame& frame) const {
+    const GrupoDoisSlots topo = tirarDoisSlots(frame, "dup2_x2");
+    const GrupoDoisSlots inferior = tirarDoisSlots(frame, "dup2_x2");
+    empilharGrupo(frame, topo);
+    empilharGrupo(frame, inferior);
+    empilharGrupo(frame, topo);
+}
+
+Swap::Swap() : Instrucao(0x5Fu, "swap") {}
+
+void Swap::executar(Interpretador&, Frame& frame) const {
+    const Value topo = tirarCategoria1(frame, "swap");
+    const Value inferior = tirarCategoria1(frame, "swap");
+    frame.push(topo);
+    frame.push(inferior);
+}
+
 // ====================================================================== registro
 
 void registrarConstantes(TabelaInstrucoes& t) {
@@ -184,8 +272,14 @@ void registrarConstantes(TabelaInstrucoes& t) {
     static const LdcW ldcW;
     static const Ldc2W ldc2W;
     static const Pop pop;
+    static const Pop2 pop2;
     static const Dup dup;
+    static const DupX1 dupX1;
+    static const DupX2 dupX2;
     static const Dup2 dup2;
+    static const Dup2X1 dup2X1;
+    static const Dup2X2 dup2X2;
+    static const Swap swap;
 
     t.registrar(nop);
     t.registrar(aconstNull);
@@ -209,8 +303,14 @@ void registrarConstantes(TabelaInstrucoes& t) {
     t.registrar(ldcW);
     t.registrar(ldc2W);
     t.registrar(pop);
+    t.registrar(pop2);
     t.registrar(dup);
+    t.registrar(dupX1);
+    t.registrar(dupX2);
     t.registrar(dup2);
+    t.registrar(dup2X1);
+    t.registrar(dup2X2);
+    t.registrar(swap);
 }
 
 } // namespace jvm

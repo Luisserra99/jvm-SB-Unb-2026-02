@@ -57,7 +57,6 @@ cp -R fuzz/fuzz_classfile.cpp fuzz/classfile.dict fuzz/corpus_seed "$TMP/$PASTA/
 cp docs/mainpage.md "$TMP/$PASTA/docs/"
 cp -R docs/site/html "$TMP/$PASTA/docs/site/"
 cp entrega/ATIVIDADES_MEMBROS.md "$TMP/$PASTA/entrega/"
-cp -R entrega/demo_video "$TMP/$PASTA/entrega/"
 # Limpeza: binários, caches e arquivos auxiliares do Doxygen.
 find "$TMP/$PASTA" \( -name '*.o' -o -name '*.exe' -o -name '__pycache__' -o -name '*.pyc' \
       -o -name '*.md5' -o -name 'jvm_frames_*.bin' -o -name 'jvm_objetos_*.bin' \) \

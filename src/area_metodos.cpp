@@ -324,13 +324,36 @@ u2 AreaMetodos::quantidade() const {
 }
 
 bool AreaMetodos::ehSubclasse(u2 filha, u2 mae) const {
-    if (filha == CLASSE_NENHUMA || mae == CLASSE_NENHUMA || filha >= quantidade_) {
+    if (filha == CLASSE_NENHUMA || mae == CLASSE_NENHUMA || filha >= quantidade_ || mae >= quantidade_) {
         return false;
     }
     if (filha == mae) {
         return true;
     }
     const ClasseRuntime& c = classes_[filha];
+    // A API simulada não possui ClassFile com a lista de interfaces. Registra aqui
+    // as relações das classes sintéticas usadas pela biblioteca simulada (Java 8).
+    if (c.sintetica) {
+        const char* nome = c.nome;
+        const char* alvo = classes_[mae].nome;
+        const bool string = std::strcmp(nome, "java/lang/String") == 0;
+        const bool builder = std::strcmp(nome, "java/lang/StringBuilder") == 0 ||
+                             std::strcmp(nome, "java/lang/StringBuffer") == 0;
+        const bool box = std::strcmp(nome, "java/lang/Integer") == 0 ||
+                         std::strcmp(nome, "java/lang/Long") == 0 ||
+                         std::strcmp(nome, "java/lang/Float") == 0 ||
+                         std::strcmp(nome, "java/lang/Double") == 0 ||
+                         std::strcmp(nome, "java/lang/Short") == 0 ||
+                         std::strcmp(nome, "java/lang/Byte") == 0 ||
+                         std::strcmp(nome, "java/lang/Boolean") == 0 ||
+                         std::strcmp(nome, "java/lang/Character") == 0;
+        if ((string || builder) && std::strcmp(alvo, "java/lang/CharSequence") == 0) return true;
+        if (builder && std::strcmp(alvo, "java/lang/Appendable") == 0) return true;
+        if ((string || box) && std::strcmp(alvo, "java/lang/Comparable") == 0) return true;
+        if ((string || builder || box || std::strcmp(nome, "java/lang/Number") == 0 ||
+             std::strcmp(nome, "java/lang/Throwable") == 0) &&
+            std::strcmp(alvo, "java/io/Serializable") == 0) return true;
+    }
     for (u2 i = 0; i < c.numInterfaces; ++i) {
         if (ehSubclasse(c.interfaces[i], mae)) {
             return true;

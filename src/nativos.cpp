@@ -427,7 +427,7 @@ bool anexarPadrao(Interpretador& vm, DestinoTexto& d, u4 ref) {
             if (!d.unidade('L') || !anexarNomeClasse(d, vm.metodos().classe(c).nome) || !d.unidade(';')) {
                 return false;
             }
-        } else if (!d.unidade(static_cast<u2>(tipo == T_REFERENCIA ? '?' : AreaObjetos::descritorDeTipo(tipo)))) {
+        } else if (!d.unidade(static_cast<u2>(AreaObjetos::descritorDeTipo(o.tipoBase(ref))))) {
             return false;
         }
     } else if (!anexarNomeClasse(d, vm.metodos().classe(o.classeDe(ref)).nome)) {

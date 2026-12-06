@@ -87,6 +87,7 @@ u4 AreaObjetos::novoArray(u1 tipoElemento, u2 classeElemento, u1 dimensoesElemen
     h[3] = static_cast<u1>(classeElemento & 0xFFu);
     poeU4(h + 4, comprimento);
     poeU4(h + 8, misturar(ref));
+    h[14] = tipoElemento;
     h[15] = dimensoesElemento;
     mem_->escrever(ref, h, TAM_CABECALHO_OBJETO);
     ++criados_;
@@ -147,6 +148,22 @@ u1 AreaObjetos::dimensoesElemento(u4 ref) {
         throw ErroExecucao("operacao de array sobre um objeto que nao e array");
     }
     return h[15];
+}
+
+u1 AreaObjetos::tipoBase(u4 ref) {
+    u1 h[TAM_CABECALHO_OBJETO];
+    cabecalho(ref, h);
+    if (h[0] != MARCA_ARRAY) {
+        throw ErroExecucao("operacao de array sobre um objeto que nao e array");
+    }
+    return h[14];
+}
+
+void AreaObjetos::definirTipoBase(u4 ref, u1 tipo) {
+    if (!ehArray(ref)) {
+        throw ErroExecucao("operacao de array sobre um objeto que nao e array");
+    }
+    mem_->escreverU1(ref + 14u, tipo);
 }
 
 u4 AreaObjetos::comprimento(u4 ref) {

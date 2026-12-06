@@ -15,6 +15,7 @@
 #include "area_metodos.hpp"
 #include "area_objetos.hpp"
 #include "interpretador.hpp"
+#include "instr_tipos.hpp"
 
 namespace jvm {
 
@@ -181,24 +182,8 @@ Castore::Castore() : InstrucaoStoreArray(0x55, "castore", T_CHAR, T_CHAR, Value:
 Sastore::Sastore() : InstrucaoStoreArray(0x56, "sastore", T_SHORT, T_SHORT, Value::INT) {}
 
 bool Aastore::compativel(Interpretador& vm, u4 ref, u4 valor) {
-    AreaObjetos& objetos = vm.objetos();
-    const bool valorEhArray = objetos.ehArray(valor);
-    if (objetos.dimensoesElemento(ref) > 0) {
-        // Componente é array (por exemplo int[][] ou String[][]): só aceita arrays.
-        return valorEhArray;
-    }
-    const u2 classeElemento = objetos.classeDe(ref);
-    if (classeElemento == CLASSE_NENHUMA || classeElemento == 0) {
-        // Object[] (id 0) aceita qualquer referência.
-        return true;
-    }
-    if (valorEhArray) {
-        // Arrays só são atribuíveis a Object, Cloneable e Serializable (JVMS 6.5.aastore).
-        const char* nome = vm.metodos().classe(classeElemento).nome;
-        return std::strcmp(nome, "java/lang/Cloneable") == 0 ||
-               std::strcmp(nome, "java/io/Serializable") == 0;
-    }
-    return vm.metodos().ehSubclasse(objetos.classeDe(valor), classeElemento);
+    const std::string tipoArray = descritorReferencia(vm, ref);
+    return tiposReferenciaCompativeis(vm, descritorReferencia(vm, valor), tipoArray.substr(1u));
 }
 
 void Aastore::nomeClasseJava(Interpretador& vm, u4 ref, char* destino, std::size_t tamanho) {
@@ -220,21 +205,8 @@ void Aastore::nomeClasseJava(Interpretador& vm, u4 ref, char* destino, std::size
         anexar(destino, tamanho, pos, ';');
         return;
     }
-    // Base primitiva: desce pelo elemento 0 até o array de primitivos (no máximo
-    // "dimensoes" passos, para não entrar em ciclo).
-    u4 atual = ref;
-    for (std::size_t passo = 1; passo < dimensoes; ++passo) {
-        if (objetos.tipoElemento(atual) != T_REFERENCIA || objetos.comprimento(atual) == 0) {
-            break;
-        }
-        const u4 proximo = objetos.lerElemento(atual, 0).asReference();
-        if (proximo == REFERENCIA_NULA || !objetos.ehArray(proximo)) {
-            break;
-        }
-        atual = proximo;
-    }
-    const u1 tipo = objetos.tipoElemento(atual);
-    anexar(destino, tamanho, pos, tipo != T_REFERENCIA ? AreaObjetos::descritorDeTipo(tipo) : '?');
+    // O tipo-base fica no cabeçalho, mesmo quando não há subarrays alocados.
+    anexar(destino, tamanho, pos, AreaObjetos::descritorDeTipo(objetos.tipoBase(ref)));
 }
 
 void Aastore::executar(Interpretador& vm, Frame& frame) const {
@@ -246,6 +218,7 @@ void Aastore::executar(Interpretador& vm, Frame& frame) const {
     }
     const u4 r = valor.asReference();
     if (r != REFERENCIA_NULA && !compativel(vm, ref, r)) {
+        if (vm.excecaoPendente()) return;
         char nome[TAM_MAX_NOME_CLASSE + MAX_DIMENSOES_ARRAY + 4u];
         nomeClasseJava(vm, r, nome, sizeof nome);
         vm.lancarExcecao(EXC_ARRAY_STORE, nome);
@@ -278,9 +251,9 @@ void Anewarray::executar(Interpretador& vm, Frame& frame) const {
     const std::int32_t count = frame.popInt();
     const char* nome = vm.nomeClasseCp(frame, indice);
     u1 dimensoes = 0;
+    u1 tipoBase = T_REFERENCIA;
     u2 classeElemento = CLASSE_NENHUMA;
     if (nome[0] == '[') {
-        u1 tipoBase = 0;
         if (!resolverDescritorArray(vm, nome, dimensoes, tipoBase, classeElemento)) {
             return;  // NoClassDefFoundError pendente
         }
@@ -294,6 +267,7 @@ void Anewarray::executar(Interpretador& vm, Frame& frame) const {
     if (ref == REFERENCIA_NULA) {
         return;  // NegativeArraySizeException ou OutOfMemoryError pendente
     }
+    vm.objetos().definirTipoBase(ref, tipoBase);
     frame.pushReference(ref);
 }
 
@@ -322,6 +296,7 @@ u4 Multianewarray::criarNivel(Interpretador& vm, const Forma& forma, u1 nivel) {
     if (ref == REFERENCIA_NULA) {
         return REFERENCIA_NULA;  // exceção pendente
     }
+    vm.objetos().definirTipoBase(ref, forma.tipoBase);
     if (static_cast<std::size_t>(nivel) + 1u < forma.dimensoesCriadas) {
         const u4 n = static_cast<u4>(comprimento);
         const u1 proximoNivel = static_cast<u1>(nivel + 1u);

@@ -150,6 +150,10 @@ teste-unitario: | $(BIN)
 	$(CXX) $(CXXFLAGS_ASAN) $(INCLUDES) tests/unit/test_frame.cpp src/frame.cpp src/value.cpp \
 	    src/memoria_arquivo.cpp src/tipos.cpp -o $(BIN)/test_frame$(EXE)
 	cd $(BIN) && ./test_frame$(EXE)
+	$(CXX) $(CXXFLAGS_ASAN) $(INCLUDES) tests/unit/test_instr_pilha.cpp $(LIB_SRC) -o $(BIN)/test_instr_pilha$(EXE)
+	cd $(BIN) && ./test_instr_pilha$(EXE)
+	$(CXX) $(CXXFLAGS_ASAN) $(INCLUDES) tests/unit/test_tipos.cpp $(LIB_SRC) -o $(BIN)/test_tipos$(EXE)
+	./$(BIN)/test_tipos$(EXE)
 
 # Executavel do Windows a partir do Linux (MinGW-w64); no proprio Windows basta "mingw32-make".
 windows: | $(BIN)

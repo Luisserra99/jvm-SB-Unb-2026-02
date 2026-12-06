@@ -140,6 +140,8 @@ void registrarDesvios(TabelaInstrucoes& t);
 void registrarArrays(TabelaInstrucoes& t);
 /** @brief Registra returns, get/put field/static, invokes e new. @param[out] t tabela. @details Ver instr_objetos.cpp. */
 void registrarObjetos(TabelaInstrucoes& t);
+/** @brief Registra a instrução athrow. @param[out] t tabela. */
+void registrarExcecoes(TabelaInstrucoes& t);
 
 } // namespace jvm
 

@@ -9,16 +9,19 @@
 #
 # Passos:
 #   1. compila bin/jvm (make all), se JVM nao foi informado;
-#   2. roda os 14 exemplos com main de exemplos_leitor_bytecode/ e compara a saida, BYTE A BYTE,
-#      com a da JVM real (tests/reference/run/<nome>.stdout); exige codigo 0 e stderr vazio;
+#   2. roda os 14 exemplos com main e compara a saida com a da JVM real, ignorando CR
+#      para aceitar tanto LF quanto CRLF; exige codigo 0 e stderr vazio;
 #   3. confere que as classes sem main e o cafebabe.class terminam com codigo 1;
 #   4. roda os programas extras de tests/java/ e compara stdout e codigo de saida com
 #      tests/java/esperado/;
-#   5. compila e roda os testes unitarios de Frame/FrameStack (tests/unit/test_frame.cpp).
+#   5. compila e roda os testes unitarios de frames, operacoes de pilha e tipos.
 
 RAIZ=$(cd "$(dirname "$0")/.." && pwd) || exit 1
 cd "$RAIZ" || exit 1
 MAKE=${MAKE:-make}
+LDFLAGS_TESTE=${LDFLAGS_TESTE:-}
+# Evita carregar DLLs MinGW incompativeis do PATH no Windows (ver README).
+if [ "${OS:-}" = Windows_NT ]; then LDFLAGS_TESTE="$LDFLAGS_TESTE -static"; fi
 TMP=${TMPDIR:-/tmp}/rodar_interpretador.$$
 falhas=0
 total=0
@@ -41,10 +44,11 @@ for ref in tests/reference/run/*.stdout; do
     $JVM -i $OPCOES_JVM "exemplos_leitor_bytecode/$nome.class" > "$TMP/out" 2> "$TMP/err"
     rc=$?
     tr -d '\r' < "$TMP/out" > "$TMP/out2"
-    if [ $rc -eq 0 ] && cmp -s "$TMP/out2" "$ref" && [ ! -s "$TMP/err" ]; then
-        resultado ok "$nome ($(wc -c < "$ref" | tr -d ' ') bytes identicos)"
+    tr -d '\r' < "$ref" > "$TMP/ref"
+    if [ $rc -eq 0 ] && cmp -s "$TMP/out2" "$TMP/ref" && [ ! -s "$TMP/err" ]; then
+        resultado ok "$nome (saida identica, ignorando CR)"
     else
-        resultado falha "$nome (codigo $rc)"; diff "$ref" "$TMP/out2" | head -5; head -3 "$TMP/err"
+        resultado falha "$nome (codigo $rc)"; diff "$TMP/ref" "$TMP/out2" | head -5; head -3 "$TMP/err"
     fi
 done
 
@@ -62,20 +66,45 @@ for esperado in tests/java/esperado/*.stdout; do
     $JVM -i $OPCOES_JVM -cp tests/java/classes "$nome" > "$TMP/out" 2> "$TMP/err"
     rc=$?
     tr -d '\r' < "$TMP/out" > "$TMP/out2"
-    if [ $rc -eq "$codigo" ] && cmp -s "$TMP/out2" "$esperado" && ! grep -q "erro de execucao" "$TMP/err"; then
+    tr -d '\r' < "$esperado" > "$TMP/ref"
+    if [ $rc -eq "$codigo" ] && cmp -s "$TMP/out2" "$TMP/ref" && ! grep -q "erro de execucao" "$TMP/err"; then
         resultado ok "$nome (codigo $rc)"
     else
-        resultado falha "$nome (codigo $rc, esperado $codigo)"; diff "$esperado" "$TMP/out2" | head -5; head -3 "$TMP/err"
+        resultado falha "$nome (codigo $rc, esperado $codigo)"; diff "$TMP/ref" "$TMP/out2" | head -5; head -3 "$TMP/err"
     fi
 done
 
 echo "== testes unitarios de Frame/FrameStack"
 if ${CXX:-g++} -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -O1 -Iinclude tests/unit/test_frame.cpp \
-        src/frame.cpp src/value.cpp src/memoria_arquivo.cpp src/tipos.cpp -o "$TMP/test_frame" &&
+        src/frame.cpp src/value.cpp src/memoria_arquivo.cpp src/tipos.cpp $LDFLAGS_TESTE -o "$TMP/test_frame" &&
    (cd "$TMP" && ./test_frame); then
     resultado ok "test_frame"
 else
     resultado falha "test_frame"
+fi
+
+echo "== testes unitarios das instrucoes de pilha"
+set --
+for fonte in src/*.cpp; do
+    [ "$fonte" = src/main.cpp ] || set -- "$@" "$fonte"
+done
+if ${CXX:-g++} -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -O1 -Iinclude \
+        tests/unit/test_instr_pilha.cpp "$@" $LDFLAGS_TESTE -o "$TMP/test_instr_pilha" &&
+   (cd "$TMP" && ./test_instr_pilha); then
+    resultado ok "test_instr_pilha"
+else
+    resultado falha "test_instr_pilha"
+fi
+
+echo "== testes unitarios de tipos e arrays"
+mkdir -p "$TMP/tests/java"
+cp -R tests/java/classes "$TMP/tests/java/"
+if ${CXX:-g++} -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -O1 -Iinclude \
+        tests/unit/test_tipos.cpp "$@" $LDFLAGS_TESTE -o "$TMP/test_tipos" &&
+   (cd "$TMP" && ./test_tipos); then
+    resultado ok "test_tipos"
+else
+    resultado falha "test_tipos"
 fi
 
 echo

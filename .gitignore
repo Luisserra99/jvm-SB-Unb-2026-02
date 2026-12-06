@@ -8,6 +8,9 @@ build/
 # Site gerado pelo Doxygen
 docs/site/
 
+# Ferramentas portateis instaladas localmente
+.local-tools/
+
 # Artefatos do libFuzzer
 crash-*
 leak-*

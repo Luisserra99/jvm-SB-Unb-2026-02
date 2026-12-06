@@ -16,8 +16,7 @@ cabem no tempo.
 - Fazer um `mingw32-make clean` antes, para a compilação aparecer do zero. A compilação leva uns
   25 s: **acelerem ou cortem** essa parte na edição.
 - Deixar o site Doxygen (`docs/site/html/index.html`) aberto no navegador, numa aba.
-- O `.class` da demonstração de instrução não implementada já está compilado em
-  `entrega/demo_video/ForaDoEscopo.class`. O fonte está ao lado.
+- Para a parte 5, deixem aberta a lista atual de instruções não implementadas no README.
 - Gravador: OBS Studio ou a gravação de tela do Windows (Win + Alt + R na Xbox Game Bar).
 - Ensaiem uma vez com cronômetro. Se passar de 5:00, encurtem a parte 3 (leitor), não a
   parte 5 (instruções não implementadas), que é pedida explicitamente.
@@ -146,28 +145,15 @@ del jvm_*.bin
 ## 5. Instruções não implementadas (3:35 – 4:20)
 
 **Tela:** README, seção "Opcodes", ou `entrega/ATIVIDADES_MEMBROS.md`, seção "Bytecodes não
-implementados". Depois:
-
-```powershell
-bin\jvm.exe -i entrega\demo_video\ForaDoEscopo.class
-```
-
-Saída esperada:
-
-```
-antes do throw
-jvm: erro de execucao: opcode 0xBF (athrow) nao implementado por esta JVM
-jvm:   em ForaDoEscopo.main([Ljava/lang/String;)V, pc 17
-```
+implementados".
 
 **Fala:**
-> Implementamos 190 instruções: as 187 marcadas em branco e creme na tabela da disciplina, mais
-> pop, dup e dup2, que os exemplos usam. Não implementamos as amarelas: pop2, dup_x1, dup_x2,
-> dup2_x1, dup2_x2, swap, athrow, checkcast, instanceof, monitorenter e monitorexit. Também não
-> implementamos o invokedynamic e as reservadas breakpoint, impdep1 e impdep2.
+> Implementamos 199 instruções, incluindo operações de pilha, lançamento de exceções e verificações
+> de tipo. Não implementamos monitorenter e monitorexit, invokedynamic e as instruções reservadas
+> breakpoint, impdep1 e impdep2.
 >
-> Se o programa usa uma delas, como este, que faz um throw, a JVM para e diz qual opcode
-> faltou, o método e o pc. O leitor-exibidor, por outro lado, desmonta todos os 256 opcodes.
+> Se o programa usa uma delas, a JVM para e diz qual opcode faltou, o método e o pc.
+> O leitor-exibidor, por outro lado, desmonta todos os 256 opcodes.
 
 ---
 
@@ -206,5 +192,4 @@ echo $LASTEXITCODE
 bin\jvm.exe -i --estatisticas --manter-arquivos --dir-memoria . exemplos_leitor_bytecode\fatorial.class
 dir jvm_*.bin
 del jvm_*.bin
-bin\jvm.exe -i entrega\demo_video\ForaDoEscopo.class
 ```
