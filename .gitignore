@@ -1,0 +1,26 @@
+# Binarios e objetos
+bin/
+build/
+*.o
+*.obj
+*.exe
+
+# Site gerado pelo Doxygen
+docs/site/
+
+# Artefatos do libFuzzer
+crash-*
+leak-*
+timeout-*
+oom-*
+slow-unit-*
+fuzz/corpus/
+*.profraw
+*.profdata
+fuzz/artifacts/
+
+# Cache do Python (tests/comparar_javap.py)
+__pycache__/
+*.pyc
+
+arquivos_entrega_1/*

@@ -1,0 +1,303 @@
+Classfile /home/luis/unb/jvm-SB-Unb-2026-02/exemplos_leitor_bytecode/Jogador.class
+  Last modified Jan 4, 2018; size 1089 bytes
+  SHA-256 checksum 16e7579c26789c3bf09fc0a2c3d2cc2791cfebd2476ba8cc44fc83f7186b5de1
+  Compiled from "Jogador.java"
+public class Jogador
+  minor version: 0
+  major version: 46
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #12                         // Jogador
+  super_class: #13                        // java/lang/Object
+  interfaces: 0, fields: 4, methods: 5, attributes: 1
+Constant pool:
+   #1 = Methodref          #13.#35        // java/lang/Object."<init>":()V
+   #2 = Fieldref           #12.#36        // Jogador.nome:Ljava/lang/String;
+   #3 = Fieldref           #12.#37        // Jogador.cardCounter:I
+   #4 = Class              #38            // Carta
+   #5 = Fieldref           #12.#39        // Jogador.cartas:[LCarta;
+   #6 = String             #40            //
+   #7 = Methodref          #4.#41         // Carta."<init>":(ILjava/lang/String;I)V
+   #8 = Fieldref           #12.#42        // Jogador.pontuacao:I
+   #9 = Fieldref           #4.#43         // Carta.naipe:I
+  #10 = Methodref          #12.#44        // Jogador.primeiroJogador:()LCarta;
+  #11 = Fieldref           #4.#45         // Carta.valor:I
+  #12 = Class              #46            // Jogador
+  #13 = Class              #47            // java/lang/Object
+  #14 = Utf8               nome
+  #15 = Utf8               Ljava/lang/String;
+  #16 = Utf8               pontuacao
+  #17 = Utf8               I
+  #18 = Utf8               cardCounter
+  #19 = Utf8               cartas
+  #20 = Utf8               [LCarta;
+  #21 = Utf8               <init>
+  #22 = Utf8               (Ljava/lang/String;)V
+  #23 = Utf8               Code
+  #24 = Utf8               LineNumberTable
+  #25 = Utf8               addCarta
+  #26 = Utf8               (LCarta;)V
+  #27 = Utf8               primeiroJogador
+  #28 = Utf8               ()LCarta;
+  #29 = Utf8               play
+  #30 = Utf8               (I)LCarta;
+  #31 = Utf8               ganheiRodada
+  #32 = Utf8               ([LCarta;)V
+  #33 = Utf8               SourceFile
+  #34 = Utf8               Jogador.java
+  #35 = NameAndType        #21:#48        // "<init>":()V
+  #36 = NameAndType        #14:#15        // nome:Ljava/lang/String;
+  #37 = NameAndType        #18:#17        // cardCounter:I
+  #38 = Utf8               Carta
+  #39 = NameAndType        #19:#20        // cartas:[LCarta;
+  #40 = Utf8
+  #41 = NameAndType        #21:#49        // "<init>":(ILjava/lang/String;I)V
+  #42 = NameAndType        #16:#17        // pontuacao:I
+  #43 = NameAndType        #50:#17        // naipe:I
+  #44 = NameAndType        #27:#28        // primeiroJogador:()LCarta;
+  #45 = NameAndType        #51:#17        // valor:I
+  #46 = Utf8               Jogador
+  #47 = Utf8               java/lang/Object
+  #48 = Utf8               ()V
+  #49 = Utf8               (ILjava/lang/String;I)V
+  #50 = Utf8               naipe
+  #51 = Utf8               valor
+{
+  public java.lang.String nome;
+    descriptor: Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+
+  public int pontuacao;
+    descriptor: I
+    flags: (0x0001) ACC_PUBLIC
+
+  public int cardCounter;
+    descriptor: I
+    flags: (0x0001) ACC_PUBLIC
+
+  public Carta[] cartas;
+    descriptor: [LCarta;
+    flags: (0x0001) ACC_PUBLIC
+
+  public Jogador(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=7, locals=3, args_size=2
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: aload_0
+         5: aload_1
+         6: putfield      #2                  // Field nome:Ljava/lang/String;
+         9: aload_0
+        10: iconst_0
+        11: putfield      #3                  // Field cardCounter:I
+        14: aload_0
+        15: bipush        13
+        17: anewarray     #4                  // class Carta
+        20: putfield      #5                  // Field cartas:[LCarta;
+        23: iconst_0
+        24: istore_2
+        25: iload_2
+        26: bipush        13
+        28: if_icmpge     54
+        31: aload_0
+        32: getfield      #5                  // Field cartas:[LCarta;
+        35: iload_2
+        36: new           #4                  // class Carta
+        39: dup
+        40: iconst_1
+        41: ldc           #6                  // String
+        43: iconst_1
+        44: invokespecial #7                  // Method Carta."<init>":(ILjava/lang/String;I)V
+        47: aastore
+        48: iinc          2, 1
+        51: goto          25
+        54: aload_0
+        55: iconst_0
+        56: putfield      #8                  // Field pontuacao:I
+        59: return
+      LineNumberTable:
+        line 15: 0
+        line 16: 4
+        line 17: 9
+        line 18: 14
+        line 19: 23
+        line 20: 31
+        line 19: 48
+        line 22: 54
+        line 23: 59
+
+  public void addCarta(Carta);
+    descriptor: (LCarta;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=3, locals=2, args_size=2
+         0: aload_0
+         1: getfield      #5                  // Field cartas:[LCarta;
+         4: aload_0
+         5: getfield      #3                  // Field cardCounter:I
+         8: aload_1
+         9: aastore
+        10: aload_0
+        11: dup
+        12: getfield      #3                  // Field cardCounter:I
+        15: iconst_1
+        16: iadd
+        17: putfield      #3                  // Field cardCounter:I
+        20: return
+      LineNumberTable:
+        line 25: 0
+        line 26: 10
+        line 27: 20
+
+  public Carta primeiroJogador();
+    descriptor: ()LCarta;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=5, locals=3, args_size=1
+         0: new           #4                  // class Carta
+         3: dup
+         4: iconst_1
+         5: ldc           #6                  // String
+         7: iconst_1
+         8: invokespecial #7                  // Method Carta."<init>":(ILjava/lang/String;I)V
+        11: astore_1
+        12: iconst_0
+        13: istore_2
+        14: iload_2
+        15: bipush        13
+        17: if_icmpge     61
+        20: aload_0
+        21: getfield      #5                  // Field cartas:[LCarta;
+        24: iload_2
+        25: aaload
+        26: ifnull        55
+        29: aload_0
+        30: getfield      #5                  // Field cartas:[LCarta;
+        33: iload_2
+        34: aaload
+        35: astore_1
+        36: aload_0
+        37: dup
+        38: getfield      #3                  // Field cardCounter:I
+        41: iconst_1
+        42: isub
+        43: putfield      #3                  // Field cardCounter:I
+        46: aload_0
+        47: getfield      #5                  // Field cartas:[LCarta;
+        50: iload_2
+        51: aconst_null
+        52: aastore
+        53: aload_1
+        54: areturn
+        55: iinc          2, 1
+        58: goto          14
+        61: aconst_null
+        62: areturn
+      LineNumberTable:
+        line 30: 0
+        line 31: 12
+        line 32: 20
+        line 33: 29
+        line 34: 36
+        line 35: 46
+        line 36: 53
+        line 31: 55
+        line 39: 61
+
+  public Carta play(int);
+    descriptor: (I)LCarta;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=5, locals=4, args_size=2
+         0: new           #4                  // class Carta
+         3: dup
+         4: iconst_1
+         5: ldc           #6                  // String
+         7: iconst_1
+         8: invokespecial #7                  // Method Carta."<init>":(ILjava/lang/String;I)V
+        11: astore_2
+        12: iconst_0
+        13: istore_3
+        14: iload_3
+        15: aload_0
+        16: getfield      #5                  // Field cartas:[LCarta;
+        19: arraylength
+        20: if_icmpge     80
+        23: aload_0
+        24: getfield      #5                  // Field cartas:[LCarta;
+        27: iload_3
+        28: aaload
+        29: ifnonnull     35
+        32: goto          74
+        35: aload_0
+        36: getfield      #5                  // Field cartas:[LCarta;
+        39: iload_3
+        40: aaload
+        41: getfield      #9                  // Field Carta.naipe:I
+        44: iload_1
+        45: if_icmpne     74
+        48: aload_0
+        49: getfield      #5                  // Field cartas:[LCarta;
+        52: iload_3
+        53: aaload
+        54: astore_2
+        55: aload_0
+        56: getfield      #5                  // Field cartas:[LCarta;
+        59: iload_3
+        60: aconst_null
+        61: aastore
+        62: aload_0
+        63: dup
+        64: getfield      #3                  // Field cardCounter:I
+        67: iconst_1
+        68: isub
+        69: putfield      #3                  // Field cardCounter:I
+        72: aload_2
+        73: areturn
+        74: iinc          3, 1
+        77: goto          14
+        80: aload_0
+        81: invokevirtual #10                 // Method primeiroJogador:()LCarta;
+        84: areturn
+      LineNumberTable:
+        line 42: 0
+        line 43: 12
+        line 44: 23
+        line 45: 35
+        line 46: 48
+        line 47: 55
+        line 48: 62
+        line 49: 72
+        line 43: 74
+        line 53: 80
+
+  public void ganheiRodada(Carta[]);
+    descriptor: ([LCarta;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=4, locals=3, args_size=2
+         0: iconst_0
+         1: istore_2
+         2: iload_2
+         3: iconst_4
+         4: if_icmpge     28
+         7: aload_0
+         8: dup
+         9: getfield      #8                  // Field pontuacao:I
+        12: aload_1
+        13: iload_2
+        14: aaload
+        15: getfield      #11                 // Field Carta.valor:I
+        18: iadd
+        19: putfield      #8                  // Field pontuacao:I
+        22: iinc          2, 1
+        25: goto          2
+        28: return
+      LineNumberTable:
+        line 57: 0
+        line 58: 7
+        line 57: 22
+        line 60: 28
+}
+SourceFile: "Jogador.java"

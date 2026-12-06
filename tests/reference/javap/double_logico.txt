@@ -1,0 +1,94 @@
+Classfile /home/luis/unb/jvm-SB-Unb-2026-02/exemplos_leitor_bytecode/double_logico.class
+  Last modified Jan 4, 2018; size 476 bytes
+  SHA-256 checksum dbfd33a9306db2ca57e5383b0fd4d58edf191eefbd22949eb135ae9d9a87df1f
+  Compiled from "double_logico.java"
+public class double_logico
+  minor version: 0
+  major version: 46
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #7                          // double_logico
+  super_class: #8                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 2, attributes: 1
+Constant pool:
+   #1 = Methodref          #8.#17         // java/lang/Object."<init>":()V
+   #2 = Double             2.0d
+   #4 = Fieldref           #18.#19        // java/lang/System.out:Ljava/io/PrintStream;
+   #5 = Methodref          #20.#21        // java/io/PrintStream.println:(D)V
+   #6 = Methodref          #20.#22        // java/io/PrintStream.println:(I)V
+   #7 = Class              #23            // double_logico
+   #8 = Class              #24            // java/lang/Object
+   #9 = Utf8               <init>
+  #10 = Utf8               ()V
+  #11 = Utf8               Code
+  #12 = Utf8               LineNumberTable
+  #13 = Utf8               main
+  #14 = Utf8               ([Ljava/lang/String;)V
+  #15 = Utf8               SourceFile
+  #16 = Utf8               double_logico.java
+  #17 = NameAndType        #9:#10         // "<init>":()V
+  #18 = Class              #25            // java/lang/System
+  #19 = NameAndType        #26:#27        // out:Ljava/io/PrintStream;
+  #20 = Class              #28            // java/io/PrintStream
+  #21 = NameAndType        #29:#30        // println:(D)V
+  #22 = NameAndType        #29:#31        // println:(I)V
+  #23 = Utf8               double_logico
+  #24 = Utf8               java/lang/Object
+  #25 = Utf8               java/lang/System
+  #26 = Utf8               out
+  #27 = Utf8               Ljava/io/PrintStream;
+  #28 = Utf8               java/io/PrintStream
+  #29 = Utf8               println
+  #30 = Utf8               (D)V
+  #31 = Utf8               (I)V
+{
+  public double_logico();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 8: 0
+
+  public static void main(java.lang.String[]);
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=4, locals=5, args_size=1
+         0: dconst_1
+         1: dstore_1
+         2: ldc2_w        #2                  // double 2.0d
+         5: dstore_3
+         6: dload_3
+         7: dload_1
+         8: dcmpl
+         9: ifle          19
+        12: getstatic     #4                  // Field java/lang/System.out:Ljava/io/PrintStream;
+        15: dload_3
+        16: invokevirtual #5                  // Method java/io/PrintStream.println:(D)V
+        19: dload_1
+        20: dload_3
+        21: dcmpg
+        22: ifge          32
+        25: getstatic     #4                  // Field java/lang/System.out:Ljava/io/PrintStream;
+        28: dload_1
+        29: invokevirtual #5                  // Method java/io/PrintStream.println:(D)V
+        32: dload_1
+        33: dload_3
+        34: dcmpl
+        35: ifeq          45
+        38: getstatic     #4                  // Field java/lang/System.out:Ljava/io/PrintStream;
+        41: iconst_0
+        42: invokevirtual #6                  // Method java/io/PrintStream.println:(I)V
+        45: return
+      LineNumberTable:
+        line 10: 0
+        line 11: 2
+        line 15: 6
+        line 16: 19
+        line 17: 32
+        line 20: 45
+}
+SourceFile: "double_logico.java"

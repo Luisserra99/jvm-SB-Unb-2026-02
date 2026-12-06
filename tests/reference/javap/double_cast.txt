@@ -1,0 +1,85 @@
+Classfile /home/luis/unb/jvm-SB-Unb-2026-02/exemplos_leitor_bytecode/double_cast.class
+  Last modified Jan 4, 2018; size 468 bytes
+  SHA-256 checksum 0e37c2745b5ef67dce0130b66cde54696c80b19b127116afde3cd9500f199eaa
+  Compiled from "double_cast.java"
+public class double_cast
+  minor version: 0
+  major version: 46
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #8                          // double_cast
+  super_class: #9                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 2, attributes: 1
+Constant pool:
+   #1 = Methodref          #9.#18         // java/lang/Object."<init>":()V
+   #2 = Double             100.6d
+   #4 = Fieldref           #19.#20        // java/lang/System.out:Ljava/io/PrintStream;
+   #5 = Methodref          #21.#22        // java/io/PrintStream.println:(F)V
+   #6 = Methodref          #21.#23        // java/io/PrintStream.println:(I)V
+   #7 = Methodref          #21.#24        // java/io/PrintStream.println:(J)V
+   #8 = Class              #25            // double_cast
+   #9 = Class              #26            // java/lang/Object
+  #10 = Utf8               <init>
+  #11 = Utf8               ()V
+  #12 = Utf8               Code
+  #13 = Utf8               LineNumberTable
+  #14 = Utf8               main
+  #15 = Utf8               ([Ljava/lang/String;)V
+  #16 = Utf8               SourceFile
+  #17 = Utf8               double_cast.java
+  #18 = NameAndType        #10:#11        // "<init>":()V
+  #19 = Class              #27            // java/lang/System
+  #20 = NameAndType        #28:#29        // out:Ljava/io/PrintStream;
+  #21 = Class              #30            // java/io/PrintStream
+  #22 = NameAndType        #31:#32        // println:(F)V
+  #23 = NameAndType        #31:#33        // println:(I)V
+  #24 = NameAndType        #31:#34        // println:(J)V
+  #25 = Utf8               double_cast
+  #26 = Utf8               java/lang/Object
+  #27 = Utf8               java/lang/System
+  #28 = Utf8               out
+  #29 = Utf8               Ljava/io/PrintStream;
+  #30 = Utf8               java/io/PrintStream
+  #31 = Utf8               println
+  #32 = Utf8               (F)V
+  #33 = Utf8               (I)V
+  #34 = Utf8               (J)V
+{
+  public double_cast();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 4: 0
+
+  public static void main(java.lang.String[]);
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=3, locals=3, args_size=1
+         0: ldc2_w        #2                  // double 100.6d
+         3: dstore_1
+         4: getstatic     #4                  // Field java/lang/System.out:Ljava/io/PrintStream;
+         7: dload_1
+         8: d2f
+         9: invokevirtual #5                  // Method java/io/PrintStream.println:(F)V
+        12: getstatic     #4                  // Field java/lang/System.out:Ljava/io/PrintStream;
+        15: dload_1
+        16: d2i
+        17: invokevirtual #6                  // Method java/io/PrintStream.println:(I)V
+        20: getstatic     #4                  // Field java/lang/System.out:Ljava/io/PrintStream;
+        23: dload_1
+        24: d2l
+        25: invokevirtual #7                  // Method java/io/PrintStream.println:(J)V
+        28: return
+      LineNumberTable:
+        line 6: 0
+        line 9: 4
+        line 11: 12
+        line 13: 20
+        line 15: 28
+}
+SourceFile: "double_cast.java"

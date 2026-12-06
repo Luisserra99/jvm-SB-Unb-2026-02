@@ -1,0 +1,7 @@
+Cada grupo deverá enviar slides, descrevendo o que foi implementado e o que será implementado, informando como e quais as estruturas de dados que vão utilizar. Também devem informar o que não será implementado, e as dúvidas que têm, além de um resumo das atividades que cada membro desenvolveu. 
+
+São pontos importantes que devem ser detalhados na apresentação: a) como utilizar o bytecode para selecionar o código que vai implementar a lógica para execução da instrução, b) a gerência de memória dinâmica, c) a organização e gestão da área de métodos, d) organização e gestão de arrays, incluindo o atributo arraylength , e) a organização e gestão de objetos, e f) a estrutura e gestão da pilha de frames.
+
+É necessário apenas um envio por cada grupo. Se necessário, zip os arquivos.
+
+Cada grupo terá 5 minutos para apresentar os slides. Depois farei comentários sobre a abordagem da implementação prevista pelo grupo. É provável que nessa aula passemos do tempo usual de 1h50 minutos da aula.

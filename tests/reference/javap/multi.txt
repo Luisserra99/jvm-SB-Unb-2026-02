@@ -1,0 +1,118 @@
+Classfile /home/luis/unb/jvm-SB-Unb-2026-02/exemplos_leitor_bytecode/multi.class
+  Last modified Jan 4, 2018; size 540 bytes
+  SHA-256 checksum 073304a5303a931ab6c962c6f4d3e4152afff8a942c7a62d3174650f3086516a
+  Compiled from "multi.java"
+class multi
+  minor version: 0
+  major version: 46
+  flags: (0x0020) ACC_SUPER
+  this_class: #8                          // multi
+  super_class: #9                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 2, attributes: 1
+Constant pool:
+   #1 = Methodref          #9.#18         // java/lang/Object."<init>":()V
+   #2 = Class              #19            // "[[Ljava/lang/String;"
+   #3 = String             #20            // teste
+   #4 = String             #21            // teste2
+   #5 = String             #22            // teste4
+   #6 = Fieldref           #23.#24        // java/lang/System.out:Ljava/io/PrintStream;
+   #7 = Methodref          #25.#26        // java/io/PrintStream.println:(Ljava/lang/String;)V
+   #8 = Class              #27            // multi
+   #9 = Class              #28            // java/lang/Object
+  #10 = Utf8               <init>
+  #11 = Utf8               ()V
+  #12 = Utf8               Code
+  #13 = Utf8               LineNumberTable
+  #14 = Utf8               main
+  #15 = Utf8               ([Ljava/lang/String;)V
+  #16 = Utf8               SourceFile
+  #17 = Utf8               multi.java
+  #18 = NameAndType        #10:#11        // "<init>":()V
+  #19 = Utf8               [[Ljava/lang/String;
+  #20 = Utf8               teste
+  #21 = Utf8               teste2
+  #22 = Utf8               teste4
+  #23 = Class              #29            // java/lang/System
+  #24 = NameAndType        #30:#31        // out:Ljava/io/PrintStream;
+  #25 = Class              #32            // java/io/PrintStream
+  #26 = NameAndType        #33:#34        // println:(Ljava/lang/String;)V
+  #27 = Utf8               multi
+  #28 = Utf8               java/lang/Object
+  #29 = Utf8               java/lang/System
+  #30 = Utf8               out
+  #31 = Utf8               Ljava/io/PrintStream;
+  #32 = Utf8               java/io/PrintStream
+  #33 = Utf8               println
+  #34 = Utf8               (Ljava/lang/String;)V
+{
+  multi();
+    descriptor: ()V
+    flags: (0x0000)
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 6: 0
+
+  public static void main(java.lang.String[]);
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=3, locals=2, args_size=1
+         0: bipush        10
+         2: bipush        10
+         4: multianewarray #2,  2             // class "[[Ljava/lang/String;"
+         8: astore_1
+         9: aload_1
+        10: iconst_0
+        11: aaload
+        12: iconst_0
+        13: ldc           #3                  // String teste
+        15: aastore
+        16: aload_1
+        17: iconst_0
+        18: aaload
+        19: iconst_1
+        20: ldc           #4                  // String teste2
+        22: aastore
+        23: aload_1
+        24: bipush        9
+        26: aaload
+        27: iconst_5
+        28: ldc           #5                  // String teste4
+        30: aastore
+        31: getstatic     #6                  // Field java/lang/System.out:Ljava/io/PrintStream;
+        34: aload_1
+        35: iconst_0
+        36: aaload
+        37: iconst_0
+        38: aaload
+        39: invokevirtual #7                  // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        42: getstatic     #6                  // Field java/lang/System.out:Ljava/io/PrintStream;
+        45: aload_1
+        46: iconst_0
+        47: aaload
+        48: iconst_1
+        49: aaload
+        50: invokevirtual #7                  // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        53: getstatic     #6                  // Field java/lang/System.out:Ljava/io/PrintStream;
+        56: aload_1
+        57: bipush        9
+        59: aaload
+        60: iconst_5
+        61: aaload
+        62: invokevirtual #7                  // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        65: return
+      LineNumberTable:
+        line 8: 0
+        line 9: 9
+        line 10: 16
+        line 11: 23
+        line 12: 31
+        line 13: 42
+        line 14: 53
+        line 15: 65
+}
+SourceFile: "multi.java"

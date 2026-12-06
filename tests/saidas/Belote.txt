@@ -1,0 +1,1182 @@
+================================================================================
+ LEITOR-EXIBIDOR DE ARQUIVOS .CLASS
+ arquivo : exemplos_leitor_bytecode/Belote.class
+ tamanho : 2764 bytes
+================================================================================
+
+--------------------------------------------------------------------------------
+ INFORMACOES GERAIS
+--------------------------------------------------------------------------------
+  magic               : 0xCAFEBABE
+  minor_version       : 0
+  major_version       : 46 [Java 1.2]
+  constant_pool_count : 158
+  access_flags        : 0x0021 [public super]
+  this_class          : #43 <Belote>
+  super_class         : #59 <java/lang/Object>
+  interfaces_count    : 0
+  fields_count        : 2
+  methods_count       : 5
+  attributes_count    : 1
+
+--------------------------------------------------------------------------------
+ CONSTANT POOL (constant_pool_count = 158, entradas #1 a #157)
+--------------------------------------------------------------------------------
+  [  1] CONSTANT_String_info
+           string_index : #77 <Paus>
+  [  2] CONSTANT_String_info
+           string_index : #78 <Ouros>
+  [  3] CONSTANT_String_info
+           string_index : #79 <Copas>
+  [  4] CONSTANT_String_info
+           string_index : #80 <Espadas>
+  [  5] CONSTANT_Fieldref_info
+           class_index         : #81 <java/lang/System>
+           name_and_type_index : #82 <out : Ljava/io/PrintStream;>
+  [  6] CONSTANT_String_info
+           string_index : #83 <\nCartas de >
+  [  7] CONSTANT_Methodref_info
+           class_index         : #84 <java/io/PrintStream>
+           name_and_type_index : #85 <println : (Ljava/lang/String;)V>
+  [  8] CONSTANT_Fieldref_info
+           class_index         : #43 <Belote>
+           name_and_type_index : #86 <jogadores : [LJogador;>
+  [  9] CONSTANT_Fieldref_info
+           class_index         : #35 <Jogador>
+           name_and_type_index : #87 <nome : Ljava/lang/String;>
+  [ 10] CONSTANT_String_info
+           string_index : #88 <\n>
+  [ 11] CONSTANT_Fieldref_info
+           class_index         : #35 <Jogador>
+           name_and_type_index : #89 <cartas : [LCarta;>
+  [ 12] CONSTANT_Fieldref_info
+           class_index         : #36 <Carta>
+           name_and_type_index : #87 <nome : Ljava/lang/String;>
+  [ 13] CONSTANT_String_info
+           string_index : #90 < de >
+  [ 14] CONSTANT_Fieldref_info
+           class_index         : #36 <Carta>
+           name_and_type_index : #91 <naipe : I>
+  [ 15] CONSTANT_Methodref_info
+           class_index         : #43 <Belote>
+           name_and_type_index : #92 <retornaNome : (I)Ljava/lang/String;>
+  [ 16] CONSTANT_Methodref_info
+           class_index         : #59 <java/lang/Object>
+           name_and_type_index : #93 <<init> : ()V>
+  [ 17] CONSTANT_Class_info
+           name_index : #94 <java/lang/String>
+  [ 18] CONSTANT_String_info
+           string_index : #95 <Adam>
+  [ 19] CONSTANT_String_info
+           string_index : #96 <Bob>
+  [ 20] CONSTANT_String_info
+           string_index : #97 <Charlie>
+  [ 21] CONSTANT_String_info
+           string_index : #98 <Daniel>
+  [ 22] CONSTANT_String_info
+           string_index : #99 <As>
+  [ 23] CONSTANT_String_info
+           string_index : #100 <Dois>
+  [ 24] CONSTANT_String_info
+           string_index : #101 <Tres>
+  [ 25] CONSTANT_String_info
+           string_index : #102 <Quatro>
+  [ 26] CONSTANT_String_info
+           string_index : #103 <Cinco>
+  [ 27] CONSTANT_String_info
+           string_index : #104 <Seis>
+  [ 28] CONSTANT_String_info
+           string_index : #105 <Sete>
+  [ 29] CONSTANT_String_info
+           string_index : #106 <Oito>
+  [ 30] CONSTANT_String_info
+           string_index : #107 <Nove>
+  [ 31] CONSTANT_String_info
+           string_index : #108 <Dez>
+  [ 32] CONSTANT_String_info
+           string_index : #109 <Valete>
+  [ 33] CONSTANT_String_info
+           string_index : #110 <Dama>
+  [ 34] CONSTANT_String_info
+           string_index : #111 <Rei>
+  [ 35] CONSTANT_Class_info
+           name_index : #112 <Jogador>
+  [ 36] CONSTANT_Class_info
+           name_index : #113 <Carta>
+  [ 37] CONSTANT_Fieldref_info
+           class_index         : #43 <Belote>
+           name_and_type_index : #114 <baralho : [LCarta;>
+  [ 38] CONSTANT_Methodref_info
+           class_index         : #35 <Jogador>
+           name_and_type_index : #115 <<init> : (Ljava/lang/String;)V>
+  [ 39] CONSTANT_Methodref_info
+           class_index         : #36 <Carta>
+           name_and_type_index : #116 <<init> : (ILjava/lang/String;I)V>
+  [ 40] CONSTANT_Methodref_info
+           class_index         : #43 <Belote>
+           name_and_type_index : #117 <shuffle : ([LCarta;)V>
+  [ 41] CONSTANT_Methodref_info
+           class_index         : #35 <Jogador>
+           name_and_type_index : #118 <addCarta : (LCarta;)V>
+  [ 42] CONSTANT_String_info
+           string_index : #119 <1>
+  [ 43] CONSTANT_Class_info
+           name_index : #120 <Belote>
+  [ 44] CONSTANT_Methodref_info
+           class_index         : #43 <Belote>
+           name_and_type_index : #93 <<init> : ()V>
+  [ 45] CONSTANT_Methodref_info
+           class_index         : #43 <Belote>
+           name_and_type_index : #121 <printStatus : ()V>
+  [ 46] CONSTANT_Methodref_info
+           class_index         : #35 <Jogador>
+           name_and_type_index : #122 <primeiroJogador : ()LCarta;>
+  [ 47] CONSTANT_Methodref_info
+           class_index         : #35 <Jogador>
+           name_and_type_index : #123 <play : (I)LCarta;>
+  [ 48] CONSTANT_Fieldref_info
+           class_index         : #36 <Carta>
+           name_and_type_index : #124 <valor : I>
+  [ 49] CONSTANT_String_info
+           string_index : #125 < comecou jogando\n>
+  [ 50] CONSTANT_String_info
+           string_index : #126 <As cartas jogadas foram: >
+  [ 51] CONSTANT_String_info
+           string_index : #127 < jogou >
+  [ 52] CONSTANT_Methodref_info
+           class_index         : #35 <Jogador>
+           name_and_type_index : #128 <ganheiRodada : ([LCarta;)V>
+  [ 53] CONSTANT_String_info
+           string_index : #129 <\n\n>
+  [ 54] CONSTANT_String_info
+           string_index : #130 < Ganhou a rodada\n\n>
+  [ 55] CONSTANT_String_info
+           string_index : #131 <PontuaÃ§Ã£o dos jogadores.\n>
+  [ 56] CONSTANT_String_info
+           string_index : #132 < =  >
+  [ 57] CONSTANT_Fieldref_info
+           class_index         : #35 <Jogador>
+           name_and_type_index : #133 <pontuacao : I>
+  [ 58] CONSTANT_Methodref_info
+           class_index         : #84 <java/io/PrintStream>
+           name_and_type_index : #134 <println : (I)V>
+  [ 59] CONSTANT_Class_info
+           name_index : #135 <java/lang/Object>
+  [ 60] CONSTANT_Utf8_info
+           length : 9
+           bytes  : "jogadores"
+  [ 61] CONSTANT_Utf8_info
+           length : 10
+           bytes  : "[LJogador;"
+  [ 62] CONSTANT_Utf8_info
+           length : 7
+           bytes  : "baralho"
+  [ 63] CONSTANT_Utf8_info
+           length : 8
+           bytes  : "[LCarta;"
+  [ 64] CONSTANT_Utf8_info
+           length : 11
+           bytes  : "retornaNome"
+  [ 65] CONSTANT_Utf8_info
+           length : 21
+           bytes  : "(I)Ljava/lang/String;"
+  [ 66] CONSTANT_Utf8_info
+           length : 4
+           bytes  : "Code"
+  [ 67] CONSTANT_Utf8_info
+           length : 15
+           bytes  : "LineNumberTable"
+  [ 68] CONSTANT_Utf8_info
+           length : 11
+           bytes  : "printStatus"
+  [ 69] CONSTANT_Utf8_info
+           length : 3
+           bytes  : "()V"
+  [ 70] CONSTANT_Utf8_info
+           length : 6
+           bytes  : "<init>"
+  [ 71] CONSTANT_Utf8_info
+           length : 7
+           bytes  : "shuffle"
+  [ 72] CONSTANT_Utf8_info
+           length : 11
+           bytes  : "([LCarta;)V"
+  [ 73] CONSTANT_Utf8_info
+           length : 4
+           bytes  : "main"
+  [ 74] CONSTANT_Utf8_info
+           length : 22
+           bytes  : "([Ljava/lang/String;)V"
+  [ 75] CONSTANT_Utf8_info
+           length : 10
+           bytes  : "SourceFile"
+  [ 76] CONSTANT_Utf8_info
+           length : 11
+           bytes  : "Belote.java"
+  [ 77] CONSTANT_Utf8_info
+           length : 4
+           bytes  : "Paus"
+  [ 78] CONSTANT_Utf8_info
+           length : 5
+           bytes  : "Ouros"
+  [ 79] CONSTANT_Utf8_info
+           length : 5
+           bytes  : "Copas"
+  [ 80] CONSTANT_Utf8_info
+           length : 7
+           bytes  : "Espadas"
+  [ 81] CONSTANT_Class_info
+           name_index : #136 <java/lang/System>
+  [ 82] CONSTANT_NameAndType_info
+           name_index       : #137 <out>
+           descriptor_index : #138 <Ljava/io/PrintStream;>
+  [ 83] CONSTANT_Utf8_info
+           length : 11
+           bytes  : "\nCartas de "
+  [ 84] CONSTANT_Class_info
+           name_index : #139 <java/io/PrintStream>
+  [ 85] CONSTANT_NameAndType_info
+           name_index       : #140 <println>
+           descriptor_index : #141 <(Ljava/lang/String;)V>
+  [ 86] CONSTANT_NameAndType_info
+           name_index       : #60 <jogadores>
+           descriptor_index : #61 <[LJogador;>
+  [ 87] CONSTANT_NameAndType_info
+           name_index       : #142 <nome>
+           descriptor_index : #143 <Ljava/lang/String;>
+  [ 88] CONSTANT_Utf8_info
+           length : 1
+           bytes  : "\n"
+  [ 89] CONSTANT_NameAndType_info
+           name_index       : #144 <cartas>
+           descriptor_index : #63 <[LCarta;>
+  [ 90] CONSTANT_Utf8_info
+           length : 4
+           bytes  : " de "
+  [ 91] CONSTANT_NameAndType_info
+           name_index       : #145 <naipe>
+           descriptor_index : #146 <I>
+  [ 92] CONSTANT_NameAndType_info
+           name_index       : #64 <retornaNome>
+           descriptor_index : #65 <(I)Ljava/lang/String;>
+  [ 93] CONSTANT_NameAndType_info
+           name_index       : #70 <<init>>
+           descriptor_index : #69 <()V>
+  [ 94] CONSTANT_Utf8_info
+           length : 16
+           bytes  : "java/lang/String"
+  [ 95] CONSTANT_Utf8_info
+           length : 4
+           bytes  : "Adam"
+  [ 96] CONSTANT_Utf8_info
+           length : 3
+           bytes  : "Bob"
+  [ 97] CONSTANT_Utf8_info
+           length : 7
+           bytes  : "Charlie"
+  [ 98] CONSTANT_Utf8_info
+           length : 6
+           bytes  : "Daniel"
+  [ 99] CONSTANT_Utf8_info
+           length : 2
+           bytes  : "As"
+  [100] CONSTANT_Utf8_info
+           length : 4
+           bytes  : "Dois"
+  [101] CONSTANT_Utf8_info
+           length : 4
+           bytes  : "Tres"
+  [102] CONSTANT_Utf8_info
+           length : 6
+           bytes  : "Quatro"
+  [103] CONSTANT_Utf8_info
+           length : 5
+           bytes  : "Cinco"
+  [104] CONSTANT_Utf8_info
+           length : 4
+           bytes  : "Seis"
+  [105] CONSTANT_Utf8_info
+           length : 4
+           bytes  : "Sete"
+  [106] CONSTANT_Utf8_info
+           length : 4
+           bytes  : "Oito"
+  [107] CONSTANT_Utf8_info
+           length : 4
+           bytes  : "Nove"
+  [108] CONSTANT_Utf8_info
+           length : 3
+           bytes  : "Dez"
+  [109] CONSTANT_Utf8_info
+           length : 6
+           bytes  : "Valete"
+  [110] CONSTANT_Utf8_info
+           length : 4
+           bytes  : "Dama"
+  [111] CONSTANT_Utf8_info
+           length : 3
+           bytes  : "Rei"
+  [112] CONSTANT_Utf8_info
+           length : 7
+           bytes  : "Jogador"
+  [113] CONSTANT_Utf8_info
+           length : 5
+           bytes  : "Carta"
+  [114] CONSTANT_NameAndType_info
+           name_index       : #62 <baralho>
+           descriptor_index : #63 <[LCarta;>
+  [115] CONSTANT_NameAndType_info
+           name_index       : #70 <<init>>
+           descriptor_index : #141 <(Ljava/lang/String;)V>
+  [116] CONSTANT_NameAndType_info
+           name_index       : #70 <<init>>
+           descriptor_index : #147 <(ILjava/lang/String;I)V>
+  [117] CONSTANT_NameAndType_info
+           name_index       : #71 <shuffle>
+           descriptor_index : #72 <([LCarta;)V>
+  [118] CONSTANT_NameAndType_info
+           name_index       : #148 <addCarta>
+           descriptor_index : #149 <(LCarta;)V>
+  [119] CONSTANT_Utf8_info
+           length : 1
+           bytes  : "1"
+  [120] CONSTANT_Utf8_info
+           length : 6
+           bytes  : "Belote"
+  [121] CONSTANT_NameAndType_info
+           name_index       : #68 <printStatus>
+           descriptor_index : #69 <()V>
+  [122] CONSTANT_NameAndType_info
+           name_index       : #150 <primeiroJogador>
+           descriptor_index : #151 <()LCarta;>
+  [123] CONSTANT_NameAndType_info
+           name_index       : #152 <play>
+           descriptor_index : #153 <(I)LCarta;>
+  [124] CONSTANT_NameAndType_info
+           name_index       : #154 <valor>
+           descriptor_index : #146 <I>
+  [125] CONSTANT_Utf8_info
+           length : 17
+           bytes  : " comecou jogando\n"
+  [126] CONSTANT_Utf8_info
+           length : 25
+           bytes  : "As cartas jogadas foram: "
+  [127] CONSTANT_Utf8_info
+           length : 7
+           bytes  : " jogou "
+  [128] CONSTANT_NameAndType_info
+           name_index       : #155 <ganheiRodada>
+           descriptor_index : #72 <([LCarta;)V>
+  [129] CONSTANT_Utf8_info
+           length : 2
+           bytes  : "\n\n"
+  [130] CONSTANT_Utf8_info
+           length : 18
+           bytes  : " Ganhou a rodada\n\n"
+  [131] CONSTANT_Utf8_info
+           length : 31
+           bytes  : "PontuaÃ§Ã£o dos jogadores.\n"
+  [132] CONSTANT_Utf8_info
+           length : 4
+           bytes  : " =  "
+  [133] CONSTANT_NameAndType_info
+           name_index       : #156 <pontuacao>
+           descriptor_index : #146 <I>
+  [134] CONSTANT_NameAndType_info
+           name_index       : #140 <println>
+           descriptor_index : #157 <(I)V>
+  [135] CONSTANT_Utf8_info
+           length : 16
+           bytes  : "java/lang/Object"
+  [136] CONSTANT_Utf8_info
+           length : 16
+           bytes  : "java/lang/System"
+  [137] CONSTANT_Utf8_info
+           length : 3
+           bytes  : "out"
+  [138] CONSTANT_Utf8_info
+           length : 21
+           bytes  : "Ljava/io/PrintStream;"
+  [139] CONSTANT_Utf8_info
+           length : 19
+           bytes  : "java/io/PrintStream"
+  [140] CONSTANT_Utf8_info
+           length : 7
+           bytes  : "println"
+  [141] CONSTANT_Utf8_info
+           length : 21
+           bytes  : "(Ljava/lang/String;)V"
+  [142] CONSTANT_Utf8_info
+           length : 4
+           bytes  : "nome"
+  [143] CONSTANT_Utf8_info
+           length : 18
+           bytes  : "Ljava/lang/String;"
+  [144] CONSTANT_Utf8_info
+           length : 6
+           bytes  : "cartas"
+  [145] CONSTANT_Utf8_info
+           length : 5
+           bytes  : "naipe"
+  [146] CONSTANT_Utf8_info
+           length : 1
+           bytes  : "I"
+  [147] CONSTANT_Utf8_info
+           length : 23
+           bytes  : "(ILjava/lang/String;I)V"
+  [148] CONSTANT_Utf8_info
+           length : 8
+           bytes  : "addCarta"
+  [149] CONSTANT_Utf8_info
+           length : 10
+           bytes  : "(LCarta;)V"
+  [150] CONSTANT_Utf8_info
+           length : 15
+           bytes  : "primeiroJogador"
+  [151] CONSTANT_Utf8_info
+           length : 9
+           bytes  : "()LCarta;"
+  [152] CONSTANT_Utf8_info
+           length : 4
+           bytes  : "play"
+  [153] CONSTANT_Utf8_info
+           length : 10
+           bytes  : "(I)LCarta;"
+  [154] CONSTANT_Utf8_info
+           length : 5
+           bytes  : "valor"
+  [155] CONSTANT_Utf8_info
+           length : 12
+           bytes  : "ganheiRodada"
+  [156] CONSTANT_Utf8_info
+           length : 9
+           bytes  : "pontuacao"
+  [157] CONSTANT_Utf8_info
+           length : 4
+           bytes  : "(I)V"
+
+--------------------------------------------------------------------------------
+ INTERFACES (interfaces_count = 0)
+--------------------------------------------------------------------------------
+  (nenhuma)
+
+--------------------------------------------------------------------------------
+ FIELDS (fields_count = 2)
+--------------------------------------------------------------------------------
+
+  [0] jogadores [LJogador;
+        name_index        : #60 <jogadores>
+        descriptor_index  : #61 <[LJogador;>
+        access_flags      : 0x000A [private static]
+        declaracao (Java) : private static Jogador[] jogadores
+        attributes_count  : 0
+
+  [1] baralho [LCarta;
+        name_index        : #62 <baralho>
+        descriptor_index  : #63 <[LCarta;>
+        access_flags      : 0x000A [private static]
+        declaracao (Java) : private static Carta[] baralho
+        attributes_count  : 0
+
+--------------------------------------------------------------------------------
+ METHODS (methods_count = 5)
+--------------------------------------------------------------------------------
+
+  [0] retornaNome (I)Ljava/lang/String;
+        name_index        : #64 <retornaNome>
+        descriptor_index  : #65 <(I)Ljava/lang/String;>
+        access_flags      : 0x0009 [public static]
+        declaracao (Java) : public static java.lang.String retornaNome(int)
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #66 <Code>
+              attribute_length     : 89
+              max_stack            : 2
+              max_locals           : 1
+              code_length          : 33
+              bytecode:
+                  0: iload_0
+                  1: ifne 7 (+6)
+                  4: ldc #1 <Paus>
+                  6: areturn
+                  7: iload_0
+                  8: iconst_1
+                  9: if_icmpne 15 (+6)
+                 12: ldc #2 <Ouros>
+                 14: areturn
+                 15: iload_0
+                 16: iconst_2
+                 17: if_icmpne 23 (+6)
+                 20: ldc #3 <Copas>
+                 22: areturn
+                 23: iload_0
+                 24: iconst_3
+                 25: if_icmpne 31 (+6)
+                 28: ldc #4 <Espadas>
+                 30: areturn
+                 31: aconst_null
+                 32: areturn
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #67 <LineNumberTable>
+                    attribute_length         : 38
+                    line_number_table_length : 9
+                      Nr.  start_pc  line_number
+                      [0]         0           14
+                      [1]         4           15
+                      [2]         7           17
+                      [3]        12           18
+                      [4]        15           20
+                      [5]        20           21
+                      [6]        23           23
+                      [7]        28           24
+                      [8]        31           26
+
+  [1] printStatus ()V
+        name_index        : #68 <printStatus>
+        descriptor_index  : #69 <()V>
+        access_flags      : 0x0009 [public static]
+        declaracao (Java) : public static void printStatus()
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #66 <Code>
+              attribute_length     : 183
+              max_stack            : 3
+              max_locals           : 2
+              code_length          : 115
+              bytecode:
+                  0: iconst_0
+                  1: istore_0
+                  2: iload_0
+                  3: iconst_4
+                  4: if_icmpge 106 (+102)
+                  7: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                 10: ldc #6 <\nCartas de >
+                 12: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                 15: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                 18: getstatic #8 <Belote.jogadores : [LJogador;>
+                 21: iload_0
+                 22: aaload
+                 23: getfield #9 <Jogador.nome : Ljava/lang/String;>
+                 26: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                 29: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                 32: ldc #10 <\n>
+                 34: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                 37: iconst_0
+                 38: istore_1
+                 39: iload_1
+                 40: bipush 13
+                 42: if_icmpge 100 (+58)
+                 45: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                 48: getstatic #8 <Belote.jogadores : [LJogador;>
+                 51: iload_0
+                 52: aaload
+                 53: getfield #11 <Jogador.cartas : [LCarta;>
+                 56: iload_1
+                 57: aaload
+                 58: getfield #12 <Carta.nome : Ljava/lang/String;>
+                 61: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                 64: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                 67: ldc #13 < de >
+                 69: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                 72: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                 75: getstatic #8 <Belote.jogadores : [LJogador;>
+                 78: iload_0
+                 79: aaload
+                 80: getfield #11 <Jogador.cartas : [LCarta;>
+                 83: iload_1
+                 84: aaload
+                 85: getfield #14 <Carta.naipe : I>
+                 88: invokestatic #15 <Belote.retornaNome : (I)Ljava/lang/String;>
+                 91: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                 94: iinc 1 by 1
+                 97: goto 39 (-58)
+                100: iinc 0 by 1
+                103: goto 2 (-101)
+                106: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                109: ldc #10 <\n>
+                111: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                114: return
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #67 <LineNumberTable>
+                    attribute_length         : 50
+                    line_number_table_length : 12
+                      Nr.  start_pc  line_number
+                      [0]         0           29
+                      [1]         7           30
+                      [2]        15           31
+                      [3]        29           32
+                      [4]        37           33
+                      [5]        45           34
+                      [6]        64           35
+                      [7]        72           36
+                      [8]        94           33
+                      [9]       100           29
+                      [10]      106           39
+                      [11]      114           40
+
+  [2] <init> ()V
+        name_index        : #70 <<init>>
+        descriptor_index  : #69 <()V>
+        access_flags      : 0x0001 [public]
+        declaracao (Java) : public Belote()
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #66 <Code>
+              attribute_length     : 397
+              max_stack            : 8
+              max_locals           : 5
+              code_length          : 289
+              bytecode:
+                  0: aload_0
+                  1: invokespecial #16 <java/lang/Object.<init> : ()V>
+                  4: iconst_4
+                  5: anewarray #17 <java/lang/String>
+                  8: dup
+                  9: iconst_0
+                 10: ldc #18 <Adam>
+                 12: aastore
+                 13: dup
+                 14: iconst_1
+                 15: ldc #19 <Bob>
+                 17: aastore
+                 18: dup
+                 19: iconst_2
+                 20: ldc #20 <Charlie>
+                 22: aastore
+                 23: dup
+                 24: iconst_3
+                 25: ldc #21 <Daniel>
+                 27: aastore
+                 28: astore_1
+                 29: bipush 13
+                 31: anewarray #17 <java/lang/String>
+                 34: dup
+                 35: iconst_0
+                 36: ldc #22 <As>
+                 38: aastore
+                 39: dup
+                 40: iconst_1
+                 41: ldc #23 <Dois>
+                 43: aastore
+                 44: dup
+                 45: iconst_2
+                 46: ldc #24 <Tres>
+                 48: aastore
+                 49: dup
+                 50: iconst_3
+                 51: ldc #25 <Quatro>
+                 53: aastore
+                 54: dup
+                 55: iconst_4
+                 56: ldc #26 <Cinco>
+                 58: aastore
+                 59: dup
+                 60: iconst_5
+                 61: ldc #27 <Seis>
+                 63: aastore
+                 64: dup
+                 65: bipush 6
+                 67: ldc #28 <Sete>
+                 69: aastore
+                 70: dup
+                 71: bipush 7
+                 73: ldc #29 <Oito>
+                 75: aastore
+                 76: dup
+                 77: bipush 8
+                 79: ldc #30 <Nove>
+                 81: aastore
+                 82: dup
+                 83: bipush 9
+                 85: ldc #31 <Dez>
+                 87: aastore
+                 88: dup
+                 89: bipush 10
+                 91: ldc #32 <Valete>
+                 93: aastore
+                 94: dup
+                 95: bipush 11
+                 97: ldc #33 <Dama>
+                 99: aastore
+                100: dup
+                101: bipush 12
+                103: ldc #34 <Rei>
+                105: aastore
+                106: astore_2
+                107: iconst_4
+                108: anewarray #35 <Jogador>
+                111: putstatic #8 <Belote.jogadores : [LJogador;>
+                114: bipush 52
+                116: anewarray #36 <Carta>
+                119: putstatic #37 <Belote.baralho : [LCarta;>
+                122: iconst_0
+                123: istore_3
+                124: iload_3
+                125: iconst_4
+                126: if_icmpge 164 (+38)
+                129: getstatic #8 <Belote.jogadores : [LJogador;>
+                132: iload_3
+                133: new #35 <Jogador>
+                136: dup
+                137: aload_1
+                138: iload_3
+                139: aaload
+                140: invokespecial #38 <Jogador.<init> : (Ljava/lang/String;)V>
+                143: aastore
+                144: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                147: getstatic #8 <Belote.jogadores : [LJogador;>
+                150: iload_3
+                151: aaload
+                152: getfield #9 <Jogador.nome : Ljava/lang/String;>
+                155: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                158: iinc 3 by 1
+                161: goto 124 (-37)
+                164: iconst_0
+                165: istore_3
+                166: iload_3
+                167: iconst_4
+                168: if_icmpge 234 (+66)
+                171: iconst_0
+                172: istore 4
+                174: iload 4
+                176: bipush 13
+                178: if_icmpge 228 (+50)
+                181: getstatic #37 <Belote.baralho : [LCarta;>
+                184: iload_3
+                185: bipush 13
+                187: imul
+                188: iload 4
+                190: iadd
+                191: new #36 <Carta>
+                194: dup
+                195: iload_3
+                196: aload_2
+                197: iload 4
+                199: aaload
+                200: iload 4
+                202: iconst_1
+                203: iadd
+                204: invokespecial #39 <Carta.<init> : (ILjava/lang/String;I)V>
+                207: aastore
+                208: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                211: getstatic #37 <Belote.baralho : [LCarta;>
+                214: iload_3
+                215: aaload
+                216: getfield #12 <Carta.nome : Ljava/lang/String;>
+                219: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                222: iinc 4 by 1
+                225: goto 174 (-51)
+                228: iinc 3 by 1
+                231: goto 166 (-65)
+                234: getstatic #37 <Belote.baralho : [LCarta;>
+                237: invokestatic #40 <Belote.shuffle : ([LCarta;)V>
+                240: iconst_0
+                241: istore_3
+                242: iload_3
+                243: iconst_4
+                244: if_icmpge 288 (+44)
+                247: iconst_0
+                248: istore 4
+                250: iload 4
+                252: bipush 13
+                254: if_icmpge 282 (+28)
+                257: getstatic #8 <Belote.jogadores : [LJogador;>
+                260: iload_3
+                261: aaload
+                262: getstatic #37 <Belote.baralho : [LCarta;>
+                265: iload_3
+                266: bipush 13
+                268: imul
+                269: iload 4
+                271: iadd
+                272: aaload
+                273: invokevirtual #41 <Jogador.addCarta : (LCarta;)V>
+                276: iinc 4 by 1
+                279: goto 250 (-29)
+                282: iinc 3 by 1
+                285: goto 242 (-43)
+                288: return
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #67 <LineNumberTable>
+                    attribute_length         : 90
+                    line_number_table_length : 22
+                      Nr.  start_pc  line_number
+                      [0]         0           43
+                      [1]         4           44
+                      [2]        29           45
+                      [3]       107           47
+                      [4]       114           48
+                      [5]       122           50
+                      [6]       129           51
+                      [7]       144           52
+                      [8]       158           50
+                      [9]       164           56
+                      [10]      171           57
+                      [11]      181           58
+                      [12]      208           59
+                      [13]      222           57
+                      [14]      228           56
+                      [15]      234           62
+                      [16]      240           63
+                      [17]      247           64
+                      [18]      257           65
+                      [19]      276           64
+                      [20]      282           63
+                      [21]      288           67
+
+  [3] shuffle ([LCarta;)V
+        name_index        : #71 <shuffle>
+        descriptor_index  : #72 <([LCarta;)V>
+        access_flags      : 0x0009 [public static]
+        declaracao (Java) : public static void shuffle(Carta[])
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #66 <Code>
+              attribute_length     : 96
+              max_stack            : 5
+              max_locals           : 4
+              code_length          : 44
+              bytecode:
+                  0: new #36 <Carta>
+                  3: dup
+                  4: iconst_1
+                  5: ldc #42 <1>
+                  7: iconst_1
+                  8: invokespecial #39 <Carta.<init> : (ILjava/lang/String;I)V>
+                 11: astore_2
+                 12: iconst_0
+                 13: istore_3
+                 14: iload_3
+                 15: bipush 52
+                 17: if_icmpge 43 (+26)
+                 20: bipush 51
+                 22: istore_1
+                 23: aload_0
+                 24: iload_3
+                 25: aaload
+                 26: astore_2
+                 27: aload_0
+                 28: iload_3
+                 29: aload_0
+                 30: iload_1
+                 31: aaload
+                 32: aastore
+                 33: aload_0
+                 34: iload_1
+                 35: aload_2
+                 36: aastore
+                 37: iinc 3 by 1
+                 40: goto 14 (-26)
+                 43: return
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #67 <LineNumberTable>
+                    attribute_length         : 34
+                    line_number_table_length : 8
+                      Nr.  start_pc  line_number
+                      [0]         0           71
+                      [1]        12           72
+                      [2]        20           73
+                      [3]        23           74
+                      [4]        27           75
+                      [5]        33           76
+                      [6]        37           72
+                      [7]        43           78
+
+  [4] main ([Ljava/lang/String;)V
+        name_index        : #73 <main>
+        descriptor_index  : #74 <([Ljava/lang/String;)V>
+        access_flags      : 0x0009 [public static]
+        declaracao (Java) : public static void main(java.lang.String[])
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #66 <Code>
+              attribute_length     : 661
+              max_stack            : 7
+              max_locals           : 7
+              code_length          : 457
+              bytecode:
+                  0: new #43 <Belote>
+                  3: dup
+                  4: invokespecial #44 <Belote.<init> : ()V>
+                  7: astore_1
+                  8: invokestatic #45 <Belote.printStatus : ()V>
+                 11: iconst_4
+                 12: anewarray #36 <Carta>
+                 15: astore 5
+                 17: iconst_0
+                 18: istore 6
+                 20: iload 6
+                 22: iconst_4
+                 23: if_icmpge 48 (+25)
+                 26: aload 5
+                 28: iload 6
+                 30: new #36 <Carta>
+                 33: dup
+                 34: iconst_1
+                 35: ldc #42 <1>
+                 37: iconst_1
+                 38: invokespecial #39 <Carta.<init> : (ILjava/lang/String;I)V>
+                 41: aastore
+                 42: iinc 6 by 1
+                 45: goto 20 (-25)
+                 48: iconst_0
+                 49: istore_3
+                 50: aload 5
+                 52: iload_3
+                 53: getstatic #8 <Belote.jogadores : [LJogador;>
+                 56: iload_3
+                 57: aaload
+                 58: invokevirtual #46 <Jogador.primeiroJogador : ()LCarta;>
+                 61: aastore
+                 62: aload 5
+                 64: iload_3
+                 65: aaload
+                 66: ifnull 304 (+238)
+                 69: iload_3
+                 70: istore 4
+                 72: iconst_0
+                 73: istore_2
+                 74: iload_2
+                 75: iconst_4
+                 76: if_icmpge 148 (+72)
+                 79: iload_2
+                 80: iload_3
+                 81: if_icmpeq 142 (+61)
+                 84: aload 5
+                 86: iload_2
+                 87: getstatic #8 <Belote.jogadores : [LJogador;>
+                 90: iload_2
+                 91: aaload
+                 92: aload 5
+                 94: iload_3
+                 95: aaload
+                 96: getfield #14 <Carta.naipe : I>
+                 99: invokevirtual #47 <Jogador.play : (I)LCarta;>
+                102: aastore
+                103: aload 5
+                105: iload_2
+                106: aaload
+                107: getfield #48 <Carta.valor : I>
+                110: aload 5
+                112: iload 4
+                114: aaload
+                115: getfield #48 <Carta.valor : I>
+                118: if_icmple 142 (+24)
+                121: aload 5
+                123: iload_2
+                124: aaload
+                125: getfield #14 <Carta.naipe : I>
+                128: aload 5
+                130: iload 4
+                132: aaload
+                133: getfield #14 <Carta.naipe : I>
+                136: if_icmpne 142 (+6)
+                139: iload_2
+                140: istore 4
+                142: iinc 2 by 1
+                145: goto 74 (-71)
+                148: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                151: getstatic #8 <Belote.jogadores : [LJogador;>
+                154: iload_3
+                155: aaload
+                156: getfield #9 <Jogador.nome : Ljava/lang/String;>
+                159: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                162: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                165: ldc #49 < comecou jogando\n>
+                167: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                170: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                173: ldc #50 <As cartas jogadas foram: >
+                175: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                178: iconst_0
+                179: istore_2
+                180: iload_2
+                181: iconst_4
+                182: if_icmpge 245 (+63)
+                185: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                188: getstatic #8 <Belote.jogadores : [LJogador;>
+                191: iload_2
+                192: aaload
+                193: getfield #9 <Jogador.nome : Ljava/lang/String;>
+                196: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                199: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                202: ldc #51 < jogou >
+                204: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                207: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                210: aload 5
+                212: iload_2
+                213: aaload
+                214: getfield #12 <Carta.nome : Ljava/lang/String;>
+                217: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                220: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                223: ldc #13 < de >
+                225: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                228: aload 5
+                230: iload_2
+                231: aaload
+                232: getfield #14 <Carta.naipe : I>
+                235: invokestatic #15 <Belote.retornaNome : (I)Ljava/lang/String;>
+                238: pop
+                239: iinc 2 by 1
+                242: goto 180 (-62)
+                245: getstatic #8 <Belote.jogadores : [LJogador;>
+                248: iload 4
+                250: aaload
+                251: aload 5
+                253: invokevirtual #52 <Jogador.ganheiRodada : ([LCarta;)V>
+                256: iload 4
+                258: istore_3
+                259: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                262: ldc #53 <\n\n>
+                264: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                267: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                270: getstatic #8 <Belote.jogadores : [LJogador;>
+                273: iload_3
+                274: aaload
+                275: getfield #9 <Jogador.nome : Ljava/lang/String;>
+                278: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                281: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                284: ldc #54 < Ganhou a rodada\n\n>
+                286: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                289: aload 5
+                291: iload_3
+                292: getstatic #8 <Belote.jogadores : [LJogador;>
+                295: iload_3
+                296: aaload
+                297: invokevirtual #46 <Jogador.primeiroJogador : ()LCarta;>
+                300: aastore
+                301: goto 62 (-239)
+                304: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                307: ldc #55 <PontuaÃ§Ã£o dos jogadores.\n>
+                309: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                312: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                315: getstatic #8 <Belote.jogadores : [LJogador;>
+                318: iconst_0
+                319: aaload
+                320: getfield #9 <Jogador.nome : Ljava/lang/String;>
+                323: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                326: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                329: ldc #56 < =  >
+                331: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                334: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                337: getstatic #8 <Belote.jogadores : [LJogador;>
+                340: iconst_0
+                341: aaload
+                342: getfield #57 <Jogador.pontuacao : I>
+                345: invokevirtual #58 <java/io/PrintStream.println : (I)V>
+                348: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                351: getstatic #8 <Belote.jogadores : [LJogador;>
+                354: iconst_1
+                355: aaload
+                356: getfield #9 <Jogador.nome : Ljava/lang/String;>
+                359: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                362: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                365: ldc #56 < =  >
+                367: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                370: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                373: getstatic #8 <Belote.jogadores : [LJogador;>
+                376: iconst_1
+                377: aaload
+                378: getfield #57 <Jogador.pontuacao : I>
+                381: invokevirtual #58 <java/io/PrintStream.println : (I)V>
+                384: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                387: getstatic #8 <Belote.jogadores : [LJogador;>
+                390: iconst_2
+                391: aaload
+                392: getfield #9 <Jogador.nome : Ljava/lang/String;>
+                395: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                398: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                401: ldc #56 < =  >
+                403: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                406: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                409: getstatic #8 <Belote.jogadores : [LJogador;>
+                412: iconst_2
+                413: aaload
+                414: getfield #57 <Jogador.pontuacao : I>
+                417: invokevirtual #58 <java/io/PrintStream.println : (I)V>
+                420: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                423: getstatic #8 <Belote.jogadores : [LJogador;>
+                426: iconst_3
+                427: aaload
+                428: getfield #9 <Jogador.nome : Ljava/lang/String;>
+                431: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                434: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                437: ldc #56 < =  >
+                439: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                442: getstatic #5 <java/lang/System.out : Ljava/io/PrintStream;>
+                445: getstatic #8 <Belote.jogadores : [LJogador;>
+                448: iconst_3
+                449: aaload
+                450: getfield #57 <Jogador.pontuacao : I>
+                453: invokevirtual #58 <java/io/PrintStream.println : (I)V>
+                456: return
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #67 <LineNumberTable>
+                    attribute_length         : 186
+                    line_number_table_length : 46
+                      Nr.  start_pc  line_number
+                      [0]         0           80
+                      [1]         8           81
+                      [2]        11           83
+                      [3]        17           84
+                      [4]        26           85
+                      [5]        42           84
+                      [6]        48           87
+                      [7]        50           88
+                      [8]        62           89
+                      [9]        69           90
+                      [10]       72           91
+                      [11]       79           92
+                      [12]       84           93
+                      [13]      103           94
+                      [14]      139           96
+                      [15]      142           91
+                      [16]      148          101
+                      [17]      162          102
+                      [18]      170          103
+                      [19]      178          104
+                      [20]      185          105
+                      [21]      199          106
+                      [22]      207          107
+                      [23]      220          108
+                      [24]      228          109
+                      [25]      239          104
+                      [26]      245          111
+                      [27]      256          112
+                      [28]      259          113
+                      [29]      267          114
+                      [30]      281          115
+                      [31]      289          116
+                      [32]      304          120
+                      [33]      312          121
+                      [34]      326          122
+                      [35]      334          123
+                      [36]      348          125
+                      [37]      362          126
+                      [38]      370          127
+                      [39]      384          129
+                      [40]      398          130
+                      [41]      406          131
+                      [42]      420          133
+                      [43]      434          134
+                      [44]      442          135
+                      [45]      456          137
+
+--------------------------------------------------------------------------------
+ ATTRIBUTES (attributes_count = 1)
+--------------------------------------------------------------------------------
+  [0] SourceFile
+        attribute_name_index : #75 <SourceFile>
+        attribute_length     : 2
+        sourcefile_index     : #76 <Belote.java>
+
+================================================================================

@@ -1,0 +1,266 @@
+================================================================================
+ LEITOR-EXIBIDOR DE ARQUIVOS .CLASS
+ arquivo : exemplos_leitor_bytecode/lookupswitch.class
+ tamanho : 646 bytes
+================================================================================
+
+--------------------------------------------------------------------------------
+ INFORMACOES GERAIS
+--------------------------------------------------------------------------------
+  magic               : 0xCAFEBABE
+  minor_version       : 0
+  major_version       : 46 [Java 1.2]
+  constant_pool_count : 36
+  access_flags        : 0x0021 [public super]
+  this_class          : #7 <lookupswitch>
+  super_class         : #8 <java/lang/Object>
+  interfaces_count    : 0
+  fields_count        : 0
+  methods_count       : 3
+  attributes_count    : 1
+
+--------------------------------------------------------------------------------
+ CONSTANT POOL (constant_pool_count = 36, entradas #1 a #35)
+--------------------------------------------------------------------------------
+  [ 1] CONSTANT_Methodref_info
+          class_index         : #8 <java/lang/Object>
+          name_and_type_index : #19 <<init> : ()V>
+  [ 2] CONSTANT_Fieldref_info
+          class_index         : #20 <java/lang/System>
+          name_and_type_index : #21 <out : Ljava/io/PrintStream;>
+  [ 3] CONSTANT_String_info
+          string_index : #22 <Ops!>
+  [ 4] CONSTANT_Methodref_info
+          class_index         : #23 <java/io/PrintStream>
+          name_and_type_index : #24 <println : (Ljava/lang/String;)V>
+  [ 5] CONSTANT_Methodref_info
+          class_index         : #7 <lookupswitch>
+          name_and_type_index : #25 <chooseFar : (I)I>
+  [ 6] CONSTANT_Methodref_info
+          class_index         : #23 <java/io/PrintStream>
+          name_and_type_index : #26 <println : (I)V>
+  [ 7] CONSTANT_Class_info
+          name_index : #27 <lookupswitch>
+  [ 8] CONSTANT_Class_info
+          name_index : #28 <java/lang/Object>
+  [ 9] CONSTANT_Utf8_info
+          length : 9
+          bytes  : "chooseFar"
+  [10] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "(I)I"
+  [11] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "Code"
+  [12] CONSTANT_Utf8_info
+          length : 15
+          bytes  : "LineNumberTable"
+  [13] CONSTANT_Utf8_info
+          length : 6
+          bytes  : "<init>"
+  [14] CONSTANT_Utf8_info
+          length : 3
+          bytes  : "()V"
+  [15] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "main"
+  [16] CONSTANT_Utf8_info
+          length : 22
+          bytes  : "([Ljava/lang/String;)V"
+  [17] CONSTANT_Utf8_info
+          length : 10
+          bytes  : "SourceFile"
+  [18] CONSTANT_Utf8_info
+          length : 17
+          bytes  : "lookupswitch.java"
+  [19] CONSTANT_NameAndType_info
+          name_index       : #13 <<init>>
+          descriptor_index : #14 <()V>
+  [20] CONSTANT_Class_info
+          name_index : #29 <java/lang/System>
+  [21] CONSTANT_NameAndType_info
+          name_index       : #30 <out>
+          descriptor_index : #31 <Ljava/io/PrintStream;>
+  [22] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "Ops!"
+  [23] CONSTANT_Class_info
+          name_index : #32 <java/io/PrintStream>
+  [24] CONSTANT_NameAndType_info
+          name_index       : #33 <println>
+          descriptor_index : #34 <(Ljava/lang/String;)V>
+  [25] CONSTANT_NameAndType_info
+          name_index       : #9 <chooseFar>
+          descriptor_index : #10 <(I)I>
+  [26] CONSTANT_NameAndType_info
+          name_index       : #33 <println>
+          descriptor_index : #35 <(I)V>
+  [27] CONSTANT_Utf8_info
+          length : 12
+          bytes  : "lookupswitch"
+  [28] CONSTANT_Utf8_info
+          length : 16
+          bytes  : "java/lang/Object"
+  [29] CONSTANT_Utf8_info
+          length : 16
+          bytes  : "java/lang/System"
+  [30] CONSTANT_Utf8_info
+          length : 3
+          bytes  : "out"
+  [31] CONSTANT_Utf8_info
+          length : 21
+          bytes  : "Ljava/io/PrintStream;"
+  [32] CONSTANT_Utf8_info
+          length : 19
+          bytes  : "java/io/PrintStream"
+  [33] CONSTANT_Utf8_info
+          length : 7
+          bytes  : "println"
+  [34] CONSTANT_Utf8_info
+          length : 21
+          bytes  : "(Ljava/lang/String;)V"
+  [35] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "(I)V"
+
+--------------------------------------------------------------------------------
+ INTERFACES (interfaces_count = 0)
+--------------------------------------------------------------------------------
+  (nenhuma)
+
+--------------------------------------------------------------------------------
+ FIELDS (fields_count = 0)
+--------------------------------------------------------------------------------
+  (nenhum campo)
+
+--------------------------------------------------------------------------------
+ METHODS (methods_count = 3)
+--------------------------------------------------------------------------------
+
+  [0] chooseFar (I)I
+        name_index        : #9 <chooseFar>
+        descriptor_index  : #10 <(I)I>
+        access_flags      : 0x0009 [public static]
+        declaracao (Java) : public static int chooseFar(int)
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #11 <Code>
+              attribute_length     : 86
+              max_stack            : 1
+              max_locals           : 1
+              code_length          : 46
+              bytecode:
+                  0: iload_0
+                  1: lookupswitch 3
+                            -100: 36 (+35)
+                               0: 38 (+37)
+                             100: 40 (+39)
+                         default: 42 (+41)
+                 36: iconst_m1
+                 37: ireturn
+                 38: iconst_0
+                 39: ireturn
+                 40: iconst_1
+                 41: ireturn
+                 42: sipush 200
+                 45: ireturn
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #12 <LineNumberTable>
+                    attribute_length         : 22
+                    line_number_table_length : 5
+                      Nr.  start_pc  line_number
+                      [0]         0            6
+                      [1]        36            7
+                      [2]        38            8
+                      [3]        40            9
+                      [4]        42           10
+
+  [1] <init> ()V
+        name_index        : #13 <<init>>
+        descriptor_index  : #14 <()V>
+        access_flags      : 0x0001 [public]
+        declaracao (Java) : public lookupswitch()
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #11 <Code>
+              attribute_length     : 45
+              max_stack            : 2
+              max_locals           : 1
+              code_length          : 13
+              bytecode:
+                  0: aload_0
+                  1: invokespecial #1 <java/lang/Object.<init> : ()V>
+                  4: getstatic #2 <java/lang/System.out : Ljava/io/PrintStream;>
+                  7: ldc #3 <Ops!>
+                  9: invokevirtual #4 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                 12: return
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #12 <LineNumberTable>
+                    attribute_length         : 14
+                    line_number_table_length : 3
+                      Nr.  start_pc  line_number
+                      [0]         0           13
+                      [1]         4           14
+                      [2]        12           15
+
+  [2] main ([Ljava/lang/String;)V
+        name_index        : #15 <main>
+        descriptor_index  : #16 <([Ljava/lang/String;)V>
+        access_flags      : 0x0009 [public static]
+        declaracao (Java) : public static void main(java.lang.String[])
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #11 <Code>
+              attribute_length     : 99
+              max_stack            : 2
+              max_locals           : 1
+              code_length          : 55
+              bytecode:
+                  0: getstatic #2 <java/lang/System.out : Ljava/io/PrintStream;>
+                  3: iconst_m1
+                  4: invokestatic #5 <lookupswitch.chooseFar : (I)I>
+                  7: invokevirtual #6 <java/io/PrintStream.println : (I)V>
+                 10: getstatic #2 <java/lang/System.out : Ljava/io/PrintStream;>
+                 13: bipush -100
+                 15: invokestatic #5 <lookupswitch.chooseFar : (I)I>
+                 18: invokevirtual #6 <java/io/PrintStream.println : (I)V>
+                 21: getstatic #2 <java/lang/System.out : Ljava/io/PrintStream;>
+                 24: iconst_0
+                 25: invokestatic #5 <lookupswitch.chooseFar : (I)I>
+                 28: invokevirtual #6 <java/io/PrintStream.println : (I)V>
+                 31: getstatic #2 <java/lang/System.out : Ljava/io/PrintStream;>
+                 34: bipush 100
+                 36: invokestatic #5 <lookupswitch.chooseFar : (I)I>
+                 39: invokevirtual #6 <java/io/PrintStream.println : (I)V>
+                 42: getstatic #2 <java/lang/System.out : Ljava/io/PrintStream;>
+                 45: sipush 10000
+                 48: invokestatic #5 <lookupswitch.chooseFar : (I)I>
+                 51: invokevirtual #6 <java/io/PrintStream.println : (I)V>
+                 54: return
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #12 <LineNumberTable>
+                    attribute_length         : 26
+                    line_number_table_length : 6
+                      Nr.  start_pc  line_number
+                      [0]         0           17
+                      [1]        10           18
+                      [2]        21           19
+                      [3]        31           20
+                      [4]        42           21
+                      [5]        54           22
+
+--------------------------------------------------------------------------------
+ ATTRIBUTES (attributes_count = 1)
+--------------------------------------------------------------------------------
+  [0] SourceFile
+        attribute_name_index : #17 <SourceFile>
+        attribute_length     : 2
+        sourcefile_index     : #18 <lookupswitch.java>
+
+================================================================================

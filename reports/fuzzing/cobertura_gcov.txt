@@ -1,0 +1,13 @@
+File  'src/atributos.cpp'        Lines  executed:97.35%   of  264
+File  'src/class_file.cpp'       Lines  executed:78.30%   of  106
+File  'src/constant_pool.cpp'    Lines  executed:94.71%   of  227
+File  'src/desmontador.cpp'      Lines  executed:95.76%   of  236
+File  'src/exibidor.cpp'         Lines  executed:97.00%   of  467
+File  'src/formatacao.cpp'       Lines  executed:97.04%   of  169
+File  'src/leitor_bytes.cpp'     Lines  executed:100.00%  of  53
+File  'src/main.cpp'             Lines  executed:42.06%   of  107
+File  'src/numeros_java.cpp'     Lines  executed:93.04%   of  115
+File  'src/opcodes.cpp'          Lines  executed:92.68%   of  41
+File  'src/tipos.cpp'            Lines  executed:92.31%   of  13
+File  'src/utf8_modificado.cpp'  Lines  executed:98.68%   of  76
+src/ total: 92.21% de 1874 linhas

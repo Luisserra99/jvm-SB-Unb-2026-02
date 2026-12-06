@@ -1,0 +1,22 @@
+# arquivo: double_aritmetica.class
+# classe (this_class): double_aritmetica
+# JVM: openjdk version "25.0.4.1" 2026-08-18 OpenJDK 64-Bit Server VM (build 25.0.4.1+1-1-26.04.4-Ubuntu, mixed mode, sharing)
+# comando: cd <dir> && timeout 10 java -Xverify:none -cp <dir> double_aritmetica </dev/null
+#   <dir> = diretório com os 19 .class válidos, cada um com nome de arquivo = this_class (nenhum usa pacote)
+# dependências: nenhuma (só classes da API Java)
+# exit code: 0
+# stdout: 81 bytes, 6 quebras de linha; termina com \n? sim
+# conferência: sem -Xverify:none (verificador ligado) stdout e exit code idênticos? sim; stderr nesse caso: 0 bytes
+# stdout exato (bytes) também em: double_aritmetica.stdout
+
+=== STDOUT ===
+233.11
+-36.63000000000001
+13249.6288
+0.7284051308667605
+-98.24
+36.63000000000001
+=== STDERR ===
+OpenJDK 64-Bit Server VM warning: Options -Xverify:none and -noverify were deprecated in JDK 13 and will likely be removed in a future release.
+=== EXIT CODE ===
+0

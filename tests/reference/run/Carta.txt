@@ -1,0 +1,14 @@
+# arquivo: Carta.class
+# classe (this_class): Carta
+# JVM: openjdk version "25.0.4.1" 2026-08-18 OpenJDK 64-Bit Server VM (build 25.0.4.1+1-1-26.04.4-Ubuntu, mixed mode, sharing)
+# Carta NÃO tem método main. Ele é exercitado ao executar Belote (ver Belote.txt / Belote.stdout).
+# Abaixo: tentativa direta "timeout 10 java -Xverify:none -cp <dir> Carta </dev/null" (comportamento da JVM real sem main).
+
+=== STDOUT ===
+=== STDERR ===
+OpenJDK 64-Bit Server VM warning: Options -Xverify:none and -noverify were deprecated in JDK 13 and will likely be removed in a future release.
+Error: Main method not found in class Carta, please define the main method as:
+   public static void main(String[] args)
+or a JavaFX application class must extend javafx.application.Application
+=== EXIT CODE ===
+1

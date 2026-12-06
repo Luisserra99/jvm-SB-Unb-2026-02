@@ -1,0 +1,126 @@
+Classfile /home/luis/unb/jvm-SB-Unb-2026-02/exemplos_leitor_bytecode/lookupswitch.class
+  Last modified Jan 4, 2018; size 646 bytes
+  SHA-256 checksum 8fdcfb5512c80076e6ff3cb5426ea3f3f4b2f170be113228bbd89887caf58804
+  Compiled from "lookupswitch.java"
+public class lookupswitch
+  minor version: 0
+  major version: 46
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #7                          // lookupswitch
+  super_class: #8                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 3, attributes: 1
+Constant pool:
+   #1 = Methodref          #8.#19         // java/lang/Object."<init>":()V
+   #2 = Fieldref           #20.#21        // java/lang/System.out:Ljava/io/PrintStream;
+   #3 = String             #22            // Ops!
+   #4 = Methodref          #23.#24        // java/io/PrintStream.println:(Ljava/lang/String;)V
+   #5 = Methodref          #7.#25         // lookupswitch.chooseFar:(I)I
+   #6 = Methodref          #23.#26        // java/io/PrintStream.println:(I)V
+   #7 = Class              #27            // lookupswitch
+   #8 = Class              #28            // java/lang/Object
+   #9 = Utf8               chooseFar
+  #10 = Utf8               (I)I
+  #11 = Utf8               Code
+  #12 = Utf8               LineNumberTable
+  #13 = Utf8               <init>
+  #14 = Utf8               ()V
+  #15 = Utf8               main
+  #16 = Utf8               ([Ljava/lang/String;)V
+  #17 = Utf8               SourceFile
+  #18 = Utf8               lookupswitch.java
+  #19 = NameAndType        #13:#14        // "<init>":()V
+  #20 = Class              #29            // java/lang/System
+  #21 = NameAndType        #30:#31        // out:Ljava/io/PrintStream;
+  #22 = Utf8               Ops!
+  #23 = Class              #32            // java/io/PrintStream
+  #24 = NameAndType        #33:#34        // println:(Ljava/lang/String;)V
+  #25 = NameAndType        #9:#10         // chooseFar:(I)I
+  #26 = NameAndType        #33:#35        // println:(I)V
+  #27 = Utf8               lookupswitch
+  #28 = Utf8               java/lang/Object
+  #29 = Utf8               java/lang/System
+  #30 = Utf8               out
+  #31 = Utf8               Ljava/io/PrintStream;
+  #32 = Utf8               java/io/PrintStream
+  #33 = Utf8               println
+  #34 = Utf8               (Ljava/lang/String;)V
+  #35 = Utf8               (I)V
+{
+  public static int chooseFar(int);
+    descriptor: (I)I
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: iload_0
+         1: lookupswitch  { // 3
+                    -100: 36
+                       0: 38
+                     100: 40
+                 default: 42
+            }
+        36: iconst_m1
+        37: ireturn
+        38: iconst_0
+        39: ireturn
+        40: iconst_1
+        41: ireturn
+        42: sipush        200
+        45: ireturn
+      LineNumberTable:
+        line 6: 0
+        line 7: 36
+        line 8: 38
+        line 9: 40
+        line 10: 42
+
+  public lookupswitch();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: getstatic     #2                  // Field java/lang/System.out:Ljava/io/PrintStream;
+         7: ldc           #3                  // String Ops!
+         9: invokevirtual #4                  // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        12: return
+      LineNumberTable:
+        line 13: 0
+        line 14: 4
+        line 15: 12
+
+  public static void main(java.lang.String[]);
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: getstatic     #2                  // Field java/lang/System.out:Ljava/io/PrintStream;
+         3: iconst_m1
+         4: invokestatic  #5                  // Method chooseFar:(I)I
+         7: invokevirtual #6                  // Method java/io/PrintStream.println:(I)V
+        10: getstatic     #2                  // Field java/lang/System.out:Ljava/io/PrintStream;
+        13: bipush        -100
+        15: invokestatic  #5                  // Method chooseFar:(I)I
+        18: invokevirtual #6                  // Method java/io/PrintStream.println:(I)V
+        21: getstatic     #2                  // Field java/lang/System.out:Ljava/io/PrintStream;
+        24: iconst_0
+        25: invokestatic  #5                  // Method chooseFar:(I)I
+        28: invokevirtual #6                  // Method java/io/PrintStream.println:(I)V
+        31: getstatic     #2                  // Field java/lang/System.out:Ljava/io/PrintStream;
+        34: bipush        100
+        36: invokestatic  #5                  // Method chooseFar:(I)I
+        39: invokevirtual #6                  // Method java/io/PrintStream.println:(I)V
+        42: getstatic     #2                  // Field java/lang/System.out:Ljava/io/PrintStream;
+        45: sipush        10000
+        48: invokestatic  #5                  // Method chooseFar:(I)I
+        51: invokevirtual #6                  // Method java/io/PrintStream.println:(I)V
+        54: return
+      LineNumberTable:
+        line 17: 0
+        line 18: 10
+        line 19: 21
+        line 20: 31
+        line 21: 42
+        line 22: 54
+}
+SourceFile: "lookupswitch.java"

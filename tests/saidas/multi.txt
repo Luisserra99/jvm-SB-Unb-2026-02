@@ -1,0 +1,240 @@
+================================================================================
+ LEITOR-EXIBIDOR DE ARQUIVOS .CLASS
+ arquivo : exemplos_leitor_bytecode/multi.class
+ tamanho : 540 bytes
+================================================================================
+
+--------------------------------------------------------------------------------
+ INFORMACOES GERAIS
+--------------------------------------------------------------------------------
+  magic               : 0xCAFEBABE
+  minor_version       : 0
+  major_version       : 46 [Java 1.2]
+  constant_pool_count : 35
+  access_flags        : 0x0020 [super]
+  this_class          : #8 <multi>
+  super_class         : #9 <java/lang/Object>
+  interfaces_count    : 0
+  fields_count        : 0
+  methods_count       : 2
+  attributes_count    : 1
+
+--------------------------------------------------------------------------------
+ CONSTANT POOL (constant_pool_count = 35, entradas #1 a #34)
+--------------------------------------------------------------------------------
+  [ 1] CONSTANT_Methodref_info
+          class_index         : #9 <java/lang/Object>
+          name_and_type_index : #18 <<init> : ()V>
+  [ 2] CONSTANT_Class_info
+          name_index : #19 <[[Ljava/lang/String;>
+  [ 3] CONSTANT_String_info
+          string_index : #20 <teste>
+  [ 4] CONSTANT_String_info
+          string_index : #21 <teste2>
+  [ 5] CONSTANT_String_info
+          string_index : #22 <teste4>
+  [ 6] CONSTANT_Fieldref_info
+          class_index         : #23 <java/lang/System>
+          name_and_type_index : #24 <out : Ljava/io/PrintStream;>
+  [ 7] CONSTANT_Methodref_info
+          class_index         : #25 <java/io/PrintStream>
+          name_and_type_index : #26 <println : (Ljava/lang/String;)V>
+  [ 8] CONSTANT_Class_info
+          name_index : #27 <multi>
+  [ 9] CONSTANT_Class_info
+          name_index : #28 <java/lang/Object>
+  [10] CONSTANT_Utf8_info
+          length : 6
+          bytes  : "<init>"
+  [11] CONSTANT_Utf8_info
+          length : 3
+          bytes  : "()V"
+  [12] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "Code"
+  [13] CONSTANT_Utf8_info
+          length : 15
+          bytes  : "LineNumberTable"
+  [14] CONSTANT_Utf8_info
+          length : 4
+          bytes  : "main"
+  [15] CONSTANT_Utf8_info
+          length : 22
+          bytes  : "([Ljava/lang/String;)V"
+  [16] CONSTANT_Utf8_info
+          length : 10
+          bytes  : "SourceFile"
+  [17] CONSTANT_Utf8_info
+          length : 10
+          bytes  : "multi.java"
+  [18] CONSTANT_NameAndType_info
+          name_index       : #10 <<init>>
+          descriptor_index : #11 <()V>
+  [19] CONSTANT_Utf8_info
+          length : 20
+          bytes  : "[[Ljava/lang/String;"
+  [20] CONSTANT_Utf8_info
+          length : 5
+          bytes  : "teste"
+  [21] CONSTANT_Utf8_info
+          length : 6
+          bytes  : "teste2"
+  [22] CONSTANT_Utf8_info
+          length : 6
+          bytes  : "teste4"
+  [23] CONSTANT_Class_info
+          name_index : #29 <java/lang/System>
+  [24] CONSTANT_NameAndType_info
+          name_index       : #30 <out>
+          descriptor_index : #31 <Ljava/io/PrintStream;>
+  [25] CONSTANT_Class_info
+          name_index : #32 <java/io/PrintStream>
+  [26] CONSTANT_NameAndType_info
+          name_index       : #33 <println>
+          descriptor_index : #34 <(Ljava/lang/String;)V>
+  [27] CONSTANT_Utf8_info
+          length : 5
+          bytes  : "multi"
+  [28] CONSTANT_Utf8_info
+          length : 16
+          bytes  : "java/lang/Object"
+  [29] CONSTANT_Utf8_info
+          length : 16
+          bytes  : "java/lang/System"
+  [30] CONSTANT_Utf8_info
+          length : 3
+          bytes  : "out"
+  [31] CONSTANT_Utf8_info
+          length : 21
+          bytes  : "Ljava/io/PrintStream;"
+  [32] CONSTANT_Utf8_info
+          length : 19
+          bytes  : "java/io/PrintStream"
+  [33] CONSTANT_Utf8_info
+          length : 7
+          bytes  : "println"
+  [34] CONSTANT_Utf8_info
+          length : 21
+          bytes  : "(Ljava/lang/String;)V"
+
+--------------------------------------------------------------------------------
+ INTERFACES (interfaces_count = 0)
+--------------------------------------------------------------------------------
+  (nenhuma)
+
+--------------------------------------------------------------------------------
+ FIELDS (fields_count = 0)
+--------------------------------------------------------------------------------
+  (nenhum campo)
+
+--------------------------------------------------------------------------------
+ METHODS (methods_count = 2)
+--------------------------------------------------------------------------------
+
+  [0] <init> ()V
+        name_index        : #10 <<init>>
+        descriptor_index  : #11 <()V>
+        access_flags      : 0x0000 []
+        declaracao (Java) : multi()
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #12 <Code>
+              attribute_length     : 29
+              max_stack            : 1
+              max_locals           : 1
+              code_length          : 5
+              bytecode:
+                  0: aload_0
+                  1: invokespecial #1 <java/lang/Object.<init> : ()V>
+                  4: return
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #13 <LineNumberTable>
+                    attribute_length         : 6
+                    line_number_table_length : 1
+                      Nr.  start_pc  line_number
+                      [0]         0            6
+
+  [1] main ([Ljava/lang/String;)V
+        name_index        : #14 <main>
+        descriptor_index  : #15 <([Ljava/lang/String;)V>
+        access_flags      : 0x0009 [public static]
+        declaracao (Java) : public static void main(java.lang.String[])
+        attributes_count  : 1
+        [0] Code
+              attribute_name_index : #12 <Code>
+              attribute_length     : 118
+              max_stack            : 3
+              max_locals           : 2
+              code_length          : 66
+              bytecode:
+                  0: bipush 10
+                  2: bipush 10
+                  4: multianewarray #2 <[[Ljava/lang/String;> dim 2
+                  8: astore_1
+                  9: aload_1
+                 10: iconst_0
+                 11: aaload
+                 12: iconst_0
+                 13: ldc #3 <teste>
+                 15: aastore
+                 16: aload_1
+                 17: iconst_0
+                 18: aaload
+                 19: iconst_1
+                 20: ldc #4 <teste2>
+                 22: aastore
+                 23: aload_1
+                 24: bipush 9
+                 26: aaload
+                 27: iconst_5
+                 28: ldc #5 <teste4>
+                 30: aastore
+                 31: getstatic #6 <java/lang/System.out : Ljava/io/PrintStream;>
+                 34: aload_1
+                 35: iconst_0
+                 36: aaload
+                 37: iconst_0
+                 38: aaload
+                 39: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                 42: getstatic #6 <java/lang/System.out : Ljava/io/PrintStream;>
+                 45: aload_1
+                 46: iconst_0
+                 47: aaload
+                 48: iconst_1
+                 49: aaload
+                 50: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                 53: getstatic #6 <java/lang/System.out : Ljava/io/PrintStream;>
+                 56: aload_1
+                 57: bipush 9
+                 59: aaload
+                 60: iconst_5
+                 61: aaload
+                 62: invokevirtual #7 <java/io/PrintStream.println : (Ljava/lang/String;)V>
+                 65: return
+              exception_table_length : 0
+              attributes_count : 1
+              [0] LineNumberTable
+                    attribute_name_index     : #13 <LineNumberTable>
+                    attribute_length         : 34
+                    line_number_table_length : 8
+                      Nr.  start_pc  line_number
+                      [0]         0            8
+                      [1]         9            9
+                      [2]        16           10
+                      [3]        23           11
+                      [4]        31           12
+                      [5]        42           13
+                      [6]        53           14
+                      [7]        65           15
+
+--------------------------------------------------------------------------------
+ ATTRIBUTES (attributes_count = 1)
+--------------------------------------------------------------------------------
+  [0] SourceFile
+        attribute_name_index : #16 <SourceFile>
+        attribute_length     : 2
+        sourcefile_index     : #17 <multi.java>
+
+================================================================================

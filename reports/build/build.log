@@ -1,0 +1,48 @@
+# g++: g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+# clang++: Ubuntu clang version 21.1.8 (6ubuntu1)
+# data: 2026-10-31T16:50:10-03:00
+mkdir -p build/release
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -O2 -Iinclude -c src/atributos.cpp -o build/release/atributos.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -O2 -Iinclude -c src/class_file.cpp -o build/release/class_file.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -O2 -Iinclude -c src/constant_pool.cpp -o build/release/constant_pool.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -O2 -Iinclude -c src/desmontador.cpp -o build/release/desmontador.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -O2 -Iinclude -c src/exibidor.cpp -o build/release/exibidor.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -O2 -Iinclude -c src/formatacao.cpp -o build/release/formatacao.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -O2 -Iinclude -c src/leitor_bytes.cpp -o build/release/leitor_bytes.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -O2 -Iinclude -c src/main.cpp -o build/release/main.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -O2 -Iinclude -c src/numeros_java.cpp -o build/release/numeros_java.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -O2 -Iinclude -c src/opcodes.cpp -o build/release/opcodes.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -O2 -Iinclude -c src/tipos.cpp -o build/release/tipos.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -O2 -Iinclude -c src/utf8_modificado.cpp -o build/release/utf8_modificado.o
+mkdir -p bin
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -O2 build/release/atributos.o build/release/class_file.o build/release/constant_pool.o build/release/desmontador.o build/release/exibidor.o build/release/formatacao.o build/release/leitor_bytes.o build/release/main.o build/release/numeros_java.o build/release/opcodes.o build/release/tipos.o build/release/utf8_modificado.o -o bin/jvm
+mkdir -p build/debug
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O0 -Iinclude -c src/atributos.cpp -o build/debug/atributos.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O0 -Iinclude -c src/class_file.cpp -o build/debug/class_file.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O0 -Iinclude -c src/constant_pool.cpp -o build/debug/constant_pool.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O0 -Iinclude -c src/desmontador.cpp -o build/debug/desmontador.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O0 -Iinclude -c src/exibidor.cpp -o build/debug/exibidor.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O0 -Iinclude -c src/formatacao.cpp -o build/debug/formatacao.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O0 -Iinclude -c src/leitor_bytes.cpp -o build/debug/leitor_bytes.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O0 -Iinclude -c src/main.cpp -o build/debug/main.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O0 -Iinclude -c src/numeros_java.cpp -o build/debug/numeros_java.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O0 -Iinclude -c src/opcodes.cpp -o build/debug/opcodes.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O0 -Iinclude -c src/tipos.cpp -o build/debug/tipos.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O0 -Iinclude -c src/utf8_modificado.cpp -o build/debug/utf8_modificado.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O0 build/debug/atributos.o build/debug/class_file.o build/debug/constant_pool.o build/debug/desmontador.o build/debug/exibidor.o build/debug/formatacao.o build/debug/leitor_bytes.o build/debug/main.o build/debug/numeros_java.o build/debug/opcodes.o build/debug/tipos.o build/debug/utf8_modificado.o -o bin/jvm_debug
+mkdir -p build/asan
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O1 -fno-omit-frame-pointer -fsanitize=address,undefined -fno-sanitize-recover=all -D_GLIBCXX_ASSERTIONS -Iinclude -c src/atributos.cpp -o build/asan/atributos.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O1 -fno-omit-frame-pointer -fsanitize=address,undefined -fno-sanitize-recover=all -D_GLIBCXX_ASSERTIONS -Iinclude -c src/class_file.cpp -o build/asan/class_file.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O1 -fno-omit-frame-pointer -fsanitize=address,undefined -fno-sanitize-recover=all -D_GLIBCXX_ASSERTIONS -Iinclude -c src/constant_pool.cpp -o build/asan/constant_pool.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O1 -fno-omit-frame-pointer -fsanitize=address,undefined -fno-sanitize-recover=all -D_GLIBCXX_ASSERTIONS -Iinclude -c src/desmontador.cpp -o build/asan/desmontador.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O1 -fno-omit-frame-pointer -fsanitize=address,undefined -fno-sanitize-recover=all -D_GLIBCXX_ASSERTIONS -Iinclude -c src/exibidor.cpp -o build/asan/exibidor.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O1 -fno-omit-frame-pointer -fsanitize=address,undefined -fno-sanitize-recover=all -D_GLIBCXX_ASSERTIONS -Iinclude -c src/formatacao.cpp -o build/asan/formatacao.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O1 -fno-omit-frame-pointer -fsanitize=address,undefined -fno-sanitize-recover=all -D_GLIBCXX_ASSERTIONS -Iinclude -c src/leitor_bytes.cpp -o build/asan/leitor_bytes.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O1 -fno-omit-frame-pointer -fsanitize=address,undefined -fno-sanitize-recover=all -D_GLIBCXX_ASSERTIONS -Iinclude -c src/main.cpp -o build/asan/main.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O1 -fno-omit-frame-pointer -fsanitize=address,undefined -fno-sanitize-recover=all -D_GLIBCXX_ASSERTIONS -Iinclude -c src/numeros_java.cpp -o build/asan/numeros_java.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O1 -fno-omit-frame-pointer -fsanitize=address,undefined -fno-sanitize-recover=all -D_GLIBCXX_ASSERTIONS -Iinclude -c src/opcodes.cpp -o build/asan/opcodes.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O1 -fno-omit-frame-pointer -fsanitize=address,undefined -fno-sanitize-recover=all -D_GLIBCXX_ASSERTIONS -Iinclude -c src/tipos.cpp -o build/asan/tipos.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O1 -fno-omit-frame-pointer -fsanitize=address,undefined -fno-sanitize-recover=all -D_GLIBCXX_ASSERTIONS -Iinclude -c src/utf8_modificado.cpp -o build/asan/utf8_modificado.o
+g++ -std=c++11 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -g -O1 -fno-omit-frame-pointer -fsanitize=address,undefined -fno-sanitize-recover=all -D_GLIBCXX_ASSERTIONS build/asan/atributos.o build/asan/class_file.o build/asan/constant_pool.o build/asan/desmontador.o build/asan/exibidor.o build/asan/formatacao.o build/asan/leitor_bytes.o build/asan/main.o build/asan/numeros_java.o build/asan/opcodes.o build/asan/tipos.o build/asan/utf8_modificado.o -o bin/jvm_asan
+clang++ -std=c++11 -g -O1 -fno-omit-frame-pointer -fsanitize=fuzzer,address,undefined -fno-sanitize-recover=all -Iinclude fuzz/fuzz_classfile.cpp src/atributos.cpp src/class_file.cpp src/constant_pool.cpp src/desmontador.cpp src/exibidor.cpp src/formatacao.cpp src/leitor_bytes.cpp src/numeros_java.cpp src/opcodes.cpp src/tipos.cpp src/utf8_modificado.cpp -o bin/fuzz_classfile
+EXIT=0

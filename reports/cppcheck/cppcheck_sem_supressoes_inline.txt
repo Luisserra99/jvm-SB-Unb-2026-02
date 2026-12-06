@@ -1,0 +1,4 @@
+src/class_file.cpp:33: style: The function 'nomeSuperclasse' is never used. [unusedFunction]
+src/class_file.cpp:63: style: The function 'buscarMetodo' is never used. [unusedFunction]
+src/class_file.cpp:70: style: The function 'buscarCampo' is never used. [unusedFunction]
+src/class_file.cpp:77: style: The function 'obterCode' is never used. [unusedFunction]

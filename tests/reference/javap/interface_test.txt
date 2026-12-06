@@ -1,0 +1,110 @@
+Classfile /home/luis/unb/jvm-SB-Unb-2026-02/exemplos_leitor_bytecode/interface_test.class
+  Last modified Jul 17, 2019; size 578 bytes
+  SHA-256 checksum 33a58ecf9bd577b7a1ef42f2e60ab3265ac71a05a3454aa407ca6e086901fe7e
+  Compiled from "interface_test.java"
+class interface_test
+  minor version: 0
+  major version: 52
+  flags: (0x0020) ACC_SUPER
+  this_class: #13                         // interface_test
+  super_class: #14                        // java/lang/Object
+  interfaces: 0, fields: 0, methods: 2, attributes: 1
+Constant pool:
+   #1 = Methodref          #14.#23        // java/lang/Object."<init>":()V
+   #2 = Class              #24            // soma_certo
+   #3 = Methodref          #2.#23         // soma_certo."<init>":()V
+   #4 = Class              #25            // soma_errado
+   #5 = Methodref          #4.#23         // soma_errado."<init>":()V
+   #6 = Fieldref           #26.#27        // java/lang/System.out:Ljava/io/PrintStream;
+   #7 = InterfaceMethodref #9.#28         // Somar.somar:(II)I
+   #8 = Methodref          #29.#30        // java/io/PrintStream.println:(I)V
+   #9 = Class              #31            // Somar
+  #10 = Double             3.1415d
+  #12 = Methodref          #29.#32        // java/io/PrintStream.println:(D)V
+  #13 = Class              #33            // interface_test
+  #14 = Class              #34            // java/lang/Object
+  #15 = Utf8               <init>
+  #16 = Utf8               ()V
+  #17 = Utf8               Code
+  #18 = Utf8               LineNumberTable
+  #19 = Utf8               main
+  #20 = Utf8               ([Ljava/lang/String;)V
+  #21 = Utf8               SourceFile
+  #22 = Utf8               interface_test.java
+  #23 = NameAndType        #15:#16        // "<init>":()V
+  #24 = Utf8               soma_certo
+  #25 = Utf8               soma_errado
+  #26 = Class              #35            // java/lang/System
+  #27 = NameAndType        #36:#37        // out:Ljava/io/PrintStream;
+  #28 = NameAndType        #38:#39        // somar:(II)I
+  #29 = Class              #40            // java/io/PrintStream
+  #30 = NameAndType        #41:#42        // println:(I)V
+  #31 = Utf8               Somar
+  #32 = NameAndType        #41:#43        // println:(D)V
+  #33 = Utf8               interface_test
+  #34 = Utf8               java/lang/Object
+  #35 = Utf8               java/lang/System
+  #36 = Utf8               out
+  #37 = Utf8               Ljava/io/PrintStream;
+  #38 = Utf8               somar
+  #39 = Utf8               (II)I
+  #40 = Utf8               java/io/PrintStream
+  #41 = Utf8               println
+  #42 = Utf8               (I)V
+  #43 = Utf8               (D)V
+{
+  interface_test();
+    descriptor: ()V
+    flags: (0x0000)
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 1: 0
+
+  public static void main(java.lang.String[]);
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=4, locals=4, args_size=1
+         0: new           #2                  // class soma_certo
+         3: dup
+         4: invokespecial #3                  // Method soma_certo."<init>":()V
+         7: astore_1
+         8: new           #4                  // class soma_errado
+        11: dup
+        12: invokespecial #5                  // Method soma_errado."<init>":()V
+        15: astore_2
+        16: aload_1
+        17: astore_3
+        18: getstatic     #6                  // Field java/lang/System.out:Ljava/io/PrintStream;
+        21: aload_3
+        22: iconst_2
+        23: iconst_2
+        24: invokeinterface #7,  3            // InterfaceMethod Somar.somar:(II)I
+        29: invokevirtual #8                  // Method java/io/PrintStream.println:(I)V
+        32: aload_2
+        33: astore_3
+        34: getstatic     #6                  // Field java/lang/System.out:Ljava/io/PrintStream;
+        37: aload_3
+        38: iconst_2
+        39: iconst_2
+        40: invokeinterface #7,  3            // InterfaceMethod Somar.somar:(II)I
+        45: invokevirtual #8                  // Method java/io/PrintStream.println:(I)V
+        48: getstatic     #6                  // Field java/lang/System.out:Ljava/io/PrintStream;
+        51: ldc2_w        #10                 // double 3.1415d
+        54: invokevirtual #12                 // Method java/io/PrintStream.println:(D)V
+        57: return
+      LineNumberTable:
+        line 3: 0
+        line 4: 8
+        line 6: 16
+        line 7: 18
+        line 8: 32
+        line 9: 34
+        line 10: 48
+        line 11: 57
+}
+SourceFile: "interface_test.java"

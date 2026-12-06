@@ -1,0 +1,14 @@
+# arquivo: cafebabe.class (1075122 bytes) -- NÃO é um .class: é um executável PE32 do Windows (começa com "MZ"; magic lido = 0x4D5A9000)
+# O arquivo NÃO foi executado como programa. Foi só entregue ao carregador de classes da JVM real,
+# para registrar a rejeição esperada (caso negativo: magic inválido).
+# JVM: openjdk version "25.0.4.1" 2026-08-18 OpenJDK 64-Bit Server VM (build 25.0.4.1+1-1-26.04.4-Ubuntu, mixed mode, sharing)
+# comando: timeout 10 java -cp <dir_só_com_cafebabe> cafebabe </dev/null
+# 1297780736 (decimal) = 0x4D5A9000 = bytes "MZ\x90\x00"
+# javap também falha (ver ../javap/cafebabe.txt): ele não confere o magic e quebra ao ler o pool de constantes.
+
+=== STDOUT ===
+=== STDERR ===
+Error: LinkageError occurred while loading main class cafebabe
+	java.lang.ClassFormatError: Incompatible magic value 1297780736 in class file cafebabe
+=== EXIT CODE ===
+1
