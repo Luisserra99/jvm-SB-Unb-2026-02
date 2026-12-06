@@ -1,0 +1,39 @@
+<map id="jvm::anonymous_namespace{nativos::cpp}::tratarMath" name="jvm::anonymous_namespace{nativos::cpp}::tratarMath">
+<area shape="rect" id="Node000001" title="Métodos estáticos de java/lang/Math." alt="" coords="5,232,197,275"/>
+<area shape="poly" id="edge22_Node000001_Node000001" title=" " alt="" coords="56,231,54,222,61,213,77,207,101,205,127,208,143,215,138,217,125,213,101,211,78,213,64,217,59,223,61,231"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_value.html#abd831b98773d844390701e5d844b17ac" title="Lê o valor como double." alt="" coords="268,5,413,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,231,127,190,156,139,195,87,218,63,243,42,256,36,252,40,246,46,221,67,199,90,161,142,132,193,113,233"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_value.html#a0109aa535d7a31a043e26c1bf04c505a" title="Lê o valor como float." alt="" coords="274,56,407,83"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="113,230,165,162,201,124,243,92,261,85,257,89,246,97,205,128,169,166,118,233"/>
+<area shape="rect" id="Node000008" href="$classjvm_1_1_value.html#a0ea6091d69559d1e82affdb350a58a1b" title="Lê o valor como int." alt="" coords="281,107,400,133"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="123,230,176,186,209,163,243,143,268,135,264,138,246,148,212,167,179,190,127,233"/>
+<area shape="rect" id="Node000009" href="$classjvm_1_1_value.html#ac15884492bd025c58390de9af4deddf5" title="Lê o valor como long." alt="" coords="274,157,406,184"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="151,229,244,193,271,187,266,190,246,199,154,234"/>
+<area shape="rect" id="Node000010" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#aff77d551ebb5be3a7350f5be4103a82b" title="Compara o nome e o descritor de uma chamada." alt="" coords="245,232,436,275"/>
+<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="196,251,231,252,226,255,198,256"/>
+<area shape="rect" id="Node000011" href="$classjvm_1_1_value.html#ab16b61c5298c936209eff040e9166c66" title="Cria um double." alt="" coords="262,299,419,325"/>
+<area shape="poly" id="edge14_Node000001_Node000011" title=" " alt="" coords="191,273,270,293,265,296,191,278"/>
+<area shape="rect" id="Node000013" href="$classjvm_1_1_value.html#aa5ab1e372555b8c69864652b12f000f5" title="Cria um float." alt="" coords="268,349,413,376"/>
+<area shape="poly" id="edge16_Node000001_Node000013" title=" " alt="" coords="134,273,186,305,246,335,265,344,260,344,244,340,183,309,134,278"/>
+<area shape="rect" id="Node000014" href="$classjvm_1_1_value.html#a23b86432e05d7ca0ccd9cc226634adfc" title="Cria um int." alt="" coords="275,400,406,427"/>
+<area shape="poly" id="edge18_Node000001_Node000014" title=" " alt="" coords="120,272,173,330,208,360,246,386,263,395,257,395,243,390,205,364,169,334,119,278"/>
+<area shape="rect" id="Node000015" href="$classjvm_1_1_value.html#a3e83282da49e7cb190f7f8ab785f3f63" title="Cria um long." alt="" coords="268,451,412,477"/>
+<area shape="poly" id="edge20_Node000001_Node000015" title=" " alt="" coords="113,272,135,309,164,354,202,398,246,436,257,445,251,444,243,441,198,402,160,357,130,312,112,277"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_value.html#a74180c7a2f90e028aa2c00bc59af6b29" title="Lança ErroExecucao de tipo inesperado." alt="" coords="484,81,640,108"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="397,30,437,41,519,74,514,76,435,47,398,35"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="693,44,834,87"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="640,81,681,77,676,79,642,86"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_value.html#aceade99c17039e45a0fdb3122fa303f1" title="Nome do tipo, para mensagens de erro e rastreamento." alt="" coords="688,111,839,137"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="640,103,676,110,670,111,641,109"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_value.html#a30dccc27259b07a3725e7e9fefce385a" title="Tipo do valor." alt="" coords="887,111,1002,137"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="838,121,874,123,868,125,839,127"/>
+<area shape="poly" id="edge7_Node000007_Node000003" title=" " alt="" coords="407,74,471,83,466,85,408,80"/>
+<area shape="poly" id="edge9_Node000008_Node000003" title=" " alt="" coords="399,111,471,104,466,107,401,116"/>
+<area shape="poly" id="edge11_Node000009_Node000003" title=" " alt="" coords="397,154,435,143,518,113,514,116,437,148,399,159"/>
+<area shape="poly" id="edge13_Node000010_Node000010" title=" " alt="" coords="298,231,296,222,304,213,318,207,340,205,364,208,380,216,375,217,363,213,340,211,319,213,307,217,302,223,303,232"/>
+<area shape="rect" id="Node000012" href="$classjvm_1_1_value.html#a24e953da150ccb5da466b6e2927349aa" title="Cria um valor TOP (vazio)." alt="" coords="501,375,623,401"/>
+<area shape="poly" id="edge15_Node000011_Node000012" title=" " alt="" coords="398,323,437,335,519,368,513,368,435,340,398,329"/>
+<area shape="poly" id="edge17_Node000013_Node000012" title=" " alt="" coords="413,368,488,379,483,380,413,374"/>
+<area shape="poly" id="edge19_Node000014_Node000012" title=" " alt="" coords="406,403,488,396,483,397,407,409"/>
+<area shape="poly" id="edge21_Node000015_Node000012" title=" " alt="" coords="397,448,435,436,513,408,519,407,437,441,398,453"/>
+</map>

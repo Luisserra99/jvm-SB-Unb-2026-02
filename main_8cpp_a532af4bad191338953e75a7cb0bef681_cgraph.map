@@ -1,0 +1,7 @@
+<map id="nomeParaArquivo" name="nomeParaArquivo">
+<area shape="rect" id="Node000001" title="Converte um nome de classe (&quot;pacote.Classe&quot;) em caminho relativo (&quot;pacote/Classe.class&quot;)." alt="" coords="5,29,130,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="40,29,36,21,39,11,50,5,68,3,86,5,98,14,92,14,85,10,67,8,51,10,43,15,41,20,45,29"/>
+<area shape="rect" id="Node000002" href="$main_8cpp.html#acf55d5127bac2db6f8452adcc5512c13" title="Diz se um texto termina com um sufixo." alt="" coords="178,29,270,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="130,40,165,42,159,43,130,45"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="197,28,192,21,195,11,206,5,224,3,243,5,254,15,249,14,241,10,224,8,208,10,199,15,197,20,201,30"/>
+</map>

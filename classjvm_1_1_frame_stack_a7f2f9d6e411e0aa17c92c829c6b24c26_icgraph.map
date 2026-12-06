@@ -1,0 +1,17 @@
+<map id="jvm::FrameStack::empty" name="jvm::FrameStack::empty">
+<area shape="rect" id="Node000001" title="Diz se não há frames." alt="" coords="507,63,673,89"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_interpretador.html#a4eae5b699b64eef4b57ec57fe014ede1" title="Executa o método main de uma classe." alt="" coords="336,21,459,64"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="492,60,460,56,460,51,497,59"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_interpretador.html#ab030fab262f6e9eefeaa42ed35cdc2aa" title="Retorno de método (ireturn ... return)." alt="" coords="336,88,459,131"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="497,92,460,101,459,96,492,93"/>
+<area shape="rect" id="Node000003" href="$main_8cpp.html#ab7d7f5bad824d9f23b41c987aef2520e" title="Executa o interpretador." alt="" coords="126,29,271,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="318,43,272,45,271,40,323,42"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="224,14,216,10,198,8,182,10,173,15,171,20,175,29,170,29,165,21,169,11,180,5,198,3,218,5,230,14"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title="Função principal." alt="" coords="11,29,61,56"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="109,45,62,45,60,40,112,41"/>
+<area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="63,16,55,11,36,8,19,10,10,15,8,21,14,29,9,30,3,21,6,11,17,5,36,3,57,6,68,14"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_instrucao_retorno_valor.html#a9127393e4be5a362f9126e4dda566d9f" title="Desempilha o valor de retorno e encerra o método." alt="" coords="109,84,288,127"/>
+<area shape="poly" id="edge7_Node000005_Node000006" title=" " alt="" coords="318,108,289,110,289,104,323,107"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_return.html#a5243a5be3b618a1ae75ee67ba3acc7e6" title="Encerra o método sem valor de retorno." alt="" coords="125,151,272,177"/>
+<area shape="poly" id="edge8_Node000005_Node000007" title=" " alt="" coords="324,130,251,153,249,147,319,131"/>
+</map>

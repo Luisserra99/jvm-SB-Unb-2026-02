@@ -1,0 +1,8 @@
+<map id="jvm::exigirBytes" name="jvm::exigirBytes">
+<area shape="rect" id="Node000001" title="Confere se ainda há bytes bytes de bytecode a partir do pc atual." alt="" coords="231,43,346,69"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="320,27,310,24,288,21,268,23,257,28,255,33,260,43,255,41,249,34,253,24,267,18,288,16,312,19,325,28"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_lookupswitch.html#a52f57f73da6e6e596dc3daa84e51b6cb" title="Executa o lookupswitch." alt="" coords="25,5,163,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="212,46,164,40,164,34,218,44"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_tableswitch.html#a0c4857fcf440dec339fa1f7ff2c80102" title="Executa o tableswitch." alt="" coords="5,72,183,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="218,67,183,75,183,69,212,67"/>
+</map>

@@ -1,0 +1,20 @@
+<map id="jvm::ArquivoMemoria::escreverU8" name="jvm::ArquivoMemoria::escreverU8">
+<area shape="rect" id="Node000001" title="Grava 8 bytes big&#45;endian." alt="" coords="5,131,150,173"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_arquivo_memoria.html#a002fd82f6f2a070ddd7348bef8e6669d" title="Copia bytes da memória para a região." alt="" coords="198,131,342,173"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="150,149,185,151,180,153,150,155"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_arquivo_memoria.html#ad2c4b677464fabc23b7f4a2f36d40937" title="Garante que a página pagina está numa moldura e devolve a moldura." alt="" coords="390,72,534,115"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="341,128,373,120,378,119,342,133"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_arquivo_memoria.html#a1f193ddd4d489fe5a65aca86b7490a6f" title="Escrita direta no arquivo (sem cache)." alt="" coords="775,83,919,125"/>
+<area shape="poly" id="edge10_Node000002_Node000005" title=" " alt="" coords="342,148,517,142,726,124,757,122,762,121,727,129,518,147,343,154"/>
+<area shape="rect" id="Node000008" href="$classjvm_1_1_arquivo_memoria.html#a462351489b545a9893f968ff474aa5c1" title="Confere que [offset, offset+n) está dentro da região em uso." alt="" coords="775,160,919,203"/>
+<area shape="poly" id="edge8_Node000002_Node000008" title=" " alt="" coords="343,162,390,168,588,179,762,183,756,183,588,184,390,173,343,167"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_arquivo_memoria.html#a7289330d34e7a53d884a068ae7cdf861" title="Grava uma moldura suja no arquivo." alt="" coords="582,72,727,115"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="534,91,570,93,564,94,535,96"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_arquivo_memoria.html#a50933aa55a5f6d4213eaff210f61e9d0" title="Leitura direta do arquivo (sem cache)." alt="" coords="582,5,727,48"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="525,69,574,54,579,53,526,74"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="727,95,762,99,757,99,727,100"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="967,83,1107,125"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="920,101,954,104,948,104,920,107"/>
+<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="727,34,819,48,920,68,954,79,949,79,918,73,818,54,727,39"/>
+<area shape="poly" id="edge9_Node000008_Node000006" title=" " alt="" coords="901,157,966,132,972,131,902,162"/>
+</map>

@@ -1,0 +1,26 @@
+<map id="include/interpretador.hpp" name="include/interpretador.hpp">
+<area shape="rect" id="Node000001" title="Interpretador: laço de execução, exceções Java e serviços usados pelas instruções." alt="" coords="592,5,756,32"/>
+<area shape="rect" id="Node000002" href="$instr__objetos_8hpp.html" title="Instruções de objetos e métodos: returns, get/put field/static, invokes e new." alt="" coords="16,80,182,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="577,35,183,84,182,79,577,29"/>
+<area shape="rect" id="Node000004" href="$nativos_8hpp.html" title="Biblioteca Java simulada: String, StringBuilder/StringBuffer, PrintStream (print e println),..." alt="" coords="267,80,400,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="597,36,394,82,393,77,602,35"/>
+<area shape="rect" id="Node000005" href="$interpretador_8cpp.html" title="Laço de execução, tratamento de exceções, invocação de métodos, campos e inicialização de classes." alt="" coords="172,155,312,181"/>
+<area shape="poly" id="edge11_Node000001_Node000005" title=" " alt="" coords="574,22,487,28,392,38,309,55,278,67,257,82,247,98,242,118,242,155,237,153,236,117,242,96,253,78,276,63,308,50,391,33,486,23,579,20"/>
+<area shape="rect" id="Node000007" href="$instr__aritmetica_8cpp.html" title="Implementação das instruções aritméticas e lógicas (opcodes 0x60 a 0x83)." alt="" coords="424,80,582,107"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="633,38,534,82,532,77,627,39"/>
+<area shape="rect" id="Node000008" href="$instr__arrays_8cpp.html" title="Implementação das instruções de arrays e de registrarArrays()." alt="" coords="606,80,742,107"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="676,46,676,81,672,78,672,50"/>
+<area shape="rect" id="Node000009" href="$instr__constantes_8cpp.html" title="Implementação da família &quot;constantes e pilha&quot; e de registrarConstantes()." alt="" coords="766,80,931,107"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="719,36,821,79,815,79,718,41"/>
+<area shape="rect" id="Node000010" href="$instr__excecoes_8cpp.html" title="Instrução de lançamento explícito de exceção." alt="" coords="954,80,1111,107"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="752,33,972,79,967,80,751,38"/>
+<area shape="rect" id="Node000011" href="$instr__tipos_8cpp.html" title="Verificação de tipos de referência para checkcast, instanceof e aastore." alt="" coords="1135,80,1263,107"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="771,30,1124,77,1137,82,1132,82,1123,83,771,35"/>
+<area shape="rect" id="Node000012" href="$main_8cpp.html" title="Ponto de entrada: linha de comando do leitor&#45;exibidor (e, no futuro, do interpretador)." alt="" coords="1287,80,1383,107"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="771,24,1002,44,1276,77,1289,82,1284,82,1275,83,1001,49,771,29"/>
+<area shape="rect" id="Node000003" href="$instr__objetos_8cpp.html" title="Implementação das instruções de objetos e métodos e de registrarObjetos()." alt="" coords="5,155,148,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="93,120,83,156,78,153,88,123"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="309,116,259,157,256,152,303,117"/>
+<area shape="rect" id="Node000006" href="$nativos_8cpp.html" title="Implementação da biblioteca Java simulada (ver nativos.hpp)." alt="" coords="336,155,446,181"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="354,117,384,155,379,153,352,121"/>
+</map>

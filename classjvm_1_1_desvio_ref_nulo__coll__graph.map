@@ -1,0 +1,5 @@
+<map id="jvm::DesvioRefNulo" name="jvm::DesvioRefNulo">
+<area shape="rect" id="Node000001" title="Base dos desvios que comparam uma referência com null (ifnull, ifnonnull)." alt="" coords="5,80,145,107"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="23,5,127,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="77,46,78,80,72,79,73,50"/>
+</map>

@@ -1,0 +1,10 @@
+<map id="jvm::anonymous_namespace{instr_aritmetica::cpp}::shiftAritmeticoInt" name="jvm::anonymous_namespace{instr_aritmetica::cpp}::shiftAritmeticoInt">
+<area shape="rect" id="Node000001" title="Deslocamento aritmético à direita de 32 bits (&gt;&gt; do Java)." alt="" coords="5,83,197,141"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="54,82,55,72,64,63,79,58,101,56,126,59,143,68,138,69,125,64,101,61,80,63,66,68,60,74,59,83"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03.html#aa09339155c756a40daf38ebe87fe7b66" title="Bits de um int32_t como uint32_t." alt="" coords="245,29,436,88"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="196,88,232,82,227,84,198,93"/>
+<area shape="rect" id="Node000003" href="$namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03.html#a62bb59fe1e65aeddf0501e0ebc1ad950" title="Reinterpreta 32 bits sem sinal como int32_t (complemento de 2)." alt="" coords="245,136,436,195"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="197,131,232,140,226,141,197,136"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="294,28,294,19,303,10,318,5,340,3,366,5,383,15,377,15,364,11,340,8,319,10,306,15,299,21,298,30"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="294,134,294,125,303,117,318,111,340,109,366,112,383,122,377,121,364,117,340,115,319,117,306,121,299,128,298,137"/>
+</map>

@@ -1,0 +1,31 @@
+<map id="jvm::Frame::pushDouble" name="jvm::Frame::pushDouble">
+<area shape="rect" id="Node000001" title="Empilha um double." alt="" coords="455,317,619,344"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_interpretador.html#a387a469f6c0e72d4dd4f4132702b7157" title="Empilha uma constante do pool (ldc, ldc_w, ldc2_w)." alt="" coords="236,48,372,91"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="525,302,509,260,484,207,449,152,429,127,405,105,374,86,373,81,409,101,433,123,454,149,489,204,514,258,530,304"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_dadd.html#acb9006419012f0c23295a96bafc7a529" title="Executa dadd sobre a pilha de operandos do frame atual." alt="" coords="235,115,374,141"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="521,303,503,270,477,229,445,189,406,156,375,141,374,136,408,151,448,186,482,226,508,267,526,304"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_ddiv.html#a93e119aa553b85fd242c4343c056d586" title="Executa ddiv sobre a pilha de operandos do frame atual." alt="" coords="237,165,372,192"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="514,305,469,255,439,229,406,206,373,193,372,187,408,202,442,224,472,251,519,305"/>
+<area shape="rect" id="Node000008" href="$classjvm_1_1_dmul.html#a92867ac8a6c21eb5e1500fe1d285ad2f" title="Executa dmul sobre a pilha de operandos do frame atual." alt="" coords="235,216,374,243"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="502,309,458,283,406,257,374,246,373,241,408,252,461,278,507,308"/>
+<area shape="rect" id="Node000009" href="$classjvm_1_1_dneg.html#a6bf728c061cee2d875a72893aa4db885" title="Executa dneg sobre a pilha de operandos do frame atual." alt="" coords="235,267,374,293"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="455,314,369,297,369,291,460,313"/>
+<area shape="rect" id="Node000010" href="$classjvm_1_1_drem.html#a31314083c9d681acb746fa566b71b5c3" title="Executa drem sobre a pilha de operandos do frame atual." alt="" coords="234,317,374,344"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="437,332,376,333,374,328,442,330"/>
+<area shape="rect" id="Node000011" href="$classjvm_1_1_dsub.html#a04545af018be1de0636ec546a28720c0" title="Executa dsub sobre a pilha de operandos do frame atual." alt="" coords="235,368,374,395"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="455,349,370,370,368,365,460,347"/>
+<area shape="rect" id="Node000012" href="$classjvm_1_1_f2d.html#a49d843c04463077bf5f0e7c10163f2dc" title="Desempilha um float e empilha o double equivalente." alt="" coords="239,419,370,445"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="507,352,461,383,408,409,371,421,369,416,406,404,458,378,502,354"/>
+<area shape="rect" id="Node000013" href="$classjvm_1_1_i2d.html#a63b63a2f219222af8ef4efe6423065d8" title="Desempilha um int e empilha o double equivalente." alt="" coords="241,469,368,496"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="519,355,472,410,442,437,408,460,369,475,367,470,406,455,439,433,469,406,514,358"/>
+<area shape="rect" id="Node000014" href="$classjvm_1_1_instrucao_constante_double.html#a17ff513ae39bac008bbf1d1cbeadee0a" title="Executa dconst_&lt;d&gt;." alt="" coords="202,520,407,563"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="525,357,480,434,448,475,409,510,389,522,387,517,405,506,444,471,476,431,521,360"/>
+<area shape="rect" id="Node000015" href="$classjvm_1_1_l2d.html#aad041992624fd652093fc5b421bbbed7" title="Desempilha um long e empilha o double mais próximo." alt="" coords="240,587,369,613"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="531,357,517,407,492,466,457,526,434,553,409,577,390,588,370,595,369,590,388,583,405,573,430,549,452,523,487,464,512,406,527,361"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_ldc2_w.html#afcfab04c6e35f91ef124cae95ce6b463" title="Executa ldc2_w." alt="" coords="5,5,154,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="219,52,143,35,141,30,223,49"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_ldc.html#a8b41f9f3d206a2d0c5135c435dc3f403" title="Executa ldc." alt="" coords="15,56,144,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="218,71,146,72,143,67,222,68"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_ldc_w.html#ac16a3a0deed9166bf1efe8fb0995c8cf" title="Executa ldc_w." alt="" coords="9,107,150,133"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="219,90,144,108,141,104,223,86"/>
+</map>

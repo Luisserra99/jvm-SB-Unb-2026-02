@@ -1,0 +1,198 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência do Arquivo include/nativos.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('nativos_8hpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência do Arquivo nativos.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Biblioteca Java simulada: String, StringBuilder/StringBuffer, PrintStream (print e println), System, Math, classes empacotadoras (Integer...) e exceções.  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &lt;cstddef&gt;</code><br />
+<code>#include &lt;cstdio&gt;</code><br />
+<code>#include &quot;<a class="el" href="frame_8hpp_source.html">frame.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="interpretador_8hpp_source.html">interpretador.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="tipos_8hpp_source.html">tipos.hpp</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependência de inclusões para nativos.hpp:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="nativos_8hpp__incl.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+</div><div class="textblock"><div class="dynheader">
+Este grafo mostra quais arquivos estão direta ou indiretamente relacionados com esse arquivo:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="nativos_8hpp__dep__incl.svg" width="286" height="112"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="nativos_8hpp_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Componentes</h2></td></tr>
+<tr class="memitem:jvm_3A_3ADestinoTexto" id="r_jvm_3A_3ADestinoTexto"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_destino_texto.html">jvm::DestinoTexto</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destino de texto produzido unidade UTF-16 por unidade.  <a href="classjvm_1_1_destino_texto.html#details">Mais...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:jvm" id="r_jvm"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html">jvm</a></td></tr>
+<tr class="memdesc:namespacejvm"><td class="mdescLeft">&#160;</td><td class="mdescRight">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador). <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:a77c53dba6f7eec6b4cae0980d3db11cc" id="r_a77c53dba6f7eec6b4cae0980d3db11cc"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a77c53dba6f7eec6b4cae0980d3db11cc">jvm::executarNativo</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="classjvm_1_1_frame.html">Frame</a> &amp;f, const char *classe, const char *nome, const char *descritor, <a class="el" href="namespacejvm.html#ae67151fd471eabd734c5acc08cbf3175">TipoInvocacao</a> tipo)</td></tr>
+<tr class="memdesc:a77c53dba6f7eec6b4cae0980d3db11cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Executa um método da API simulada.  <br /></td></tr>
+<tr class="memitem:a872b9a2c93a54576161c68a7ee9437f7" id="r_a872b9a2c93a54576161c68a7ee9437f7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a872b9a2c93a54576161c68a7ee9437f7">jvm::proximoCodePointUtf8</a> (const char *s, std::size_t n, std::size_t &amp;pos, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> &amp;cp)</td></tr>
+<tr class="memdesc:a872b9a2c93a54576161c68a7ee9437f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Decodifica o próximo code point de um texto UTF-8.  <br /></td></tr>
+<tr class="memitem:af6e03ea759729f5049d57b7b22a39881" id="r_af6e03ea759729f5049d57b7b22a39881"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#af6e03ea759729f5049d57b7b22a39881">jvm::stringIgualUtf8</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref, const char *utf8, std::size_t n)</td></tr>
+<tr class="memdesc:af6e03ea759729f5049d57b7b22a39881"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compara uma String simulada com um texto UTF-8.  <br /></td></tr>
+<tr class="memitem:a2b390160e156bcaf466903fefd7f18c6" id="r_a2b390160e156bcaf466903fefd7f18c6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a2b390160e156bcaf466903fefd7f18c6">jvm::escreverString</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref, std::FILE *saida)</td></tr>
+<tr class="memdesc:a2b390160e156bcaf466903fefd7f18c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Escreve o conteúdo de uma String simulada num arquivo, em UTF-8.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Biblioteca Java simulada: String, StringBuilder/StringBuffer, PrintStream (print e println), System, Math, classes empacotadoras (Integer...) e exceções. </p>
+<p>Pela regra da disciplina, só java/lang/Object pode vir da API Java; as demais classes da API usadas pelos programas são simuladas aqui. Os objetos simulados ficam na área de objetos, como os do usuário:</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Classe  </th><th class="markdownTableHeadNone">Slots  </th><th class="markdownTableHeadNone">Conteúdo  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">java/lang/String  </td><td class="markdownTableBodyNone">1  </td><td class="markdownTableBodyNone">slot 0: char[] com o texto (UTF-16)  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">java/lang/StringBuilder, StringBuffer  </td><td class="markdownTableBodyNone">2  </td><td class="markdownTableBodyNone">slot 0: char[] (capacidade); slot 1: int com o tamanho  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">java/lang/Throwable e subclasses  </td><td class="markdownTableBodyNone">1  </td><td class="markdownTableBodyNone">slot 0: String com a mensagem (getMessage())  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">java/lang/Integer, Short, Byte, Character, Boolean, Float  </td><td class="markdownTableBodyNone">1  </td><td class="markdownTableBodyNone">slot 0: o valor  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">java/lang/Long, Double  </td><td class="markdownTableBodyNone">2  </td><td class="markdownTableBodyNone">slots 0-1: o valor  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">java/io/PrintStream  </td><td class="markdownTableBodyNone">1  </td><td class="markdownTableBodyNone">slot 0: 1 = System.out, 2 = System.err  </td></tr>
+</table>
+<p>Textos são produzidos unidade UTF-16 por unidade para um DestinoTexto (o console, em UTF-8, ou um StringBuilder na área de objetos), sem montar strings em memória. </p>
+
+<p class="definition">Definição no arquivo <a class="el" href="nativos_8hpp_source.html">nativos.hpp</a>.</p>
+</div></div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="nativos_8hpp.html">nativos.hpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

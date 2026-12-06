@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['new_0',['New',['../classjvm_1_1_new.html#a005ae1fb2def2a38b5647f3a06cee156',1,'jvm::New']]],
+  ['newarray_1',['Newarray',['../classjvm_1_1_newarray.html#a37ec4be61b8f24290daa20e75ed68eea',1,'jvm::Newarray']]],
+  ['nomeclasse_2',['nomeClasse',['../structjvm_1_1_class_file.html#a8ff6c740d2776525da10e6d34336da22',1,'jvm::ClassFile']]],
+  ['nomeclassecp_3',['nomeClasseCp',['../classjvm_1_1_interpretador.html#a7e0381772cc7b417f039bb79b195cf7c',1,'jvm::Interpretador']]],
+  ['nomeclasseexato_4',['nomeClasseExato',['../namespacejvm.html#a06f5eaa27debeddb8a4aec09f2af57c7',1,'jvm']]],
+  ['nomeclassejava_5',['nomeClasseJava',['../classjvm_1_1_aastore.html#a4b3f34f32f301723e1bdd0295748127d',1,'jvm::Aastore']]],
+  ['nomecompontos_6',['nomeComPontos',['../namespacejvm.html#a527e722bbf0b4d5be68e9c164a61cfad',1,'jvm']]],
+  ['nomecurtotag_7',['nomeCurtoTag',['../namespacejvm.html#aa5f09ffe1a548a39b5472304f1d6638a',1,'jvm']]],
+  ['nomeestruturatag_8',['nomeEstruturaTag',['../namespacejvm.html#a06409c608cc9a12fb06cba32b29ec142',1,'jvm']]],
+  ['nomemetodo_9',['nomeMetodo',['../classjvm_1_1_area_metodos.html#a0fd8bcaac736fc95599dea61818c529f',1,'jvm::AreaMetodos']]],
+  ['nomeparaarquivo_10',['nomeParaArquivo',['../main_8cpp.html#a532af4bad191338953e75a7cb0bef681',1,'main.cpp']]],
+  ['nomereferencekind_11',['nomeReferenceKind',['../namespacejvm.html#a28a63e868331632d89af2f8c8b1f4eac',1,'jvm']]],
+  ['nomesflags_12',['nomesFlags',['../namespacejvm.html#a9ad0af9a53e5a9982f26580339eb9663',1,'jvm']]],
+  ['nomesimples_13',['nomeSimples',['../namespacejvm.html#adccda7a21170b276af103105d48f2667',1,'jvm']]],
+  ['nomesuperclasse_14',['nomeSuperclasse',['../structjvm_1_1_class_file.html#a91bc8cfcba4f6b5ba8296f69fa36190a',1,'jvm::ClassFile']]],
+  ['nometipoarray_15',['nomeTipoArray',['../namespacejvm.html#a47c4f964d644568af165cef1cf820566',1,'jvm']]],
+  ['nometipoframe_16',['nomeTipoFrame',['../namespacejvm.html#af2b6e0be14e0c968da919a64ac469dda',1,'jvm']]],
+  ['nomeversaojava_17',['nomeVersaoJava',['../namespacejvm.html#aa7511d730e83f88448a6e0a3452c7472',1,'jvm']]],
+  ['nop_18',['Nop',['../classjvm_1_1_nop.html#ab0599e6baf98c30d446fad99f93f643c',1,'jvm::Nop']]],
+  ['novaentrada_19',['novaEntrada',['../classjvm_1_1_area_metodos.html#ae3662c3af9c29002b6f7f784aea6bd11',1,'jvm::AreaMetodos']]],
+  ['novoarray_20',['novoArray',['../classjvm_1_1_area_objetos.html#a38e2786944cb423fdee3f6598ebb1609',1,'jvm::AreaObjetos::novoArray()'],['../classjvm_1_1_interpretador.html#a7e0a2ddc7fb3bbf915b285fcf6979594',1,'jvm::Interpretador::novoArray()']]],
+  ['novobuilder_21',['novoBuilder',['../namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#aade8f0bb982613147d8bbe24fd5c0999',1,'jvm::anonymous_namespace{nativos.cpp}']]],
+  ['novoobjeto_22',['novoObjeto',['../classjvm_1_1_area_objetos.html#a7c0a218c1a99b5b4e64cd45039244489',1,'jvm::AreaObjetos']]]
+];

@@ -1,0 +1,14 @@
+<map id="jvm::resolverMembro" name="jvm::resolverMembro">
+<area shape="rect" id="Node000001" title="Resolve os textos de uma referência a membro." alt="" coords="389,47,532,73"/>
+<area shape="poly" id="edge6_Node000001_Node000001" title=" " alt="" coords="490,31,481,28,461,25,442,27,432,32,429,37,434,47,429,45,424,38,428,28,440,22,461,20,482,23,495,32"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_interpretador.html#ab5ba154d51b9d8841538f81b2a6012c0" title="getstatic, putstatic, getfield e putfield." alt="" coords="218,5,341,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="371,44,342,41,341,35,377,44"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_interpretador.html#a3fdeed1423d8560afb4e723193c6e6e2" title="invokevirtual, invokespecial, invokestatic e invokeinterface." alt="" coords="218,72,341,115"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="371,77,342,85,341,79,377,75"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao_campo.html#a092e5bd09d776ab3537b427d83d65f7d" title="Lê o índice do Fieldref e delega o acesso ao núcleo." alt="" coords="14,5,161,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="200,28,162,29,160,24,205,25"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_instrucao_invocacao.html#a9f3608ed482bf3efabcc92b1e2f0e0f7" title="Lê o índice do Methodref e delega a invocação ao núcleo." alt="" coords="5,72,170,115"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="200,94,171,96,170,91,205,93"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_invokeinterface.html#a9027e92a04bb4fa0103ff2253f41dad3" title="Lê os três operandos e delega a invocação ao núcleo." alt="" coords="18,139,157,181"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="205,119,152,141,150,136,200,121"/>
+</map>

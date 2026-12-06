@@ -1,0 +1,12 @@
+<map id="jvm::registrarConversoes" name="jvm::registrarConversoes">
+<area shape="rect" id="Node000001" title="Registra as conversões (0x85&#45;0x93) e lcmp/fcmpl/fcmpg/dcmpl/dcmpg." alt="" coords="5,72,173,99"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="54,72,48,63,52,54,66,47,89,45,114,48,128,56,123,57,112,53,89,51,67,53,56,57,53,63,59,71"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975" title="Registra uma instrução no índice do seu opcode." alt="" coords="221,64,370,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,83,208,85,202,86,174,88"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="438,5,578,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="370,62,420,51,425,50,371,67"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="418,72,597,99"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="370,83,405,85,400,86,371,88"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="430,123,585,149"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="371,101,437,119,432,119,370,106"/>
+</map>

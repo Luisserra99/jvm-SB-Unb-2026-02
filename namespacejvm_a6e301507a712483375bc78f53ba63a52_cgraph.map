@@ -1,0 +1,17 @@
+<map id="jvm::formatarFlags" name="jvm::formatarFlags">
+<area shape="rect" id="Node000001" title="Formata access_flags como &quot;0x0021 [public super]&quot;." alt="" coords="5,67,136,93"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="40,66,35,58,39,48,51,42,71,40,91,43,104,51,99,52,90,48,70,45,53,47,43,52,41,57,46,66"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#aecfbbd12381aa0e092a49c517fff2067" title="Formata um número em hexadecimal maiúsculo com prefixo &quot;0x&quot;." alt="" coords="395,29,466,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="136,70,183,65,381,45,378,50,184,71,137,76"/>
+<area shape="rect" id="Node000004" href="$namespacejvm.html#a9ad0af9a53e5a9982f26580339eb9663" title="Traduz access_flags para os nomes das flags." alt="" coords="184,104,305,131"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="136,91,171,101,166,101,135,97"/>
+<area shape="poly" id="edge5_Node000002_Node000002" title=" " alt="" coords="401,28,396,21,400,11,412,5,431,3,451,5,463,14,458,14,449,10,431,8,413,10,404,15,402,20,406,30"/>
+<area shape="rect" id="Node000003" href="$namespacejvm.html#aa091d5ad5f2efe73afdc7ddb1bbd69cc" title="Quantidade de dígitos decimais de um número." alt="" coords="556,29,645,56"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="466,40,544,42,538,43,467,45"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="571,28,566,21,570,11,581,5,601,3,621,5,633,15,628,14,619,10,600,8,583,10,574,15,571,20,576,30"/>
+<area shape="poly" id="edge7_Node000004_Node000002" title=" " alt="" coords="273,101,352,66,378,59,383,57,354,70,274,106"/>
+<area shape="poly" id="edge8_Node000004_Node000004" title=" " alt="" coords="214,102,209,95,213,86,225,80,244,77,265,80,278,89,272,88,264,85,244,83,226,85,217,89,214,95,219,105"/>
+<area shape="rect" id="Node000005" href="$namespacejvm.html#aec33b5bcdc8758148cf7227e4263acb8" title="Escolhe a tabela de flags de um contexto." alt="" coords="353,104,508,131"/>
+<area shape="poly" id="edge9_Node000004_Node000005" title=" " alt="" coords="305,115,340,117,335,117,305,120"/>
+<area shape="poly" id="edge10_Node000005_Node000005" title=" " alt="" coords="401,102,396,95,400,86,412,80,431,77,451,80,463,89,458,88,449,85,431,83,413,85,404,89,402,95,406,105"/>
+</map>

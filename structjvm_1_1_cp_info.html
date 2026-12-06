@@ -1,0 +1,685 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência da Estrutura jvm::CpInfo</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('structjvm_1_1_cp_info.html','','structjvm_1_1_cp_info-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência da Estrutura jvm::CpInfo</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Uma entrada do constant pool (cp_info), com os campos de todas as tags.  
+ <a href="#details">Mais...</a></p>
+
+<p><code>#include &lt;<a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>&gt;</code></p>
+<div class="dynheader">
+Diagrama de colaboração para jvm::CpInfo:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structjvm_1_1_cp_info__coll__graph.svg" width="259" height="228"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legenda</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Membros Públicos</h2></td></tr>
+<tr class="memitem:a8c9ea33a95636d1195f2711be2e40111" id="r_a8c9ea33a95636d1195f2711be2e40111"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a8c9ea33a95636d1195f2711be2e40111">CpInfo</a> ()</td></tr>
+<tr class="memdesc:a8c9ea33a95636d1195f2711be2e40111"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria uma entrada vazia (tag inválida, todos os campos zerados).  <br /></td></tr>
+<tr class="memitem:a2ebc4e02d5dffcf9627363005ba67efa" id="r_a2ebc4e02d5dffcf9627363005ba67efa"><td class="memItemLeft">std::int32_t&#160;</td><td class="memItemRight"><a class="el" href="#a2ebc4e02d5dffcf9627363005ba67efa">valorInteger</a> () const</td></tr>
+<tr class="memdesc:a2ebc4e02d5dffcf9627363005ba67efa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Valor de um CONSTANT_Integer.  <br /></td></tr>
+<tr class="memitem:a2f12c41cb32e2b1194353a230754d49a" id="r_a2f12c41cb32e2b1194353a230754d49a"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a2f12c41cb32e2b1194353a230754d49a">valorFloat</a> () const</td></tr>
+<tr class="memdesc:a2f12c41cb32e2b1194353a230754d49a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Valor de um CONSTANT_Float.  <br /></td></tr>
+<tr class="memitem:a82cc2ea1c2bfb237a152e599b762a5cb" id="r_a82cc2ea1c2bfb237a152e599b762a5cb"><td class="memItemLeft">std::int64_t&#160;</td><td class="memItemRight"><a class="el" href="#a82cc2ea1c2bfb237a152e599b762a5cb">valorLong</a> () const</td></tr>
+<tr class="memdesc:a82cc2ea1c2bfb237a152e599b762a5cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Valor de um CONSTANT_Long.  <br /></td></tr>
+<tr class="memitem:a7809a0d50e44b490d8d8026f1b575e27" id="r_a7809a0d50e44b490d8d8026f1b575e27"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a7809a0d50e44b490d8d8026f1b575e27">valorDouble</a> () const</td></tr>
+<tr class="memdesc:a7809a0d50e44b490d8d8026f1b575e27"><td class="mdescLeft">&#160;</td><td class="mdescRight">Valor de um CONSTANT_Double.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Atributos Públicos</h2></td></tr>
+<tr class="memitem:a41c5e53bbab2ed73e14beffa474f79c2" id="r_a41c5e53bbab2ed73e14beffa474f79c2"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>&#160;</td><td class="memItemRight"><a class="el" href="#a41c5e53bbab2ed73e14beffa474f79c2">tag</a></td></tr>
+<tr class="memitem:afee1f6ba307aa47a0f0658daa7d76df9" id="r_afee1f6ba307aa47a0f0658daa7d76df9"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#afee1f6ba307aa47a0f0658daa7d76df9">continuacao</a></td></tr>
+<tr class="memitem:a3838964f29ee77d3451c140047405273" id="r_a3838964f29ee77d3451c140047405273"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#a3838964f29ee77d3451c140047405273">offset</a></td></tr>
+<tr class="memitem:aba02f5a83d94a85428b5975c3d23e21f" id="r_aba02f5a83d94a85428b5975c3d23e21f"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#aba02f5a83d94a85428b5975c3d23e21f">nameIndex</a></td></tr>
+<tr class="memitem:abca5cc0687e53490d42c85a057a406e2" id="r_abca5cc0687e53490d42c85a057a406e2"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#abca5cc0687e53490d42c85a057a406e2">classIndex</a></td></tr>
+<tr class="memitem:afef0eee06557fbda03a5d700426bc6c4" id="r_afef0eee06557fbda03a5d700426bc6c4"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#afef0eee06557fbda03a5d700426bc6c4">nameAndTypeIndex</a></td></tr>
+<tr class="memitem:af56c8a865f8c0fa8d1b7775371e70a00" id="r_af56c8a865f8c0fa8d1b7775371e70a00"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#af56c8a865f8c0fa8d1b7775371e70a00">stringIndex</a></td></tr>
+<tr class="memitem:a187bcad15c8cc6cb317f2732e347f697" id="r_a187bcad15c8cc6cb317f2732e347f697"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#a187bcad15c8cc6cb317f2732e347f697">descriptorIndex</a></td></tr>
+<tr class="memitem:af7cfc77650454dbcf510f31dcbb650bf" id="r_af7cfc77650454dbcf510f31dcbb650bf"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#af7cfc77650454dbcf510f31dcbb650bf">bootstrapMethodAttrIndex</a></td></tr>
+<tr class="memitem:a55685926ad0e55a8c1af0ae54e77df0b" id="r_a55685926ad0e55a8c1af0ae54e77df0b"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>&#160;</td><td class="memItemRight"><a class="el" href="#a55685926ad0e55a8c1af0ae54e77df0b">referenceKind</a></td></tr>
+<tr class="memitem:aad1ba3fafeb3be0a25b377f3f9015ec4" id="r_aad1ba3fafeb3be0a25b377f3f9015ec4"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#aad1ba3fafeb3be0a25b377f3f9015ec4">referenceIndex</a></td></tr>
+<tr class="memitem:a8d6fe2d7a0b842dd975c2b19b4180dda" id="r_a8d6fe2d7a0b842dd975c2b19b4180dda"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8d6fe2d7a0b842dd975c2b19b4180dda">bytes</a></td></tr>
+<tr class="memitem:af3ef8970c46fe2fbf2c50289f4c962ba" id="r_af3ef8970c46fe2fbf2c50289f4c962ba"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="#af3ef8970c46fe2fbf2c50289f4c962ba">highBytes</a></td></tr>
+<tr class="memitem:a5e6f4a6653de940c3f07900ba25b59d5" id="r_a5e6f4a6653de940c3f07900ba25b59d5"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5e6f4a6653de940c3f07900ba25b59d5">lowBytes</a></td></tr>
+<tr class="memitem:acd3d591f1d03e37ec4fb0384dfd562e0" id="r_acd3d591f1d03e37ec4fb0384dfd562e0"><td class="memItemLeft">std::vector&lt; <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#acd3d591f1d03e37ec4fb0384dfd562e0">utf8Bytes</a></td></tr>
+<tr class="memitem:ae4a2970eedd141dfc13297f9aec9cbe9" id="r_ae4a2970eedd141dfc13297f9aec9cbe9"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#ae4a2970eedd141dfc13297f9aec9cbe9">utf8Texto</a></td></tr>
+<tr class="memitem:a6aa8da4b9ddc4dcaa046329a9a63901c" id="r_a6aa8da4b9ddc4dcaa046329a9a63901c"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6aa8da4b9ddc4dcaa046329a9a63901c">utf8Valido</a></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Uma entrada do constant pool (cp_info), com os campos de todas as tags. </p>
+<p>Em vez de uma hierarquia de classes, a entrada guarda os campos com os mesmos nomes da JVMS; cada tag usa só alguns deles (indicados em cada campo) e os demais ficam zerados. Isso mantém a estrutura copiável e fácil de comparar com a especificação. Entradas Long/Double ocupam dois índices: o segundo fica com tag = TAG_INVALIDA e continuacao = true. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8hpp_source.html#l00058">58</a> do arquivo <a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>.</p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Construtores e Destrutores</h2>
+<a id="a8c9ea33a95636d1195f2711be2e40111" name="a8c9ea33a95636d1195f2711be2e40111"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c9ea33a95636d1195f2711be2e40111">&#9670;&#160;</a></span>CpInfo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">jvm::CpInfo::CpInfo </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cria uma entrada vazia (tag inválida, todos os campos zerados). </p>
+<p>Garante que nenhum campo fica sem inicialização. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00013">13</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="constant__pool_8hpp_source.html#l00067">bootstrapMethodAttrIndex</a>, <a class="el" href="constant__pool_8hpp_source.html#l00070">bytes</a>, <a class="el" href="constant__pool_8hpp_source.html#l00063">classIndex</a>, <a class="el" href="constant__pool_8hpp_source.html#l00060">continuacao</a>, <a class="el" href="constant__pool_8hpp_source.html#l00066">descriptorIndex</a>, <a class="el" href="constant__pool_8hpp_source.html#l00071">highBytes</a>, <a class="el" href="constant__pool_8hpp_source.html#l00072">lowBytes</a>, <a class="el" href="constant__pool_8hpp_source.html#l00064">nameAndTypeIndex</a>, <a class="el" href="constant__pool_8hpp_source.html#l00062">nameIndex</a>, <a class="el" href="constant__pool_8hpp_source.html#l00061">offset</a>, <a class="el" href="constant__pool_8hpp_source.html#l00069">referenceIndex</a>, <a class="el" href="constant__pool_8hpp_source.html#l00068">referenceKind</a>, <a class="el" href="constant__pool_8hpp_source.html#l00065">stringIndex</a>, <a class="el" href="constant__pool_8hpp_source.html#l00059">tag</a>, <a class="el" href="constant__pool_8hpp_source.html#l00021">jvm::TAG_INVALIDA</a> e <a class="el" href="constant__pool_8hpp_source.html#l00075">utf8Valido</a>.</p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentação das funções</h2>
+<a id="a2ebc4e02d5dffcf9627363005ba67efa" name="a2ebc4e02d5dffcf9627363005ba67efa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ebc4e02d5dffcf9627363005ba67efa">&#9670;&#160;</a></span>valorInteger()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::int32_t jvm::CpInfo::valorInteger </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Valor de um CONSTANT_Integer. </p>
+<dl class="section return"><dt>Retorna</dt><dd>bytes reinterpretado como int32_t.</dd></dl>
+<p>Chama <a class="el" href="namespacejvm.html#a43d65cd54e6cbc3469bd2efc1648faf4" title="Reinterpreta 32 bits como int32_t (complemento de 2).">inteiroDeBits()</a>; o chamador deve conferir a tag antes. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00030">30</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="constant__pool_8hpp_source.html#l00070">bytes</a> e <a class="el" href="numeros__java_8cpp_source.html#l00014">jvm::inteiroDeBits()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00448">jvm::Interpretador::aplicarConstantValues()</a>, <a class="el" href="interpretador_8cpp_source.html#l00587">jvm::Interpretador::carregarConstante()</a>, <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00286">jvm::ConstantPool::resolver()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structjvm_1_1_cp_info_a2ebc4e02d5dffcf9627363005ba67efa_cgraph.svg" width="350" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="structjvm_1_1_cp_info_a2ebc4e02d5dffcf9627363005ba67efa_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a2f12c41cb32e2b1194353a230754d49a" name="a2f12c41cb32e2b1194353a230754d49a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f12c41cb32e2b1194353a230754d49a">&#9670;&#160;</a></span>valorFloat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float jvm::CpInfo::valorFloat </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Valor de um CONSTANT_Float. </p>
+<dl class="section return"><dt>Retorna</dt><dd>bytes reinterpretado como float IEEE 754.</dd></dl>
+<p>Chama <a class="el" href="namespacejvm.html#a38948bd03d3859f78d1db2272192e3fa" title="Reinterpreta 32 bits como float IEEE 754 (Float.intBitsToFloat).">floatDeBits()</a>; o chamador deve conferir a tag antes. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00034">34</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="constant__pool_8hpp_source.html#l00070">bytes</a> e <a class="el" href="numeros__java_8cpp_source.html#l00027">jvm::floatDeBits()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00448">jvm::Interpretador::aplicarConstantValues()</a>, <a class="el" href="interpretador_8cpp_source.html#l00587">jvm::Interpretador::carregarConstante()</a>, <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00286">jvm::ConstantPool::resolver()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structjvm_1_1_cp_info_a2f12c41cb32e2b1194353a230754d49a_cgraph.svg" width="328" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="structjvm_1_1_cp_info_a2f12c41cb32e2b1194353a230754d49a_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a82cc2ea1c2bfb237a152e599b762a5cb" name="a82cc2ea1c2bfb237a152e599b762a5cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82cc2ea1c2bfb237a152e599b762a5cb">&#9670;&#160;</a></span>valorLong()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::int64_t jvm::CpInfo::valorLong </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Valor de um CONSTANT_Long. </p>
+<dl class="section return"><dt>Retorna</dt><dd>(highBytes &lt;&lt; 32) | lowBytes como int64_t.</dd></dl>
+<p>Chama <a class="el" href="namespacejvm.html#ae54373e79329034af327a68553dfe1bd" title="Junta high_bytes e low_bytes num int64_t (CONSTANT_Long_info).">longDeBits()</a>; o chamador deve conferir a tag antes. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00038">38</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="constant__pool_8hpp_source.html#l00071">highBytes</a>, <a class="el" href="numeros__java_8cpp_source.html#l00020">jvm::longDeBits()</a> e <a class="el" href="constant__pool_8hpp_source.html#l00072">lowBytes</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00448">jvm::Interpretador::aplicarConstantValues()</a>, <a class="el" href="interpretador_8cpp_source.html#l00587">jvm::Interpretador::carregarConstante()</a>, <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00286">jvm::ConstantPool::resolver()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structjvm_1_1_cp_info_a82cc2ea1c2bfb237a152e599b762a5cb_cgraph.svg" width="327" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="structjvm_1_1_cp_info_a82cc2ea1c2bfb237a152e599b762a5cb_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a7809a0d50e44b490d8d8026f1b575e27" name="a7809a0d50e44b490d8d8026f1b575e27"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7809a0d50e44b490d8d8026f1b575e27">&#9670;&#160;</a></span>valorDouble()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double jvm::CpInfo::valorDouble </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Valor de um CONSTANT_Double. </p>
+<dl class="section return"><dt>Retorna</dt><dd>os 64 bits reinterpretados como double IEEE 754.</dd></dl>
+<p>Chama <a class="el" href="namespacejvm.html#aaa575299a02eff77e33e4b9f4c813e1e" title="Junta high_bytes e low_bytes num double IEEE 754 (Double.longBitsToDouble).">doubleDeBits()</a>; o chamador deve conferir a tag antes. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00042">42</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="numeros__java_8cpp_source.html#l00034">jvm::doubleDeBits()</a>, <a class="el" href="constant__pool_8hpp_source.html#l00071">highBytes</a> e <a class="el" href="constant__pool_8hpp_source.html#l00072">lowBytes</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00448">jvm::Interpretador::aplicarConstantValues()</a>, <a class="el" href="interpretador_8cpp_source.html#l00587">jvm::Interpretador::carregarConstante()</a>, <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00286">jvm::ConstantPool::resolver()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structjvm_1_1_cp_info_a7809a0d50e44b490d8d8026f1b575e27_cgraph.svg" width="354" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="structjvm_1_1_cp_info_a7809a0d50e44b490d8d8026f1b575e27_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Atributos</h2>
+<a id="a41c5e53bbab2ed73e14beffa474f79c2" name="a41c5e53bbab2ed73e14beffa474f79c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41c5e53bbab2ed73e14beffa474f79c2">&#9670;&#160;</a></span>tag</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> jvm::CpInfo::tag</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Tag (<a class="el" href="namespacejvm.html#a0a687be795c8c78b8b3bfdb2f98fb96e" title="Tags das entradas do constant pool aceitas para bytecode Java 2 a 8 (JVMS tabela 4....">TagConstante</a>); TAG_INVALIDA no slot 0 e nos slots de continuação. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8hpp_source.html#l00059">59</a> do arquivo <a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00448">jvm::Interpretador::aplicarConstantValues()</a>, <a class="el" href="interpretador_8cpp_source.html#l00587">jvm::Interpretador::carregarConstante()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00013">CpInfo()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00203">jvm::ConstantPool::entrada()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00214">jvm::ConstantPool::entrada()</a>, <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00158">jvm::ConstantPool::ler()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00103">jvm::ConstantPool::lerEntrada()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00240">jvm::ConstantPool::marcadorTipoErrado()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00325">jvm::ConstantPool::referencia()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00286">jvm::ConstantPool::resolver()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00272">jvm::ConstantPool::resolverMembro()</a> e <a class="el" href="interpretador_8cpp_source.html#l00648">jvm::resolverMembro()</a>.</p>
+
+</div>
+</div>
+<a id="afee1f6ba307aa47a0f0658daa7d76df9" name="afee1f6ba307aa47a0f0658daa7d76df9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afee1f6ba307aa47a0f0658daa7d76df9">&#9670;&#160;</a></span>continuacao</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool jvm::CpInfo::continuacao</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>true se este é o 2º slot de um Long/Double ("large numeric continued"). </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8hpp_source.html#l00060">60</a> do arquivo <a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="constant__pool_8cpp_source.html#l00013">CpInfo()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00203">jvm::ConstantPool::entrada()</a> e <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a>.</p>
+
+</div>
+</div>
+<a id="a3838964f29ee77d3451c140047405273" name="a3838964f29ee77d3451c140047405273"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3838964f29ee77d3451c140047405273">&#9670;&#160;</a></span>offset</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t jvm::CpInfo::offset</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Offset absoluto do byte da tag no arquivo. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8hpp_source.html#l00061">61</a> do arquivo <a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="constant__pool_8cpp_source.html#l00013">CpInfo()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00158">jvm::ConstantPool::ler()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00103">jvm::ConstantPool::lerEntrada()</a>.</p>
+
+</div>
+</div>
+<a id="aba02f5a83d94a85428b5975c3d23e21f" name="aba02f5a83d94a85428b5975c3d23e21f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba02f5a83d94a85428b5975c3d23e21f">&#9670;&#160;</a></span>nameIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::CpInfo::nameIndex</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Class, NameAndType: índice do Utf8 com o nome. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8hpp_source.html#l00062">62</a> do arquivo <a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="constant__pool_8cpp_source.html#l00013">CpInfo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00103">jvm::ConstantPool::lerEntrada()</a>, <a class="el" href="interpretador_8cpp_source.html#l00438">jvm::Interpretador::nomeClasseCp()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00156">jvm::nomeClasseExato()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00256">jvm::ConstantPool::resolverClasse()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00272">jvm::ConstantPool::resolverMembro()</a>, <a class="el" href="interpretador_8cpp_source.html#l00648">jvm::resolverMembro()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00264">jvm::ConstantPool::resolverNomeETipo()</a> e <a class="el" href="interpretador_8cpp_source.html#l00287">jvm::Interpretador::tratarExcecao()</a>.</p>
+
+</div>
+</div>
+<a id="abca5cc0687e53490d42c85a057a406e2" name="abca5cc0687e53490d42c85a057a406e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abca5cc0687e53490d42c85a057a406e2">&#9670;&#160;</a></span>classIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::CpInfo::classIndex</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Fieldref, Methodref, InterfaceMethodref: índice da Class. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8hpp_source.html#l00063">63</a> do arquivo <a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="constant__pool_8cpp_source.html#l00013">CpInfo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00103">jvm::ConstantPool::lerEntrada()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00272">jvm::ConstantPool::resolverMembro()</a> e <a class="el" href="interpretador_8cpp_source.html#l00648">jvm::resolverMembro()</a>.</p>
+
+</div>
+</div>
+<a id="afef0eee06557fbda03a5d700426bc6c4" name="afef0eee06557fbda03a5d700426bc6c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afef0eee06557fbda03a5d700426bc6c4">&#9670;&#160;</a></span>nameAndTypeIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::CpInfo::nameAndTypeIndex</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Fieldref, Methodref, InterfaceMethodref, InvokeDynamic: índice do NameAndType. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8hpp_source.html#l00064">64</a> do arquivo <a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="constant__pool_8cpp_source.html#l00013">CpInfo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00103">jvm::ConstantPool::lerEntrada()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00286">jvm::ConstantPool::resolver()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00272">jvm::ConstantPool::resolverMembro()</a> e <a class="el" href="interpretador_8cpp_source.html#l00648">jvm::resolverMembro()</a>.</p>
+
+</div>
+</div>
+<a id="af56c8a865f8c0fa8d1b7775371e70a00" name="af56c8a865f8c0fa8d1b7775371e70a00"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af56c8a865f8c0fa8d1b7775371e70a00">&#9670;&#160;</a></span>stringIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::CpInfo::stringIndex</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>String: índice do Utf8 com o texto. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8hpp_source.html#l00065">65</a> do arquivo <a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00448">jvm::Interpretador::aplicarConstantValues()</a>, <a class="el" href="interpretador_8cpp_source.html#l00587">jvm::Interpretador::carregarConstante()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00013">CpInfo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00103">jvm::ConstantPool::lerEntrada()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00286">jvm::ConstantPool::resolver()</a>.</p>
+
+</div>
+</div>
+<a id="a187bcad15c8cc6cb317f2732e347f697" name="a187bcad15c8cc6cb317f2732e347f697"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a187bcad15c8cc6cb317f2732e347f697">&#9670;&#160;</a></span>descriptorIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::CpInfo::descriptorIndex</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>NameAndType, MethodType: índice do Utf8 com o descritor. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8hpp_source.html#l00066">66</a> do arquivo <a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="constant__pool_8cpp_source.html#l00013">CpInfo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00103">jvm::ConstantPool::lerEntrada()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00286">jvm::ConstantPool::resolver()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00272">jvm::ConstantPool::resolverMembro()</a>, <a class="el" href="interpretador_8cpp_source.html#l00648">jvm::resolverMembro()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00264">jvm::ConstantPool::resolverNomeETipo()</a>.</p>
+
+</div>
+</div>
+<a id="af7cfc77650454dbcf510f31dcbb650bf" name="af7cfc77650454dbcf510f31dcbb650bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7cfc77650454dbcf510f31dcbb650bf">&#9670;&#160;</a></span>bootstrapMethodAttrIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::CpInfo::bootstrapMethodAttrIndex</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>InvokeDynamic: índice na tabela do atributo BootstrapMethods. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8hpp_source.html#l00067">67</a> do arquivo <a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="constant__pool_8cpp_source.html#l00013">CpInfo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00103">jvm::ConstantPool::lerEntrada()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00286">jvm::ConstantPool::resolver()</a>.</p>
+
+</div>
+</div>
+<a id="a55685926ad0e55a8c1af0ae54e77df0b" name="a55685926ad0e55a8c1af0ae54e77df0b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a55685926ad0e55a8c1af0ae54e77df0b">&#9670;&#160;</a></span>referenceKind</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> jvm::CpInfo::referenceKind</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>MethodHandle: tipo de referência (1 a 9, REF_getField...). </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8hpp_source.html#l00068">68</a> do arquivo <a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="constant__pool_8cpp_source.html#l00013">CpInfo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00103">jvm::ConstantPool::lerEntrada()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00286">jvm::ConstantPool::resolver()</a>.</p>
+
+</div>
+</div>
+<a id="aad1ba3fafeb3be0a25b377f3f9015ec4" name="aad1ba3fafeb3be0a25b377f3f9015ec4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aad1ba3fafeb3be0a25b377f3f9015ec4">&#9670;&#160;</a></span>referenceIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::CpInfo::referenceIndex</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>MethodHandle: índice do Fieldref/Methodref/InterfaceMethodref. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8hpp_source.html#l00069">69</a> do arquivo <a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="constant__pool_8cpp_source.html#l00013">CpInfo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00103">jvm::ConstantPool::lerEntrada()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00286">jvm::ConstantPool::resolver()</a>.</p>
+
+</div>
+</div>
+<a id="a8d6fe2d7a0b842dd975c2b19b4180dda" name="a8d6fe2d7a0b842dd975c2b19b4180dda"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8d6fe2d7a0b842dd975c2b19b4180dda">&#9670;&#160;</a></span>bytes</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> jvm::CpInfo::bytes</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Integer, Float: os 4 bytes do valor. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8hpp_source.html#l00070">70</a> do arquivo <a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="constant__pool_8cpp_source.html#l00013">CpInfo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00103">jvm::ConstantPool::lerEntrada()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00034">valorFloat()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00030">valorInteger()</a>.</p>
+
+</div>
+</div>
+<a id="af3ef8970c46fe2fbf2c50289f4c962ba" name="af3ef8970c46fe2fbf2c50289f4c962ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af3ef8970c46fe2fbf2c50289f4c962ba">&#9670;&#160;</a></span>highBytes</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> jvm::CpInfo::highBytes</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Long, Double: 4 bytes mais significativos. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8hpp_source.html#l00071">71</a> do arquivo <a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="constant__pool_8cpp_source.html#l00013">CpInfo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00103">jvm::ConstantPool::lerEntrada()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00042">valorDouble()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00038">valorLong()</a>.</p>
+
+</div>
+</div>
+<a id="a5e6f4a6653de940c3f07900ba25b59d5" name="a5e6f4a6653de940c3f07900ba25b59d5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e6f4a6653de940c3f07900ba25b59d5">&#9670;&#160;</a></span>lowBytes</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> jvm::CpInfo::lowBytes</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Long, Double: 4 bytes menos significativos. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8hpp_source.html#l00072">72</a> do arquivo <a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="constant__pool_8cpp_source.html#l00013">CpInfo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00103">jvm::ConstantPool::lerEntrada()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00042">valorDouble()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00038">valorLong()</a>.</p>
+
+</div>
+</div>
+<a id="acd3d591f1d03e37ec4fb0384dfd562e0" name="acd3d591f1d03e37ec4fb0384dfd562e0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acd3d591f1d03e37ec4fb0384dfd562e0">&#9670;&#160;</a></span>utf8Bytes</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>&gt; jvm::CpInfo::utf8Bytes</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Utf8: bytes crus, como estão no arquivo (UTF-8 modificado). </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8hpp_source.html#l00073">73</a> do arquivo <a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00103">jvm::ConstantPool::lerEntrada()</a>.</p>
+
+</div>
+</div>
+<a id="ae4a2970eedd141dfc13297f9aec9cbe9" name="ae4a2970eedd141dfc13297f9aec9cbe9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4a2970eedd141dfc13297f9aec9cbe9">&#9670;&#160;</a></span>utf8Texto</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string jvm::CpInfo::utf8Texto</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Utf8: texto convertido para UTF-8 padrão (sem escapes). </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8hpp_source.html#l00074">74</a> do arquivo <a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00103">jvm::ConstantPool::lerEntrada()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00248">jvm::ConstantPool::resolverUtf8()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00222">jvm::ConstantPool::textoUtf8()</a>.</p>
+
+</div>
+</div>
+<a id="a6aa8da4b9ddc4dcaa046329a9a63901c" name="a6aa8da4b9ddc4dcaa046329a9a63901c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6aa8da4b9ddc4dcaa046329a9a63901c">&#9670;&#160;</a></span>utf8Valido</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool jvm::CpInfo::utf8Valido</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Utf8: false se algum byte inválido virou U+FFFD. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8hpp_source.html#l00075">75</a> do arquivo <a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="constant__pool_8cpp_source.html#l00013">CpInfo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00103">jvm::ConstantPool::lerEntrada()</a>.</p>
+
+</div>
+</div>
+<hr/>A documentação para essa estrutura foi gerada a partir dos seguintes arquivos:<ul>
+<li>include/<a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a></li>
+<li>src/<a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacejvm.html">jvm</a></li><li class="navelem"><a href="structjvm_1_1_cp_info.html">CpInfo</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<map id="jvm::InstrucaoCarregaLocal::InstrucaoCarregaLocal" name="jvm::InstrucaoCarregaLocal::InstrucaoCarregaLocal">
+<area shape="rect" id="Node000001" title="Cria o load." alt="" coords="5,23,187,65"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1" title="Cria a instrução." alt="" coords="235,31,401,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="187,41,222,44,216,44,187,47"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="449,5,628,32"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="187,22,234,16,337,11,436,14,430,14,337,16,235,21,188,28"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="462,68,616,95"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="187,60,235,67,344,75,449,81,443,81,344,80,234,72,187,65"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="401,32,436,30,431,31,402,37"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="401,55,449,66,443,66,400,61"/>
+</map>

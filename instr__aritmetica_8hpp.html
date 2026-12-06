@@ -1,0 +1,237 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência do Arquivo include/instr_aritmetica.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('instr__aritmetica_8hpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência do Arquivo instr_aritmetica.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Instruções aritméticas e lógicas da JVM (opcodes 0x60 a 0x83).  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &quot;<a class="el" href="instrucao_8hpp_source.html">instrucao.hpp</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependência de inclusões para instr_aritmetica.hpp:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="instr__aritmetica_8hpp__incl.svg" width="420" height="411"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div><div class="textblock"><div class="dynheader">
+Este grafo mostra quais arquivos estão direta ou indiretamente relacionados com esse arquivo:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="instr__aritmetica_8hpp__dep__incl.svg" width="191" height="112"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="instr__aritmetica_8hpp_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Componentes</h2></td></tr>
+<tr class="memitem:jvm_3A_3AIadd" id="r_jvm_3A_3AIadd"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_iadd.html">jvm::Iadd</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">iadd: Soma de int (opcode 0x60).  <a href="classjvm_1_1_iadd.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALadd" id="r_jvm_3A_3ALadd"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_ladd.html">jvm::Ladd</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ladd: Soma de long (opcode 0x61).  <a href="classjvm_1_1_ladd.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFadd" id="r_jvm_3A_3AFadd"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_fadd.html">jvm::Fadd</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">fadd: Soma de float (opcode 0x62).  <a href="classjvm_1_1_fadd.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADadd" id="r_jvm_3A_3ADadd"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dadd.html">jvm::Dadd</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dadd: Soma de double (opcode 0x63).  <a href="classjvm_1_1_dadd.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIsub" id="r_jvm_3A_3AIsub"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_isub.html">jvm::Isub</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">isub: Subtração de int (opcode 0x64).  <a href="classjvm_1_1_isub.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALsub" id="r_jvm_3A_3ALsub"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lsub.html">jvm::Lsub</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lsub: Subtração de long (opcode 0x65).  <a href="classjvm_1_1_lsub.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFsub" id="r_jvm_3A_3AFsub"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_fsub.html">jvm::Fsub</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">fsub: Subtração de float (opcode 0x66).  <a href="classjvm_1_1_fsub.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADsub" id="r_jvm_3A_3ADsub"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dsub.html">jvm::Dsub</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dsub: Subtração de double (opcode 0x67).  <a href="classjvm_1_1_dsub.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AImul" id="r_jvm_3A_3AImul"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_imul.html">jvm::Imul</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">imul: Multiplicação de int (opcode 0x68).  <a href="classjvm_1_1_imul.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALmul" id="r_jvm_3A_3ALmul"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lmul.html">jvm::Lmul</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lmul: Multiplicação de long (opcode 0x69).  <a href="classjvm_1_1_lmul.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFmul" id="r_jvm_3A_3AFmul"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_fmul.html">jvm::Fmul</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">fmul: Multiplicação de float (opcode 0x6A).  <a href="classjvm_1_1_fmul.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADmul" id="r_jvm_3A_3ADmul"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dmul.html">jvm::Dmul</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dmul: Multiplicação de double (opcode 0x6B).  <a href="classjvm_1_1_dmul.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIdiv" id="r_jvm_3A_3AIdiv"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_idiv.html">jvm::Idiv</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">idiv: Divisão de int (opcode 0x6C).  <a href="classjvm_1_1_idiv.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALdiv" id="r_jvm_3A_3ALdiv"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_ldiv.html">jvm::Ldiv</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ldiv: Divisão de long (opcode 0x6D).  <a href="classjvm_1_1_ldiv.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFdiv" id="r_jvm_3A_3AFdiv"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_fdiv.html">jvm::Fdiv</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">fdiv: Divisão de float (opcode 0x6E).  <a href="classjvm_1_1_fdiv.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADdiv" id="r_jvm_3A_3ADdiv"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_ddiv.html">jvm::Ddiv</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ddiv: Divisão de double (opcode 0x6F).  <a href="classjvm_1_1_ddiv.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIrem" id="r_jvm_3A_3AIrem"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_irem.html">jvm::Irem</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">irem: Resto de int (opcode 0x70).  <a href="classjvm_1_1_irem.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALrem" id="r_jvm_3A_3ALrem"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lrem.html">jvm::Lrem</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lrem: Resto de long (opcode 0x71).  <a href="classjvm_1_1_lrem.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFrem" id="r_jvm_3A_3AFrem"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_frem.html">jvm::Frem</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">frem: Resto de float (opcode 0x72).  <a href="classjvm_1_1_frem.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADrem" id="r_jvm_3A_3ADrem"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_drem.html">jvm::Drem</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">drem: Resto de double (opcode 0x73).  <a href="classjvm_1_1_drem.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIneg" id="r_jvm_3A_3AIneg"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_ineg.html">jvm::Ineg</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ineg: Negação de int (opcode 0x74).  <a href="classjvm_1_1_ineg.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALneg" id="r_jvm_3A_3ALneg"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lneg.html">jvm::Lneg</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lneg: Negação de long (opcode 0x75).  <a href="classjvm_1_1_lneg.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFneg" id="r_jvm_3A_3AFneg"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_fneg.html">jvm::Fneg</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">fneg: Negação de float (opcode 0x76).  <a href="classjvm_1_1_fneg.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADneg" id="r_jvm_3A_3ADneg"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dneg.html">jvm::Dneg</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dneg: Negação de double (opcode 0x77).  <a href="classjvm_1_1_dneg.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIshl" id="r_jvm_3A_3AIshl"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_ishl.html">jvm::Ishl</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ishl: Deslocamento à esquerda de int (opcode 0x78).  <a href="classjvm_1_1_ishl.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALshl" id="r_jvm_3A_3ALshl"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lshl.html">jvm::Lshl</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lshl: Deslocamento à esquerda de long (opcode 0x79).  <a href="classjvm_1_1_lshl.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIshr" id="r_jvm_3A_3AIshr"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_ishr.html">jvm::Ishr</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ishr: Deslocamento aritmético à direita de int (opcode 0x7A).  <a href="classjvm_1_1_ishr.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALshr" id="r_jvm_3A_3ALshr"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lshr.html">jvm::Lshr</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lshr: Deslocamento aritmético à direita de long (opcode 0x7B).  <a href="classjvm_1_1_lshr.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIushr" id="r_jvm_3A_3AIushr"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_iushr.html">jvm::Iushr</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">iushr: Deslocamento lógico à direita de int (opcode 0x7C).  <a href="classjvm_1_1_iushr.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALushr" id="r_jvm_3A_3ALushr"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lushr.html">jvm::Lushr</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lushr: Deslocamento lógico à direita de long (opcode 0x7D).  <a href="classjvm_1_1_lushr.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIand" id="r_jvm_3A_3AIand"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_iand.html">jvm::Iand</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">iand: E bit a bit de int (opcode 0x7E).  <a href="classjvm_1_1_iand.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALand" id="r_jvm_3A_3ALand"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_land.html">jvm::Land</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">land: E bit a bit de long (opcode 0x7F).  <a href="classjvm_1_1_land.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIor" id="r_jvm_3A_3AIor"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_ior.html">jvm::Ior</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ior: OU bit a bit de int (opcode 0x80).  <a href="classjvm_1_1_ior.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALor" id="r_jvm_3A_3ALor"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lor.html">jvm::Lor</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lor: OU bit a bit de long (opcode 0x81).  <a href="classjvm_1_1_lor.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIxor" id="r_jvm_3A_3AIxor"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_ixor.html">jvm::Ixor</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ixor: OU exclusivo bit a bit de int (opcode 0x82).  <a href="classjvm_1_1_ixor.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALxor" id="r_jvm_3A_3ALxor"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lxor.html">jvm::Lxor</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lxor: OU exclusivo bit a bit de long (opcode 0x83).  <a href="classjvm_1_1_lxor.html#details">Mais...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:jvm" id="r_jvm"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html">jvm</a></td></tr>
+<tr class="memdesc:namespacejvm"><td class="mdescLeft">&#160;</td><td class="mdescRight">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador). <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Instruções aritméticas e lógicas da JVM (opcodes 0x60 a 0x83). </p>
+<p>Uma classe por opcode, todas derivadas de Instrucao: soma, subtração, multiplicação, divisão, resto e negação para int, long, float e double; deslocamentos (shl, shr, ushr) e operações bit a bit (and, or, xor) para int e long.</p>
+<p>Nas instruções binárias o topo da pilha é value2 (desempilhado primeiro) e logo abaixo está value1; o resultado é sempre value1 op value2. As instruções evitam comportamento indefinido do C++: int/long com estouro são calculados em uint32_t/uint64_t, MIN / -1 e MIN % -1 são tratados à parte, e os deslocamentos são mascarados (&amp; 0x1F ou &amp; 0x3F). Nenhuma instrução desta família aloca memória dinâmica. </p>
+
+<p class="definition">Definição no arquivo <a class="el" href="instr__aritmetica_8hpp_source.html">instr_aritmetica.hpp</a>.</p>
+</div></div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="instr__aritmetica_8hpp.html">instr_aritmetica.hpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

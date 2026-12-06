@@ -1,0 +1,13 @@
+<map id="jvm::anonymous_namespace{nativos::cpp}::anexarNomeClasse" name="jvm::anonymous_namespace{nativos::cpp}::anexarNomeClasse">
+<area shape="rect" id="Node000001" title="Envia um nome interno com &#39;/&#39; trocado por &#39;.&#39;." alt="" coords="5,29,229,72"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="74,28,72,19,79,10,94,5,117,3,141,5,158,13,152,14,140,10,117,8,96,10,82,15,77,21,79,29"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_destino_texto.html#ade0ba4c8f88d5a2990ac323580f000b9" title="Recebe uma unidade UTF&#45;16." alt="" coords="277,29,412,72"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="228,48,264,50,258,51,229,53"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_destino_texto.html#af0cf3ca538e18c237ba926aa7f889ad4" title="Envia um texto ASCII." alt="" coords="460,29,595,72"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="412,57,447,60,442,60,413,62"/>
+<area shape="rect" id="Node000004" href="$namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0" title="Formata um inteiro sem sinal em decimal." alt="" coords="643,67,723,93"/>
+<area shape="poly" id="edge7_Node000002_Node000004" title=" " alt="" coords="409,70,460,81,527,85,595,81,625,83,630,83,595,87,527,90,460,87,409,75"/>
+<area shape="poly" id="edge6_Node000003_Node000002" title=" " alt="" coords="457,42,428,44,427,39,463,42"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="596,61,630,70,625,69,596,66"/>
+<area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="656,65,651,58,655,48,665,42,683,40,702,43,713,52,708,51,700,48,683,45,667,47,659,52,657,57,661,68"/>
+</map>

@@ -1,0 +1,1857 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência da Classe jvm::ArquivoMemoria</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('classjvm_1_1_arquivo_memoria.html','','classjvm_1_1_arquivo_memoria-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência da Classe jvm::ArquivoMemoria</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Uma região de memória da JVM guardada num arquivo binário.  
+ <a href="#details">Mais...</a></p>
+
+<p><code>#include &lt;<a class="el" href="memoria__arquivo_8hpp_source.html">memoria_arquivo.hpp</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Membros Públicos</h2></td></tr>
+<tr class="memitem:aa22fc49f7c6f66fba2374e52e2d69cd8" id="r_aa22fc49f7c6f66fba2374e52e2d69cd8"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aa22fc49f7c6f66fba2374e52e2d69cd8">ArquivoMemoria</a> ()</td></tr>
+<tr class="memdesc:aa22fc49f7c6f66fba2374e52e2d69cd8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria uma região fechada.  <br /></td></tr>
+<tr class="memitem:ae05bd55773fb5be1c93dc9a9f29c1f1d" id="r_ae05bd55773fb5be1c93dc9a9f29c1f1d"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ae05bd55773fb5be1c93dc9a9f29c1f1d">~ArquivoMemoria</a> ()</td></tr>
+<tr class="memdesc:ae05bd55773fb5be1c93dc9a9f29c1f1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fecha o arquivo, se aberto (sem apagar).  <br /></td></tr>
+<tr class="memitem:ac32f6013e2c7296ac5bcdfb92fecf921" id="r_ac32f6013e2c7296ac5bcdfb92fecf921"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac32f6013e2c7296ac5bcdfb92fecf921">abrir</a> (const char *caminho, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> limite, bool usarCache, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> reservado)</td></tr>
+<tr class="memdesc:ac32f6013e2c7296ac5bcdfb92fecf921"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria o arquivo e prepara a região.  <br /></td></tr>
+<tr class="memitem:a3cc74f47a2cd0d5be5540781c7dfc741" id="r_a3cc74f47a2cd0d5be5540781c7dfc741"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3cc74f47a2cd0d5be5540781c7dfc741">fechar</a> (bool apagar)</td></tr>
+<tr class="memdesc:a3cc74f47a2cd0d5be5540781c7dfc741"><td class="mdescLeft">&#160;</td><td class="mdescRight">Grava o cache, fecha e opcionalmente apaga o arquivo.  <br /></td></tr>
+<tr class="memitem:a9c0d089930c71e2c2400a2b02ea51138" id="r_a9c0d089930c71e2c2400a2b02ea51138"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a9c0d089930c71e2c2400a2b02ea51138">aberto</a> () const</td></tr>
+<tr class="memdesc:a9c0d089930c71e2c2400a2b02ea51138"><td class="mdescLeft">&#160;</td><td class="mdescRight">Diz se a região está aberta.  <br /></td></tr>
+<tr class="memitem:ac3a7c6f3a8c21712cccd1736be574af9" id="r_ac3a7c6f3a8c21712cccd1736be574af9"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac3a7c6f3a8c21712cccd1736be574af9">alocar</a> (<a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> bytes, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> &amp;offset)</td></tr>
+<tr class="memdesc:ac3a7c6f3a8c21712cccd1736be574af9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reserva um bloco no fim da região e o zera.  <br /></td></tr>
+<tr class="memitem:a4bc78d14fa6284dd043d13a4fd9b70e3" id="r_a4bc78d14fa6284dd043d13a4fd9b70e3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4bc78d14fa6284dd043d13a4fd9b70e3">liberarAte</a> (<a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> novoUsado)</td></tr>
+<tr class="memdesc:a4bc78d14fa6284dd043d13a4fd9b70e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Devolve à região tudo o que está depois de <code class="param">novoUsado</code>.  <br /></td></tr>
+<tr class="memitem:a5b4fdef9f98553dc6c196a3b2466b8ef" id="r_a5b4fdef9f98553dc6c196a3b2466b8ef"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5b4fdef9f98553dc6c196a3b2466b8ef">usado</a> () const</td></tr>
+<tr class="memdesc:a5b4fdef9f98553dc6c196a3b2466b8ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bytes em uso (topo do alocador).  <br /></td></tr>
+<tr class="memitem:a39827a47f3b70b8369c79655bc28c1ad" id="r_a39827a47f3b70b8369c79655bc28c1ad"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a39827a47f3b70b8369c79655bc28c1ad">pico</a> () const</td></tr>
+<tr class="memdesc:a39827a47f3b70b8369c79655bc28c1ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maior valor que <a class="el" href="#a5b4fdef9f98553dc6c196a3b2466b8ef" title="Bytes em uso (topo do alocador).">usado()</a> já atingiu.  <br /></td></tr>
+<tr class="memitem:a91186ae6be896e10ef68e0beb48e81ba" id="r_a91186ae6be896e10ef68e0beb48e81ba"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a91186ae6be896e10ef68e0beb48e81ba">ler</a> (<a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset, void *destino, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> n)</td></tr>
+<tr class="memdesc:a91186ae6be896e10ef68e0beb48e81ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copia bytes da região para a memória.  <br /></td></tr>
+<tr class="memitem:a002fd82f6f2a070ddd7348bef8e6669d" id="r_a002fd82f6f2a070ddd7348bef8e6669d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a002fd82f6f2a070ddd7348bef8e6669d">escrever</a> (<a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset, const void *origem, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> n)</td></tr>
+<tr class="memdesc:a002fd82f6f2a070ddd7348bef8e6669d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copia bytes da memória para a região.  <br /></td></tr>
+<tr class="memitem:a2d3b7dd26c4a3c1f2c33a5065cdedcd4" id="r_a2d3b7dd26c4a3c1f2c33a5065cdedcd4"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>&#160;</td><td class="memItemRight"><a class="el" href="#a2d3b7dd26c4a3c1f2c33a5065cdedcd4">lerU1</a> (<a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset)</td></tr>
+<tr class="memdesc:a2d3b7dd26c4a3c1f2c33a5065cdedcd4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê 1 byte.  <br /></td></tr>
+<tr class="memitem:ace5553f5f4dd539965920c6dc5fe9b95" id="r_ace5553f5f4dd539965920c6dc5fe9b95"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#ace5553f5f4dd539965920c6dc5fe9b95">lerU2</a> (<a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset)</td></tr>
+<tr class="memdesc:ace5553f5f4dd539965920c6dc5fe9b95"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê 2 bytes big-endian.  <br /></td></tr>
+<tr class="memitem:ad40b6e3a2529b9584d6aa0c24d5fe60b" id="r_ad40b6e3a2529b9584d6aa0c24d5fe60b"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad40b6e3a2529b9584d6aa0c24d5fe60b">lerU4</a> (<a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset)</td></tr>
+<tr class="memdesc:ad40b6e3a2529b9584d6aa0c24d5fe60b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê 4 bytes big-endian.  <br /></td></tr>
+<tr class="memitem:a062b2a82c67400b274a98a963855433b" id="r_a062b2a82c67400b274a98a963855433b"><td class="memItemLeft">std::uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a062b2a82c67400b274a98a963855433b">lerU8</a> (<a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset)</td></tr>
+<tr class="memdesc:a062b2a82c67400b274a98a963855433b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê 8 bytes big-endian.  <br /></td></tr>
+<tr class="memitem:ae08537263510c4ffb04db8c722342639" id="r_ae08537263510c4ffb04db8c722342639"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae08537263510c4ffb04db8c722342639">escreverU1</a> (<a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset, <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> v)</td></tr>
+<tr class="memdesc:ae08537263510c4ffb04db8c722342639"><td class="mdescLeft">&#160;</td><td class="mdescRight">Grava 1 byte.  <br /></td></tr>
+<tr class="memitem:a5507529191fe7851056e000a92fb5e35" id="r_a5507529191fe7851056e000a92fb5e35"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5507529191fe7851056e000a92fb5e35">escreverU2</a> (<a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset, <a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> v)</td></tr>
+<tr class="memdesc:a5507529191fe7851056e000a92fb5e35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Grava 2 bytes big-endian.  <br /></td></tr>
+<tr class="memitem:a9acc110bc3a671177fc17dd53b54e8be" id="r_a9acc110bc3a671177fc17dd53b54e8be"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9acc110bc3a671177fc17dd53b54e8be">escreverU4</a> (<a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> v)</td></tr>
+<tr class="memdesc:a9acc110bc3a671177fc17dd53b54e8be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Grava 4 bytes big-endian.  <br /></td></tr>
+<tr class="memitem:a03621a47b7f38d6ade73ceaf49e8207b" id="r_a03621a47b7f38d6ade73ceaf49e8207b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a03621a47b7f38d6ade73ceaf49e8207b">escreverU8</a> (<a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset, std::uint64_t v)</td></tr>
+<tr class="memdesc:a03621a47b7f38d6ade73ceaf49e8207b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Grava 8 bytes big-endian.  <br /></td></tr>
+<tr class="memitem:a6d250d6b9074ecc4f5bf4972e9ea33f9" id="r_a6d250d6b9074ecc4f5bf4972e9ea33f9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6d250d6b9074ecc4f5bf4972e9ea33f9">sincronizar</a> ()</td></tr>
+<tr class="memdesc:a6d250d6b9074ecc4f5bf4972e9ea33f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Grava no arquivo todas as páginas sujas do cache.  <br /></td></tr>
+<tr class="memitem:a14f1c4d01f916d07a216b81e7b363ab6" id="r_a14f1c4d01f916d07a216b81e7b363ab6"><td class="memItemLeft">const char *&#160;</td><td class="memItemRight"><a class="el" href="#a14f1c4d01f916d07a216b81e7b363ab6">caminho</a> () const</td></tr>
+<tr class="memdesc:a14f1c4d01f916d07a216b81e7b363ab6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Caminho do arquivo.  <br /></td></tr>
+<tr class="memitem:aeff5ae868e3adb050de22e638a02fb7e" id="r_aeff5ae868e3adb050de22e638a02fb7e"><td class="memItemLeft">unsigned long&#160;</td><td class="memItemRight"><a class="el" href="#aeff5ae868e3adb050de22e638a02fb7e">leiturasDisco</a> () const</td></tr>
+<tr class="memdesc:aeff5ae868e3adb050de22e638a02fb7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Quantas vezes o arquivo foi lido (fread).  <br /></td></tr>
+<tr class="memitem:a89517eca2ae5f023f03d6f9de2bb5de5" id="r_a89517eca2ae5f023f03d6f9de2bb5de5"><td class="memItemLeft">unsigned long&#160;</td><td class="memItemRight"><a class="el" href="#a89517eca2ae5f023f03d6f9de2bb5de5">escritasDisco</a> () const</td></tr>
+<tr class="memdesc:a89517eca2ae5f023f03d6f9de2bb5de5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Quantas vezes o arquivo foi escrito (fwrite).  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+Atributos Públicos Estáticos</h2></td></tr>
+<tr class="memitem:ad36676fa1493a875da190ed28f249809" id="r_ad36676fa1493a875da190ed28f249809"><td class="memItemLeft">static const <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad36676fa1493a875da190ed28f249809">TAM_PAGINA</a> = 4096u</td></tr>
+<tr class="memdesc:ad36676fa1493a875da190ed28f249809"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tamanho de uma página do cache, em bytes.  <br /></td></tr>
+<tr class="memitem:a048d3acc42d2c7516637bd6cb54f047c" id="r_a048d3acc42d2c7516637bd6cb54f047c"><td class="memItemLeft">static const <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a048d3acc42d2c7516637bd6cb54f047c">NUM_PAGINAS</a> = 64u</td></tr>
+<tr class="memdesc:a048d3acc42d2c7516637bd6cb54f047c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Quantidade de molduras de página do cache.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Membros privados</h2></td></tr>
+<tr class="memitem:a462351489b545a9893f968ff474aa5c1" id="r_a462351489b545a9893f968ff474aa5c1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a462351489b545a9893f968ff474aa5c1">conferirIntervalo</a> (<a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> n) const</td></tr>
+<tr class="memdesc:a462351489b545a9893f968ff474aa5c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Confere que [offset, offset+n) está dentro da região em uso.  <br /></td></tr>
+<tr class="memitem:ad2c4b677464fabc23b7f4a2f36d40937" id="r_ad2c4b677464fabc23b7f4a2f36d40937"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad2c4b677464fabc23b7f4a2f36d40937">carregarPagina</a> (<a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> pagina)</td></tr>
+<tr class="memdesc:ad2c4b677464fabc23b7f4a2f36d40937"><td class="mdescLeft">&#160;</td><td class="mdescRight">Garante que a página <code class="param">pagina</code> está numa moldura e devolve a moldura.  <br /></td></tr>
+<tr class="memitem:a7289330d34e7a53d884a068ae7cdf861" id="r_a7289330d34e7a53d884a068ae7cdf861"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7289330d34e7a53d884a068ae7cdf861">gravarMoldura</a> (<a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> moldura)</td></tr>
+<tr class="memdesc:a7289330d34e7a53d884a068ae7cdf861"><td class="mdescLeft">&#160;</td><td class="mdescRight">Grava uma moldura suja no arquivo.  <br /></td></tr>
+<tr class="memitem:a50933aa55a5f6d4213eaff210f61e9d0" id="r_a50933aa55a5f6d4213eaff210f61e9d0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a50933aa55a5f6d4213eaff210f61e9d0">lerDireto</a> (<a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset, void *destino, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> n)</td></tr>
+<tr class="memdesc:a50933aa55a5f6d4213eaff210f61e9d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Leitura direta do arquivo (sem cache).  <br /></td></tr>
+<tr class="memitem:a1f193ddd4d489fe5a65aca86b7490a6f" id="r_a1f193ddd4d489fe5a65aca86b7490a6f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1f193ddd4d489fe5a65aca86b7490a6f">escreverDireto</a> (<a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset, const void *origem, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> n)</td></tr>
+<tr class="memdesc:a1f193ddd4d489fe5a65aca86b7490a6f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Escrita direta no arquivo (sem cache).  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Atributos Privados</h2></td></tr>
+<tr class="memitem:ad282a437b93120ebc09ebcd575570e63" id="r_ad282a437b93120ebc09ebcd575570e63"><td class="memItemLeft">std::FILE *&#160;</td><td class="memItemRight"><a class="el" href="#ad282a437b93120ebc09ebcd575570e63">arquivo_</a></td></tr>
+<tr class="memitem:afa73dc7ad930a07b298899ee985fcea0" id="r_afa73dc7ad930a07b298899ee985fcea0"><td class="memItemLeft">char&#160;</td><td class="memItemRight"><a class="el" href="#afa73dc7ad930a07b298899ee985fcea0">caminho_</a> [<a class="el" href="namespacejvm.html#a51c621ac595583c7b8e34ea4ab6a2557">TAM_MAX_CAMINHO</a>]</td></tr>
+<tr class="memitem:a324a0b7778f7ccde74b7be5acb441e0b" id="r_a324a0b7778f7ccde74b7be5acb441e0b"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a324a0b7778f7ccde74b7be5acb441e0b">usado_</a></td></tr>
+<tr class="memitem:ae27c49cc35b483f110e5442dfb5c4a54" id="r_ae27c49cc35b483f110e5442dfb5c4a54"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae27c49cc35b483f110e5442dfb5c4a54">pico_</a></td></tr>
+<tr class="memitem:a838ab2e2a04cc8b183441fbd929dc718" id="r_a838ab2e2a04cc8b183441fbd929dc718"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a838ab2e2a04cc8b183441fbd929dc718">limite_</a></td></tr>
+<tr class="memitem:a6b0a2af55474d6f3b2c4414ffcae0a52" id="r_a6b0a2af55474d6f3b2c4414ffcae0a52"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6b0a2af55474d6f3b2c4414ffcae0a52">tamanhoFisico_</a></td></tr>
+<tr class="memitem:afdf3ab424b3b3eced20871102d715747" id="r_afdf3ab424b3b3eced20871102d715747"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#afdf3ab424b3b3eced20871102d715747">cache_</a></td></tr>
+<tr class="memitem:ab505f395e8fcb70fb100a80330e031f5" id="r_ab505f395e8fcb70fb100a80330e031f5"><td class="memItemLeft">unsigned long&#160;</td><td class="memItemRight"><a class="el" href="#ab505f395e8fcb70fb100a80330e031f5">leituras_</a></td></tr>
+<tr class="memitem:a2dc5992b9ab6eece0b5e1a5fdae28362" id="r_a2dc5992b9ab6eece0b5e1a5fdae28362"><td class="memItemLeft">unsigned long&#160;</td><td class="memItemRight"><a class="el" href="#a2dc5992b9ab6eece0b5e1a5fdae28362">escritas_</a></td></tr>
+<tr class="memitem:aadd75987fc76ebb10aacd22343f79c97" id="r_aadd75987fc76ebb10aacd22343f79c97"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>&#160;</td><td class="memItemRight"><a class="el" href="#aadd75987fc76ebb10aacd22343f79c97">paginas_</a> [<a class="el" href="#a048d3acc42d2c7516637bd6cb54f047c">NUM_PAGINAS</a>][<a class="el" href="#ad36676fa1493a875da190ed28f249809">TAM_PAGINA</a>]</td></tr>
+<tr class="memitem:a47f9a8ff6ddbeaec21fbbd45a43b6dba" id="r_a47f9a8ff6ddbeaec21fbbd45a43b6dba"><td class="memItemLeft">std::int64_t&#160;</td><td class="memItemRight"><a class="el" href="#a47f9a8ff6ddbeaec21fbbd45a43b6dba">numeroPagina_</a> [<a class="el" href="#a048d3acc42d2c7516637bd6cb54f047c">NUM_PAGINAS</a>]</td></tr>
+<tr class="memitem:a399e98e32be6b19e8e224465eff441ba" id="r_a399e98e32be6b19e8e224465eff441ba"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a399e98e32be6b19e8e224465eff441ba">suja_</a> [<a class="el" href="#a048d3acc42d2c7516637bd6cb54f047c">NUM_PAGINAS</a>]</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Uma região de memória da JVM guardada num arquivo binário. </p>
+<p>Uso típico: <a class="el" href="#ac32f6013e2c7296ac5bcdfb92fecf921" title="Cria o arquivo e prepara a região.">abrir()</a>, <a class="el" href="#ac3a7c6f3a8c21712cccd1736be574af9" title="Reserva um bloco no fim da região e o zera.">alocar()</a> para reservar blocos, <a class="el" href="#ad40b6e3a2529b9584d6aa0c24d5fe60b" title="Lê 4 bytes big-endian.">lerU4()</a>/escreverU4() etc. para acessar os bytes e <a class="el" href="#a3cc74f47a2cd0d5be5540781c7dfc741" title="Grava o cache, fecha e opcionalmente apaga o arquivo.">fechar()</a> no fim (apagando o arquivo, salvo &ndash;manter-arquivos). Os valores multibyte são gravados em big-endian, como no .class, de modo que o arquivo tem o mesmo conteúdo em qualquer máquina (Linux ou Windows). O objeto é grande (contém o cache de páginas) e deve ter duração estática. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8hpp_source.html#l00039">39</a> do arquivo <a class="el" href="memoria__arquivo_8hpp_source.html">memoria_arquivo.hpp</a>.</p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Construtores e Destrutores</h2>
+<a id="aa22fc49f7c6f66fba2374e52e2d69cd8" name="aa22fc49f7c6f66fba2374e52e2d69cd8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa22fc49f7c6f66fba2374e52e2d69cd8">&#9670;&#160;</a></span>ArquivoMemoria()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">jvm::ArquivoMemoria::ArquivoMemoria </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cria uma região fechada. </p>
+<p>Nenhum arquivo é criado até <a class="el" href="#ac32f6013e2c7296ac5bcdfb92fecf921" title="Cria o arquivo e prepara a região.">abrir()</a>. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00012">12</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8hpp_source.html#l00213">arquivo_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00219">cache_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00214">caminho_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00221">escritas_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00220">leituras_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00217">limite_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00044">NUM_PAGINAS</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00223">numeroPagina_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00222">paginas_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00216">pico_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00224">suja_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00218">tamanhoFisico_</a> e <a class="el" href="memoria__arquivo_8hpp_source.html#l00215">usado_</a>.</p>
+
+</div>
+</div>
+<a id="ae05bd55773fb5be1c93dc9a9f29c1f1d" name="ae05bd55773fb5be1c93dc9a9f29c1f1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae05bd55773fb5be1c93dc9a9f29c1f1d">&#9670;&#160;</a></span>~ArquivoMemoria()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">jvm::ArquivoMemoria::~ArquivoMemoria </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Fecha o arquivo, se aberto (sem apagar). </p>
+<p>Grava as páginas sujas antes de fechar. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00022">22</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8cpp_source.html#l00059">fechar()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_ae05bd55773fb5be1c93dc9a9f29c1f1d_cgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentação das funções</h2>
+<a id="ac32f6013e2c7296ac5bcdfb92fecf921" name="ac32f6013e2c7296ac5bcdfb92fecf921"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac32f6013e2c7296ac5bcdfb92fecf921">&#9670;&#160;</a></span>abrir()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::ArquivoMemoria::abrir </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>caminho</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>limite</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>usarCache</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>reservado</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cria o arquivo e prepara a região. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">caminho</td><td>caminho do arquivo a criar (sobrescrito se existir). </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">limite</td><td>tamanho máximo da região, em bytes. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">usarCache</td><td>false para ir sempre direto ao arquivo. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">reservado</td><td>bytes iniciais reservados (o offset 0 nunca é devolvido por <a class="el" href="#ac3a7c6f3a8c21712cccd1736be574af9" title="Reserva um bloco no fim da região e o zera.">alocar()</a>).</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Abre com fopen(..., "w+b") (binário: sem conversão de fim de linha no Windows), zera o cache e marca <code class="param">reservado</code> bytes como usados. </p><dl class="exception"><dt>Exceções</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classjvm_1_1_erro_execucao.html" title="Erro interno e fatal do interpretador (bytecode inconsistente, limite excedido, opcode não implementa...">ErroExecucao</a></td><td>se o arquivo não puder ser criado. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00030">30</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8cpp_source.html#l00075">alocar()</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00213">arquivo_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00219">cache_</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00312">caminho()</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00214">caminho_</a>, <a class="el" href="tipos_8cpp_source.html#l00033">jvm::ErroExecucao::ErroExecucao()</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00221">escritas_</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00059">fechar()</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00220">leituras_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00217">limite_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00044">NUM_PAGINAS</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00223">numeroPagina_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00216">pico_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00224">suja_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00028">jvm::TAM_MAX_CAMINHO</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00218">tamanhoFisico_</a> e <a class="el" href="memoria__arquivo_8hpp_source.html#l00215">usado_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00099">jvm::Interpretador::abrirMemoria()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_ac32f6013e2c7296ac5bcdfb92fecf921_cgraph.svg" width="100%" height="483"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_ac32f6013e2c7296ac5bcdfb92fecf921_icgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a3cc74f47a2cd0d5be5540781c7dfc741" name="a3cc74f47a2cd0d5be5540781c7dfc741"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3cc74f47a2cd0d5be5540781c7dfc741">&#9670;&#160;</a></span>fechar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::ArquivoMemoria::fechar </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>apagar</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Grava o cache, fecha e opcionalmente apaga o arquivo. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">apagar</td><td>true para remover o arquivo do disco.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Seguro de chamar com a região fechada. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00059">59</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8hpp_source.html#l00213">arquivo_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00214">caminho_</a> e <a class="el" href="memoria__arquivo_8cpp_source.html#l00298">sincronizar()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00030">abrir()</a>, <a class="el" href="interpretador_8cpp_source.html#l00144">jvm::Interpretador::executar()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00022">~ArquivoMemoria()</a> e <a class="el" href="interpretador_8cpp_source.html#l00060">jvm::Interpretador::~Interpretador()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a3cc74f47a2cd0d5be5540781c7dfc741_cgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a3cc74f47a2cd0d5be5540781c7dfc741_icgraph.svg" width="100%" height="478"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a9c0d089930c71e2c2400a2b02ea51138" name="a9c0d089930c71e2c2400a2b02ea51138"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c0d089930c71e2c2400a2b02ea51138">&#9670;&#160;</a></span>aberto()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool jvm::ArquivoMemoria::aberto </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Diz se a região está aberta. </p>
+<dl class="section return"><dt>Retorna</dt><dd>true entre <a class="el" href="#ac32f6013e2c7296ac5bcdfb92fecf921" title="Cria o arquivo e prepara a região.">abrir()</a> e <a class="el" href="#a3cc74f47a2cd0d5be5540781c7dfc741" title="Grava o cache, fecha e opcionalmente apaga o arquivo.">fechar()</a>.</dd></dl>
+<p>Apenas consulta o ponteiro do arquivo. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00071">71</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8hpp_source.html#l00213">arquivo_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00144">jvm::Interpretador::executar()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a9c0d089930c71e2c2400a2b02ea51138_icgraph.svg" width="619" height="70"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ac3a7c6f3a8c21712cccd1736be574af9" name="ac3a7c6f3a8c21712cccd1736be574af9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac3a7c6f3a8c21712cccd1736be574af9">&#9670;&#160;</a></span>alocar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool jvm::ArquivoMemoria::alocar </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>bytes</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>offset</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Reserva um bloco no fim da região e o zera. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">bytes</td><td>tamanho do bloco. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">offset</td><td>início do bloco. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>false se o limite da região seria ultrapassado (nada é reservado).</dd></dl>
+<p>Alocador sequencial: o bloco começa em <a class="el" href="#a5b4fdef9f98553dc6c196a3b2466b8ef" title="Bytes em uso (topo do alocador).">usado()</a> e <a class="el" href="#a5b4fdef9f98553dc6c196a3b2466b8ef" title="Bytes em uso (topo do alocador).">usado()</a> avança. O bloco é zerado explicitamente, pois pode reaproveitar bytes antigos (pilha). </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00075">75</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8cpp_source.html#l00217">escrever()</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00217">limite_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00216">pico_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00042">TAM_PAGINA</a> e <a class="el" href="memoria__arquivo_8hpp_source.html#l00215">usado_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00030">abrir()</a>, <a class="el" href="area__objetos_8cpp_source.html#l00074">jvm::AreaObjetos::novoArray()</a>, <a class="el" href="area__objetos_8cpp_source.html#l00057">jvm::AreaObjetos::novoObjeto()</a> e <a class="el" href="frame_8cpp_source.html#l00386">jvm::FrameStack::push()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_ac3a7c6f3a8c21712cccd1736be574af9_cgraph.svg" width="100%" height="456"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_ac3a7c6f3a8c21712cccd1736be574af9_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a4bc78d14fa6284dd043d13a4fd9b70e3" name="a4bc78d14fa6284dd043d13a4fd9b70e3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4bc78d14fa6284dd043d13a4fd9b70e3">&#9670;&#160;</a></span>liberarAte()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::ArquivoMemoria::liberarAte </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>novoUsado</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Devolve à região tudo o que está depois de <code class="param">novoUsado</code>. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">novoUsado</td><td>novo valor de <a class="el" href="#a5b4fdef9f98553dc6c196a3b2466b8ef" title="Bytes em uso (topo do alocador).">usado()</a> (deve ser &lt;= <a class="el" href="#a5b4fdef9f98553dc6c196a3b2466b8ef" title="Bytes em uso (topo do alocador).">usado()</a>).</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Usada pela pilha de frames ao desempilhar. O arquivo não é truncado. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00097">97</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8hpp_source.html#l00215">usado_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="frame_8cpp_source.html#l00431">jvm::FrameStack::pop()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a4bc78d14fa6284dd043d13a4fd9b70e3_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a5b4fdef9f98553dc6c196a3b2466b8ef" name="a5b4fdef9f98553dc6c196a3b2466b8ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b4fdef9f98553dc6c196a3b2466b8ef">&#9670;&#160;</a></span>usado()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> jvm::ArquivoMemoria::usado </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Bytes em uso (topo do alocador). </p>
+<dl class="section return"><dt>Retorna</dt><dd>o offset do próximo bloco a ser alocado.</dd></dl>
+<p>Inclui os bytes reservados no início. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00103">103</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8hpp_source.html#l00215">usado_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00144">jvm::Interpretador::executar()</a> e <a class="el" href="area__objetos_8cpp_source.html#l00097">jvm::AreaObjetos::valida()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a5b4fdef9f98553dc6c196a3b2466b8ef_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a39827a47f3b70b8369c79655bc28c1ad" name="a39827a47f3b70b8369c79655bc28c1ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a39827a47f3b70b8369c79655bc28c1ad">&#9670;&#160;</a></span>pico()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> jvm::ArquivoMemoria::pico </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Maior valor que <a class="el" href="#a5b4fdef9f98553dc6c196a3b2466b8ef" title="Bytes em uso (topo do alocador).">usado()</a> já atingiu. </p>
+<dl class="section return"><dt>Retorna</dt><dd>o pico de uso, em bytes.</dd></dl>
+<p>Estatística mostrada com &ndash;estatisticas. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00107">107</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8hpp_source.html#l00216">pico_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00144">jvm::Interpretador::executar()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a39827a47f3b70b8369c79655bc28c1ad_icgraph.svg" width="619" height="70"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a91186ae6be896e10ef68e0beb48e81ba" name="a91186ae6be896e10ef68e0beb48e81ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91186ae6be896e10ef68e0beb48e81ba">&#9670;&#160;</a></span>ler()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::ArquivoMemoria::ler </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>offset</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>destino</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Copia bytes da região para a memória. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">offset</td><td>início na região. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">destino</td><td>buffer de destino. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>quantidade de bytes.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Atravessa páginas quando necessário. Bytes nunca escritos valem 0. </p><dl class="exception"><dt>Exceções</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classjvm_1_1_erro_execucao.html" title="Erro interno e fatal do interpretador (bytecode inconsistente, limite excedido, opcode não implementa...">ErroExecucao</a></td><td>se [offset, offset+n) sair da região em uso. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00195">195</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8hpp_source.html#l00219">cache_</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00130">carregarPagina()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00111">conferirIntervalo()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00144">lerDireto()</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00222">paginas_</a> e <a class="el" href="memoria__arquivo_8hpp_source.html#l00042">TAM_PAGINA</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="area__objetos_8cpp_source.html#l00106">jvm::AreaObjetos::cabecalho()</a>, <a class="el" href="frame_8cpp_source.html#l00360">jvm::FrameStack::carregar()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00240">lerU1()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00246">lerU2()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00252">lerU4()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00259">lerU8()</a> e <a class="el" href="frame_8cpp_source.html#l00031">jvm::lerValorSlots()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a91186ae6be896e10ef68e0beb48e81ba_cgraph.svg" width="100%" height="434"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a91186ae6be896e10ef68e0beb48e81ba_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a002fd82f6f2a070ddd7348bef8e6669d" name="a002fd82f6f2a070ddd7348bef8e6669d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a002fd82f6f2a070ddd7348bef8e6669d">&#9670;&#160;</a></span>escrever()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::ArquivoMemoria::escrever </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>offset</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const void *</td>          <td class="paramname"><span class="paramname"><em>origem</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Copia bytes da memória para a região. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">offset</td><td>início na região. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">origem</td><td>buffer de origem. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>quantidade de bytes.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Com cache, marca as páginas como sujas; sem cache, escreve no arquivo. </p><dl class="exception"><dt>Exceções</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classjvm_1_1_erro_execucao.html" title="Erro interno e fatal do interpretador (bytecode inconsistente, limite excedido, opcode não implementa...">ErroExecucao</a></td><td>se [offset, offset+n) sair da região em uso. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00217">217</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8hpp_source.html#l00219">cache_</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00130">carregarPagina()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00111">conferirIntervalo()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00165">escreverDireto()</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00222">paginas_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00224">suja_</a> e <a class="el" href="memoria__arquivo_8hpp_source.html#l00042">TAM_PAGINA</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00075">alocar()</a>, <a class="el" href="frame_8cpp_source.html#l00262">jvm::Frame::clearWideValueAt()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00269">escreverU1()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00273">escreverU2()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00280">escreverU4()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00289">escreverU8()</a>, <a class="el" href="frame_8cpp_source.html#l00059">jvm::gravarValorSlots()</a>, <a class="el" href="area__objetos_8cpp_source.html#l00074">jvm::AreaObjetos::novoArray()</a>, <a class="el" href="area__objetos_8cpp_source.html#l00057">jvm::AreaObjetos::novoObjeto()</a>, <a class="el" href="frame_8cpp_source.html#l00386">jvm::FrameStack::push()</a> e <a class="el" href="frame_8cpp_source.html#l00344">jvm::FrameStack::salvarAtual()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a002fd82f6f2a070ddd7348bef8e6669d_cgraph.svg" width="100%" height="456"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a002fd82f6f2a070ddd7348bef8e6669d_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a2d3b7dd26c4a3c1f2c33a5065cdedcd4" name="a2d3b7dd26c4a3c1f2c33a5065cdedcd4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d3b7dd26c4a3c1f2c33a5065cdedcd4">&#9670;&#160;</a></span>lerU1()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> jvm::ArquivoMemoria::lerU1 </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>offset</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lê 1 byte. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">offset</td><td>posição. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>o byte.</dd></dl>
+<p>Usa <a class="el" href="#a91186ae6be896e10ef68e0beb48e81ba" title="Copia bytes da região para a memória.">ler()</a>. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00240">240</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8cpp_source.html#l00195">ler()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="area__objetos_8cpp_source.html#l00182">jvm::AreaObjetos::lerCampo()</a>, <a class="el" href="area__objetos_8cpp_source.html#l00213">jvm::AreaObjetos::lerElemento()</a>, <a class="el" href="frame_8cpp_source.html#l00258">jvm::Frame::localTag()</a>, <a class="el" href="frame_8cpp_source.html#l00204">jvm::Frame::peek()</a>, <a class="el" href="frame_8cpp_source.html#l00186">jvm::Frame::pop()</a>, <a class="el" href="frame_8cpp_source.html#l00218">jvm::Frame::topIsCategory2()</a> e <a class="el" href="area__objetos_8cpp_source.html#l00097">jvm::AreaObjetos::valida()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a2d3b7dd26c4a3c1f2c33a5065cdedcd4_cgraph.svg" width="100%" height="434"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a2d3b7dd26c4a3c1f2c33a5065cdedcd4_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="ace5553f5f4dd539965920c6dc5fe9b95" name="ace5553f5f4dd539965920c6dc5fe9b95"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace5553f5f4dd539965920c6dc5fe9b95">&#9670;&#160;</a></span>lerU2()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::ArquivoMemoria::lerU2 </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>offset</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lê 2 bytes big-endian. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">offset</td><td>posição. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>o valor.</dd></dl>
+<p>Usa <a class="el" href="#a91186ae6be896e10ef68e0beb48e81ba" title="Copia bytes da região para a memória.">ler()</a>. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00246">246</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8cpp_source.html#l00195">ler()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="area__objetos_8cpp_source.html#l00282">jvm::AreaObjetos::lerChar()</a> e <a class="el" href="area__objetos_8cpp_source.html#l00213">jvm::AreaObjetos::lerElemento()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_ace5553f5f4dd539965920c6dc5fe9b95_cgraph.svg" width="100%" height="434"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_ace5553f5f4dd539965920c6dc5fe9b95_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="ad40b6e3a2529b9584d6aa0c24d5fe60b" name="ad40b6e3a2529b9584d6aa0c24d5fe60b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad40b6e3a2529b9584d6aa0c24d5fe60b">&#9670;&#160;</a></span>lerU4()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> jvm::ArquivoMemoria::lerU4 </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>offset</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lê 4 bytes big-endian. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">offset</td><td>posição. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>o valor.</dd></dl>
+<p>Usa <a class="el" href="#a91186ae6be896e10ef68e0beb48e81ba" title="Copia bytes da região para a memória.">ler()</a>. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00252">252</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8cpp_source.html#l00195">ler()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="area__objetos_8cpp_source.html#l00213">jvm::AreaObjetos::lerElemento()</a> e <a class="el" href="frame_8cpp_source.html#l00431">jvm::FrameStack::pop()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_ad40b6e3a2529b9584d6aa0c24d5fe60b_cgraph.svg" width="100%" height="434"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_ad40b6e3a2529b9584d6aa0c24d5fe60b_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a062b2a82c67400b274a98a963855433b" name="a062b2a82c67400b274a98a963855433b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a062b2a82c67400b274a98a963855433b">&#9670;&#160;</a></span>lerU8()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::uint64_t jvm::ArquivoMemoria::lerU8 </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>offset</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lê 8 bytes big-endian. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">offset</td><td>posição. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>o valor.</dd></dl>
+<p>Usa <a class="el" href="#a91186ae6be896e10ef68e0beb48e81ba" title="Copia bytes da região para a memória.">ler()</a>. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00259">259</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8cpp_source.html#l00195">ler()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="area__objetos_8cpp_source.html#l00213">jvm::AreaObjetos::lerElemento()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a062b2a82c67400b274a98a963855433b_cgraph.svg" width="100%" height="434"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a062b2a82c67400b274a98a963855433b_icgraph.svg" width="642" height="144"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ae08537263510c4ffb04db8c722342639" name="ae08537263510c4ffb04db8c722342639"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae08537263510c4ffb04db8c722342639">&#9670;&#160;</a></span>escreverU1()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::ArquivoMemoria::escreverU1 </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>offset</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a></td>          <td class="paramname"><span class="paramname"><em>v</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Grava 1 byte. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">offset</td><td>posição.</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>valor.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Usa <a class="el" href="#a002fd82f6f2a070ddd7348bef8e6669d" title="Copia bytes da memória para a região.">escrever()</a>. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00269">269</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8cpp_source.html#l00217">escrever()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="area__objetos_8cpp_source.html#l00162">jvm::AreaObjetos::definirTipoBase()</a> e <a class="el" href="area__objetos_8cpp_source.html#l00243">jvm::AreaObjetos::escreverElemento()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_ae08537263510c4ffb04db8c722342639_cgraph.svg" width="100%" height="456"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_ae08537263510c4ffb04db8c722342639_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a5507529191fe7851056e000a92fb5e35" name="a5507529191fe7851056e000a92fb5e35"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5507529191fe7851056e000a92fb5e35">&#9670;&#160;</a></span>escreverU2()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::ArquivoMemoria::escreverU2 </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>offset</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a></td>          <td class="paramname"><span class="paramname"><em>v</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Grava 2 bytes big-endian. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">offset</td><td>posição.</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>valor.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Usa <a class="el" href="#a002fd82f6f2a070ddd7348bef8e6669d" title="Copia bytes da memória para a região.">escrever()</a>. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00273">273</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8cpp_source.html#l00217">escrever()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="area__objetos_8cpp_source.html#l00292">jvm::AreaObjetos::escreverChar()</a>, <a class="el" href="area__objetos_8cpp_source.html#l00243">jvm::AreaObjetos::escreverElemento()</a> e <a class="el" href="frame_8cpp_source.html#l00344">jvm::FrameStack::salvarAtual()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a5507529191fe7851056e000a92fb5e35_cgraph.svg" width="100%" height="456"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a5507529191fe7851056e000a92fb5e35_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a9acc110bc3a671177fc17dd53b54e8be" name="a9acc110bc3a671177fc17dd53b54e8be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9acc110bc3a671177fc17dd53b54e8be">&#9670;&#160;</a></span>escreverU4()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::ArquivoMemoria::escreverU4 </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>offset</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>v</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Grava 4 bytes big-endian. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">offset</td><td>posição.</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>valor.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Usa <a class="el" href="#a002fd82f6f2a070ddd7348bef8e6669d" title="Copia bytes da memória para a região.">escrever()</a>. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00280">280</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8cpp_source.html#l00217">escrever()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="area__objetos_8cpp_source.html#l00243">jvm::AreaObjetos::escreverElemento()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a9acc110bc3a671177fc17dd53b54e8be_cgraph.svg" width="100%" height="456"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a9acc110bc3a671177fc17dd53b54e8be_icgraph.svg" width="100%" height="564"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a03621a47b7f38d6ade73ceaf49e8207b" name="a03621a47b7f38d6ade73ceaf49e8207b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a03621a47b7f38d6ade73ceaf49e8207b">&#9670;&#160;</a></span>escreverU8()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::ArquivoMemoria::escreverU8 </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>offset</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::uint64_t</td>          <td class="paramname"><span class="paramname"><em>v</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Grava 8 bytes big-endian. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">offset</td><td>posição.</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>valor.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Usa <a class="el" href="#a002fd82f6f2a070ddd7348bef8e6669d" title="Copia bytes da memória para a região.">escrever()</a>. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00289">289</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8cpp_source.html#l00217">escrever()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="area__objetos_8cpp_source.html#l00243">jvm::AreaObjetos::escreverElemento()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a03621a47b7f38d6ade73ceaf49e8207b_cgraph.svg" width="100%" height="456"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a03621a47b7f38d6ade73ceaf49e8207b_icgraph.svg" width="100%" height="564"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a6d250d6b9074ecc4f5bf4972e9ea33f9" name="a6d250d6b9074ecc4f5bf4972e9ea33f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d250d6b9074ecc4f5bf4972e9ea33f9">&#9670;&#160;</a></span>sincronizar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::ArquivoMemoria::sincronizar </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Grava no arquivo todas as páginas sujas do cache. </p>
+<p>Chamada em <a class="el" href="#a3cc74f47a2cd0d5be5540781c7dfc741" title="Grava o cache, fecha e opcionalmente apaga o arquivo.">fechar()</a> e pode ser chamada a qualquer momento (por exemplo, para inspecionar o arquivo com &ndash;manter-arquivos). </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00298">298</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8hpp_source.html#l00213">arquivo_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00219">cache_</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00124">gravarMoldura()</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00044">NUM_PAGINAS</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00223">numeroPagina_</a> e <a class="el" href="memoria__arquivo_8hpp_source.html#l00224">suja_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00144">jvm::Interpretador::executar()</a> e <a class="el" href="memoria__arquivo_8cpp_source.html#l00059">fechar()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a6d250d6b9074ecc4f5bf4972e9ea33f9_cgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a6d250d6b9074ecc4f5bf4972e9ea33f9_icgraph.svg" width="100%" height="496"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a14f1c4d01f916d07a216b81e7b363ab6" name="a14f1c4d01f916d07a216b81e7b363ab6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a14f1c4d01f916d07a216b81e7b363ab6">&#9670;&#160;</a></span>caminho()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const char * jvm::ArquivoMemoria::caminho </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Caminho do arquivo. </p>
+<dl class="section return"><dt>Retorna</dt><dd>o caminho passado a <a class="el" href="#ac32f6013e2c7296ac5bcdfb92fecf921" title="Cria o arquivo e prepara a região.">abrir()</a> ("" se fechada).</dd></dl>
+<p>Texto guardado num buffer fixo. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00312">312</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8hpp_source.html#l00214">caminho_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00030">abrir()</a> e <a class="el" href="interpretador_8cpp_source.html#l00144">jvm::Interpretador::executar()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a14f1c4d01f916d07a216b81e7b363ab6_icgraph.svg" width="100%" height="362"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="aeff5ae868e3adb050de22e638a02fb7e" name="aeff5ae868e3adb050de22e638a02fb7e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeff5ae868e3adb050de22e638a02fb7e">&#9670;&#160;</a></span>leiturasDisco()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned long jvm::ArquivoMemoria::leiturasDisco </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Quantas vezes o arquivo foi lido (fread). </p>
+<dl class="section return"><dt>Retorna</dt><dd>o contador.</dd></dl>
+<p>Estatística mostrada com &ndash;estatisticas. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00316">316</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8hpp_source.html#l00220">leituras_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00144">jvm::Interpretador::executar()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_aeff5ae868e3adb050de22e638a02fb7e_icgraph.svg" width="619" height="70"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a89517eca2ae5f023f03d6f9de2bb5de5" name="a89517eca2ae5f023f03d6f9de2bb5de5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a89517eca2ae5f023f03d6f9de2bb5de5">&#9670;&#160;</a></span>escritasDisco()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned long jvm::ArquivoMemoria::escritasDisco </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Quantas vezes o arquivo foi escrito (fwrite). </p>
+<dl class="section return"><dt>Retorna</dt><dd>o contador.</dd></dl>
+<p>Estatística mostrada com &ndash;estatisticas. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00320">320</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8hpp_source.html#l00221">escritas_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00144">jvm::Interpretador::executar()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a89517eca2ae5f023f03d6f9de2bb5de5_icgraph.svg" width="619" height="70"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a462351489b545a9893f968ff474aa5c1" name="a462351489b545a9893f968ff474aa5c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a462351489b545a9893f968ff474aa5c1">&#9670;&#160;</a></span>conferirIntervalo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::ArquivoMemoria::conferirIntervalo </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>offset</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Confere que [offset, offset+n) está dentro da região em uso. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">offset</td><td>início. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>tamanho.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Evita ler/escrever fora dos blocos alocados (referência inválida). </p><dl class="exception"><dt>Exceções</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classjvm_1_1_erro_execucao.html" title="Erro interno e fatal do interpretador (bytecode inconsistente, limite excedido, opcode não implementa...">ErroExecucao</a></td><td>se o intervalo for inválido. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00111">111</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8hpp_source.html#l00213">arquivo_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00214">caminho_</a>, <a class="el" href="tipos_8cpp_source.html#l00033">jvm::ErroExecucao::ErroExecucao()</a> e <a class="el" href="memoria__arquivo_8hpp_source.html#l00215">usado_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00217">escrever()</a> e <a class="el" href="memoria__arquivo_8cpp_source.html#l00195">ler()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a462351489b545a9893f968ff474aa5c1_cgraph.svg" width="344" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a462351489b545a9893f968ff474aa5c1_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="ad2c4b677464fabc23b7f4a2f36d40937" name="ad2c4b677464fabc23b7f4a2f36d40937"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2c4b677464fabc23b7f4a2f36d40937">&#9670;&#160;</a></span>carregarPagina()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> jvm::ArquivoMemoria::carregarPagina </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>pagina</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Garante que a página <code class="param">pagina</code> está numa moldura e devolve a moldura. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">pagina</td><td>número da página (offset / TAM_PAGINA). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>índice da moldura.</dd></dl>
+<p>Se a moldura tem outra página, grava-a (se suja) e lê a nova do arquivo (completando com zeros o que estiver além do fim físico do arquivo). </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00130">130</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8cpp_source.html#l00124">gravarMoldura()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00144">lerDireto()</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00044">NUM_PAGINAS</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00223">numeroPagina_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00222">paginas_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00224">suja_</a> e <a class="el" href="memoria__arquivo_8hpp_source.html#l00042">TAM_PAGINA</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00217">escrever()</a> e <a class="el" href="memoria__arquivo_8cpp_source.html#l00195">ler()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_ad2c4b677464fabc23b7f4a2f36d40937_cgraph.svg" width="100%" height="390"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_ad2c4b677464fabc23b7f4a2f36d40937_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a7289330d34e7a53d884a068ae7cdf861" name="a7289330d34e7a53d884a068ae7cdf861"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7289330d34e7a53d884a068ae7cdf861">&#9670;&#160;</a></span>gravarMoldura()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::ArquivoMemoria::gravarMoldura </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>moldura</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Grava uma moldura suja no arquivo. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">moldura</td><td>índice da moldura.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>fseek para pagina * TAM_PAGINA e fwrite da página inteira. </p><dl class="exception"><dt>Exceções</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classjvm_1_1_erro_execucao.html" title="Erro interno e fatal do interpretador (bytecode inconsistente, limite excedido, opcode não implementa...">ErroExecucao</a></td><td>se a escrita falhar. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00124">124</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8cpp_source.html#l00165">escreverDireto()</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00223">numeroPagina_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00222">paginas_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00224">suja_</a> e <a class="el" href="memoria__arquivo_8hpp_source.html#l00042">TAM_PAGINA</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00130">carregarPagina()</a> e <a class="el" href="memoria__arquivo_8cpp_source.html#l00298">sincronizar()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a7289330d34e7a53d884a068ae7cdf861_cgraph.svg" width="536" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a7289330d34e7a53d884a068ae7cdf861_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a50933aa55a5f6d4213eaff210f61e9d0" name="a50933aa55a5f6d4213eaff210f61e9d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a50933aa55a5f6d4213eaff210f61e9d0">&#9670;&#160;</a></span>lerDireto()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::ArquivoMemoria::lerDireto </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>offset</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>destino</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Leitura direta do arquivo (sem cache). </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">offset</td><td>posição. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">destino</td><td>buffer. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>quantidade de bytes.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Bytes além do fim físico do arquivo valem 0. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00144">144</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8hpp_source.html#l00213">arquivo_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00214">caminho_</a>, <a class="el" href="tipos_8cpp_source.html#l00033">jvm::ErroExecucao::ErroExecucao()</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00220">leituras_</a> e <a class="el" href="memoria__arquivo_8hpp_source.html#l00218">tamanhoFisico_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00130">carregarPagina()</a> e <a class="el" href="memoria__arquivo_8cpp_source.html#l00195">ler()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a50933aa55a5f6d4213eaff210f61e9d0_cgraph.svg" width="344" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a50933aa55a5f6d4213eaff210f61e9d0_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a1f193ddd4d489fe5a65aca86b7490a6f" name="a1f193ddd4d489fe5a65aca86b7490a6f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f193ddd4d489fe5a65aca86b7490a6f">&#9670;&#160;</a></span>escreverDireto()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::ArquivoMemoria::escreverDireto </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>offset</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const void *</td>          <td class="paramname"><span class="paramname"><em>origem</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Escrita direta no arquivo (sem cache). </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">offset</td><td>posição. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">origem</td><td>buffer. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>quantidade de bytes.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>fseek + fwrite; atualiza o tamanho físico. </p><dl class="exception"><dt>Exceções</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classjvm_1_1_erro_execucao.html" title="Erro interno e fatal do interpretador (bytecode inconsistente, limite excedido, opcode não implementa...">ErroExecucao</a></td><td>se a escrita falhar. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8cpp_source.html#l00165">165</a> do arquivo <a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="memoria__arquivo_8hpp_source.html#l00213">arquivo_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00214">caminho_</a>, <a class="el" href="tipos_8cpp_source.html#l00033">jvm::ErroExecucao::ErroExecucao()</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00221">escritas_</a>, <a class="el" href="memoria__arquivo_8hpp_source.html#l00042">TAM_PAGINA</a> e <a class="el" href="memoria__arquivo_8hpp_source.html#l00218">tamanhoFisico_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00217">escrever()</a> e <a class="el" href="memoria__arquivo_8cpp_source.html#l00124">gravarMoldura()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a1f193ddd4d489fe5a65aca86b7490a6f_cgraph.svg" width="344" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_arquivo_memoria_a1f193ddd4d489fe5a65aca86b7490a6f_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Atributos</h2>
+<a id="ad36676fa1493a875da190ed28f249809" name="ad36676fa1493a875da190ed28f249809"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad36676fa1493a875da190ed28f249809">&#9670;&#160;</a></span>TAM_PAGINA</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> jvm::ArquivoMemoria::TAM_PAGINA = 4096u</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tamanho de uma página do cache, em bytes. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8hpp_source.html#l00042">42</a> do arquivo <a class="el" href="memoria__arquivo_8hpp_source.html">memoria_arquivo.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00075">alocar()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00130">carregarPagina()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00217">escrever()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00165">escreverDireto()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00124">gravarMoldura()</a> e <a class="el" href="memoria__arquivo_8cpp_source.html#l00195">ler()</a>.</p>
+
+</div>
+</div>
+<a id="a048d3acc42d2c7516637bd6cb54f047c" name="a048d3acc42d2c7516637bd6cb54f047c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a048d3acc42d2c7516637bd6cb54f047c">&#9670;&#160;</a></span>NUM_PAGINAS</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> jvm::ArquivoMemoria::NUM_PAGINAS = 64u</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Quantidade de molduras de página do cache. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8hpp_source.html#l00044">44</a> do arquivo <a class="el" href="memoria__arquivo_8hpp_source.html">memoria_arquivo.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00030">abrir()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00012">ArquivoMemoria()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00130">carregarPagina()</a> e <a class="el" href="memoria__arquivo_8cpp_source.html#l00298">sincronizar()</a>.</p>
+
+</div>
+</div>
+<a id="ad282a437b93120ebc09ebcd575570e63" name="ad282a437b93120ebc09ebcd575570e63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad282a437b93120ebc09ebcd575570e63">&#9670;&#160;</a></span>arquivo_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::FILE* jvm::ArquivoMemoria::arquivo_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Arquivo aberto (nullptr se fechada). </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8hpp_source.html#l00213">213</a> do arquivo <a class="el" href="memoria__arquivo_8hpp_source.html">memoria_arquivo.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00071">aberto()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00030">abrir()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00012">ArquivoMemoria()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00111">conferirIntervalo()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00165">escreverDireto()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00059">fechar()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00144">lerDireto()</a> e <a class="el" href="memoria__arquivo_8cpp_source.html#l00298">sincronizar()</a>.</p>
+
+</div>
+</div>
+<a id="afa73dc7ad930a07b298899ee985fcea0" name="afa73dc7ad930a07b298899ee985fcea0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa73dc7ad930a07b298899ee985fcea0">&#9670;&#160;</a></span>caminho_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">char jvm::ArquivoMemoria::caminho_[<a class="el" href="namespacejvm.html#a51c621ac595583c7b8e34ea4ab6a2557">TAM_MAX_CAMINHO</a>]</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Caminho do arquivo. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8hpp_source.html#l00214">214</a> do arquivo <a class="el" href="memoria__arquivo_8hpp_source.html">memoria_arquivo.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00030">abrir()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00012">ArquivoMemoria()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00312">caminho()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00111">conferirIntervalo()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00165">escreverDireto()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00059">fechar()</a> e <a class="el" href="memoria__arquivo_8cpp_source.html#l00144">lerDireto()</a>.</p>
+
+</div>
+</div>
+<a id="a324a0b7778f7ccde74b7be5acb441e0b" name="a324a0b7778f7ccde74b7be5acb441e0b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a324a0b7778f7ccde74b7be5acb441e0b">&#9670;&#160;</a></span>usado_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> jvm::ArquivoMemoria::usado_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Topo do alocador. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8hpp_source.html#l00215">215</a> do arquivo <a class="el" href="memoria__arquivo_8hpp_source.html">memoria_arquivo.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00030">abrir()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00075">alocar()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00012">ArquivoMemoria()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00111">conferirIntervalo()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00097">liberarAte()</a> e <a class="el" href="memoria__arquivo_8cpp_source.html#l00103">usado()</a>.</p>
+
+</div>
+</div>
+<a id="ae27c49cc35b483f110e5442dfb5c4a54" name="ae27c49cc35b483f110e5442dfb5c4a54"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae27c49cc35b483f110e5442dfb5c4a54">&#9670;&#160;</a></span>pico_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> jvm::ArquivoMemoria::pico_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Maior usado_ já visto. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8hpp_source.html#l00216">216</a> do arquivo <a class="el" href="memoria__arquivo_8hpp_source.html">memoria_arquivo.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00030">abrir()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00075">alocar()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00012">ArquivoMemoria()</a> e <a class="el" href="memoria__arquivo_8cpp_source.html#l00107">pico()</a>.</p>
+
+</div>
+</div>
+<a id="a838ab2e2a04cc8b183441fbd929dc718" name="a838ab2e2a04cc8b183441fbd929dc718"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a838ab2e2a04cc8b183441fbd929dc718">&#9670;&#160;</a></span>limite_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> jvm::ArquivoMemoria::limite_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Tamanho máximo da região. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8hpp_source.html#l00217">217</a> do arquivo <a class="el" href="memoria__arquivo_8hpp_source.html">memoria_arquivo.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00030">abrir()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00075">alocar()</a> e <a class="el" href="memoria__arquivo_8cpp_source.html#l00012">ArquivoMemoria()</a>.</p>
+
+</div>
+</div>
+<a id="a6b0a2af55474d6f3b2c4414ffcae0a52" name="a6b0a2af55474d6f3b2c4414ffcae0a52"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b0a2af55474d6f3b2c4414ffcae0a52">&#9670;&#160;</a></span>tamanhoFisico_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> jvm::ArquivoMemoria::tamanhoFisico_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Bytes já existentes no arquivo. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8hpp_source.html#l00218">218</a> do arquivo <a class="el" href="memoria__arquivo_8hpp_source.html">memoria_arquivo.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00030">abrir()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00012">ArquivoMemoria()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00165">escreverDireto()</a> e <a class="el" href="memoria__arquivo_8cpp_source.html#l00144">lerDireto()</a>.</p>
+
+</div>
+</div>
+<a id="afdf3ab424b3b3eced20871102d715747" name="afdf3ab424b3b3eced20871102d715747"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afdf3ab424b3b3eced20871102d715747">&#9670;&#160;</a></span>cache_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool jvm::ArquivoMemoria::cache_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>true se o cache de páginas está ativo. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8hpp_source.html#l00219">219</a> do arquivo <a class="el" href="memoria__arquivo_8hpp_source.html">memoria_arquivo.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00030">abrir()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00012">ArquivoMemoria()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00217">escrever()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00195">ler()</a> e <a class="el" href="memoria__arquivo_8cpp_source.html#l00298">sincronizar()</a>.</p>
+
+</div>
+</div>
+<a id="ab505f395e8fcb70fb100a80330e031f5" name="ab505f395e8fcb70fb100a80330e031f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab505f395e8fcb70fb100a80330e031f5">&#9670;&#160;</a></span>leituras_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned long jvm::ArquivoMemoria::leituras_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Contador de fread. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8hpp_source.html#l00220">220</a> do arquivo <a class="el" href="memoria__arquivo_8hpp_source.html">memoria_arquivo.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00030">abrir()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00012">ArquivoMemoria()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00316">leiturasDisco()</a> e <a class="el" href="memoria__arquivo_8cpp_source.html#l00144">lerDireto()</a>.</p>
+
+</div>
+</div>
+<a id="a2dc5992b9ab6eece0b5e1a5fdae28362" name="a2dc5992b9ab6eece0b5e1a5fdae28362"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2dc5992b9ab6eece0b5e1a5fdae28362">&#9670;&#160;</a></span>escritas_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned long jvm::ArquivoMemoria::escritas_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Contador de fwrite. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8hpp_source.html#l00221">221</a> do arquivo <a class="el" href="memoria__arquivo_8hpp_source.html">memoria_arquivo.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00030">abrir()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00012">ArquivoMemoria()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00165">escreverDireto()</a> e <a class="el" href="memoria__arquivo_8cpp_source.html#l00320">escritasDisco()</a>.</p>
+
+</div>
+</div>
+<a id="aadd75987fc76ebb10aacd22343f79c97" name="aadd75987fc76ebb10aacd22343f79c97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aadd75987fc76ebb10aacd22343f79c97">&#9670;&#160;</a></span>paginas_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> jvm::ArquivoMemoria::paginas_[<a class="el" href="#a048d3acc42d2c7516637bd6cb54f047c">NUM_PAGINAS</a>][<a class="el" href="#ad36676fa1493a875da190ed28f249809">TAM_PAGINA</a>]</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Molduras do cache. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8hpp_source.html#l00222">222</a> do arquivo <a class="el" href="memoria__arquivo_8hpp_source.html">memoria_arquivo.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00012">ArquivoMemoria()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00130">carregarPagina()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00217">escrever()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00124">gravarMoldura()</a> e <a class="el" href="memoria__arquivo_8cpp_source.html#l00195">ler()</a>.</p>
+
+</div>
+</div>
+<a id="a47f9a8ff6ddbeaec21fbbd45a43b6dba" name="a47f9a8ff6ddbeaec21fbbd45a43b6dba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a47f9a8ff6ddbeaec21fbbd45a43b6dba">&#9670;&#160;</a></span>numeroPagina_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::int64_t jvm::ArquivoMemoria::numeroPagina_[<a class="el" href="#a048d3acc42d2c7516637bd6cb54f047c">NUM_PAGINAS</a>]</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Página em cada moldura (-1 = vazia). </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8hpp_source.html#l00223">223</a> do arquivo <a class="el" href="memoria__arquivo_8hpp_source.html">memoria_arquivo.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00030">abrir()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00012">ArquivoMemoria()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00130">carregarPagina()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00124">gravarMoldura()</a> e <a class="el" href="memoria__arquivo_8cpp_source.html#l00298">sincronizar()</a>.</p>
+
+</div>
+</div>
+<a id="a399e98e32be6b19e8e224465eff441ba" name="a399e98e32be6b19e8e224465eff441ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a399e98e32be6b19e8e224465eff441ba">&#9670;&#160;</a></span>suja_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool jvm::ArquivoMemoria::suja_[<a class="el" href="#a048d3acc42d2c7516637bd6cb54f047c">NUM_PAGINAS</a>]</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Moldura modificada desde a carga. </p>
+
+<p class="definition">Definição na linha <a class="el" href="memoria__arquivo_8hpp_source.html#l00224">224</a> do arquivo <a class="el" href="memoria__arquivo_8hpp_source.html">memoria_arquivo.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="memoria__arquivo_8cpp_source.html#l00030">abrir()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00012">ArquivoMemoria()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00130">carregarPagina()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00217">escrever()</a>, <a class="el" href="memoria__arquivo_8cpp_source.html#l00124">gravarMoldura()</a> e <a class="el" href="memoria__arquivo_8cpp_source.html#l00298">sincronizar()</a>.</p>
+
+</div>
+</div>
+<hr/>A documentação para essa classe foi gerada a partir dos seguintes arquivos:<ul>
+<li>include/<a class="el" href="memoria__arquivo_8hpp_source.html">memoria_arquivo.hpp</a></li>
+<li>src/<a class="el" href="memoria__arquivo_8cpp_source.html">memoria_arquivo.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacejvm.html">jvm</a></li><li class="navelem"><a href="classjvm_1_1_arquivo_memoria.html">ArquivoMemoria</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

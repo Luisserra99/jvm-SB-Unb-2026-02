@@ -1,0 +1,9 @@
+<map id="jvm::Lsub::Lsub" name="jvm::Lsub::Lsub">
+<area shape="rect" id="Node000001" title="Cria a instrução lsub." alt="" coords="5,31,120,57"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1" title="Cria a instrução." alt="" coords="168,31,334,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,41,154,43,149,45,120,47"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="382,5,561,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="334,32,369,30,364,31,335,37"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="394,56,549,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="335,51,381,59,376,59,335,56"/>
+</map>

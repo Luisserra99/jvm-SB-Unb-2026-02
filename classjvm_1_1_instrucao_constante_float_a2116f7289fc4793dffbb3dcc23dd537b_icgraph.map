@@ -1,0 +1,9 @@
+<map id="jvm::InstrucaoConstanteFloat::InstrucaoConstanteFloat" name="jvm::InstrucaoConstanteFloat::InstrucaoConstanteFloat">
+<area shape="rect" id="Node000001" title="Cria a instrução." alt="" coords="206,48,399,91"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_fconst0.html#a84c6147d5f9d122d45518131b8ae5654" title="Cria a instrução fconst_0." alt="" coords="5,5,158,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="189,45,143,35,143,30,194,43"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_fconst1.html#ac69ddf6efded3aa8c1d98105ea41cbc6" title="Cria a instrução fconst_1." alt="" coords="5,56,158,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="187,70,159,72,158,67,193,69"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_fconst2.html#a03f8bf8e14e70aba799bb804e2cb58d1" title="Cria a instrução fconst_2." alt="" coords="5,107,158,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="194,94,143,109,142,103,189,95"/>
+</map>

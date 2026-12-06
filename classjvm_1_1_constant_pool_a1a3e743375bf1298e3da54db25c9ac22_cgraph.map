@@ -1,0 +1,5 @@
+<map id="jvm::ConstantPool::entrada" name="jvm::ConstantPool::entrada">
+<area shape="rect" id="Node000001" title="Entrada com índice válido e tag esperada." alt="" coords="5,5,143,48"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_constant_pool.html#a2ed3cbc0310135bd80a249b9b33ae046" title="Entrada com índice válido e utilizável." alt="" coords="191,5,328,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,24,178,26,172,27,143,29"/>
+</map>

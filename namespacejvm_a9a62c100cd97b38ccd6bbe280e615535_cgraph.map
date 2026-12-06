@@ -1,0 +1,7 @@
+<map id="jvm::decodificarSwitch" name="jvm::decodificarSwitch">
+<area shape="rect" id="Node000001" title="Decodifica tableswitch ou lookupswitch." alt="" coords="5,29,159,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="52,29,47,21,50,11,62,5,82,3,103,5,116,14,110,14,101,10,82,8,64,10,54,15,52,20,57,29"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#a7c8c03dc74e38dccfb8a955a1e52d0d3" title="Lê um s4 big&#45;endian de uma posição já validada." alt="" coords="207,29,307,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="159,40,194,43,189,43,159,45"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="227,28,221,21,225,11,237,5,257,3,278,5,290,15,285,14,276,10,257,8,239,10,229,15,227,20,231,30"/>
+</map>

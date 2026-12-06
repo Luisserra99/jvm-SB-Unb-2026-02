@@ -1,0 +1,7 @@
+<map id="jvm::Dconst0" name="jvm::Dconst0">
+<area shape="rect" id="Node000001" title="dconst_0 (0x0E): empilha o double 0.0." alt="" coords="58,155,158,181"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao_constante_double.html" title="Base das instruções dconst_&lt;d&gt;: empilha um double fixo." alt="" coords="5,80,211,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="110,121,110,155,106,153,106,124"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="56,5,160,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="109,45,111,80,105,79,107,50"/>
+</map>

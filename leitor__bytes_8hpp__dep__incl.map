@@ -1,0 +1,69 @@
+<map id="include/leitor_bytes.hpp" name="include/leitor_bytes.hpp">
+<area shape="rect" id="Node000001" title="Leitor big&#45;endian com checagem de limites sobre um buffer em memória." alt="" coords="665,5,823,32"/>
+<area shape="rect" id="Node000002" href="$atributos_8hpp.html" title="Atributos do .class (JVMS 4.7): estruturas tipadas e leitura." alt="" coords="578,155,719,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="730,43,658,156,654,152,726,47"/>
+<area shape="rect" id="Node000021" href="$class__file_8cpp.html" title="Implementação do parser de ClassFile e da carga de arquivos." alt="" coords="398,304,522,331"/>
+<area shape="poly" id="edge38_Node000001_Node000021" title=" " alt="" coords="708,42,642,91,603,122,567,156,535,196,506,238,468,305,464,302,502,236,531,193,564,153,600,118,638,87,712,39"/>
+<area shape="rect" id="Node000023" href="$constant__pool_8hpp.html" title="Constant pool (JVMS 4.4): entradas, leitura e resolução tolerante de índices." alt="" coords="721,80,893,107"/>
+<area shape="poly" id="edge28_Node000001_Node000023" title=" " alt="" coords="766,41,799,80,793,79,765,47"/>
+<area shape="rect" id="Node000028" href="$leitor__bytes_8cpp.html" title="Implementação do LeitorBytes (leitura big&#45;endian com checagem de limites)." alt="" coords="916,80,1052,107"/>
+<area shape="poly" id="edge39_Node000001_Node000028" title=" " alt="" coords="800,34,945,79,939,80,801,40"/>
+<area shape="rect" id="Node000003" href="$class__file_8hpp.html" title="Modelo em memória de um arquivo .class (JVMS 4.1) e funções de carga." alt="" coords="794,229,940,256"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="701,184,831,228,826,229,701,189"/>
+<area shape="rect" id="Node000022" href="$atributos_8cpp.html" title="Implementação da leitura e decodificação dos atributos (JVMS 4.7)." alt="" coords="589,229,707,256"/>
+<area shape="poly" id="edge27_Node000002_Node000022" title=" " alt="" coords="650,195,650,230,646,228,647,199"/>
+<area shape="rect" id="Node000004" href="$fuzz__classfile_8cpp.html" title="Alvo do libFuzzer: interpreta e exibe bytes arbitrários como se fossem um .class." alt="" coords="845,379,1000,405"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="878,268,921,379,916,377,876,273"/>
+<area shape="rect" id="Node000005" href="$area__metodos_8hpp.html" title="Área de métodos: classes carregadas, hierarquia, busca de métodos e de campos." alt="" coords="546,304,719,331"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="809,262,674,306,673,301,814,260"/>
+<area shape="rect" id="Node000017" href="$main_8cpp.html" title="Ponto de entrada: linha de comando do leitor&#45;exibidor (e, no futuro, do interpretador)." alt="" coords="1265,453,1362,480"/>
+<area shape="poly" id="edge26_Node000003_Node000017" title=" " alt="" coords="955,254,1011,272,1038,285,1062,302,1074,315,1082,328,1090,354,1098,379,1105,391,1116,403,1142,417,1180,430,1267,455,1262,455,1179,436,1140,422,1113,407,1101,395,1093,381,1085,355,1077,330,1070,318,1058,306,1035,290,1009,277,955,259"/>
+<area shape="rect" id="Node000019" href="$exibidor_8hpp.html" title="Exibição de um ClassFile no estilo do jclasslib." alt="" coords="912,304,1048,331"/>
+<area shape="poly" id="edge21_Node000003_Node000019" title=" " alt="" coords="900,262,963,304,958,303,899,267"/>
+<area shape="poly" id="edge25_Node000003_Node000021" title=" " alt="" coords="778,260,523,308,521,302,783,258"/>
+<area shape="rect" id="Node000006" href="$interpretador_8hpp.html" title="Interpretador: laço de execução, exceções Java e serviços usados pelas instruções." alt="" coords="657,379,820,405"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="664,337,723,378,717,378,663,342"/>
+<area shape="rect" id="Node000013" href="$instr__arrays_8cpp.html" title="Implementação das instruções de arrays e de registrarArrays()." alt="" coords="5,453,142,480"/>
+<area shape="poly" id="edge19_Node000005_Node000013" title=" " alt="" coords="563,336,390,381,119,455,117,450,389,376,567,334"/>
+<area shape="rect" id="Node000016" href="$instr__tipos_8cpp.html" title="Verificação de tipos de referência para checkcast, instanceof e aastore." alt="" coords="165,453,294,480"/>
+<area shape="poly" id="edge20_Node000005_Node000016" title=" " alt="" coords="584,339,265,455,263,450,582,334"/>
+<area shape="rect" id="Node000018" href="$area__metodos_8cpp.html" title="Implementação da área de métodos (tabela de classes carregadas)." alt="" coords="482,379,633,405"/>
+<area shape="poly" id="edge18_Node000005_Node000018" title=" " alt="" coords="611,340,572,381,569,376,606,343"/>
+<area shape="rect" id="Node000007" href="$instr__objetos_8hpp.html" title="Instruções de objetos e métodos: returns, get/put field/static, invokes e new." alt="" coords="1076,453,1242,480"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="828,406,1088,453,1083,453,827,411"/>
+<area shape="rect" id="Node000009" href="$nativos_8hpp.html" title="Biblioteca Java simulada: String, StringBuilder/StringBuffer, PrintStream (print e println),..." alt="" coords="318,453,451,480"/>
+<area shape="poly" id="edge8_Node000006_Node000009" title=" " alt="" coords="659,410,447,455,446,450,664,408"/>
+<area shape="rect" id="Node000010" href="$interpretador_8cpp.html" title="Laço de execução, tratamento de exceções, invocação de métodos, campos e inicialização de classes." alt="" coords="694,528,834,555"/>
+<area shape="poly" id="edge16_Node000006_Node000010" title=" " alt="" coords="836,406,949,428,992,440,1015,451,1027,475,1022,494,1005,509,978,520,908,535,835,541,835,536,908,529,976,515,1002,505,1018,491,1022,475,1012,455,990,445,948,433,836,411"/>
+<area shape="rect" id="Node000012" href="$instr__aritmetica_8cpp.html" title="Implementação das instruções aritméticas e lógicas (opcodes 0x60 a 0x83)." alt="" coords="475,453,632,480"/>
+<area shape="poly" id="edge11_Node000006_Node000012" title=" " alt="" coords="695,411,587,455,585,450,690,412"/>
+<area shape="poly" id="edge12_Node000006_Node000013" title=" " alt="" coords="640,406,396,431,154,456,143,457,141,452,153,451,396,426,645,405"/>
+<area shape="rect" id="Node000014" href="$instr__constantes_8cpp.html" title="Implementação da família &quot;constantes e pilha&quot; e de registrarConstantes()." alt="" coords="657,453,821,480"/>
+<area shape="poly" id="edge13_Node000006_Node000014" title=" " alt="" coords="741,419,741,455,737,451,737,423"/>
+<area shape="rect" id="Node000015" href="$instr__excecoes_8cpp.html" title="Instrução de lançamento explícito de exceção." alt="" coords="845,453,1001,480"/>
+<area shape="poly" id="edge14_Node000006_Node000015" title=" " alt="" coords="786,409,893,453,888,453,785,414"/>
+<area shape="poly" id="edge15_Node000006_Node000016" title=" " alt="" coords="641,409,306,456,295,458,294,452,305,451,643,404"/>
+<area shape="poly" id="edge17_Node000006_Node000017" title=" " alt="" coords="836,403,1047,424,1139,434,1254,451,1268,455,1262,455,1253,456,1138,440,1047,430,836,408"/>
+<area shape="rect" id="Node000008" href="$instr__objetos_8cpp.html" title="Implementação das instruções de objetos e métodos e de registrarObjetos()." alt="" coords="1088,528,1230,555"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="1161,494,1161,529,1157,526,1157,498"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="466,481,700,527,695,528,465,486"/>
+<area shape="rect" id="Node000011" href="$nativos_8cpp.html" title="Implementação da biblioteca Java simulada (ver nativos.hpp)." alt="" coords="329,528,439,555"/>
+<area shape="poly" id="edge10_Node000009_Node000011" title=" " alt="" coords="386,494,386,529,382,526,382,498"/>
+<area shape="poly" id="edge22_Node000019_Node000004" title=" " alt="" coords="963,342,934,381,931,376,958,344"/>
+<area shape="poly" id="edge24_Node000019_Node000017" title=" " alt="" coords="999,340,1031,373,1071,403,1150,426,1268,455,1263,455,1148,431,1068,408,1028,377,998,345"/>
+<area shape="rect" id="Node000020" href="$exibidor_8cpp.html" title="Implementação do exibidor de ClassFile (saída no estilo do jclasslib)." alt="" coords="1126,379,1240,405"/>
+<area shape="poly" id="edge23_Node000019_Node000020" title=" " alt="" coords="1030,334,1150,378,1145,378,1029,339"/>
+<area shape="poly" id="edge29_Node000023_Node000002" title=" " alt="" coords="763,115,677,156,675,152,768,112"/>
+<area shape="poly" id="edge30_Node000023_Node000003" title=" " alt="" coords="814,119,835,180,861,230,856,228,830,182,812,124"/>
+<area shape="poly" id="edge34_Node000023_Node000006" title=" " alt="" coords="803,120,744,380,739,377,798,123"/>
+<area shape="poly" id="edge36_Node000023_Node000020" title=" " alt="" coords="908,104,1015,105,1142,105,1204,109,1260,117,1306,131,1324,141,1338,153,1354,178,1357,203,1351,228,1339,257,1312,299,1277,334,1240,361,1208,381,1206,376,1237,357,1274,330,1308,295,1334,255,1346,227,1352,202,1349,180,1334,156,1321,145,1304,136,1259,122,1204,114,1142,111,1015,111,909,109"/>
+<area shape="rect" id="Node000024" href="$desmontador_8hpp.html" title="Decodificação do bytecode (code[]) em instruções e formatação dos mnemônicos." alt="" coords="1158,155,1325,181"/>
+<area shape="poly" id="edge31_Node000023_Node000024" title=" " alt="" coords="898,107,1168,153,1163,155,898,112"/>
+<area shape="rect" id="Node000026" href="$constant__pool_8cpp.html" title="Implementação da leitura e da resolução do constant pool." alt="" coords="844,155,994,181"/>
+<area shape="poly" id="edge35_Node000023_Node000026" title=" " alt="" coords="839,113,902,154,897,154,839,118"/>
+<area shape="rect" id="Node000027" href="$opcodes_8cpp.html" title="Tabela dos 256 opcodes (copiada de INSTRUCOES_JVM.md, seção 4.3) e consultas." alt="" coords="1018,155,1135,181"/>
+<area shape="poly" id="edge37_Node000023_Node000027" title=" " alt="" coords="868,108,1032,154,1026,154,868,114"/>
+<area shape="poly" id="edge33_Node000024_Node000020" title=" " alt="" coords="1207,189,1186,209,1171,231,1164,250,1161,270,1162,312,1171,349,1180,380,1175,377,1166,351,1157,313,1155,270,1159,249,1166,228,1182,206,1202,191"/>
+<area shape="rect" id="Node000025" href="$desmontador_8cpp.html" title="Implementação da decodificação e da formatação das instruções." alt="" coords="1180,229,1324,256"/>
+<area shape="poly" id="edge32_Node000024_Node000025" title=" " alt="" coords="1247,195,1253,230,1248,228,1244,199"/>
+</map>

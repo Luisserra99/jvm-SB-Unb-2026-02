@@ -1,0 +1,8 @@
+<map id="jvm::buscarMembro" name="jvm::buscarMembro">
+<area shape="rect" id="Node000001" title="Procura um membro (campo ou método) pelo nome e descritor exatos." alt="" coords="5,29,142,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="41,29,36,21,40,11,53,5,74,3,96,5,109,14,104,14,94,10,73,8,54,10,44,15,42,20,47,29"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_constant_pool.html#adbb9c0e092ba6059fd1508205d192e4a" title="Texto (UTF&#45;8 padrão, sem escapes) de um CONSTANT_Utf8." alt="" coords="190,21,327,64"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="142,40,177,42,172,43,142,45"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_constant_pool.html#a2ed3cbc0310135bd80a249b9b33ae046" title="Entrada com índice válido e utilizável." alt="" coords="375,21,512,64"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="327,40,362,43,357,43,327,45"/>
+</map>

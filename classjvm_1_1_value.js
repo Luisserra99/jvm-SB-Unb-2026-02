@@ -1,0 +1,35 @@
+var classjvm_1_1_value =
+[
+    [ "Type", "classjvm_1_1_value.html#a36e75b75c8460b0ab2c101e6ed8484f9", [
+      [ "TOP", "classjvm_1_1_value.html#a36e75b75c8460b0ab2c101e6ed8484f9a84723a874b1a2419595d0e4fa31bfd23", null ],
+      [ "INT", "classjvm_1_1_value.html#a36e75b75c8460b0ab2c101e6ed8484f9a06e8448f49ce325941a34036409b5515", null ],
+      [ "LONG", "classjvm_1_1_value.html#a36e75b75c8460b0ab2c101e6ed8484f9aa25be27eaefd75e9115b9291dbc29cf4", null ],
+      [ "FLOAT", "classjvm_1_1_value.html#a36e75b75c8460b0ab2c101e6ed8484f9a0ad1c43436059bdc9b31054617e0603d", null ],
+      [ "DOUBLE", "classjvm_1_1_value.html#a36e75b75c8460b0ab2c101e6ed8484f9af6c998e96c548f2327d98011e9f40a47", null ],
+      [ "REFERENCE", "classjvm_1_1_value.html#a36e75b75c8460b0ab2c101e6ed8484f9a2025a01015d1a75a8a19e64f51a4b548", null ],
+      [ "RETURN_ADDRESS", "classjvm_1_1_value.html#a36e75b75c8460b0ab2c101e6ed8484f9a65c897466092c6186237393c40247f16", null ]
+    ] ],
+    [ "Value", "classjvm_1_1_value.html#a24e953da150ccb5da466b6e2927349aa", null ],
+    [ "Value", "classjvm_1_1_value.html#aba5c03104e0fe27fe7a18a4960fbff1d", null ],
+    [ "fromInt", "classjvm_1_1_value.html#a23b86432e05d7ca0ccd9cc226634adfc", null ],
+    [ "fromLong", "classjvm_1_1_value.html#a3e83282da49e7cb190f7f8ab785f3f63", null ],
+    [ "fromFloat", "classjvm_1_1_value.html#aa5ab1e372555b8c69864652b12f000f5", null ],
+    [ "fromDouble", "classjvm_1_1_value.html#ab16b61c5298c936209eff040e9166c66", null ],
+    [ "fromReference", "classjvm_1_1_value.html#aac5895c811dc8f7c4c6e5be8685bde05", null ],
+    [ "fromReturnAddress", "classjvm_1_1_value.html#ae7a964f0ab34d3d413d0a4eb847eb6af", null ],
+    [ "fromBits", "classjvm_1_1_value.html#a730edc3e106b181978f64d17c711e884", null ],
+    [ "type", "classjvm_1_1_value.html#a30dccc27259b07a3725e7e9fefce385a", null ],
+    [ "slots", "classjvm_1_1_value.html#a163fbc70d533f48e48282834266cf2f3", null ],
+    [ "isCategory2", "classjvm_1_1_value.html#ac75b8900e38b17fcb770b685756fa429", null ],
+    [ "bits", "classjvm_1_1_value.html#a1d4319065901ba14f90abafdf82116ba", null ],
+    [ "asInt", "classjvm_1_1_value.html#a0ea6091d69559d1e82affdb350a58a1b", null ],
+    [ "asLong", "classjvm_1_1_value.html#ac15884492bd025c58390de9af4deddf5", null ],
+    [ "asFloat", "classjvm_1_1_value.html#a0109aa535d7a31a043e26c1bf04c505a", null ],
+    [ "asDouble", "classjvm_1_1_value.html#abd831b98773d844390701e5d844b17ac", null ],
+    [ "asReference", "classjvm_1_1_value.html#a1166e41161e9d36c5a52bb330deba36e", null ],
+    [ "asReturnAddress", "classjvm_1_1_value.html#a5986d68ec444efa0776e86d07b6b4b07", null ],
+    [ "typeName", "classjvm_1_1_value.html#aceade99c17039e45a0fdb3122fa303f1", null ],
+    [ "tipoInvalido", "classjvm_1_1_value.html#a74180c7a2f90e028aa2c00bc59af6b29", null ],
+    [ "type_", "classjvm_1_1_value.html#a1eb715ce3da7be1e058be2de807ee677", null ],
+    [ "bits_", "classjvm_1_1_value.html#a79b792c37fc0ba8d88333b460ab490bd", null ]
+];

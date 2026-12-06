@@ -1,0 +1,153 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Código-Fonte de include/instr_tipos.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('instr__tipos_8hpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">instr_tipos.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="instr__tipos_8hpp.html">Ir para a documentação desse arquivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef JVM_INSTR_TIPOS_HPP</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define JVM_INSTR_TIPOS_HPP</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &quot;<a class="code" href="tipos_8hpp.html">tipos.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacejvm.html">jvm</a> {</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">class </span><a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>;</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">class </span><a class="code hl_class" href="classjvm_1_1_tabela_instrucoes.html">TabelaInstrucoes</a>;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment"></span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="comment">/** @brief Retorna o descritor da classe real de uma referência não nula. */</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>std::string <a class="code hl_function" href="namespacejvm.html#a0930456da9c5e6d570c5c0e5fe43f722">descritorReferencia</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp; vm, <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref);<span class="comment"></span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment">/** @brief Testa atribuição entre descritores de tipos de referência; pode lançar exceção Java. */</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keywordtype">bool</span> <a class="code hl_function" href="namespacejvm.html#ae1928693a004afaa0affb8663dfe5ce7">tiposReferenciaCompativeis</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp; vm, <span class="keyword">const</span> std::string&amp; origem, <span class="keyword">const</span> std::string&amp; destino);<span class="comment"></span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment">/** @brief Registra checkcast e instanceof. */</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keywordtype">void</span> <a class="code hl_function" href="namespacejvm.html#a89e7ab7bfed6067a534d793cc8ffa901">registrarTipos</a>(<a class="code hl_class" href="classjvm_1_1_tabela_instrucoes.html">TabelaInstrucoes</a>&amp; tabela);</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>}</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="aclassjvm_1_1_interpretador_html"><div class="ttname"><a href="classjvm_1_1_interpretador.html">jvm::Interpretador</a></div><div class="ttdoc">O interpretador da JVM.</div><div class="ttdef"><b>Definição</b> <a href="interpretador_8hpp_source.html#l00104">interpretador.hpp:104</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_tabela_instrucoes_html"><div class="ttname"><a href="classjvm_1_1_tabela_instrucoes.html">jvm::TabelaInstrucoes</a></div><div class="ttdoc">Tabela de despacho: opcode -&gt; instrução.</div><div class="ttdef"><b>Definição</b> <a href="instrucao_8hpp_source.html#l00089">instrucao.hpp:89</a></div></div>
+<div class="ttc" id="anamespacejvm_html"><div class="ttname"><a href="namespacejvm.html">jvm</a></div><div class="ttdoc">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador).</div><div class="ttdef"><b>Definição</b> <a href="area__metodos_8hpp_source.html#l00024">area_metodos.hpp:24</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a0930456da9c5e6d570c5c0e5fe43f722"><div class="ttname"><a href="namespacejvm.html#a0930456da9c5e6d570c5c0e5fe43f722">jvm::descritorReferencia</a></div><div class="ttdeci">std::string descritorReferencia(Interpretador &amp;vm, u4 ref)</div><div class="ttdoc">Retorna o descritor da classe real de uma referência não nula.</div><div class="ttdef"><b>Definição</b> <a href="instr__tipos_8cpp_source.html#l00013">instr_tipos.cpp:13</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4b592dc1f70c0c57f983dfeb6f3160f5"><div class="ttname"><a href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">jvm::u4</a></div><div class="ttdeci">std::uint32_t u4</div><div class="ttdoc">Inteiro sem sinal de 4 bytes, lido em big-endian (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00027">tipos.hpp:27</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a89e7ab7bfed6067a534d793cc8ffa901"><div class="ttname"><a href="namespacejvm.html#a89e7ab7bfed6067a534d793cc8ffa901">jvm::registrarTipos</a></div><div class="ttdeci">void registrarTipos(TabelaInstrucoes &amp;tabela)</div><div class="ttdoc">Registra checkcast e instanceof.</div><div class="ttdef"><b>Definição</b> <a href="instr__tipos_8cpp_source.html#l00102">instr_tipos.cpp:102</a></div></div>
+<div class="ttc" id="anamespacejvm_html_ae1928693a004afaa0affb8663dfe5ce7"><div class="ttname"><a href="namespacejvm.html#ae1928693a004afaa0affb8663dfe5ce7">jvm::tiposReferenciaCompativeis</a></div><div class="ttdeci">bool tiposReferenciaCompativeis(Interpretador &amp;vm, const std::string &amp;origem, const std::string &amp;destino)</div><div class="ttdoc">Testa atribuição entre descritores de tipos de referência; pode lançar exceção Java.</div><div class="ttdef"><b>Definição</b> <a href="instr__tipos_8cpp_source.html#l00098">instr_tipos.cpp:98</a></div></div>
+<div class="ttc" id="atipos_8hpp_html"><div class="ttname"><a href="tipos_8hpp.html">tipos.hpp</a></div><div class="ttdoc">Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="instr__tipos_8hpp.html">instr_tipos.hpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência do Arquivo include/instr_desvios.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('instr__desvios_8hpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência do Arquivo instr_desvios.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Instruções de desvio e controle: if*, if_icmp*, if_acmp*, goto, jsr, ret, tableswitch, lookupswitch, ifnull, ifnonnull, goto_w e jsr_w.  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &lt;cstdint&gt;</code><br />
+<code>#include &quot;<a class="el" href="frame_8hpp_source.html">frame.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="instrucao_8hpp_source.html">instrucao.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="value_8hpp_source.html">value.hpp</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependência de inclusões para instr_desvios.hpp:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="instr__desvios_8hpp__incl.svg" width="532" height="411"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div><div class="textblock"><div class="dynheader">
+Este grafo mostra quais arquivos estão direta ou indiretamente relacionados com esse arquivo:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="instr__desvios_8hpp__dep__incl.svg" width="179" height="112"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="instr__desvios_8hpp_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Componentes</h2></td></tr>
+<tr class="memitem:jvm_3A_3ADesvioIntZero" id="r_jvm_3A_3ADesvioIntZero"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_desvio_int_zero.html">jvm::DesvioIntZero</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base dos desvios que comparam um int com zero (ifeq, ifne, iflt, ifge, ifgt, ifle).  <a href="classjvm_1_1_desvio_int_zero.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIfeq" id="r_jvm_3A_3AIfeq"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_ifeq.html">jvm::Ifeq</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ifeq (0x99): desvia se value == 0.  <a href="classjvm_1_1_ifeq.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIfne" id="r_jvm_3A_3AIfne"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_ifne.html">jvm::Ifne</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ifne (0x9A): desvia se value != 0.  <a href="classjvm_1_1_ifne.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIflt" id="r_jvm_3A_3AIflt"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_iflt.html">jvm::Iflt</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">iflt (0x9B): desvia se value &lt; 0.  <a href="classjvm_1_1_iflt.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIfge" id="r_jvm_3A_3AIfge"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_ifge.html">jvm::Ifge</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ifge (0x9C): desvia se value &gt;= 0.  <a href="classjvm_1_1_ifge.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIfgt" id="r_jvm_3A_3AIfgt"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_ifgt.html">jvm::Ifgt</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ifgt (0x9D): desvia se value &gt; 0.  <a href="classjvm_1_1_ifgt.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIfle" id="r_jvm_3A_3AIfle"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_ifle.html">jvm::Ifle</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ifle (0x9E): desvia se value &lt;= 0.  <a href="classjvm_1_1_ifle.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADesvioIntCmp" id="r_jvm_3A_3ADesvioIntCmp"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_desvio_int_cmp.html">jvm::DesvioIntCmp</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base dos desvios que comparam dois ints (if_icmpeq ... if_icmple).  <a href="classjvm_1_1_desvio_int_cmp.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIfIcmpeq" id="r_jvm_3A_3AIfIcmpeq"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_if_icmpeq.html">jvm::IfIcmpeq</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">if_icmpeq (0x9F): desvia se value1 == value2.  <a href="classjvm_1_1_if_icmpeq.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIfIcmpne" id="r_jvm_3A_3AIfIcmpne"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_if_icmpne.html">jvm::IfIcmpne</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">if_icmpne (0xA0): desvia se value1 != value2.  <a href="classjvm_1_1_if_icmpne.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIfIcmplt" id="r_jvm_3A_3AIfIcmplt"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_if_icmplt.html">jvm::IfIcmplt</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">if_icmplt (0xA1): desvia se value1 &lt; value2.  <a href="classjvm_1_1_if_icmplt.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIfIcmpge" id="r_jvm_3A_3AIfIcmpge"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_if_icmpge.html">jvm::IfIcmpge</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">if_icmpge (0xA2): desvia se value1 &gt;= value2.  <a href="classjvm_1_1_if_icmpge.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIfIcmpgt" id="r_jvm_3A_3AIfIcmpgt"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_if_icmpgt.html">jvm::IfIcmpgt</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">if_icmpgt (0xA3): desvia se value1 &gt; value2.  <a href="classjvm_1_1_if_icmpgt.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIfIcmple" id="r_jvm_3A_3AIfIcmple"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_if_icmple.html">jvm::IfIcmple</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">if_icmple (0xA4): desvia se value1 &lt;= value2.  <a href="classjvm_1_1_if_icmple.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADesvioRefCmp" id="r_jvm_3A_3ADesvioRefCmp"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_desvio_ref_cmp.html">jvm::DesvioRefCmp</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base dos desvios que comparam duas referências (if_acmpeq, if_acmpne).  <a href="classjvm_1_1_desvio_ref_cmp.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIfAcmpeq" id="r_jvm_3A_3AIfAcmpeq"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_if_acmpeq.html">jvm::IfAcmpeq</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">if_acmpeq (0xA5): desvia se value1 e value2 são a mesma referência.  <a href="classjvm_1_1_if_acmpeq.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIfAcmpne" id="r_jvm_3A_3AIfAcmpne"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_if_acmpne.html">jvm::IfAcmpne</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">if_acmpne (0xA6): desvia se value1 e value2 são referências diferentes.  <a href="classjvm_1_1_if_acmpne.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADesvioRefNulo" id="r_jvm_3A_3ADesvioRefNulo"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_desvio_ref_nulo.html">jvm::DesvioRefNulo</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base dos desvios que comparam uma referência com null (ifnull, ifnonnull).  <a href="classjvm_1_1_desvio_ref_nulo.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIfnull" id="r_jvm_3A_3AIfnull"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_ifnull.html">jvm::Ifnull</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ifnull (0xC6): desvia se value é null.  <a href="classjvm_1_1_ifnull.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIfnonnull" id="r_jvm_3A_3AIfnonnull"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_ifnonnull.html">jvm::Ifnonnull</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ifnonnull (0xC7): desvia se value não é null.  <a href="classjvm_1_1_ifnonnull.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AGoto" id="r_jvm_3A_3AGoto"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_goto.html">jvm::Goto</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">goto (0xA7): desvio incondicional com offset de 16 bits.  <a href="classjvm_1_1_goto.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AGotoW" id="r_jvm_3A_3AGotoW"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_goto_w.html">jvm::GotoW</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">goto_w (0xC8): desvio incondicional com offset de 32 bits.  <a href="classjvm_1_1_goto_w.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AJsr" id="r_jvm_3A_3AJsr"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_jsr.html">jvm::Jsr</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">jsr (0xA8): salta para uma sub-rotina, empilhando o endereço de retorno.  <a href="classjvm_1_1_jsr.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AJsrW" id="r_jvm_3A_3AJsrW"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_jsr_w.html">jvm::JsrW</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">jsr_w (0xC9): como jsr, com offset de 32 bits.  <a href="classjvm_1_1_jsr_w.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ARet" id="r_jvm_3A_3ARet"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_ret.html">jvm::Ret</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ret (0xA9): retorna de uma sub-rotina para o endereço guardado numa local.  <a href="classjvm_1_1_ret.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ATableswitch" id="r_jvm_3A_3ATableswitch"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_tableswitch.html">jvm::Tableswitch</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">tableswitch (0xAA): desvio por tabela de índices contíguos.  <a href="classjvm_1_1_tableswitch.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALookupswitch" id="r_jvm_3A_3ALookupswitch"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lookupswitch.html">jvm::Lookupswitch</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lookupswitch (0xAB): desvio por pares (chave, offset).  <a href="classjvm_1_1_lookupswitch.html#details">Mais...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:jvm" id="r_jvm"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html">jvm</a></td></tr>
+<tr class="memdesc:namespacejvm"><td class="mdescLeft">&#160;</td><td class="mdescRight">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador). <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Instruções de desvio e controle: if*, if_icmp*, if_acmp*, goto, jsr, ret, tableswitch, lookupswitch, ifnull, ifnonnull, goto_w e jsr_w. </p>
+<p>Todos os offsets de desvio são relativos ao opcode da instrução (JVMS 6.5) e são aplicados com Frame::desviar(). Quando um desvio condicional não é tomado, nada mais precisa ser feito: depois de ler o operando o pc já aponta para a próxima instrução.</p>
+<p>Hierarquia:</p><ul>
+<li>DesvioIntZero: compara um int com zero (ifeq, ifne, iflt, ifge, ifgt, ifle);</li>
+<li>DesvioIntCmp: compara dois ints (if_icmpeq ... if_icmple);</li>
+<li>DesvioRefCmp: compara duas referências (if_acmpeq, if_acmpne);</li>
+<li>DesvioRefNulo: compara uma referência com null (ifnull, ifnonnull);</li>
+<li>classes concretas diretas de Instrucao: Goto, GotoW, Jsr, JsrW, Ret, Tableswitch, Lookupswitch. </li>
+</ul>
+
+<p class="definition">Definição no arquivo <a class="el" href="instr__desvios_8hpp_source.html">instr_desvios.hpp</a>.</p>
+</div></div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="instr__desvios_8hpp.html">instr_desvios.hpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

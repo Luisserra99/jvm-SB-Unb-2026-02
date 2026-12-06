@@ -1,0 +1,9 @@
+<map id="jvm::Value::tipoInvalido" name="jvm::Value::tipoInvalido">
+<area shape="rect" id="Node000001" title="Lança ErroExecucao de tipo inesperado." alt="" coords="5,43,162,69"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="215,5,355,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="162,42,202,38,197,40,163,47"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_value.html#aceade99c17039e45a0fdb3122fa303f1" title="Nome do tipo, para mensagens de erro e rastreamento." alt="" coords="210,72,360,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="162,65,197,72,192,72,162,70"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_value.html#a30dccc27259b07a3725e7e9fefce385a" title="Tipo do valor." alt="" coords="408,72,523,99"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="360,83,395,85,390,85,360,88"/>
+</map>

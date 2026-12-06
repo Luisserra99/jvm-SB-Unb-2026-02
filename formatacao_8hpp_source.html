@@ -1,0 +1,305 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Código-Fonte de include/formatacao.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('formatacao_8hpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">formatacao.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="formatacao_8hpp.html">Ir para a documentação desse arquivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment"> * @file formatacao.hpp</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="comment"> * @brief Funções auxiliares de formatação: flags de acesso, versões, hexadecimal,</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment"> *        escape de strings e tradução de descritores para a sintaxe Java.</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#ifndef JVM_FORMATACAO_HPP</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#define JVM_FORMATACAO_HPP</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &quot;<a class="code" href="tipos_8hpp.html">tipos.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacejvm.html">jvm</a> {</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment"></span> </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="comment"> * @brief Onde um conjunto de access_flags aparece (cada lugar tem a sua tabela na JVMS).</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00019" data-start="{" data-end="};">
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="namespacejvm.html#a9939eb3387f26d4b06fc1de3306ca74a">   19</a></span><span class="keyword">enum</span> <a class="code hl_enumeration" href="namespacejvm.html#a9939eb3387f26d4b06fc1de3306ca74a">ContextoFlags</a> {</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="namespacejvm.html#a9939eb3387f26d4b06fc1de3306ca74aa4f5935cc08d0da582bc19a1588a7ae66">   20</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#a9939eb3387f26d4b06fc1de3306ca74aa4f5935cc08d0da582bc19a1588a7ae66">FLAGS_CLASSE</a>,          <span class="comment">/**&lt; ClassFile.access_flags (JVMS tabela 4.1-B). */</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="namespacejvm.html#a9939eb3387f26d4b06fc1de3306ca74aa7829dc6c7287203393ada3e8b84b66b4">   21</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#a9939eb3387f26d4b06fc1de3306ca74aa7829dc6c7287203393ada3e8b84b66b4">FLAGS_CAMPO</a>,           <span class="comment">/**&lt; field_info.access_flags (JVMS tabela 4.5-A). */</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="namespacejvm.html#a9939eb3387f26d4b06fc1de3306ca74aaca856c702d58a4a6b0571f94156e204a">   22</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#a9939eb3387f26d4b06fc1de3306ca74aaca856c702d58a4a6b0571f94156e204a">FLAGS_METODO</a>,          <span class="comment">/**&lt; method_info.access_flags (JVMS tabela 4.6-A). */</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="namespacejvm.html#a9939eb3387f26d4b06fc1de3306ca74aa25f89f0cda067fc863d205183e9a3360">   23</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#a9939eb3387f26d4b06fc1de3306ca74aa25f89f0cda067fc863d205183e9a3360">FLAGS_CLASSE_INTERNA</a>,  <span class="comment">/**&lt; InnerClasses.inner_class_access_flags (JVMS tabela 4.7.6-A). */</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="namespacejvm.html#a9939eb3387f26d4b06fc1de3306ca74aa6ccbbc509472991ec28882a7b0dd5d98">   24</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#a9939eb3387f26d4b06fc1de3306ca74aa6ccbbc509472991ec28882a7b0dd5d98">FLAGS_PARAMETRO</a>        <span class="comment">/**&lt; MethodParameters.access_flags (JVMS 4.7.24). */</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>};</div>
+</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="comment"></span> </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="comment"> * @brief Traduz access_flags para os nomes das flags.</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="comment"> * @param[in] flags valor u2 lido do arquivo.</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="comment"> * @param[in] contexto tabela de flags a usar (classe, campo, método...).</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="comment"> * @return nomes em minúsculas separados por espaço (por exemplo &quot;public static final&quot;);</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="comment"> *         bits desconhecidos aparecem como &quot;0x...&quot;. String vazia se flags == 0.</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="comment"> * @details Percorre a tabela do contexto na ordem da JVMS e testa cada bit.</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="comment"> * O mesmo bit tem nomes diferentes conforme o contexto (0x0020 é &quot;super&quot; numa</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="comment"> * classe e &quot;synchronized&quot; num método; 0x0040 é &quot;volatile&quot; num campo e</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="comment"> * &quot;bridge&quot; num método), por isso o contexto é obrigatório.</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>std::string <a class="code hl_function" href="namespacejvm.html#a9ad0af9a53e5a9982f26580339eb9663">nomesFlags</a>(<a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> flags, <a class="code hl_enumeration" href="namespacejvm.html#a9939eb3387f26d4b06fc1de3306ca74a">ContextoFlags</a> contexto);</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="comment"></span> </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="comment"> * @brief Formata access_flags como &quot;0x0021 [public super]&quot;.</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="comment"> * @param[in] flags valor u2 lido do arquivo.</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="comment"> * @param[in] contexto tabela de flags a usar.</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="comment"> * @return hexadecimal com 4 dígitos seguido dos nomes entre colchetes.</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="comment"> * @details Combina hex() e nomesFlags(); com flags == 0 mostra &quot;0x0000 []&quot;.</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>std::string <a class="code hl_function" href="namespacejvm.html#a6e301507a712483375bc78f53ba63a52">formatarFlags</a>(<a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> flags, <a class="code hl_enumeration" href="namespacejvm.html#a9939eb3387f26d4b06fc1de3306ca74a">ContextoFlags</a> contexto);</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="comment"></span> </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="comment"> * @brief Formata um número em hexadecimal maiúsculo com prefixo &quot;0x&quot;.</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="comment"> * @param[in] valor número a formatar.</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="comment"> * @param[in] digitos quantidade mínima de dígitos (completa com zeros à esquerda).</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="comment"> * @return texto como &quot;0xCAFEBABE&quot; ou &quot;0x0021&quot;.</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span><span class="comment"> * @details Usa snprintf com &quot;%0*X&quot;.</span></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>std::string <a class="code hl_function" href="namespacejvm.html#aecfbbd12381aa0e092a49c517fff2067">hex</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> valor, <span class="keywordtype">int</span> digitos);</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="comment"></span> </div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="comment"> * @brief Nome da versão do Java correspondente ao major_version.</span></div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="comment"> * @param[in] major major_version do arquivo.</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span><span class="comment"> * @return por exemplo &quot;Java 1.2&quot; (46), &quot;Java 6&quot; (50) ou &quot;Java 8&quot; (52);</span></div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span><span class="comment"> *         &quot;desconhecida&quot; fora da faixa 45 a 52.</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><span class="comment"> * @details 45 -&gt; 1.1, 46 -&gt; 1.2, 47 -&gt; 1.3, 48 -&gt; 1.4, 49 -&gt; 5, 50 -&gt; 6,</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span><span class="comment"> * 51 -&gt; 7 e 52 -&gt; 8.</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>std::string <a class="code hl_function" href="namespacejvm.html#aa7511d730e83f88448a6e0a3452c7472">nomeVersaoJava</a>(<a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> major);</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span><span class="comment"></span> </div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="comment"> * @brief Diz se a versão está no escopo do projeto (bytecode Java 2 a 8).</span></div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span><span class="comment"> * @param[in] major major_version do arquivo.</span></div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span><span class="comment"> * @return true se 46 &lt;= major &lt;= 52.</span></div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span><span class="comment"> * @details Fora dessa faixa o exibidor continua, mas mostra um aviso.</span></div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span><span class="keywordtype">bool</span> <a class="code hl_function" href="namespacejvm.html#a1916434ab0bdb4466c8de23677b46b48">versaoNoEscopo</a>(<a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> major);</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span><span class="comment"></span> </div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><span class="comment"> * @brief Escapa caracteres de controle de um texto UTF-8 para exibição.</span></div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="comment"> * @param[in] utf8 texto em UTF-8 padrão (por exemplo, já decodificado do UTF-8 modificado).</span></div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span><span class="comment"> * @param[in] escaparAspas true para também escapar &#39;&quot;&#39; (texto exibido entre aspas).</span></div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span><span class="comment"> * @return cópia do texto com `\n`, `\t`, `\r`, `\b`, `\f`, `\\` e, para os demais</span></div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span><span class="comment"> *         caracteres de controle (U+0000..U+001F, U+007F..U+009F), `\uXXXX`.</span></div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span><span class="comment"> * @details Percorre os bytes; os de 0x00 a 0x7F são testados diretamente e</span></div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span><span class="comment"> * as sequências `C2 80`..`C2 9F` (controles C1) também são escapadas. Os</span></div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><span class="comment"> * demais bytes (letras acentuadas etc.) são copiados como estão.</span></div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>std::string <a class="code hl_function" href="namespacejvm.html#a003bc1defaef5c49f906f0660e181615">escaparTexto</a>(<span class="keyword">const</span> std::string&amp; utf8, <span class="keywordtype">bool</span> escaparAspas);</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span><span class="comment"></span> </div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span><span class="comment"> * @brief Traduz um descritor de campo para a sintaxe Java.</span></div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span><span class="comment"> * @param[in] descritor descritor da JVMS, por exemplo &quot;I&quot;, &quot;[[D&quot; ou &quot;Ljava/lang/String;&quot;.</span></div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span><span class="comment"> * @param[out] ok recebe false se o descritor estiver malformado.</span></div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span><span class="comment"> * @return por exemplo &quot;int&quot;, &quot;double[][]&quot; ou &quot;java.lang.String&quot;; em caso de erro, o próprio descritor.</span></div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span><span class="comment"> * @details Usa lerTipoDescritor() a partir da posição 0 e exige que o</span></div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span><span class="comment"> * descritor seja consumido por inteiro.</span></div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>std::string <a class="code hl_function" href="namespacejvm.html#a0c56ab0b7489aad7d2cbe3cc5baded02">descritorCampoParaJava</a>(<span class="keyword">const</span> std::string&amp; descritor, <span class="keywordtype">bool</span>&amp; ok);</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span><span class="comment"></span> </div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span><span class="comment"> * @brief Monta a assinatura Java de um método a partir do nome e do descritor.</span></div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span><span class="comment"> * @param[in] flagsTexto flags já traduzidas (por exemplo &quot;public static&quot;); pode ser vazia.</span></div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span><span class="comment"> * @param[in] nome nome a mostrar (para construtores, o nome simples da classe).</span></div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span><span class="comment"> * @param[in] descritor descritor do método, por exemplo &quot;(I[Ljava/lang/String;)V&quot;.</span></div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span><span class="comment"> * @param[in] semRetorno true para omitir o tipo de retorno (construtores).</span></div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span><span class="comment"> * @return por exemplo &quot;public static void main(java.lang.String[])&quot; ou</span></div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span><span class="comment"> *         &quot;public Carta(int, java.lang.String, int)&quot;; se o descritor estiver</span></div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span><span class="comment"> *         malformado, &quot;flags nome descritor&quot;.</span></div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span><span class="comment"> * @details Lê os tipos dos parâmetros entre &#39;(&#39; e &#39;)&#39; com lerTipoDescritor()</span></div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span><span class="comment"> * e depois o tipo de retorno (&#39;V&#39; vira &quot;void&quot;). Exige que o descritor seja</span></div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span><span class="comment"> * consumido por inteiro.</span></div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>std::string <a class="code hl_function" href="namespacejvm.html#aa258da2a5ccfba3f48e15794293070df">assinaturaMetodoJava</a>(<span class="keyword">const</span> std::string&amp; flagsTexto, <span class="keyword">const</span> std::string&amp; nome,</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>                                 <span class="keyword">const</span> std::string&amp; descritor, <span class="keywordtype">bool</span> semRetorno);</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span><span class="comment"></span> </div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span><span class="comment"> * @brief Lê um tipo de campo (FieldType da JVMS 4.3.2) de um descritor.</span></div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span><span class="comment"> * @param[in] descritor texto completo do descritor.</span></div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span><span class="comment"> * @param[in,out] pos posição inicial; ao final, aponta para o primeiro caractere depois do tipo.</span></div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span><span class="comment"> * @param[out] tipoJava recebe o tipo na sintaxe Java.</span></div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span><span class="comment"> * @return true se um tipo válido foi lido.</span></div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span><span class="comment"> * @details Reconhece os tipos base (B C D F I J S Z), objetos (&quot;L...;&quot;, com</span></div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span><span class="comment"> * &#39;/&#39; trocado por &#39;.&#39;) e arrays (&#39;[&#39; repetido, até 255 dimensões como manda</span></div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span><span class="comment"> * a JVMS). Nunca lê além do fim da string.</span></div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span><span class="keywordtype">bool</span> <a class="code hl_function" href="namespacejvm.html#a47ad49bd82231eb31ea256c75e67dfed">lerTipoDescritor</a>(<span class="keyword">const</span> std::string&amp; descritor, std::size_t&amp; pos, std::string&amp; tipoJava);</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span><span class="comment"></span> </div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span><span class="comment"> * @brief Formata bytes em hexadecimal, 16 por linha.</span></div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span><span class="comment"> * @param[in] bytes dados a mostrar.</span></div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span><span class="comment"> * @param[in] limite máximo de bytes mostrados (o restante é resumido numa linha final).</span></div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span><span class="comment"> * @return linhas no formato &quot;0000: CA FE BA BE ...&quot;.</span></div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span><span class="comment"> * @details Usada para atributos desconhecidos ou malformados. Se houver mais</span></div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span><span class="comment"> * bytes que o limite, acrescenta a linha &quot;... (mais N bytes)&quot;.</span></div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>std::vector&lt;std::string&gt; <a class="code hl_function" href="namespacejvm.html#a4d4da73e0765a7e45b1d3d78cb757b29">linhasHex</a>(<span class="keyword">const</span> std::vector&lt;u1&gt;&amp; bytes, std::size_t limite);</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span><span class="comment"></span> </div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span><span class="comment"> * @brief Formata um inteiro sem sinal em decimal.</span></div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span><span class="comment"> * @param[in] valor número a formatar.</span></div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span><span class="comment"> * @return texto decimal.</span></div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span><span class="comment"> * @details Usa snprintf com &quot;%llu&quot; (alternativa portátil a std::to_string).</span></div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>std::string <a class="code hl_function" href="namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0">texto</a>(<span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <span class="keywordtype">long</span> valor);</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span><span class="comment"></span> </div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span><span class="comment"> * @brief Formata um inteiro com sinal em decimal.</span></div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span><span class="comment"> * @param[in] valor número a formatar.</span></div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span><span class="comment"> * @return texto decimal com sinal.</span></div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span><span class="comment"> * @details Usa snprintf com &quot;%lld&quot;.</span></div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>std::string <a class="code hl_function" href="namespacejvm.html#a7f1f8c29d7404152ab98dbce3ce8d190">textoComSinal</a>(<span class="keywordtype">long</span> <span class="keywordtype">long</span> valor);</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span> </div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>} <span class="comment">// namespace jvm</span></div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span> </div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span><span class="preprocessor">#endif </span><span class="comment">// JVM_FORMATACAO_HPP</span></div>
+<div class="ttc" id="anamespacejvm_html"><div class="ttname"><a href="namespacejvm.html">jvm</a></div><div class="ttdoc">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador).</div><div class="ttdef"><b>Definição</b> <a href="area__metodos_8hpp_source.html#l00024">area_metodos.hpp:24</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a003bc1defaef5c49f906f0660e181615"><div class="ttname"><a href="namespacejvm.html#a003bc1defaef5c49f906f0660e181615">jvm::escaparTexto</a></div><div class="ttdeci">std::string escaparTexto(const std::string &amp;utf8, bool escaparAspas)</div><div class="ttdoc">Escapa caracteres de controle de um texto UTF-8 para exibição.</div><div class="ttdef"><b>Definição</b> <a href="formatacao_8cpp_source.html#l00130">formatacao.cpp:130</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a0c56ab0b7489aad7d2cbe3cc5baded02"><div class="ttname"><a href="namespacejvm.html#a0c56ab0b7489aad7d2cbe3cc5baded02">jvm::descritorCampoParaJava</a></div><div class="ttdeci">std::string descritorCampoParaJava(const std::string &amp;descritor, bool &amp;ok)</div><div class="ttdoc">Traduz um descritor de campo para a sintaxe Java.</div><div class="ttdef"><b>Definição</b> <a href="formatacao_8cpp_source.html#l00213">formatacao.cpp:213</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a1916434ab0bdb4466c8de23677b46b48"><div class="ttname"><a href="namespacejvm.html#a1916434ab0bdb4466c8de23677b46b48">jvm::versaoNoEscopo</a></div><div class="ttdeci">bool versaoNoEscopo(u2 major)</div><div class="ttdoc">Diz se a versão está no escopo do projeto (bytecode Java 2 a 8).</div><div class="ttdef"><b>Definição</b> <a href="formatacao_8cpp_source.html#l00126">formatacao.cpp:126</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a27646bacd8c73cca8e4ea89cf63e9bd0"><div class="ttname"><a href="namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0">jvm::texto</a></div><div class="ttdeci">std::string texto(unsigned long long valor)</div><div class="ttdoc">Formata um inteiro sem sinal em decimal.</div><div class="ttdef"><b>Definição</b> <a href="formatacao_8cpp_source.html#l00099">formatacao.cpp:99</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a47ad49bd82231eb31ea256c75e67dfed"><div class="ttname"><a href="namespacejvm.html#a47ad49bd82231eb31ea256c75e67dfed">jvm::lerTipoDescritor</a></div><div class="ttdeci">bool lerTipoDescritor(const std::string &amp;descritor, std::size_t &amp;pos, std::string &amp;tipoJava)</div><div class="ttdoc">Lê um tipo de campo (FieldType da JVMS 4.3.2) de um descritor.</div><div class="ttdef"><b>Definição</b> <a href="formatacao_8cpp_source.html#l00165">formatacao.cpp:165</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4a38dbdc62adc5a8e838259831897d09"><div class="ttname"><a href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">jvm::u2</a></div><div class="ttdeci">std::uint16_t u2</div><div class="ttdoc">Inteiro sem sinal de 2 bytes, lido em big-endian (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00025">tipos.hpp:25</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4b592dc1f70c0c57f983dfeb6f3160f5"><div class="ttname"><a href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">jvm::u4</a></div><div class="ttdeci">std::uint32_t u4</div><div class="ttdoc">Inteiro sem sinal de 4 bytes, lido em big-endian (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00027">tipos.hpp:27</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4d4da73e0765a7e45b1d3d78cb757b29"><div class="ttname"><a href="namespacejvm.html#a4d4da73e0765a7e45b1d3d78cb757b29">jvm::linhasHex</a></div><div class="ttdeci">std::vector&lt; std::string &gt; linhasHex(const std::vector&lt; u1 &gt; &amp;bytes, std::size_t limite)</div><div class="ttdoc">Formata bytes em hexadecimal, 16 por linha.</div><div class="ttdef"><b>Definição</b> <a href="formatacao_8cpp_source.html#l00259">formatacao.cpp:259</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a6e301507a712483375bc78f53ba63a52"><div class="ttname"><a href="namespacejvm.html#a6e301507a712483375bc78f53ba63a52">jvm::formatarFlags</a></div><div class="ttdeci">std::string formatarFlags(u2 flags, ContextoFlags contexto)</div><div class="ttdoc">Formata access_flags como &quot;0x0021 [public super]&quot;.</div><div class="ttdef"><b>Definição</b> <a href="formatacao_8cpp_source.html#l00089">formatacao.cpp:89</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a7f1f8c29d7404152ab98dbce3ce8d190"><div class="ttname"><a href="namespacejvm.html#a7f1f8c29d7404152ab98dbce3ce8d190">jvm::textoComSinal</a></div><div class="ttdeci">std::string textoComSinal(long long valor)</div><div class="ttdoc">Formata um inteiro com sinal em decimal.</div><div class="ttdef"><b>Definição</b> <a href="formatacao_8cpp_source.html#l00105">formatacao.cpp:105</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a9939eb3387f26d4b06fc1de3306ca74a"><div class="ttname"><a href="namespacejvm.html#a9939eb3387f26d4b06fc1de3306ca74a">jvm::ContextoFlags</a></div><div class="ttdeci">ContextoFlags</div><div class="ttdoc">Onde um conjunto de access_flags aparece (cada lugar tem a sua tabela na JVMS).</div><div class="ttdef"><b>Definição</b> <a href="#l00019">formatacao.hpp:19</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a9939eb3387f26d4b06fc1de3306ca74aa25f89f0cda067fc863d205183e9a3360"><div class="ttname"><a href="namespacejvm.html#a9939eb3387f26d4b06fc1de3306ca74aa25f89f0cda067fc863d205183e9a3360">jvm::FLAGS_CLASSE_INTERNA</a></div><div class="ttdeci">@ FLAGS_CLASSE_INTERNA</div><div class="ttdef"><b>Definição</b> <a href="#l00023">formatacao.hpp:23</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a9939eb3387f26d4b06fc1de3306ca74aa4f5935cc08d0da582bc19a1588a7ae66"><div class="ttname"><a href="namespacejvm.html#a9939eb3387f26d4b06fc1de3306ca74aa4f5935cc08d0da582bc19a1588a7ae66">jvm::FLAGS_CLASSE</a></div><div class="ttdeci">@ FLAGS_CLASSE</div><div class="ttdef"><b>Definição</b> <a href="#l00020">formatacao.hpp:20</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a9939eb3387f26d4b06fc1de3306ca74aa6ccbbc509472991ec28882a7b0dd5d98"><div class="ttname"><a href="namespacejvm.html#a9939eb3387f26d4b06fc1de3306ca74aa6ccbbc509472991ec28882a7b0dd5d98">jvm::FLAGS_PARAMETRO</a></div><div class="ttdeci">@ FLAGS_PARAMETRO</div><div class="ttdef"><b>Definição</b> <a href="#l00024">formatacao.hpp:24</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a9939eb3387f26d4b06fc1de3306ca74aa7829dc6c7287203393ada3e8b84b66b4"><div class="ttname"><a href="namespacejvm.html#a9939eb3387f26d4b06fc1de3306ca74aa7829dc6c7287203393ada3e8b84b66b4">jvm::FLAGS_CAMPO</a></div><div class="ttdeci">@ FLAGS_CAMPO</div><div class="ttdef"><b>Definição</b> <a href="#l00021">formatacao.hpp:21</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a9939eb3387f26d4b06fc1de3306ca74aaca856c702d58a4a6b0571f94156e204a"><div class="ttname"><a href="namespacejvm.html#a9939eb3387f26d4b06fc1de3306ca74aaca856c702d58a4a6b0571f94156e204a">jvm::FLAGS_METODO</a></div><div class="ttdeci">@ FLAGS_METODO</div><div class="ttdef"><b>Definição</b> <a href="#l00022">formatacao.hpp:22</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a9ad0af9a53e5a9982f26580339eb9663"><div class="ttname"><a href="namespacejvm.html#a9ad0af9a53e5a9982f26580339eb9663">jvm::nomesFlags</a></div><div class="ttdeci">std::string nomesFlags(u2 flags, ContextoFlags contexto)</div><div class="ttdoc">Traduz access_flags para os nomes das flags.</div><div class="ttdef"><b>Definição</b> <a href="formatacao_8cpp_source.html#l00068">formatacao.cpp:68</a></div></div>
+<div class="ttc" id="anamespacejvm_html_aa258da2a5ccfba3f48e15794293070df"><div class="ttname"><a href="namespacejvm.html#aa258da2a5ccfba3f48e15794293070df">jvm::assinaturaMetodoJava</a></div><div class="ttdeci">std::string assinaturaMetodoJava(const std::string &amp;flagsTexto, const std::string &amp;nome, const std::string &amp;descritor, bool semRetorno)</div><div class="ttdoc">Monta a assinatura Java de um método a partir do nome e do descritor.</div><div class="ttdef"><b>Definição</b> <a href="formatacao_8cpp_source.html#l00220">formatacao.cpp:220</a></div></div>
+<div class="ttc" id="anamespacejvm_html_aa7511d730e83f88448a6e0a3452c7472"><div class="ttname"><a href="namespacejvm.html#aa7511d730e83f88448a6e0a3452c7472">jvm::nomeVersaoJava</a></div><div class="ttdeci">std::string nomeVersaoJava(u2 major)</div><div class="ttdoc">Nome da versão do Java correspondente ao major_version.</div><div class="ttdef"><b>Definição</b> <a href="formatacao_8cpp_source.html#l00111">formatacao.cpp:111</a></div></div>
+<div class="ttc" id="anamespacejvm_html_aecfbbd12381aa0e092a49c517fff2067"><div class="ttname"><a href="namespacejvm.html#aecfbbd12381aa0e092a49c517fff2067">jvm::hex</a></div><div class="ttdeci">std::string hex(u4 valor, int digitos)</div><div class="ttdoc">Formata um número em hexadecimal maiúsculo com prefixo &quot;0x&quot;.</div><div class="ttdef"><b>Definição</b> <a href="formatacao_8cpp_source.html#l00093">formatacao.cpp:93</a></div></div>
+<div class="ttc" id="atipos_8hpp_html"><div class="ttname"><a href="tipos_8hpp.html">tipos.hpp</a></div><div class="ttdoc">Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="formatacao_8hpp.html">formatacao.hpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+var searchData=
+[
+  ['n_0',['n',['../structjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_chamada.html#ac25772b70b41dab7dcf9e93102e2bb32',1,'jvm::anonymous_namespace{nativos.cpp}::Chamada']]],
+  ['nameandtypeindex_1',['nameAndTypeIndex',['../structjvm_1_1_cp_info.html#afef0eee06557fbda03a5d700426bc6c4',1,'jvm::CpInfo']]],
+  ['nameindex_2',['nameIndex',['../structjvm_1_1_local_variable_entry.html#a8b57f4a460724b542a105921f1650946',1,'jvm::LocalVariableEntry::nameIndex'],['../structjvm_1_1_method_parameter_entry.html#aea020451e84dae048f1c23bc465f577d',1,'jvm::MethodParameterEntry::nameIndex'],['../structjvm_1_1_member_info.html#aafcc5c07a26d2099e9eebfae773d8fbf',1,'jvm::MemberInfo::nameIndex'],['../structjvm_1_1_cp_info.html#aba02f5a83d94a85428b5975c3d23e21f',1,'jvm::CpInfo::nameIndex']]],
+  ['nome_3',['nome',['../structjvm_1_1_classe_runtime.html#aa974076d1fe7e000a13aca5feebbe913',1,'jvm::ClasseRuntime::nome'],['../structjvm_1_1_attribute_info.html#a6079ccdf878b4d671eb7e60d4e92f492',1,'jvm::AttributeInfo::nome'],['../structjvm_1_1_par_sintetico.html#a5be050dccc5e8d3e7f3d14912e96c0f6',1,'jvm::ParSintetico::nome'],['../structjvm_1_1_nome_atributo.html#aa653f70545ffcd04b83a642fe03d6e98',1,'jvm::NomeAtributo::nome'],['../structjvm_1_1_nome_flag.html#ac2481a265f52a5583a88d7f8b3f71337',1,'jvm::NomeFlag::nome'],['../structjvm_1_1_ref_membro.html#a90f1f82879919ebc24d012356acce98e',1,'jvm::RefMembro::nome'],['../structjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_chamada.html#ae7b06eaae16cc17474e26819eb16dd7f',1,'jvm::anonymous_namespace{nativos.cpp}::Chamada::nome']]],
+  ['num_5fpaginas_4',['NUM_PAGINAS',['../classjvm_1_1_arquivo_memoria.html#a048d3acc42d2c7516637bd6cb54f047c',1,'jvm::ArquivoMemoria']]],
+  ['numeropagina_5f_5',['numeroPagina_',['../classjvm_1_1_arquivo_memoria.html#a47f9a8ff6ddbeaec21fbbd45a43b6dba',1,'jvm::ArquivoMemoria']]],
+  ['numinterfaces_6',['numInterfaces',['../structjvm_1_1_classe_runtime.html#af34147ad4d5fe59ce0acca6425e80976',1,'jvm::ClasseRuntime']]]
+];

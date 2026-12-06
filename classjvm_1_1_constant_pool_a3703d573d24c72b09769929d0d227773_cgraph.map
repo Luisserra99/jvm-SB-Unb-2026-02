@@ -1,0 +1,15 @@
+<map id="jvm::ConstantPool::marcadorTipoErrado" name="jvm::ConstantPool::marcadorTipoErrado">
+<area shape="rect" id="Node000001" title="Marcador de erro para um índice com tag diferente da esperada." alt="" coords="5,101,144,144"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_constant_pool.html#a2ed3cbc0310135bd80a249b9b33ae046" title="Entrada com índice válido e utilizável." alt="" coords="193,5,330,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,99,190,58,203,54,199,57,193,62,117,103"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_constant_pool.html#a321ed59766509782ed33e92eca4eb9f5" title="Mensagem que descreve por que um índice não é utilizável." alt="" coords="192,72,332,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="143,109,179,105,174,108,145,114"/>
+<area shape="rect" id="Node000004" href="$namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0" title="Formata um inteiro sem sinal em decimal." alt="" coords="380,139,459,165"/>
+<area shape="poly" id="edge8_Node000001_Node000004" title=" " alt="" coords="144,126,366,145,363,150,144,131"/>
+<area shape="rect" id="Node000005" href="$namespacejvm.html#aa5f09ffe1a548a39b5472304f1d6638a" title="Nome curto de uma tag (sem o prefixo CONSTANT_ e o sufixo _info)." alt="" coords="194,213,330,240"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="115,142,225,204,221,207,114,147"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="321,113,370,133,365,133,321,118"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="392,137,387,130,391,120,402,114,420,112,439,115,450,124,445,123,437,120,420,117,403,119,395,124,393,129,397,139"/>
+<area shape="poly" id="edge7_Node000005_Node000004" title=" " alt="" coords="291,210,373,173,379,172,293,215"/>
+<area shape="poly" id="edge6_Node000005_Node000005" title=" " alt="" coords="234,212,230,205,233,195,244,189,262,187,281,189,292,199,287,198,279,194,262,192,246,194,237,199,235,204,239,214"/>
+</map>

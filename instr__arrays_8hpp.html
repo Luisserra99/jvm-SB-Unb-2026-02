@@ -1,0 +1,268 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência do Arquivo include/instr_arrays.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('instr__arrays_8hpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência do Arquivo instr_arrays.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Instruções de arrays: xaload, xastore, newarray, anewarray, arraylength e multianewarray.  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &lt;cstddef&gt;</code><br />
+<code>#include &lt;cstdint&gt;</code><br />
+<code>#include &quot;<a class="el" href="instrucao_8hpp_source.html">instrucao.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="tipos_8hpp_source.html">tipos.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="value_8hpp_source.html">value.hpp</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependência de inclusões para instr_arrays.hpp:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="instr__arrays_8hpp__incl.svg" width="648" height="411"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div><div class="textblock"><div class="dynheader">
+Este grafo mostra quais arquivos estão direta ou indiretamente relacionados com esse arquivo:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="instr__arrays_8hpp__dep__incl.svg" width="171" height="112"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="instr__arrays_8hpp_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Componentes</h2></td></tr>
+<tr class="memitem:jvm_3A_3AInstrucaoAcessoArray" id="r_jvm_3A_3AInstrucaoAcessoArray"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_instrucao_acesso_array.html">jvm::InstrucaoAcessoArray</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base das instruções que leem ou escrevem elementos de array (xaload/xastore).  <a href="classjvm_1_1_instrucao_acesso_array.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AInstrucaoLoadArray" id="r_jvm_3A_3AInstrucaoLoadArray"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_instrucao_load_array.html">jvm::InstrucaoLoadArray</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base das instruções xaload (iaload, laload, ..., saload).  <a href="classjvm_1_1_instrucao_load_array.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AInstrucaoStoreArray" id="r_jvm_3A_3AInstrucaoStoreArray"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_instrucao_store_array.html">jvm::InstrucaoStoreArray</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base das instruções xastore (iastore, lastore, ..., sastore).  <a href="classjvm_1_1_instrucao_store_array.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AInstrucaoCriaArrayReferencia" id="r_jvm_3A_3AInstrucaoCriaArrayReferencia"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_instrucao_cria_array_referencia.html">jvm::InstrucaoCriaArrayReferencia</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base de anewarray e multianewarray: interpreta descritores de tipo array.  <a href="classjvm_1_1_instrucao_cria_array_referencia.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIaload" id="r_jvm_3A_3AIaload"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_iaload.html">jvm::Iaload</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">iaload (0x2E): lê um int de int[].  <a href="classjvm_1_1_iaload.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALaload" id="r_jvm_3A_3ALaload"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_laload.html">jvm::Laload</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">laload (0x2F): lê um long de long[].  <a href="classjvm_1_1_laload.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFaload" id="r_jvm_3A_3AFaload"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_faload.html">jvm::Faload</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">faload (0x30): lê um float de float[].  <a href="classjvm_1_1_faload.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADaload" id="r_jvm_3A_3ADaload"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_daload.html">jvm::Daload</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">daload (0x31): lê um double de double[].  <a href="classjvm_1_1_daload.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AAaload" id="r_jvm_3A_3AAaload"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_aaload.html">jvm::Aaload</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">aaload (0x32): lê uma referência de um array de referências.  <a href="classjvm_1_1_aaload.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ABaload" id="r_jvm_3A_3ABaload"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_baload.html">jvm::Baload</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">baload (0x33): lê um byte de byte[] ou um boolean de boolean[].  <a href="classjvm_1_1_baload.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ACaload" id="r_jvm_3A_3ACaload"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_caload.html">jvm::Caload</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">caload (0x34): lê um char de char[].  <a href="classjvm_1_1_caload.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ASaload" id="r_jvm_3A_3ASaload"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_saload.html">jvm::Saload</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">saload (0x35): lê um short de short[].  <a href="classjvm_1_1_saload.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIastore" id="r_jvm_3A_3AIastore"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_iastore.html">jvm::Iastore</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">iastore (0x4F): grava um int em int[].  <a href="classjvm_1_1_iastore.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALastore" id="r_jvm_3A_3ALastore"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lastore.html">jvm::Lastore</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lastore (0x50): grava um long em long[].  <a href="classjvm_1_1_lastore.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFastore" id="r_jvm_3A_3AFastore"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_fastore.html">jvm::Fastore</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">fastore (0x51): grava um float em float[].  <a href="classjvm_1_1_fastore.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADastore" id="r_jvm_3A_3ADastore"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dastore.html">jvm::Dastore</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dastore (0x52): grava um double em double[].  <a href="classjvm_1_1_dastore.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AAastore" id="r_jvm_3A_3AAastore"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_aastore.html">jvm::Aastore</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">aastore (0x53): grava uma referência num array de referências.  <a href="classjvm_1_1_aastore.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ABastore" id="r_jvm_3A_3ABastore"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_bastore.html">jvm::Bastore</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">bastore (0x54): grava um byte em byte[] ou um boolean em boolean[].  <a href="classjvm_1_1_bastore.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ACastore" id="r_jvm_3A_3ACastore"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_castore.html">jvm::Castore</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">castore (0x55): grava um char em char[].  <a href="classjvm_1_1_castore.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ASastore" id="r_jvm_3A_3ASastore"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_sastore.html">jvm::Sastore</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">sastore (0x56): grava um short em short[].  <a href="classjvm_1_1_sastore.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ANewarray" id="r_jvm_3A_3ANewarray"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_newarray.html">jvm::Newarray</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">newarray (0xBC): cria um array de tipo primitivo.  <a href="classjvm_1_1_newarray.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AAnewarray" id="r_jvm_3A_3AAnewarray"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_anewarray.html">jvm::Anewarray</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">anewarray (0xBD): cria um array de referências (classe, interface ou array).  <a href="classjvm_1_1_anewarray.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AArraylength" id="r_jvm_3A_3AArraylength"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_arraylength.html">jvm::Arraylength</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">arraylength (0xBE): comprimento de um array.  <a href="classjvm_1_1_arraylength.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AMultianewarray" id="r_jvm_3A_3AMultianewarray"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_multianewarray.html">jvm::Multianewarray</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">multianewarray (0xC5): cria um array multidimensional.  <a href="classjvm_1_1_multianewarray.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AMultianewarray_3A_3AForma" id="r_jvm_3A_3AMultianewarray_3A_3AForma"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structjvm_1_1_multianewarray_1_1_forma.html">jvm::Multianewarray::Forma</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="structjvm_1_1_multianewarray_1_1_forma.html" title="Forma do array a criar (parâmetros fixos durante a recursão).">Forma</a> do array a criar (parâmetros fixos durante a recursão).  <a href="structjvm_1_1_multianewarray_1_1_forma.html#details">Mais...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:jvm" id="r_jvm"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html">jvm</a></td></tr>
+<tr class="memdesc:namespacejvm"><td class="mdescLeft">&#160;</td><td class="mdescRight">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador). <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variáveis</h2></td></tr>
+<tr class="memitem:a08f4c907a4377799052b661c2eb4360a" id="r_a08f4c907a4377799052b661c2eb4360a"><td class="memItemLeft">const std::size_t&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a08f4c907a4377799052b661c2eb4360a">jvm::MAX_DIMENSOES_ARRAY</a> = 255u</td></tr>
+<tr class="memdesc:a08f4c907a4377799052b661c2eb4360a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Quantidade máxima de dimensões de um array (JVMS 4.4.1).  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Instruções de arrays: xaload, xastore, newarray, anewarray, arraylength e multianewarray. </p>
+<p>Os arrays ficam na área de objetos (AreaObjetos, em arquivo). Cada opcode é uma classe concreta com uma única instância estática, registrada por registrarArrays():</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Opcode  </th><th class="markdownTableHeadNone">Classe  </th><th class="markdownTableHeadNone">Efeito na pilha  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x2E iaload  </td><td class="markdownTableBodyNone">Iaload  </td><td class="markdownTableBodyNone">..., arrayref, index -&gt; ..., value  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x2F laload  </td><td class="markdownTableBodyNone">Laload  </td><td class="markdownTableBodyNone">..., arrayref, index -&gt; ..., value  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x30 faload  </td><td class="markdownTableBodyNone">Faload  </td><td class="markdownTableBodyNone">..., arrayref, index -&gt; ..., value  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x31 daload  </td><td class="markdownTableBodyNone">Daload  </td><td class="markdownTableBodyNone">..., arrayref, index -&gt; ..., value  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x32 aaload  </td><td class="markdownTableBodyNone">Aaload  </td><td class="markdownTableBodyNone">..., arrayref, index -&gt; ..., value  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x33 baload  </td><td class="markdownTableBodyNone">Baload  </td><td class="markdownTableBodyNone">..., arrayref, index -&gt; ..., value  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x34 caload  </td><td class="markdownTableBodyNone">Caload  </td><td class="markdownTableBodyNone">..., arrayref, index -&gt; ..., value  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x35 saload  </td><td class="markdownTableBodyNone">Saload  </td><td class="markdownTableBodyNone">..., arrayref, index -&gt; ..., value  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x4F iastore  </td><td class="markdownTableBodyNone">Iastore  </td><td class="markdownTableBodyNone">..., arrayref, index, value -&gt; ...  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x50 lastore  </td><td class="markdownTableBodyNone">Lastore  </td><td class="markdownTableBodyNone">..., arrayref, index, value -&gt; ...  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x51 fastore  </td><td class="markdownTableBodyNone">Fastore  </td><td class="markdownTableBodyNone">..., arrayref, index, value -&gt; ...  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x52 dastore  </td><td class="markdownTableBodyNone">Dastore  </td><td class="markdownTableBodyNone">..., arrayref, index, value -&gt; ...  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x53 aastore  </td><td class="markdownTableBodyNone">Aastore  </td><td class="markdownTableBodyNone">..., arrayref, index, value -&gt; ...  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x54 bastore  </td><td class="markdownTableBodyNone">Bastore  </td><td class="markdownTableBodyNone">..., arrayref, index, value -&gt; ...  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x55 castore  </td><td class="markdownTableBodyNone">Castore  </td><td class="markdownTableBodyNone">..., arrayref, index, value -&gt; ...  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x56 sastore  </td><td class="markdownTableBodyNone">Sastore  </td><td class="markdownTableBodyNone">..., arrayref, index, value -&gt; ...  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0xBC newarray  </td><td class="markdownTableBodyNone">Newarray  </td><td class="markdownTableBodyNone">..., count -&gt; ..., arrayref  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0xBD anewarray  </td><td class="markdownTableBodyNone">Anewarray  </td><td class="markdownTableBodyNone">..., count -&gt; ..., arrayref  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0xBE arraylength  </td><td class="markdownTableBodyNone">Arraylength  </td><td class="markdownTableBodyNone">..., arrayref -&gt; ..., length  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0xC5 multianewarray  </td><td class="markdownTableBodyNone">Multianewarray  </td><td class="markdownTableBodyNone">..., count1, ..., countN -&gt; ..., arrayref  </td></tr>
+</table>
+<p>Nenhuma instrução aloca memória dinâmica: os nomes de classe são copiados para buffers locais de tamanho fixo e os comprimentos de multianewarray ficam num vetor local. </p>
+
+<p class="definition">Definição no arquivo <a class="el" href="instr__arrays_8hpp_source.html">instr_arrays.hpp</a>.</p>
+</div></div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="instr__arrays_8hpp.html">instr_arrays.hpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

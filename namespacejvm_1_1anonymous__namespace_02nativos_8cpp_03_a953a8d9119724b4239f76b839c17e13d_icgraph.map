@@ -1,0 +1,9 @@
+<map id="jvm::anonymous_namespace{nativos::cpp}::garantirCapacidade" name="jvm::anonymous_namespace{nativos::cpp}::garantirCapacidade">
+<area shape="rect" id="Node000001" title="Garante capacidade para extra unidades a mais num builder." alt="" coords="247,67,467,109"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="397,51,383,48,357,45,333,47,318,52,312,58,314,67,309,65,307,57,315,48,332,42,357,40,384,42,402,51"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a3c2216a827289ea0b57017b56271897c" title="Métodos de java/lang/StringBuilder e java/lang/StringBuffer." alt="" coords="6,29,198,72"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="229,70,198,67,198,62,234,69"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_destino_builder.html#abad18db5cbca9cddf72ece922fcf7f95" title="Acrescenta uma unidade." alt="" coords="5,96,199,155"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="229,107,200,114,199,109,234,106"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="142,15,128,10,102,8,78,10,63,15,57,21,59,29,54,29,52,19,60,10,77,5,102,3,129,5,147,13"/>
+</map>

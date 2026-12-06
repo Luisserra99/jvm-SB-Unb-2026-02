@@ -1,0 +1,25 @@
+<map id="jvm::ArquivoMemoria::escreverU8" name="jvm::ArquivoMemoria::escreverU8">
+<area shape="rect" id="Node000001" title="Grava 8 bytes big&#45;endian." alt="" coords="765,147,910,189"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_area_objetos.html#ad19b7bdf94a9e0fd88d234a5b5dd3349" title="Escreve um elemento de array." alt="" coords="537,147,717,189"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="747,168,718,171,717,165,752,168"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_multianewarray.html#afdded97e3e0456808987dc473f8d7d9b" title="Cria o array do nível nivel e os seus sub&#45;arrays." alt="" coords="324,29,463,72"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="580,138,537,113,488,86,462,75,462,70,490,82,539,108,585,138"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_aastore.html#a3878aaaa484a7915a4ae040fdce04b28" title="Grava a referência, conferindo a compatibilidade de tipos." alt="" coords="317,96,470,123"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="522,143,450,126,450,121,528,142"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_instrucao_store_array.html#a30d22b14035c7b46fe9279ff443f29a3" title="Grava o valor do topo da pilha no array." alt="" coords="310,147,477,189"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="519,169,477,171,477,165,524,167"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_interpretador.html#a4eae5b699b64eef4b57ec57fe014ede1" title="Executa o método main de uma classe." alt="" coords="332,213,455,256"/>
+<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="538,193,456,220,455,215,533,195"/>
+<area shape="rect" id="Node000010" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a9b79b394132ecf8014d4f057f825a3e5" title="Métodos estáticos de java/lang/System." alt="" coords="298,304,489,347"/>
+<area shape="poly" id="edge12_Node000002_Node000010" title=" " alt="" coords="588,198,491,270,433,306,431,301,488,266,583,200"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="427,14,415,10,393,8,373,10,361,15,356,21,357,30,352,28,351,19,357,10,372,5,393,3,417,5,432,13"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_multianewarray.html#acedfdd13cd945c94b8589985afb5e2d7" title="Cria o array e, recursivamente, os sub&#45;arrays das dimensões pedidas." alt="" coords="108,29,247,72"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="306,52,248,53,246,48,311,49"/>
+<area shape="rect" id="Node000008" href="$main_8cpp.html#ab7d7f5bad824d9f23b41c987aef2520e" title="Executa o interpretador." alt="" coords="105,221,250,248"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="314,235,250,237,250,232,319,234"/>
+<area shape="poly" id="edge9_Node000008_Node000008" title=" " alt="" coords="200,206,193,202,178,200,163,202,155,206,153,212,157,221,152,220,148,213,151,203,161,197,178,195,195,197,206,206"/>
+<area shape="rect" id="Node000009" href="$main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title="Função principal." alt="" coords="8,221,57,248"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="87,236,59,237,57,232,91,233"/>
+<area shape="poly" id="edge11_Node000009_Node000009" title=" " alt="" coords="56,207,48,202,33,200,18,202,10,206,8,212,12,220,7,222,3,213,6,203,16,197,33,195,50,197,61,205"/>
+<area shape="poly" id="edge13_Node000010_Node000010" title=" " alt="" coords="427,288,415,285,393,283,373,285,361,289,356,295,357,305,353,302,351,294,357,285,372,279,393,277,417,280,432,289"/>
+</map>

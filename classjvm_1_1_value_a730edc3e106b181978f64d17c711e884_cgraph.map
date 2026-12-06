@@ -1,0 +1,9 @@
+<map id="jvm::Value::fromBits" name="jvm::Value::fromBits">
+<area shape="rect" id="Node000001" title="Reconstrói um valor a partir do tipo e dos bits crus." alt="" coords="5,56,145,83"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_value.html#a1d4319065901ba14f90abafdf82116ba" title="Bits crus do valor." alt="" coords="198,5,310,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,53,192,35,187,38,126,58"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_value.html#a30dccc27259b07a3725e7e9fefce385a" title="Tipo do valor." alt="" coords="196,56,312,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="145,67,183,69,178,70,145,72"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_value.html#a24e953da150ccb5da466b6e2927349aa" title="Cria um valor TOP (vazio)." alt="" coords="193,107,315,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="125,81,192,101,187,103,125,86"/>
+</map>

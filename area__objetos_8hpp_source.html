@@ -1,0 +1,436 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Código-Fonte de include/area_objetos.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('area__objetos_8hpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">area_objetos.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="area__objetos_8hpp.html">Ir para a documentação desse arquivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment"> * @file area_objetos.hpp</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="comment"> * @brief Área de objetos: objetos, arrays e blocos de estáticos guardados em arquivo.</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment"> * Substitui a &quot;heap&quot; da JVM: cada objeto ou array é um bloco do arquivo da área de objetos</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment"> * (ArquivoMemoria) e uma referência Java é o offset desse bloco (0 = null). A alocação é</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment"> * sequencial e não há coletor de lixo (programas de teste pequenos cabem no limite).</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment"> * Layout de um bloco:</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="comment"> * | offset | tamanho | campo |</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="comment"> * |---|---|---|</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment"> * | 0  | u1 | marca: &#39;O&#39; (0x4F) objeto ou &#39;A&#39; (0x41) array |</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment"> * | 1  | u1 | tipo do elemento (arrays: T_INT, T_REFERENCIA...) |</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment"> * | 2  | u2 | objeto: id da classe; array: id da classe-base do elemento (String para String[] e String[][]; CLASSE_NENHUMA se a base é primitiva) |</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="comment"> * | 4  | u4 | objeto: quantidade de slots; array: comprimento (arraylength) |</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="comment"> * | 8  | u4 | hash de identidade (hashCode() de Object) |</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment"> * | 12 | 2 bytes | reservado |</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="comment"> * | 14 | u1 | array: tipo-base (inclusive em arrays multidimensionais vazios) |</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="comment"> * | 15 | u1 | array: dimensões do tipo do elemento (0 = elemento não é array) |</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment"> * | 16 | ... | objeto: slots de 8 bytes (mesmo formato dos frames); array: elementos com o</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="comment"> *               tamanho natural (1 byte para byte/boolean, 2 para char/short, 4 para</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="comment"> *               int/float/referência, 8 para long/double), big-endian |</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="preprocessor">#ifndef JVM_AREA_OBJETOS_HPP</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="preprocessor">#define JVM_AREA_OBJETOS_HPP</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">#include &lt;cstddef&gt;</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="preprocessor">#include &quot;<a class="code" href="frame_8hpp.html">frame.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#include &quot;<a class="code" href="memoria__arquivo_8hpp.html">memoria_arquivo.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="preprocessor">#include &quot;<a class="code" href="value_8hpp.html">value.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacejvm.html">jvm</a> {</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="comment"></span> </div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="comment">/** @brief Códigos de tipo de elemento (os de 4 a 11 são o atype do newarray, JVMS tabela 6.5.newarray-A). */</span></div>
+<div class="foldopen" id="foldopen00037" data-start="{" data-end="};">
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40c">   37</a></span><span class="keyword">enum</span> <a class="code hl_enumeration" href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40c">TipoElementoArray</a> {</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40ca7f3b42e8bed9ed568c4401f17deddfe6">   38</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40ca7f3b42e8bed9ed568c4401f17deddfe6">T_BOOLEAN</a> = 4,      <span class="comment">/**&lt; boolean[] (1 byte por elemento). */</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40ca1943dc36207ad23660986d98d9221f78">   39</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40ca1943dc36207ad23660986d98d9221f78">T_CHAR</a> = 5,         <span class="comment">/**&lt; char[] (2 bytes, sem sinal). */</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40caff6f54ca9ff10b71ab5b38d796659b8b">   40</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40caff6f54ca9ff10b71ab5b38d796659b8b">T_FLOAT</a> = 6,        <span class="comment">/**&lt; float[] (4 bytes). */</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40cacb2b66d45ebceeb2feef56e5b1a70cab">   41</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40cacb2b66d45ebceeb2feef56e5b1a70cab">T_DOUBLE</a> = 7,       <span class="comment">/**&lt; double[] (8 bytes). */</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40ca336b52d63153dc37f3df4b870df17514">   42</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40ca336b52d63153dc37f3df4b870df17514">T_BYTE</a> = 8,         <span class="comment">/**&lt; byte[] (1 byte, com sinal). */</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40ca3452c0ccc289d89927487dd3aebe6046">   43</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40ca3452c0ccc289d89927487dd3aebe6046">T_SHORT</a> = 9,        <span class="comment">/**&lt; short[] (2 bytes, com sinal). */</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40ca9ef990acff8aef35feb68b33d38e446f">   44</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40ca9ef990acff8aef35feb68b33d38e446f">T_INT</a> = 10,         <span class="comment">/**&lt; int[] (4 bytes). */</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40caccfef0a9e81446af8232bd5c79fc09b6">   45</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40caccfef0a9e81446af8232bd5c79fc09b6">T_LONG</a> = 11,        <span class="comment">/**&lt; long[] (8 bytes). */</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40ca239e314a441255f2bb0f0d6aedea32be">   46</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40ca239e314a441255f2bb0f0d6aedea32be">T_REFERENCIA</a> = 12   <span class="comment">/**&lt; Array de referências (objetos ou outros arrays), 4 bytes. */</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>};</div>
+</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="comment"></span> </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="comment">/** @brief Tamanho do cabeçalho de um bloco da área de objetos. */</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="namespacejvm.html#a4cac632066cdbcabc50e1f192a8611aa">   50</a></span><span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_variable" href="namespacejvm.html#a4cac632066cdbcabc50e1f192a8611aa">TAM_CABECALHO_OBJETO</a> = 16u;<span class="comment"></span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="comment">/** @brief Marca de bloco de objeto. */</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="namespacejvm.html#a1f2b005871a96ac19f3d0834bbb1c861">   52</a></span><span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> <a class="code hl_variable" href="namespacejvm.html#a1f2b005871a96ac19f3d0834bbb1c861">MARCA_OBJETO</a> = 0x4Fu;<span class="comment"></span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="comment">/** @brief Marca de bloco de array. */</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="namespacejvm.html#a6422b3cb76d1ef233a2133c09371c0a1">   54</a></span><span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> <a class="code hl_variable" href="namespacejvm.html#a6422b3cb76d1ef233a2133c09371c0a1">MARCA_ARRAY</a> = 0x41u;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="comment"></span> </div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="comment"> * @brief Área de objetos (a &quot;heap&quot; da JVM, em arquivo).</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00059" data-start="{" data-end="};">
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="classjvm_1_1_area_objetos.html">   59</a></span><span class="keyword">class </span><a class="code hl_function" href="classjvm_1_1_area_objetos.html#af1d65e37183a59e58b4d7702974985a2">AreaObjetos</a> {</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="keyword">public</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span><span class="comment">     * @brief Cria a área sem região associada.</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><span class="comment">     * @details iniciar() precisa ser chamada antes de alocar.</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <a class="code hl_function" href="classjvm_1_1_area_objetos.html#af1d65e37183a59e58b4d7702974985a2">AreaObjetos</a>();<span class="comment"></span></div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span><span class="comment">     * @brief Associa a área a uma região de memória.</span></div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span><span class="comment">     * @param[in] mem região (arquivo) dos objetos; deve ter sido aberta com bytes reservados,</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="comment">     *            para que nenhum objeto fique no offset 0 (null).</span></div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span><span class="comment">     * @details Zera o contador de objetos.</span></div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#a527afd559f9d273edd8fe47e9cb62c5c">iniciar</a>(<a class="code hl_class" href="classjvm_1_1_arquivo_memoria.html">ArquivoMemoria</a>* mem);</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span><span class="comment"></span> </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span><span class="comment">     * @brief Cria um objeto com todos os campos zerados (default: 0, 0.0, null).</span></div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span><span class="comment">     * @param[in] classe id da classe.</span></div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><span class="comment">     * @param[in] slots quantidade de slots de campos (long/double contam 2).</span></div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="comment">     * @return a referência, ou REFERENCIA_NULA se a área estiver cheia (OutOfMemoryError).</span></div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span><span class="comment">     * @details Os slots começam com tag TOP; lerCampo() de um slot TOP devolve o default</span></div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span><span class="comment">     * conforme o descritor, via lerCampoTipado().</span></div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#a7c0a218c1a99b5b4e64cd45039244489">novoObjeto</a>(<a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> classe, <a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> slots);<span class="comment"></span></div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><span class="comment">     * @brief Cria um array com os elementos zerados.</span></div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="comment">     * @param[in] tipoElemento TipoElementoArray.</span></div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span><span class="comment">     * @param[in] classeElemento id da classe-base do elemento (&quot;String&quot; tanto em String[] quanto</span></div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span><span class="comment">     *            em String[][]), ou CLASSE_NENHUMA se a base é primitiva (int[], int[][]...).</span></div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span><span class="comment">     * @param[in] dimensoesElemento quantas dimensões o elemento tem (0 se não é array):</span></div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span><span class="comment">     *            int[] -&gt; tipo T_INT, dims 0; int[][] -&gt; T_REFERENCIA, dims 1; String[] -&gt;</span></div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span><span class="comment">     *            T_REFERENCIA, dims 0.</span></div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span><span class="comment">     * @param[in] comprimento quantidade de elementos (já conferido como &gt;= 0 pelo chamador).</span></div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span><span class="comment">     * @return a referência, ou REFERENCIA_NULA se a área estiver cheia.</span></div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span><span class="comment">     * @details Reserva 16 + comprimento * tamanhoElemento() bytes.</span></div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#a38e2786944cb423fdee3f6598ebb1609">novoArray</a>(<a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#a642a520d545c51d4be5d1d05df406831">tipoElemento</a>, <a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> classeElemento, <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#a1d8b0a22069698e7e248ec869a7223d6">dimensoesElemento</a>, <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#ae87a126c361eacd6d1004418aeab68d3">comprimento</a>);</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span><span class="comment"></span> </div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span><span class="comment">     * @brief Diz se @p ref aponta para um bloco válido.</span></div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span><span class="comment">     * @param[in] ref referência.</span></div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span><span class="comment">     * @return true se ref != 0, está dentro da área e o bloco tem marca válida.</span></div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span><span class="comment">     * @details Proteção contra referências corrompidas.</span></div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#a1927342f0f1f3e1eb1dbf0f7d63cc0b0">valida</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref);<span class="comment"></span></div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span><span class="comment">     * @brief Diz se a referência é um array.</span></div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span><span class="comment">     * @param[in] ref referência não nula.</span></div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span><span class="comment">     * @return true se a marca for &#39;A&#39;.</span></div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span><span class="comment">     * @exception ErroExecucao se a referência for inválida.</span></div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#aba7492042f675ffba114dcc755602df3">ehArray</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref);<span class="comment"></span></div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span><span class="comment">     * @brief Classe de um objeto.</span></div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span><span class="comment">     * @param[in] ref referência não nula.</span></div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span><span class="comment">     * @return id da classe (para arrays: id da classe-base do elemento, ou CLASSE_NENHUMA).</span></div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span><span class="comment">     * @exception ErroExecucao se a referência for inválida.</span></div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    <a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#a87db57102af6aaf3ff31e09ba5aea3b2">classeDe</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref);<span class="comment"></span></div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span><span class="comment">     * @brief Tipo do elemento de um array.</span></div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span><span class="comment">     * @param[in] ref referência para array.</span></div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span><span class="comment">     * @return TipoElementoArray.</span></div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span><span class="comment">     * @exception ErroExecucao se não for array.</span></div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>    <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#a642a520d545c51d4be5d1d05df406831">tipoElemento</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref);<span class="comment"></span></div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span><span class="comment">     * @brief Dimensões do elemento de um array (0 se o elemento não é array).</span></div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span><span class="comment">     * @param[in] ref referência para array.</span></div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span><span class="comment">     * @return as dimensões.</span></div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span><span class="comment">     * @exception ErroExecucao se não for array.</span></div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#a1d8b0a22069698e7e248ec869a7223d6">dimensoesElemento</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref);<span class="comment"></span></div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span><span class="comment">    /** @brief Tipo primitivo ou de referência na base do array, inclusive multidimensional. */</span></div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>    <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#a4649a39b66195ae521b133204bec9837">tipoBase</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref);<span class="comment"></span></div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span><span class="comment">    /** @brief Define o tipo-base de um array de componentes que também são arrays. */</span></div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#ae310f646a396b51f81e9370f08030d28">definirTipoBase</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref, <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> tipo);<span class="comment"></span></div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span><span class="comment">     * @brief Comprimento de um array (arraylength).</span></div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span><span class="comment">     * @param[in] ref referência para array.</span></div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span><span class="comment">     * @return o comprimento.</span></div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span><span class="comment">     * @exception ErroExecucao se não for array.</span></div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>    <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#ae87a126c361eacd6d1004418aeab68d3">comprimento</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref);<span class="comment"></span></div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span><span class="comment">     * @brief Hash de identidade (Object.hashCode()).</span></div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span><span class="comment">     * @param[in] ref referência não nula.</span></div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span><span class="comment">     * @return o hash gravado no cabeçalho.</span></div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span><span class="comment">     * @exception ErroExecucao se a referência for inválida.</span></div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>    <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#a59c1867f03cb56399223ae20e7d11a8a">hashIdentidade</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref);</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span><span class="comment"></span> </div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span><span class="comment">     * @brief Lê um campo (slot) de um objeto.</span></div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span><span class="comment">     * @param[in] ref referência para objeto.</span></div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span><span class="comment">     * @param[in] slot slot do campo.</span></div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span><span class="comment">     * @param[in] tipoDescritor primeiro caractere do descritor do campo; define o default</span></div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span><span class="comment">     *            quando o slot nunca foi escrito (TOP): 0, 0L, 0.0f, 0.0 ou null.</span></div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span><span class="comment">     * @return o valor.</span></div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span><span class="comment">     * @exception ErroExecucao se o slot não existir.</span></div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>    <a class="code hl_class" href="classjvm_1_1_value.html">Value</a> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#a26e2e64b3a2bcb808d86c9b1b81e8185">lerCampo</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref, <a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> slot, <span class="keywordtype">char</span> tipoDescritor);<span class="comment"></span></div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span><span class="comment">     * @brief Escreve um campo (slot) de um objeto.</span></div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span><span class="comment">     * @param[in] ref referência para objeto.</span></div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span><span class="comment">     * @param[in] slot slot do campo.</span></div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span><span class="comment">     * @param[in] v valor (long/double ocupam slot e slot + 1).</span></div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span><span class="comment">     * @exception ErroExecucao se o slot não existir.</span></div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#a7bb0235466c52d6ec59375e653c4bd56">escreverCampo</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref, <a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> slot, <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_value.html">Value</a>&amp; v);</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span><span class="comment"></span> </div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span><span class="comment">     * @brief Lê um elemento de array convertido para Value.</span></div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span><span class="comment">     * @param[in] ref referência para array.</span></div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span><span class="comment">     * @param[in] indice índice (o chamador já conferiu 0 &lt;= indice &lt; comprimento).</span></div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span><span class="comment">     * @return byte/boolean e short com extensão de sinal, char sem sinal (todos como INT);</span></div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span><span class="comment">     *         FLOAT, LONG, DOUBLE ou REFERENCE conforme o tipo.</span></div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span><span class="comment">     * @exception ErroExecucao se o índice estiver fora do array.</span></div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>    <a class="code hl_class" href="classjvm_1_1_value.html">Value</a> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#a1a5edd5084f28fd76c059a7896cf4ccb">lerElemento</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref, <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> indice);<span class="comment"></span></div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span><span class="comment">     * @brief Escreve um elemento de array.</span></div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span><span class="comment">     * @param[in] ref referência para array.</span></div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span><span class="comment">     * @param[in] indice índice (já conferido pelo chamador).</span></div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span><span class="comment">     * @param[in] v valor: INT para byte/boolean/char/short/int (truncado ao tamanho do</span></div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span><span class="comment">     *            elemento), FLOAT, LONG, DOUBLE ou REFERENCE.</span></div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span><span class="comment">     * @exception ErroExecucao se o índice estiver fora do array ou o tipo não bater.</span></div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#ad19b7bdf94a9e0fd88d234a5b5dd3349">escreverElemento</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref, <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> indice, <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_value.html">Value</a>&amp; v);<span class="comment"></span></div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span><span class="comment">     * @brief Lê um char de um char[] (atalho usado pelas strings simuladas).</span></div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span><span class="comment">     * @param[in] ref referência para char[].</span></div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span><span class="comment">     * @param[in] indice índice.</span></div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span><span class="comment">     * @return a unidade UTF-16.</span></div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span><span class="comment">     * @exception ErroExecucao se o índice estiver fora do array.</span></div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>    <a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#ac555607f647d2b93eb379b682495ef8a">lerChar</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref, <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> indice);<span class="comment"></span></div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span><span class="comment">     * @brief Escreve um char num char[].</span></div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span><span class="comment">     * @param[in] ref referência para char[].</span></div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span><span class="comment">     * @param[in] indice índice.</span></div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span><span class="comment">     * @param[in] c unidade UTF-16.</span></div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span><span class="comment">     * @exception ErroExecucao se o índice estiver fora do array.</span></div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#a8ae5c4f134b03c304e331e746fd9144c">escreverChar</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref, <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> indice, <a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> c);</div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span><span class="comment"></span> </div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span><span class="comment">     * @brief Tamanho de um elemento, em bytes.</span></div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span><span class="comment">     * @param[in] tipo TipoElementoArray.</span></div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span><span class="comment">     * @return 1, 2, 4 ou 8.</span></div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span><span class="comment">     * @exception ErroExecucao se o tipo for inválido.</span></div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>    <span class="keyword">static</span> <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#a766641d08d2a6699374fdfb57c5d5115">tamanhoElemento</a>(<a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> tipo);<span class="comment"></span></div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span><span class="comment">     * @brief Tipo de elemento correspondente a um caractere de descritor.</span></div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span><span class="comment">     * @param[in] c &#39;Z&#39;, &#39;C&#39;, &#39;F&#39;, &#39;D&#39;, &#39;B&#39;, &#39;S&#39;, &#39;I&#39;, &#39;J&#39;, &#39;L&#39; ou &#39;[&#39;.</span></div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span><span class="comment">     * @return o TipoElementoArray (&#39;L&#39; e &#39;[&#39; dão T_REFERENCIA), ou 0 se inválido.</span></div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span><span class="comment">     * @details Usado por multianewarray e pela biblioteca simulada.</span></div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>    <span class="keyword">static</span> <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#a8005c0909219aa15ec927ba69023abf8">tipoDeDescritor</a>(<span class="keywordtype">char</span> c);<span class="comment"></span></div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span><span class="comment">     * @brief Caractere de descritor de um tipo de elemento.</span></div>
+<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span><span class="comment">     * @param[in] tipo TipoElementoArray.</span></div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span><span class="comment">     * @return &#39;Z&#39;, &#39;C&#39;, &#39;F&#39;, &#39;D&#39;, &#39;B&#39;, &#39;S&#39;, &#39;I&#39;, &#39;J&#39; ou &#39;L&#39;.</span></div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span><span class="comment">     * @details Usado para montar nomes de arrays (&quot;[I&quot;) em toString().</span></div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>    <span class="keyword">static</span> <span class="keywordtype">char</span> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#ac466374ee02a82b430261865793e767d">descritorDeTipo</a>(<a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> tipo);<span class="comment"></span></div>
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span><span class="comment">     * @brief Quantidade de objetos e arrays criados.</span></div>
+<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span><span class="comment">     * @return o contador.</span></div>
+<div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span><span class="comment">     * @details Estatística mostrada com --estatisticas.</span></div>
+<div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#a35551c4f8ef18e24e34971a1256f8ab9">quantidadeCriados</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span> </div>
+<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span><span class="keyword">private</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span><span class="comment">     * @brief Lê e confere o cabeçalho de um bloco.</span></div>
+<div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span><span class="comment">     * @param[in] ref referência.</span></div>
+<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span><span class="comment">     * @param[out] h os 16 bytes do cabeçalho.</span></div>
+<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span><span class="comment">     * @exception ErroExecucao se a referência for inválida.</span></div>
+<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#a694c713ba37cbbaa9bc3196a2006c84b">cabecalho</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref, <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>* h);<span class="comment"></span></div>
+<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span><span class="comment">     * @brief Confere que @p ref é um array e devolve tipo e comprimento.</span></div>
+<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span><span class="comment">     * @param[in] ref referência.</span></div>
+<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span><span class="comment">     * @param[out] tipo tipo do elemento.</span></div>
+<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span><span class="comment">     * @param[out] comp comprimento.</span></div>
+<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span><span class="comment">     * @exception ErroExecucao se não for array.</span></div>
+<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_area_objetos.html#acfca8ba919a98f1b9ba01cf424d9362f">dadosArray</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref, <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>&amp; tipo, <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&amp; comp);</div>
+<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span> </div>
+<div class="line"><a id="l00250" name="l00250"></a><span class="lineno"><a class="line" href="classjvm_1_1_area_objetos.html#ada958d7f72c44e9dbb36684f312cb5c2">  250</a></span>    <a class="code hl_class" href="classjvm_1_1_arquivo_memoria.html">ArquivoMemoria</a>* <a class="code hl_variable" href="classjvm_1_1_area_objetos.html#ada958d7f72c44e9dbb36684f312cb5c2">mem_</a>;      <span class="comment">/**&lt; Região dos objetos. */</span></div>
+<div class="line"><a id="l00251" name="l00251"></a><span class="lineno"><a class="line" href="classjvm_1_1_area_objetos.html#ae848464b198ea28b94f27ccf12fa3c99">  251</a></span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <a class="code hl_variable" href="classjvm_1_1_area_objetos.html#ae848464b198ea28b94f27ccf12fa3c99">criados_</a>;    <span class="comment">/**&lt; Objetos e arrays criados. */</span></div>
+<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>};</div>
+</div>
+<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span> </div>
+<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span>} <span class="comment">// namespace jvm</span></div>
+<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span> </div>
+<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span><span class="preprocessor">#endif </span><span class="comment">// JVM_AREA_OBJETOS_HPP</span></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_a1927342f0f1f3e1eb1dbf0f7d63cc0b0"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#a1927342f0f1f3e1eb1dbf0f7d63cc0b0">jvm::AreaObjetos::valida</a></div><div class="ttdeci">bool valida(u4 ref)</div><div class="ttdoc">Diz se ref aponta para um bloco válido.</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00097">area_objetos.cpp:97</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_a1a5edd5084f28fd76c059a7896cf4ccb"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#a1a5edd5084f28fd76c059a7896cf4ccb">jvm::AreaObjetos::lerElemento</a></div><div class="ttdeci">Value lerElemento(u4 ref, u4 indice)</div><div class="ttdoc">Lê um elemento de array convertido para Value.</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00213">area_objetos.cpp:213</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_a1d8b0a22069698e7e248ec869a7223d6"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#a1d8b0a22069698e7e248ec869a7223d6">jvm::AreaObjetos::dimensoesElemento</a></div><div class="ttdeci">u1 dimensoesElemento(u4 ref)</div><div class="ttdoc">Dimensões do elemento de um array (0 se o elemento não é array).</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00144">area_objetos.cpp:144</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_a26e2e64b3a2bcb808d86c9b1b81e8185"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#a26e2e64b3a2bcb808d86c9b1b81e8185">jvm::AreaObjetos::lerCampo</a></div><div class="ttdeci">Value lerCampo(u4 ref, u2 slot, char tipoDescritor)</div><div class="ttdoc">Lê um campo (slot) de um objeto.</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00182">area_objetos.cpp:182</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_a35551c4f8ef18e24e34971a1256f8ab9"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#a35551c4f8ef18e24e34971a1256f8ab9">jvm::AreaObjetos::quantidadeCriados</a></div><div class="ttdeci">unsigned long quantidadeCriados() const</div><div class="ttdoc">Quantidade de objetos e arrays criados.</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00348">area_objetos.cpp:348</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_a38e2786944cb423fdee3f6598ebb1609"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#a38e2786944cb423fdee3f6598ebb1609">jvm::AreaObjetos::novoArray</a></div><div class="ttdeci">u4 novoArray(u1 tipoElemento, u2 classeElemento, u1 dimensoesElemento, u4 comprimento)</div><div class="ttdoc">Cria um array com os elementos zerados.</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00074">area_objetos.cpp:74</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_a4649a39b66195ae521b133204bec9837"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#a4649a39b66195ae521b133204bec9837">jvm::AreaObjetos::tipoBase</a></div><div class="ttdeci">u1 tipoBase(u4 ref)</div><div class="ttdoc">Tipo primitivo ou de referência na base do array, inclusive multidimensional.</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00153">area_objetos.cpp:153</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_a527afd559f9d273edd8fe47e9cb62c5c"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#a527afd559f9d273edd8fe47e9cb62c5c">jvm::AreaObjetos::iniciar</a></div><div class="ttdeci">void iniciar(ArquivoMemoria *mem)</div><div class="ttdoc">Associa a área a uma região de memória.</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00014">area_objetos.cpp:14</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_a59c1867f03cb56399223ae20e7d11a8a"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#a59c1867f03cb56399223ae20e7d11a8a">jvm::AreaObjetos::hashIdentidade</a></div><div class="ttdeci">u4 hashIdentidade(u4 ref)</div><div class="ttdoc">Hash de identidade (Object.hashCode()).</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00176">area_objetos.cpp:176</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_a642a520d545c51d4be5d1d05df406831"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#a642a520d545c51d4be5d1d05df406831">jvm::AreaObjetos::tipoElemento</a></div><div class="ttdeci">u1 tipoElemento(u4 ref)</div><div class="ttdoc">Tipo do elemento de um array.</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00137">area_objetos.cpp:137</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_a694c713ba37cbbaa9bc3196a2006c84b"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#a694c713ba37cbbaa9bc3196a2006c84b">jvm::AreaObjetos::cabecalho</a></div><div class="ttdeci">void cabecalho(u4 ref, u1 *h)</div><div class="ttdoc">Lê e confere o cabeçalho de um bloco.</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00106">area_objetos.cpp:106</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_a766641d08d2a6699374fdfb57c5d5115"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#a766641d08d2a6699374fdfb57c5d5115">jvm::AreaObjetos::tamanhoElemento</a></div><div class="ttdeci">static u4 tamanhoElemento(u1 tipo)</div><div class="ttdoc">Tamanho de um elemento, em bytes.</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00302">area_objetos.cpp:302</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_a7bb0235466c52d6ec59375e653c4bd56"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#a7bb0235466c52d6ec59375e653c4bd56">jvm::AreaObjetos::escreverCampo</a></div><div class="ttdeci">void escreverCampo(u4 ref, u2 slot, const Value &amp;v)</div><div class="ttdoc">Escreve um campo (slot) de um objeto.</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00203">area_objetos.cpp:203</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_a7c0a218c1a99b5b4e64cd45039244489"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#a7c0a218c1a99b5b4e64cd45039244489">jvm::AreaObjetos::novoObjeto</a></div><div class="ttdeci">u4 novoObjeto(u2 classe, u2 slots)</div><div class="ttdoc">Cria um objeto com todos os campos zerados (default: 0, 0.0, null).</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00057">area_objetos.cpp:57</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_a8005c0909219aa15ec927ba69023abf8"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#a8005c0909219aa15ec927ba69023abf8">jvm::AreaObjetos::tipoDeDescritor</a></div><div class="ttdeci">static u1 tipoDeDescritor(char c)</div><div class="ttdoc">Tipo de elemento correspondente a um caractere de descritor.</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00318">area_objetos.cpp:318</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_a87db57102af6aaf3ff31e09ba5aea3b2"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#a87db57102af6aaf3ff31e09ba5aea3b2">jvm::AreaObjetos::classeDe</a></div><div class="ttdeci">u2 classeDe(u4 ref)</div><div class="ttdoc">Classe de um objeto.</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00121">area_objetos.cpp:121</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_a8ae5c4f134b03c304e331e746fd9144c"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#a8ae5c4f134b03c304e331e746fd9144c">jvm::AreaObjetos::escreverChar</a></div><div class="ttdeci">void escreverChar(u4 ref, u4 indice, u2 c)</div><div class="ttdoc">Escreve um char num char[].</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00292">area_objetos.cpp:292</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_aba7492042f675ffba114dcc755602df3"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#aba7492042f675ffba114dcc755602df3">jvm::AreaObjetos::ehArray</a></div><div class="ttdeci">bool ehArray(u4 ref)</div><div class="ttdoc">Diz se a referência é um array.</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00115">area_objetos.cpp:115</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_ac466374ee02a82b430261865793e767d"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#ac466374ee02a82b430261865793e767d">jvm::AreaObjetos::descritorDeTipo</a></div><div class="ttdeci">static char descritorDeTipo(u1 tipo)</div><div class="ttdoc">Caractere de descritor de um tipo de elemento.</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00334">area_objetos.cpp:334</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_ac555607f647d2b93eb379b682495ef8a"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#ac555607f647d2b93eb379b682495ef8a">jvm::AreaObjetos::lerChar</a></div><div class="ttdeci">u2 lerChar(u4 ref, u4 indice)</div><div class="ttdoc">Lê um char de um char[] (atalho usado pelas strings simuladas).</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00282">area_objetos.cpp:282</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_acfca8ba919a98f1b9ba01cf424d9362f"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#acfca8ba919a98f1b9ba01cf424d9362f">jvm::AreaObjetos::dadosArray</a></div><div class="ttdeci">void dadosArray(u4 ref, u1 &amp;tipo, u4 &amp;comp)</div><div class="ttdoc">Confere que ref é um array e devolve tipo e comprimento.</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00127">area_objetos.cpp:127</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_ad19b7bdf94a9e0fd88d234a5b5dd3349"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#ad19b7bdf94a9e0fd88d234a5b5dd3349">jvm::AreaObjetos::escreverElemento</a></div><div class="ttdeci">void escreverElemento(u4 ref, u4 indice, const Value &amp;v)</div><div class="ttdoc">Escreve um elemento de array.</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00243">area_objetos.cpp:243</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_ada958d7f72c44e9dbb36684f312cb5c2"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#ada958d7f72c44e9dbb36684f312cb5c2">jvm::AreaObjetos::mem_</a></div><div class="ttdeci">ArquivoMemoria * mem_</div><div class="ttdef"><b>Definição</b> <a href="#l00250">area_objetos.hpp:250</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_ae310f646a396b51f81e9370f08030d28"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#ae310f646a396b51f81e9370f08030d28">jvm::AreaObjetos::definirTipoBase</a></div><div class="ttdeci">void definirTipoBase(u4 ref, u1 tipo)</div><div class="ttdoc">Define o tipo-base de um array de componentes que também são arrays.</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00162">area_objetos.cpp:162</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_ae848464b198ea28b94f27ccf12fa3c99"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#ae848464b198ea28b94f27ccf12fa3c99">jvm::AreaObjetos::criados_</a></div><div class="ttdeci">unsigned long criados_</div><div class="ttdef"><b>Definição</b> <a href="#l00251">area_objetos.hpp:251</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_ae87a126c361eacd6d1004418aeab68d3"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#ae87a126c361eacd6d1004418aeab68d3">jvm::AreaObjetos::comprimento</a></div><div class="ttdeci">u4 comprimento(u4 ref)</div><div class="ttdoc">Comprimento de um array (arraylength).</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00169">area_objetos.cpp:169</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_area_objetos_html_af1d65e37183a59e58b4d7702974985a2"><div class="ttname"><a href="classjvm_1_1_area_objetos.html#af1d65e37183a59e58b4d7702974985a2">jvm::AreaObjetos::AreaObjetos</a></div><div class="ttdeci">AreaObjetos()</div><div class="ttdoc">Cria a área sem região associada.</div><div class="ttdef"><b>Definição</b> <a href="area__objetos_8cpp_source.html#l00012">area_objetos.cpp:12</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html">jvm::ArquivoMemoria</a></div><div class="ttdoc">Uma região de memória da JVM guardada num arquivo binário.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8hpp_source.html#l00039">memoria_arquivo.hpp:39</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_value_html"><div class="ttname"><a href="classjvm_1_1_value.html">jvm::Value</a></div><div class="ttdoc">Valor tipado da JVM.</div><div class="ttdef"><b>Definição</b> <a href="value_8hpp_source.html#l00042">value.hpp:42</a></div></div>
+<div class="ttc" id="aframe_8hpp_html"><div class="ttname"><a href="frame_8hpp.html">frame.hpp</a></div><div class="ttdoc">Frame de execução e pilha de frames, guardados em arquivo.</div></div>
+<div class="ttc" id="amemoria__arquivo_8hpp_html"><div class="ttname"><a href="memoria__arquivo_8hpp.html">memoria_arquivo.hpp</a></div><div class="ttdoc">Memória da JVM guardada em arquivo binário do sistema operacional.</div></div>
+<div class="ttc" id="anamespacejvm_html"><div class="ttname"><a href="namespacejvm.html">jvm</a></div><div class="ttdoc">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador).</div><div class="ttdef"><b>Definição</b> <a href="area__metodos_8hpp_source.html#l00024">area_metodos.hpp:24</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a1584d41dce862d8ef66d7ecc1eceea75"><div class="ttname"><a href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">jvm::u1</a></div><div class="ttdeci">std::uint8_t u1</div><div class="ttdoc">Inteiro sem sinal de 1 byte (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00023">tipos.hpp:23</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a1f2b005871a96ac19f3d0834bbb1c861"><div class="ttname"><a href="namespacejvm.html#a1f2b005871a96ac19f3d0834bbb1c861">jvm::MARCA_OBJETO</a></div><div class="ttdeci">const u1 MARCA_OBJETO</div><div class="ttdoc">Marca de bloco de objeto.</div><div class="ttdef"><b>Definição</b> <a href="#l00052">area_objetos.hpp:52</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4a38dbdc62adc5a8e838259831897d09"><div class="ttname"><a href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">jvm::u2</a></div><div class="ttdeci">std::uint16_t u2</div><div class="ttdoc">Inteiro sem sinal de 2 bytes, lido em big-endian (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00025">tipos.hpp:25</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4b592dc1f70c0c57f983dfeb6f3160f5"><div class="ttname"><a href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">jvm::u4</a></div><div class="ttdeci">std::uint32_t u4</div><div class="ttdoc">Inteiro sem sinal de 4 bytes, lido em big-endian (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00027">tipos.hpp:27</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4cac632066cdbcabc50e1f192a8611aa"><div class="ttname"><a href="namespacejvm.html#a4cac632066cdbcabc50e1f192a8611aa">jvm::TAM_CABECALHO_OBJETO</a></div><div class="ttdeci">const u4 TAM_CABECALHO_OBJETO</div><div class="ttdoc">Tamanho do cabeçalho de um bloco da área de objetos.</div><div class="ttdef"><b>Definição</b> <a href="#l00050">area_objetos.hpp:50</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a6422b3cb76d1ef233a2133c09371c0a1"><div class="ttname"><a href="namespacejvm.html#a6422b3cb76d1ef233a2133c09371c0a1">jvm::MARCA_ARRAY</a></div><div class="ttdeci">const u1 MARCA_ARRAY</div><div class="ttdoc">Marca de bloco de array.</div><div class="ttdef"><b>Definição</b> <a href="#l00054">area_objetos.hpp:54</a></div></div>
+<div class="ttc" id="anamespacejvm_html_acc90a25c1ef425cf152cb93ee634e40c"><div class="ttname"><a href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40c">jvm::TipoElementoArray</a></div><div class="ttdeci">TipoElementoArray</div><div class="ttdoc">Códigos de tipo de elemento (os de 4 a 11 são o atype do newarray, JVMS tabela 6.5....</div><div class="ttdef"><b>Definição</b> <a href="#l00037">area_objetos.hpp:37</a></div></div>
+<div class="ttc" id="anamespacejvm_html_acc90a25c1ef425cf152cb93ee634e40ca1943dc36207ad23660986d98d9221f78"><div class="ttname"><a href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40ca1943dc36207ad23660986d98d9221f78">jvm::T_CHAR</a></div><div class="ttdeci">@ T_CHAR</div><div class="ttdef"><b>Definição</b> <a href="#l00039">area_objetos.hpp:39</a></div></div>
+<div class="ttc" id="anamespacejvm_html_acc90a25c1ef425cf152cb93ee634e40ca239e314a441255f2bb0f0d6aedea32be"><div class="ttname"><a href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40ca239e314a441255f2bb0f0d6aedea32be">jvm::T_REFERENCIA</a></div><div class="ttdeci">@ T_REFERENCIA</div><div class="ttdef"><b>Definição</b> <a href="#l00046">area_objetos.hpp:46</a></div></div>
+<div class="ttc" id="anamespacejvm_html_acc90a25c1ef425cf152cb93ee634e40ca336b52d63153dc37f3df4b870df17514"><div class="ttname"><a href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40ca336b52d63153dc37f3df4b870df17514">jvm::T_BYTE</a></div><div class="ttdeci">@ T_BYTE</div><div class="ttdef"><b>Definição</b> <a href="#l00042">area_objetos.hpp:42</a></div></div>
+<div class="ttc" id="anamespacejvm_html_acc90a25c1ef425cf152cb93ee634e40ca3452c0ccc289d89927487dd3aebe6046"><div class="ttname"><a href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40ca3452c0ccc289d89927487dd3aebe6046">jvm::T_SHORT</a></div><div class="ttdeci">@ T_SHORT</div><div class="ttdef"><b>Definição</b> <a href="#l00043">area_objetos.hpp:43</a></div></div>
+<div class="ttc" id="anamespacejvm_html_acc90a25c1ef425cf152cb93ee634e40ca7f3b42e8bed9ed568c4401f17deddfe6"><div class="ttname"><a href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40ca7f3b42e8bed9ed568c4401f17deddfe6">jvm::T_BOOLEAN</a></div><div class="ttdeci">@ T_BOOLEAN</div><div class="ttdef"><b>Definição</b> <a href="#l00038">area_objetos.hpp:38</a></div></div>
+<div class="ttc" id="anamespacejvm_html_acc90a25c1ef425cf152cb93ee634e40ca9ef990acff8aef35feb68b33d38e446f"><div class="ttname"><a href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40ca9ef990acff8aef35feb68b33d38e446f">jvm::T_INT</a></div><div class="ttdeci">@ T_INT</div><div class="ttdef"><b>Definição</b> <a href="#l00044">area_objetos.hpp:44</a></div></div>
+<div class="ttc" id="anamespacejvm_html_acc90a25c1ef425cf152cb93ee634e40cacb2b66d45ebceeb2feef56e5b1a70cab"><div class="ttname"><a href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40cacb2b66d45ebceeb2feef56e5b1a70cab">jvm::T_DOUBLE</a></div><div class="ttdeci">@ T_DOUBLE</div><div class="ttdef"><b>Definição</b> <a href="#l00041">area_objetos.hpp:41</a></div></div>
+<div class="ttc" id="anamespacejvm_html_acc90a25c1ef425cf152cb93ee634e40caccfef0a9e81446af8232bd5c79fc09b6"><div class="ttname"><a href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40caccfef0a9e81446af8232bd5c79fc09b6">jvm::T_LONG</a></div><div class="ttdeci">@ T_LONG</div><div class="ttdef"><b>Definição</b> <a href="#l00045">area_objetos.hpp:45</a></div></div>
+<div class="ttc" id="anamespacejvm_html_acc90a25c1ef425cf152cb93ee634e40caff6f54ca9ff10b71ab5b38d796659b8b"><div class="ttname"><a href="namespacejvm.html#acc90a25c1ef425cf152cb93ee634e40caff6f54ca9ff10b71ab5b38d796659b8b">jvm::T_FLOAT</a></div><div class="ttdeci">@ T_FLOAT</div><div class="ttdef"><b>Definição</b> <a href="#l00040">area_objetos.hpp:40</a></div></div>
+<div class="ttc" id="avalue_8hpp_html"><div class="ttname"><a href="value_8hpp.html">value.hpp</a></div><div class="ttdoc">Valor tipado da JVM (int, long, float, double, referência, returnAddress).</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="area__objetos_8hpp.html">area_objetos.hpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<map id="jvm::DesvioIntCmp" name="jvm::DesvioIntCmp">
+<area shape="rect" id="Node000001" title="Base dos desvios que comparam dois ints (if_icmpeq ... if_icmple)." alt="" coords="298,80,432,107"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_if_icmpeq.html" title="if_icmpeq (0x9F): desvia se value1 == value2." alt="" coords="5,155,107,181"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="297,113,108,157,106,152,296,108"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_if_icmpge.html" title="if_icmpge (0xA2): desvia se value1 &gt;= value2." alt="" coords="131,155,232,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="322,112,214,157,213,151,316,113"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_if_icmpgt.html" title="if_icmpgt (0xA3): desvia se value1 &gt; value2." alt="" coords="256,155,354,181"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="348,118,317,157,314,152,343,120"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_if_icmple.html" title="if_icmple (0xA4): desvia se value1 &lt;= value2." alt="" coords="378,155,475,181"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="387,116,419,155,414,153,385,121"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_if_icmplt.html" title="if_icmplt (0xA1): desvia se value1 &lt; value2." alt="" coords="500,155,594,181"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="412,110,518,154,512,154,410,115"/>
+<area shape="rect" id="Node000008" href="$classjvm_1_1_if_icmpne.html" title="if_icmpne (0xA0): desvia se value1 != value2." alt="" coords="617,155,719,181"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="433,108,620,154,614,155,433,113"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="313,5,418,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="367,46,368,81,363,78,364,50"/>
+</map>

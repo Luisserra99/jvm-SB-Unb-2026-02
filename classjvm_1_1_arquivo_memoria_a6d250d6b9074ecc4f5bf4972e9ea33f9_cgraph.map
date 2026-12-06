@@ -1,0 +1,9 @@
+<map id="jvm::ArquivoMemoria::sincronizar" name="jvm::ArquivoMemoria::sincronizar">
+<area shape="rect" id="Node000001" title="Grava no arquivo todas as páginas sujas do cache." alt="" coords="5,5,150,48"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_arquivo_memoria.html#a7289330d34e7a53d884a068ae7cdf861" title="Grava uma moldura suja no arquivo." alt="" coords="198,5,342,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="150,24,185,26,180,27,150,29"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_arquivo_memoria.html#a1f193ddd4d489fe5a65aca86b7490a6f" title="Escrita direta no arquivo (sem cache)." alt="" coords="390,5,534,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="342,24,377,27,372,27,342,29"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="582,5,723,48"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="535,24,569,27,564,27,535,29"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="jvm::Ixor::Ixor" name="jvm::Ixor::Ixor">
+<area shape="rect" id="Node000001" title="Cria a instrução ixor." alt="" coords="5,31,108,57"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1" title="Cria a instrução." alt="" coords="156,31,322,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,41,142,43,137,45,108,47"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="370,5,549,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="322,32,357,30,352,31,323,37"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="382,56,537,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="323,51,369,59,364,59,323,56"/>
+</map>

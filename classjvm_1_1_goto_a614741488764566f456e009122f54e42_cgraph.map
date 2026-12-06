@@ -1,0 +1,15 @@
+<map id="jvm::Goto::executar" name="jvm::Goto::executar">
+<area shape="rect" id="Node000001" title="Executa o goto." alt="" coords="5,55,142,81"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_frame.html#a76d08859a0a1e2f58eb9aa3ac90954c1" title="Desvio relativo à instrução atual: pc = pcInstrucao() + deslocamento." alt="" coords="190,29,327,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,56,177,53,172,55,143,61"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_frame.html#a4aa2a2d5cc850694e7556c808d44ea24" title="Lê 2 bytes big&#45;endian com sinal e avança o pc." alt="" coords="190,80,326,107"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="142,75,178,82,172,82,142,80"/>
+<area shape="rect" id="Node000003" href="$namespacejvm.html#a3d3796ef2c29830b48456ebe528d33a2" title="Lança ErroExecucao com uma mensagem e um número." alt="" coords="389,29,498,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="327,40,377,42,371,43,327,45"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="412,28,406,21,410,11,423,5,444,3,466,5,479,14,474,14,464,10,444,8,424,10,414,15,412,20,417,30"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="560,47,701,89"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="499,47,548,56,542,56,499,53"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_frame.html#a97ff39d96d5ae937e02c40d83f60c70b" title="Lê 2 bytes big&#45;endian sem sinal e avança o pc." alt="" coords="375,80,512,107"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="327,91,362,93,357,93,327,96"/>
+<area shape="poly" id="edge7_Node000006_Node000004" title=" " alt="" coords="512,81,542,80,547,79,513,87"/>
+</map>

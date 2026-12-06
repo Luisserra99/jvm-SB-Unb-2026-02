@@ -1,0 +1,257 @@
+<map id="jvm::Frame::push" name="jvm::Frame::push">
+<area shape="rect" id="Node000001" title="Empilha um valor na pilha de operandos." alt="" coords="1904,3571,2027,3597"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_interpretador.html#ab5ba154d51b9d8841538f81b2a6012c0" title="getstatic, putstatic, getfield e putfield." alt="" coords="565,1103,688,1145"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1961,3554,1952,2938,1930,1876,1915,1326,1897,843,1876,486,1865,373,1853,314,1824,245,1794,184,1761,132,1723,88,1680,54,1629,29,1569,13,1496,8,1078,8,1055,11,1033,18,1012,31,991,48,950,95,910,156,873,229,838,312,775,496,722,687,681,865,634,1103,629,1102,676,864,717,686,770,494,833,310,868,227,906,153,945,92,987,44,1009,27,1031,14,1054,5,1077,3,1496,3,1569,8,1631,24,1683,49,1727,84,1765,129,1798,182,1829,243,1859,313,1870,372,1882,485,1902,842,1920,1326,1935,1876,1957,2938,1966,3556"/>
+<area shape="rect" id="Node000004" href="$namespacejvm_1_1anonymous__namespace_02instr__locais_8cpp_03.html#a0a666f48262208a7e2eb90e19fec2f5c" title="Empilha local[indice], conferindo o tipo." alt="" coords="1646,3397,1856,3440"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="1946,3556,1909,3506,1883,3478,1854,3454,1835,3443,1836,3438,1858,3450,1887,3474,1913,3502,1951,3558"/>
+<area shape="rect" id="Node000005" href="$namespacejvm_1_1anonymous__namespace_02instr__constantes_8cpp_03.html#a5edb15cbe3ef789960b25ab02b127a6b" title=" " alt="" coords="1655,3488,1846,3547"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="1903,3565,1847,3550,1847,3544,1908,3565"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_dup2.html#ab8b0649642263ba61753e974653d5af2" title="Executa dup2." alt="" coords="1681,3571,1820,3597"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="1886,3584,1821,3587,1820,3581,1891,3584"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_dup2_x1.html#aa61354c9d13aeb8a3bc69e847f9166d3" title="Executa a instrução sobre o frame atual." alt="" coords="1673,3621,1828,3648"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="1889,3602,1811,3623,1810,3618,1894,3601"/>
+<area shape="rect" id="Node000008" href="$classjvm_1_1_dup.html#a49d26ffa9b25ba54ac536c2795cee3fc" title="Executa dup." alt="" coords="1685,3672,1817,3699"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="1939,3606,1901,3637,1857,3662,1818,3676,1816,3671,1855,3658,1898,3633,1934,3609"/>
+<area shape="rect" id="Node000009" href="$classjvm_1_1_dup_x1.html#a52d90572675dbeef9dba1b9471d0d4f2" title="Executa a instrução sobre o frame atual." alt="" coords="1677,3723,1825,3749"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="1951,3609,1913,3664,1887,3691,1857,3713,1826,3727,1825,3722,1855,3708,1883,3687,1909,3660,1946,3612"/>
+<area shape="rect" id="Node000010" href="$classjvm_1_1_dup_x2.html#ab82586922dfe8c368474863c0e363392" title="Executa a instrução sobre o frame atual." alt="" coords="1677,3773,1825,3800"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="1957,3610,1943,3648,1922,3689,1893,3729,1858,3764,1826,3779,1824,3774,1854,3759,1889,3726,1917,3686,1938,3645,1953,3614"/>
+<area shape="rect" id="Node000011" href="$classjvm_1_1_instrucao_load_array.html#ab77826bb754398a88409c958c5763f3d" title="Lê um elemento do array e o empilha." alt="" coords="1669,3824,1832,3867"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="1961,3611,1949,3657,1929,3711,1899,3766,1880,3792,1858,3814,1834,3829,1832,3824,1854,3810,1876,3788,1894,3763,1924,3709,1944,3655,1957,3614"/>
+<area shape="rect" id="Node000012" href="$classjvm_1_1_jsr.html#a5e26e659fdd7e0394ac0692f5a933011" title="Executa o jsr." alt="" coords="1688,3891,1814,3917"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="1964,3611,1957,3670,1940,3742,1926,3780,1908,3817,1885,3851,1858,3881,1838,3894,1815,3902,1814,3896,1835,3889,1854,3877,1881,3848,1903,3814,1921,3778,1934,3741,1952,3669,1961,3615"/>
+<area shape="rect" id="Node000013" href="$classjvm_1_1_jsr_w.html#acf6bcaa31d22c95a236eacc13b97e851" title="Executa o jsr_w." alt="" coords="1682,3941,1820,3968"/>
+<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="1966,3611,1962,3679,1947,3764,1933,3810,1914,3854,1889,3895,1858,3931,1841,3943,1821,3951,1820,3946,1838,3939,1854,3927,1885,3892,1909,3852,1928,3808,1941,3763,1957,3678,1962,3615"/>
+<area shape="rect" id="Node000014" href="$classjvm_1_1_swap.html#a4390a3d8a5f7abffec73c545cee5d3f3" title="Executa a instrução sobre o frame atual." alt="" coords="1680,3992,1822,4019"/>
+<area shape="poly" id="edge15_Node000001_Node000014" title=" " alt="" coords="1962,3611,1949,3698,1926,3808,1896,3913,1878,3954,1858,3982,1841,3994,1822,4002,1821,3997,1839,3989,1854,3978,1873,3951,1891,3911,1921,3807,1944,3697,1958,3615"/>
+<area shape="rect" id="Node000015" href="$namespacejvm.html#a77c53dba6f7eec6b4cae0980d3db11cc" title="Executa um método da API simulada." alt="" coords="1010,3501,1148,3528"/>
+<area shape="poly" id="edge16_Node000001_Node000015" title=" " alt="" coords="1958,3554,1947,3511,1928,3457,1898,3404,1878,3382,1855,3364,1799,3334,1772,3326,1747,3322,1723,3324,1698,3331,1673,3344,1647,3363,1627,3385,1614,3408,1606,3431,1604,3455,1610,3505,1624,3557,1639,3608,1645,3659,1642,3684,1635,3709,1621,3733,1599,3755,1566,3779,1531,3792,1494,3797,1455,3794,1417,3784,1378,3768,1302,3725,1232,3672,1170,3616,1091,3531,1092,3526,1174,3612,1235,3667,1305,3721,1380,3764,1418,3779,1456,3788,1493,3791,1529,3787,1564,3774,1596,3751,1616,3729,1630,3707,1637,3683,1639,3659,1633,3609,1619,3558,1605,3506,1599,3455,1601,3430,1609,3406,1623,3382,1644,3359,1670,3339,1696,3326,1722,3318,1747,3317,1774,3321,1801,3329,1857,3359,1882,3378,1902,3401,1933,3455,1952,3510,1963,3557"/>
+<area shape="rect" id="Node000019" href="$classjvm_1_1_frame.html#aca5a3183f5da028e3f1dd39f73fb3671" title="Empilha um double." alt="" coords="1669,325,1833,352"/>
+<area shape="poly" id="edge21_Node000001_Node000019" title=" " alt="" coords="1961,3554,1952,3102,1932,2311,1917,1877,1899,1463,1878,1105,1853,836,1830,687,1800,544,1756,355,1756,350,1805,542,1835,686,1859,836,1883,1104,1904,1463,1922,1877,1937,2311,1958,3102,1966,3556"/>
+<area shape="rect" id="Node000034" href="$classjvm_1_1_frame.html#ad15da5cd35b8ca5405e8bc1864a0fa0b" title="Empilha um float." alt="" coords="1675,848,1827,875"/>
+<area shape="poly" id="edge36_Node000001_Node000034" title=" " alt="" coords="1961,3554,1951,3174,1928,2526,1896,1835,1876,1543,1853,1324,1830,1186,1800,1054,1756,878,1757,873,1806,1052,1835,1185,1859,1324,1881,1542,1901,1834,1934,2525,1956,3174,1966,3556"/>
+<area shape="rect" id="Node000045" href="$classjvm_1_1_frame.html#ab7a1cad9a8861fe07d9025bb8181401d" title="Empilha um int." alt="" coords="1682,2243,1820,2269"/>
+<area shape="poly" id="edge48_Node000001_Node000045" title=" " alt="" coords="1957,3555,1752,2271,1756,2268,1962,3556"/>
+<area shape="rect" id="Node000072" href="$classjvm_1_1_frame.html#a92e61a21ba725ccc4e881d1cb1f89c05" title="Empilha um long." alt="" coords="1675,3272,1826,3299"/>
+<area shape="poly" id="edge76_Node000001_Node000072" title=" " alt="" coords="1958,3554,1948,3505,1929,3441,1899,3376,1878,3346,1854,3319,1826,3302,1827,3297,1858,3315,1883,3342,1903,3373,1934,3439,1953,3503,1963,3556"/>
+<area shape="rect" id="Node000089" href="$classjvm_1_1_frame.html#a9eb125ae305462fc6073f5d701b7fb19" title="Empilha uma referência." alt="" coords="1659,1336,1842,1363"/>
+<area shape="poly" id="edge94_Node000001_Node000089" title=" " alt="" coords="1960,3554,1923,3038,1891,2642,1853,2231,1793,1696,1753,1366,1755,1361,1799,1695,1859,2230,1896,2641,1928,3038,1965,3556"/>
+<area shape="rect" id="Node000112" href="$classjvm_1_1_interpretador.html#ab030fab262f6e9eefeaa42ed35cdc2aa" title="Retorno de método (ireturn ... return)." alt="" coords="1689,4043,1812,4085"/>
+<area shape="poly" id="edge139_Node000001_Node000112" title=" " alt="" coords="1963,3611,1951,3707,1929,3832,1898,3952,1879,4000,1858,4032,1838,4048,1814,4058,1812,4053,1835,4044,1854,4029,1874,3997,1893,3951,1924,3831,1946,3706,1959,3614"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao_campo.html#a092e5bd09d776ab3537b427d83d65f7d" title="Lê o índice do Fieldref e delega o acesso ao núcleo." alt="" coords="306,1103,452,1145"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="548,1126,455,1126,451,1122,552,1122"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="1784,3382,1773,3378,1751,3376,1731,3378,1718,3383,1713,3389,1715,3398,1710,3395,1708,3387,1715,3378,1729,3373,1751,3371,1774,3373,1789,3382"/>
+<area shape="poly" id="edge6_Node000005_Node000005" title=" " alt="" coords="1783,3473,1772,3469,1751,3467,1732,3469,1720,3473,1714,3480,1713,3489,1709,3486,1709,3478,1717,3469,1731,3463,1751,3461,1773,3464,1789,3473"/>
+<area shape="poly" id="edge17_Node000015_Node000015" title=" " alt="" coords="1110,3486,1100,3482,1079,3480,1059,3482,1048,3487,1046,3492,1051,3501,1046,3500,1040,3493,1044,3483,1058,3477,1079,3475,1102,3477,1115,3486"/>
+<area shape="rect" id="Node000016" href="$classjvm_1_1_interpretador.html#a3fdeed1423d8560afb4e723193c6e6e2" title="invokevirtual, invokespecial, invokestatic e invokeinterface." alt="" coords="565,1929,688,1972"/>
+<area shape="poly" id="edge18_Node000015_Node000016" title=" " alt="" coords="1067,3486,632,1974,636,1971,1072,3486"/>
+<area shape="rect" id="Node000017" href="$classjvm_1_1_instrucao_invocacao.html#a9f3608ed482bf3efabcc92b1e2f0e0f7" title="Lê o índice do Methodref e delega a invocação ao núcleo." alt="" coords="297,1959,462,2001"/>
+<area shape="poly" id="edge19_Node000016_Node000017" title=" " alt="" coords="548,1962,464,1972,460,1968,552,1958"/>
+<area shape="rect" id="Node000018" href="$classjvm_1_1_invokeinterface.html#a9027e92a04bb4fa0103ff2253f41dad3" title="Lê os três operandos e delega a invocação ao núcleo." alt="" coords="310,1892,449,1935"/>
+<area shape="poly" id="edge20_Node000016_Node000018" title=" " alt="" coords="548,1941,451,1926,448,1922,552,1938"/>
+<area shape="rect" id="Node000020" href="$classjvm_1_1_interpretador.html#a387a469f6c0e72d4dd4f4132702b7157" title="Empilha uma constante do pool (ldc, ldc_w, ldc2_w)." alt="" coords="1427,1424,1563,1467"/>
+<area shape="poly" id="edge22_Node000019_Node000020" title=" " alt="" coords="1743,365,1699,563,1672,698,1648,836,1644,893,1644,965,1647,1134,1646,1219,1639,1298,1624,1364,1613,1392,1600,1414,1584,1428,1566,1437,1562,1433,1581,1424,1596,1410,1609,1389,1619,1363,1633,1297,1640,1219,1642,1134,1639,965,1639,893,1643,836,1667,697,1694,562,1741,370"/>
+<area shape="rect" id="Node000024" href="$classjvm_1_1_dadd.html#acb9006419012f0c23295a96bafc7a529" title="Executa dadd sobre a pilha de operandos do frame atual." alt="" coords="1425,464,1565,491"/>
+<area shape="poly" id="edge26_Node000019_Node000024" title=" " alt="" coords="1722,365,1670,410,1635,434,1599,454,1567,466,1563,462,1597,450,1633,430,1667,406,1726,361"/>
+<area shape="rect" id="Node000025" href="$classjvm_1_1_ddiv.html#a93e119aa553b85fd242c4343c056d586" title="Executa ddiv sobre a pilha de operandos do frame atual." alt="" coords="1427,515,1563,541"/>
+<area shape="poly" id="edge27_Node000019_Node000025" title=" " alt="" coords="1731,367,1680,436,1642,474,1599,505,1565,519,1561,515,1596,500,1639,469,1676,433,1734,363"/>
+<area shape="rect" id="Node000026" href="$classjvm_1_1_dmul.html#a92867ac8a6c21eb5e1500fe1d285ad2f" title="Executa dmul sobre a pilha de operandos do frame atual." alt="" coords="1425,43,1565,69"/>
+<area shape="poly" id="edge28_Node000019_Node000026" title=" " alt="" coords="1738,310,1720,262,1691,200,1649,137,1624,108,1596,84,1566,68,1564,63,1599,79,1628,104,1654,133,1695,197,1725,260,1744,311"/>
+<area shape="rect" id="Node000027" href="$classjvm_1_1_dneg.html#a6bf728c061cee2d875a72893aa4db885" title="Executa dneg sobre a pilha de operandos do frame atual." alt="" coords="1425,93,1565,120"/>
+<area shape="poly" id="edge29_Node000019_Node000027" title=" " alt="" coords="1734,311,1714,272,1683,224,1644,175,1596,134,1566,119,1564,114,1599,130,1647,171,1687,221,1718,269,1740,311"/>
+<area shape="rect" id="Node000028" href="$classjvm_1_1_drem.html#a31314083c9d681acb746fa566b71b5c3" title="Executa drem sobre a pilha de operandos do frame atual." alt="" coords="1425,144,1565,171"/>
+<area shape="poly" id="edge30_Node000019_Node000028" title=" " alt="" coords="1729,313,1675,249,1638,214,1596,185,1566,172,1564,167,1599,180,1641,210,1679,245,1734,312"/>
+<area shape="rect" id="Node000029" href="$classjvm_1_1_dsub.html#a04545af018be1de0636ec546a28720c0" title="Executa dsub sobre a pilha de operandos do frame atual." alt="" coords="1425,195,1565,221"/>
+<area shape="poly" id="edge31_Node000019_Node000029" title=" " alt="" coords="1720,316,1665,276,1597,236,1566,224,1564,219,1599,231,1668,271,1725,314"/>
+<area shape="rect" id="Node000030" href="$classjvm_1_1_f2d.html#a49d843c04463077bf5f0e7c10163f2dc" title="Desempilha um float e empilha o double equivalente." alt="" coords="1430,245,1560,272"/>
+<area shape="poly" id="edge32_Node000019_Node000030" title=" " alt="" coords="1698,321,1597,287,1557,275,1555,270,1598,281,1703,318"/>
+<area shape="rect" id="Node000031" href="$classjvm_1_1_i2d.html#a63b63a2f219222af8ef4efe6423065d8" title="Desempilha um int e empilha o double equivalente." alt="" coords="1432,296,1558,323"/>
+<area shape="poly" id="edge33_Node000019_Node000031" title=" " alt="" coords="1650,329,1560,319,1557,314,1655,326"/>
+<area shape="rect" id="Node000032" href="$classjvm_1_1_instrucao_constante_double.html#a17ff513ae39bac008bbf1d1cbeadee0a" title="Executa dconst_&lt;d&gt;." alt="" coords="1392,347,1598,389"/>
+<area shape="poly" id="edge34_Node000019_Node000032" title=" " alt="" coords="1651,351,1600,358,1597,354,1655,348"/>
+<area shape="rect" id="Node000033" href="$classjvm_1_1_l2d.html#aad041992624fd652093fc5b421bbbed7" title="Desempilha um long e empilha o double mais próximo." alt="" coords="1430,413,1560,440"/>
+<area shape="poly" id="edge35_Node000019_Node000033" title=" " alt="" coords="1704,361,1599,404,1560,415,1557,411,1597,399,1708,357"/>
+<area shape="rect" id="Node000021" href="$classjvm_1_1_ldc2_w.html#afcfab04c6e35f91ef124cae95ce6b463" title="Executa ldc2_w." alt="" coords="1196,1453,1344,1480"/>
+<area shape="poly" id="edge23_Node000020_Node000021" title=" " alt="" coords="1409,1455,1346,1462,1343,1457,1414,1452"/>
+<area shape="rect" id="Node000022" href="$classjvm_1_1_ldc.html#a8b41f9f3d206a2d0c5135c435dc3f403" title="Executa ldc." alt="" coords="1206,1504,1335,1531"/>
+<area shape="poly" id="edge24_Node000020_Node000022" title=" " alt="" coords="1410,1474,1316,1505,1313,1501,1414,1470"/>
+<area shape="rect" id="Node000023" href="$classjvm_1_1_ldc_w.html#ac16a3a0deed9166bf1efe8fb0995c8cf" title="Executa ldc_w." alt="" coords="1200,1403,1341,1429"/>
+<area shape="poly" id="edge25_Node000020_Node000023" title=" " alt="" coords="1409,1436,1342,1428,1340,1423,1414,1433"/>
+<area shape="poly" id="edge37_Node000034_Node000020" title=" " alt="" coords="1746,887,1729,1004,1696,1160,1675,1240,1652,1313,1627,1373,1600,1414,1583,1427,1565,1436,1562,1432,1580,1422,1596,1410,1622,1370,1647,1311,1670,1239,1691,1159,1723,1003,1744,892"/>
+<area shape="rect" id="Node000035" href="$classjvm_1_1_d2f.html#a03e9e1b058dc2a32e22cfc4fb6725949" title="Desempilha um double e empilha o float mais próximo." alt="" coords="1430,987,1560,1013"/>
+<area shape="poly" id="edge38_Node000034_Node000035" title=" " alt="" coords="1722,888,1670,933,1635,957,1599,977,1562,990,1558,986,1597,972,1633,952,1667,929,1726,883"/>
+<area shape="rect" id="Node000036" href="$classjvm_1_1_fadd.html#a1644e88e4c9c41cddbee9c367f450bca" title="Executa fadd sobre a pilha de operandos do frame atual." alt="" coords="1426,1037,1564,1064"/>
+<area shape="poly" id="edge39_Node000034_Node000036" title=" " alt="" coords="1731,890,1680,959,1642,996,1599,1028,1566,1042,1562,1038,1596,1023,1639,992,1676,955,1734,886"/>
+<area shape="rect" id="Node000037" href="$classjvm_1_1_fdiv.html#a805b29c1837e0c00121467fc1976c339" title="Executa fdiv sobre a pilha de operandos do frame atual." alt="" coords="1428,565,1562,592"/>
+<area shape="poly" id="edge40_Node000034_Node000037" title=" " alt="" coords="1738,833,1720,784,1691,722,1649,659,1624,631,1596,606,1563,590,1561,584,1599,602,1628,627,1654,656,1695,720,1725,782,1744,833"/>
+<area shape="rect" id="Node000038" href="$classjvm_1_1_fmul.html#a44f9b5194b3eeece551cca9383271449" title="Executa fmul sobre a pilha de operandos do frame atual." alt="" coords="1426,616,1564,643"/>
+<area shape="poly" id="edge41_Node000034_Node000038" title=" " alt="" coords="1734,834,1714,795,1683,746,1644,698,1596,657,1565,642,1563,637,1599,652,1647,694,1687,743,1718,792,1740,834"/>
+<area shape="rect" id="Node000039" href="$classjvm_1_1_fneg.html#a4e34d09df997bc609fefbb9d61294f94" title="Executa fneg sobre a pilha de operandos do frame atual." alt="" coords="1426,667,1564,693"/>
+<area shape="poly" id="edge42_Node000034_Node000039" title=" " alt="" coords="1729,836,1675,771,1638,737,1596,708,1565,694,1563,689,1599,703,1641,733,1679,768,1734,835"/>
+<area shape="rect" id="Node000040" href="$classjvm_1_1_frem.html#ac54f4ef2c86fec31b0d19dc95c60ed0c" title="Executa frem sobre a pilha de operandos do frame atual." alt="" coords="1426,717,1564,744"/>
+<area shape="poly" id="edge43_Node000034_Node000040" title=" " alt="" coords="1720,838,1665,798,1597,758,1566,747,1564,742,1599,754,1668,794,1725,837"/>
+<area shape="rect" id="Node000041" href="$classjvm_1_1_fsub.html#a0deab6ed22f4ad1028096e3ef4eb0852" title="Executa fsub sobre a pilha de operandos do frame atual." alt="" coords="1426,768,1564,795"/>
+<area shape="poly" id="edge44_Node000034_Node000041" title=" " alt="" coords="1698,843,1597,809,1557,798,1555,793,1598,804,1703,841"/>
+<area shape="rect" id="Node000042" href="$classjvm_1_1_i2f.html#ae9278c2c1dc5ccd87f1398822d58f068" title="Desempilha um int e empilha o float mais próximo." alt="" coords="1433,819,1557,845"/>
+<area shape="poly" id="edge45_Node000034_Node000042" title=" " alt="" coords="1657,852,1559,841,1556,837,1661,850"/>
+<area shape="rect" id="Node000043" href="$classjvm_1_1_instrucao_constante_float.html#ad8d1a051026e0eb72325b4dfdbdbf625" title="Executa fconst_&lt;f&gt;." alt="" coords="1398,869,1592,912"/>
+<area shape="poly" id="edge46_Node000034_Node000043" title=" " alt="" coords="1657,873,1594,882,1591,877,1662,870"/>
+<area shape="rect" id="Node000044" href="$classjvm_1_1_l2f.html#aa4272f147c3083656fe806f28d97290b" title="Desempilha um long e empilha o float mais próximo." alt="" coords="1432,936,1558,963"/>
+<area shape="poly" id="edge47_Node000034_Node000044" title=" " alt="" coords="1704,883,1599,927,1560,937,1557,933,1597,921,1708,879"/>
+<area shape="poly" id="edge49_Node000045_Node000020" title=" " alt="" coords="1748,2226,1744,2109,1738,2025,1726,1930,1707,1829,1680,1726,1643,1625,1595,1531,1566,1496,1534,1470,1533,1465,1570,1492,1600,1528,1648,1623,1685,1724,1712,1828,1731,1929,1743,2024,1749,2108,1753,2228"/>
+<area shape="rect" id="Node000046" href="$classjvm_1_1anonymous__namespace_02instr__tipos_8cpp_03_1_1_instrucao_tipo.html#a06bfb8d473bb9c4374284b3eff6372c6" title="Executa a instrução sobre o frame atual." alt="" coords="1392,1541,1598,1600"/>
+<area shape="poly" id="edge50_Node000045_Node000046" title=" " alt="" coords="1744,2226,1726,2097,1695,1914,1675,1820,1651,1734,1625,1662,1610,1635,1596,1614,1586,1603,1585,1598,1600,1610,1615,1632,1630,1660,1656,1732,1680,1818,1700,1913,1732,2097,1749,2228"/>
+<area shape="rect" id="Node000047" href="$classjvm_1_1_arraylength.html#a31201ea2d26092a172ae6552f68b66cc" title="Empilha o comprimento do array." alt="" coords="1408,2837,1582,2864"/>
+<area shape="poly" id="edge51_Node000045_Node000047" title=" " alt="" coords="1747,2283,1730,2403,1699,2566,1678,2648,1655,2724,1629,2785,1600,2827,1584,2839,1580,2835,1596,2823,1624,2783,1650,2722,1673,2647,1693,2565,1725,2402,1744,2287"/>
+<area shape="rect" id="Node000048" href="$classjvm_1_1_bipush.html#a58e17d825c1c30b46f2f2039b546d335" title="Executa bipush." alt="" coords="1421,2888,1569,2915"/>
+<area shape="poly" id="edge52_Node000045_Node000048" title=" " alt="" coords="1748,2283,1733,2412,1702,2590,1682,2681,1658,2764,1631,2832,1616,2858,1599,2878,1571,2895,1568,2891,1596,2874,1611,2855,1626,2829,1653,2762,1677,2680,1697,2589,1727,2411,1745,2287"/>
+<area shape="rect" id="Node000049" href="$classjvm_1_1_comparacao_double.html#aecc39d8a7014ac9d6e8233fe07dd7304" title="Desempilha dois doubles e empilha o resultado da comparação (int)." alt="" coords="1412,1624,1578,1667"/>
+<area shape="poly" id="edge53_Node000045_Node000049" title=" " alt="" coords="1743,2226,1724,2109,1692,1945,1672,1861,1649,1785,1623,1723,1596,1680,1579,1666,1578,1661,1600,1677,1628,1720,1654,1783,1677,1860,1698,1943,1730,2108,1748,2228"/>
+<area shape="rect" id="Node000050" href="$classjvm_1_1_comparacao_float.html#aefff4b962367ec9b9360d3e98f399a9c" title="Desempilha dois floats e empilha o resultado da comparação (int)." alt="" coords="1418,1691,1572,1733"/>
+<area shape="poly" id="edge54_Node000045_Node000050" title=" " alt="" coords="1747,2226,1742,2136,1734,2074,1722,2007,1703,1937,1676,1869,1641,1804,1596,1747,1572,1730,1572,1725,1599,1743,1645,1801,1681,1866,1708,1936,1727,2006,1740,2073,1747,2135,1752,2228"/>
+<area shape="rect" id="Node000051" href="$classjvm_1_1_d2i.html#ad4c8634c7421e476d2808664e55576c1" title="Desempilha um double e empilha o int saturado/truncado." alt="" coords="1431,1757,1559,1784"/>
+<area shape="poly" id="edge55_Node000045_Node000051" title=" " alt="" coords="1746,2226,1740,2142,1731,2087,1718,2027,1699,1964,1673,1904,1639,1847,1596,1798,1579,1786,1560,1779,1559,1774,1581,1782,1599,1794,1643,1844,1678,1901,1704,1963,1723,2025,1736,2086,1745,2142,1752,2228"/>
+<area shape="rect" id="Node000052" href="$classjvm_1_1_f2i.html#a880ccab177368ea03985d789ee6becdf" title="Desempilha um float e empilha o int saturado/truncado." alt="" coords="1432,1808,1558,1835"/>
+<area shape="poly" id="edge56_Node000045_Node000052" title=" " alt="" coords="1745,2226,1735,2151,1711,2049,1692,1994,1667,1941,1635,1891,1596,1849,1578,1837,1559,1829,1558,1824,1580,1832,1599,1845,1639,1888,1672,1938,1697,1992,1716,2047,1741,2150,1750,2228"/>
+<area shape="rect" id="Node000053" href="$classjvm_1_1_i2b.html#a67ca0c69bae239b9935f9a6b661b2234" title="Desempilha um int e empilha o byte com sinal correspondente." alt="" coords="1432,1859,1558,1885"/>
+<area shape="poly" id="edge57_Node000045_Node000053" title=" " alt="" coords="1743,2226,1731,2160,1705,2071,1685,2024,1661,1978,1631,1936,1596,1899,1578,1888,1559,1881,1558,1876,1580,1883,1599,1895,1636,1933,1666,1975,1690,2022,1710,2069,1736,2159,1749,2228"/>
+<area shape="rect" id="Node000054" href="$classjvm_1_1_i2c.html#ae7233f90fd13ce9b6e757cf8708e035a" title="Desempilha um int e empilha o char (zero&#45;extend) correspondente." alt="" coords="1432,1909,1558,1936"/>
+<area shape="poly" id="edge58_Node000045_Node000054" title=" " alt="" coords="1741,2227,1726,2169,1698,2094,1678,2054,1655,2016,1628,1981,1596,1950,1578,1939,1559,1932,1558,1927,1580,1934,1599,1946,1632,1977,1660,2013,1683,2052,1703,2092,1731,2168,1746,2228"/>
+<area shape="rect" id="Node000055" href="$classjvm_1_1_i2s.html#a8a4f898ea8633f2281ef2b632fb183a9" title="Desempilha um int e empilha o short com sinal correspondente." alt="" coords="1432,1960,1558,1987"/>
+<area shape="poly" id="edge59_Node000045_Node000055" title=" " alt="" coords="1738,2227,1720,2179,1691,2117,1649,2054,1624,2025,1596,2001,1578,1990,1560,1983,1558,1978,1580,1986,1599,1996,1628,2022,1654,2051,1695,2114,1725,2177,1744,2228"/>
+<area shape="rect" id="Node000056" href="$classjvm_1_1_iadd.html#af7739ba4bb21df153d9c0d1a6247f9d6" title="Executa iadd sobre a pilha de operandos do frame atual." alt="" coords="1428,2011,1562,2037"/>
+<area shape="poly" id="edge60_Node000045_Node000056" title=" " alt="" coords="1734,2228,1714,2189,1683,2141,1644,2092,1596,2052,1562,2036,1561,2031,1599,2047,1647,2089,1687,2138,1718,2187,1740,2229"/>
+<area shape="rect" id="Node000057" href="$classjvm_1_1_iand.html#af573bd48f4e0790c1cd53dba6aca9474" title="Executa iand sobre a pilha de operandos do frame atual." alt="" coords="1428,2061,1562,2088"/>
+<area shape="poly" id="edge61_Node000045_Node000057" title=" " alt="" coords="1729,2230,1675,2166,1638,2131,1596,2102,1563,2088,1562,2083,1599,2098,1641,2127,1679,2162,1734,2230"/>
+<area shape="rect" id="Node000058" href="$classjvm_1_1_idiv.html#a1a777069361b8f01e556cb3bf5205056" title="Executa idiv sobre a pilha de operandos do frame atual." alt="" coords="1430,2112,1560,2139"/>
+<area shape="poly" id="edge62_Node000045_Node000058" title=" " alt="" coords="1720,2233,1665,2193,1597,2153,1561,2140,1560,2135,1599,2148,1668,2188,1725,2232"/>
+<area shape="rect" id="Node000059" href="$classjvm_1_1_imul.html#aad0707cc1abd8e0ff9207a0f52e682d9" title="Executa imul sobre a pilha de operandos do frame atual." alt="" coords="1428,2163,1562,2189"/>
+<area shape="poly" id="edge63_Node000045_Node000059" title=" " alt="" coords="1698,2238,1597,2204,1557,2192,1555,2187,1598,2199,1703,2236"/>
+<area shape="rect" id="Node000060" href="$classjvm_1_1_ineg.html#ad691a0398f4555dd9bd166d2371e274e" title="Executa ineg sobre a pilha de operandos do frame atual." alt="" coords="1428,2213,1562,2240"/>
+<area shape="poly" id="edge64_Node000045_Node000060" title=" " alt="" coords="1664,2247,1563,2237,1561,2232,1669,2245"/>
+<area shape="rect" id="Node000061" href="$classjvm_1_1_instrucao_constante_int.html#ae8f56760fad249c5751a6d1c1efa649d" title="Executa iconst_&lt;i&gt;." alt="" coords="1405,2264,1585,2307"/>
+<area shape="poly" id="edge65_Node000045_Node000061" title=" " alt="" coords="1664,2267,1586,2277,1584,2273,1669,2264"/>
+<area shape="rect" id="Node000062" href="$classjvm_1_1_ior.html#a2fe4bd354e1a79bde0dfc05111ca7a5d" title="Executa ior sobre a pilha de operandos do frame atual." alt="" coords="1433,2331,1557,2357"/>
+<area shape="poly" id="edge66_Node000045_Node000062" title=" " alt="" coords="1704,2278,1599,2321,1559,2333,1556,2328,1597,2316,1708,2274"/>
+<area shape="rect" id="Node000063" href="$classjvm_1_1_irem.html#abdcb8a5638f4c933b30b665d42d49673" title="Executa irem sobre a pilha de operandos do frame atual." alt="" coords="1428,2381,1562,2408"/>
+<area shape="poly" id="edge67_Node000045_Node000063" title=" " alt="" coords="1722,2282,1670,2328,1635,2351,1599,2372,1564,2384,1561,2380,1597,2367,1633,2347,1667,2324,1726,2278"/>
+<area shape="rect" id="Node000064" href="$classjvm_1_1_ishl.html#abbaef8296b9285bd34e01cf65705167c" title="Executa ishl sobre a pilha de operandos do frame atual." alt="" coords="1430,2432,1560,2459"/>
+<area shape="poly" id="edge68_Node000045_Node000064" title=" " alt="" coords="1734,2280,1680,2354,1642,2391,1599,2422,1562,2438,1559,2433,1596,2418,1639,2387,1676,2350,1731,2284"/>
+<area shape="rect" id="Node000065" href="$classjvm_1_1_ishr.html#a93ce10d38c8bd1d0a9aa0fa3017cb106" title="Executa ishr sobre a pilha de operandos do frame atual." alt="" coords="1430,2483,1560,2509"/>
+<area shape="poly" id="edge69_Node000045_Node000065" title=" " alt="" coords="1740,2281,1720,2326,1689,2378,1648,2429,1599,2473,1562,2489,1559,2485,1596,2468,1645,2426,1684,2375,1715,2324,1736,2285"/>
+<area shape="rect" id="Node000066" href="$classjvm_1_1_isub.html#a272be1c3a8ae7616ca3f325bc44f516d" title="Executa isub sobre a pilha de operandos do frame atual." alt="" coords="1428,2533,1562,2560"/>
+<area shape="poly" id="edge70_Node000045_Node000066" title=" " alt="" coords="1743,2282,1726,2336,1697,2401,1655,2467,1629,2497,1599,2524,1564,2541,1560,2536,1596,2519,1625,2494,1650,2464,1692,2398,1721,2334,1740,2286"/>
+<area shape="rect" id="Node000067" href="$classjvm_1_1_iushr.html#a0e5c5525492368f4a4632c4cc6040570" title="Executa iushr sobre a pilha de operandos do frame atual." alt="" coords="1426,2584,1564,2611"/>
+<area shape="poly" id="edge71_Node000045_Node000067" title=" " alt="" coords="1746,2283,1732,2346,1704,2424,1684,2465,1660,2505,1632,2542,1599,2574,1566,2591,1562,2587,1596,2570,1628,2539,1656,2502,1679,2463,1699,2422,1726,2345,1743,2287"/>
+<area shape="rect" id="Node000068" href="$classjvm_1_1_ixor.html#ae006bb352fab9ef35822f44e6548462d" title="Executa ixor sobre a pilha de operandos do frame atual." alt="" coords="1430,2635,1560,2661"/>
+<area shape="poly" id="edge72_Node000045_Node000068" title=" " alt="" coords="1748,2282,1737,2354,1711,2446,1691,2495,1667,2542,1636,2586,1599,2625,1581,2636,1562,2644,1559,2639,1579,2632,1596,2621,1632,2583,1662,2540,1686,2493,1706,2444,1732,2353,1745,2287"/>
+<area shape="rect" id="Node000069" href="$classjvm_1_1_l2i.html#a743dcc4154a877797cf0c55b8376b8c2" title="Desempilha um long e empilha seus 32 bits de baixo como int." alt="" coords="1432,2685,1558,2712"/>
+<area shape="poly" id="edge73_Node000045_Node000069" title=" " alt="" coords="1749,2283,1741,2363,1718,2468,1698,2525,1673,2580,1640,2631,1599,2675,1580,2688,1559,2696,1556,2691,1578,2683,1596,2671,1636,2628,1668,2577,1693,2523,1712,2467,1736,2362,1747,2287"/>
+<area shape="rect" id="Node000070" href="$classjvm_1_1_lcmp.html#a1943fa00ea98683f7e4ff0eecb6ac921" title="Desempilha dois longs e empilha o resultado da comparação (int)." alt="" coords="1425,2736,1565,2763"/>
+<area shape="poly" id="edge74_Node000045_Node000070" title=" " alt="" coords="1750,2283,1746,2371,1737,2428,1724,2490,1705,2554,1678,2617,1644,2675,1599,2726,1584,2737,1567,2744,1564,2740,1581,2732,1596,2722,1639,2672,1674,2614,1700,2552,1719,2489,1732,2427,1740,2371,1748,2287"/>
+<area shape="rect" id="Node000071" href="$classjvm_1_1_sipush.html#a292c666a5f4b0db47de59d162800515e" title="Executa sipush." alt="" coords="1421,2787,1569,2813"/>
+<area shape="poly" id="edge75_Node000045_Node000071" title=" " alt="" coords="1751,2282,1750,2379,1743,2442,1731,2511,1712,2583,1685,2653,1648,2719,1625,2749,1599,2777,1571,2794,1568,2789,1596,2773,1621,2746,1643,2716,1680,2651,1707,2581,1725,2510,1738,2441,1744,2378,1749,2287"/>
+<area shape="poly" id="edge77_Node000072_Node000020" title=" " alt="" coords="1744,3256,1700,2870,1643,2282,1640,2207,1640,2114,1642,1899,1640,1789,1633,1687,1618,1598,1608,1561,1595,1531,1583,1512,1568,1496,1536,1470,1536,1464,1572,1492,1588,1509,1600,1528,1613,1560,1624,1597,1638,1686,1645,1789,1648,1899,1646,2114,1645,2207,1648,2281,1705,2869,1749,3258"/>
+<area shape="rect" id="Node000073" href="$classjvm_1_1_d2l.html#a2ef5357a542d54f28c990d42ff24f00f" title="Desempilha um double e empilha o long saturado/truncado." alt="" coords="1431,3141,1559,3168"/>
+<area shape="poly" id="edge78_Node000072_Node000073" title=" " alt="" coords="1720,3262,1665,3222,1597,3182,1560,3169,1559,3164,1599,3178,1668,3218,1725,3262"/>
+<area shape="rect" id="Node000074" href="$classjvm_1_1_f2l.html#ac7065fdc09b02d27be9bc3f843ae3a1f" title="Desempilha um float e empilha o long saturado/truncado." alt="" coords="1432,3192,1558,3219"/>
+<area shape="poly" id="edge79_Node000072_Node000074" title=" " alt="" coords="1697,3266,1597,3233,1556,3222,1556,3217,1598,3228,1703,3266"/>
+<area shape="rect" id="Node000075" href="$classjvm_1_1_i2l.html#a19bf99e27fc5ef4e40e3e8f2771d0a70" title="Desempilha um int e empilha o long equivalente." alt="" coords="1434,3243,1556,3269"/>
+<area shape="poly" id="edge80_Node000072_Node000075" title=" " alt="" coords="1657,3275,1557,3266,1556,3260,1662,3274"/>
+<area shape="rect" id="Node000076" href="$classjvm_1_1_instrucao_constante_long.html#ae99f6a0df772f3b8eb09e75586efa299" title="Executa lconst_&lt;l&gt;." alt="" coords="1399,3293,1591,3336"/>
+<area shape="poly" id="edge81_Node000072_Node000076" title=" " alt="" coords="1657,3297,1593,3306,1591,3301,1662,3295"/>
+<area shape="rect" id="Node000077" href="$classjvm_1_1_ladd.html#a6f2a333e33bcdeb3716a0c8f4d21c147" title="Executa ladd sobre a pilha de operandos do frame atual." alt="" coords="1427,3360,1563,3387"/>
+<area shape="poly" id="edge82_Node000072_Node000077" title=" " alt="" coords="1678,3305,1647,3320,1623,3335,1599,3350,1564,3362,1562,3357,1597,3346,1620,3331,1644,3315,1682,3303"/>
+<area shape="rect" id="Node000078" href="$classjvm_1_1_land.html#a79aea163239baead13c61d98ca7618c4" title="Executa land sobre a pilha de operandos do frame atual." alt="" coords="1427,3411,1563,3437"/>
+<area shape="poly" id="edge83_Node000072_Node000078" title=" " alt="" coords="1668,3304,1647,3319,1631,3339,1624,3359,1617,3380,1599,3401,1565,3418,1562,3413,1596,3397,1612,3378,1619,3357,1627,3336,1644,3315,1663,3306"/>
+<area shape="rect" id="Node000079" href="$classjvm_1_1_ldiv.html#aa239280f753d677f87b15e9ad7a915d1" title="Executa ldiv sobre a pilha de operandos do frame atual." alt="" coords="1429,3461,1561,3488"/>
+<area shape="poly" id="edge84_Node000072_Node000079" title=" " alt="" coords="1663,3305,1648,3319,1635,3335,1628,3351,1625,3384,1621,3418,1613,3435,1599,3451,1582,3463,1563,3471,1561,3466,1580,3458,1596,3447,1609,3432,1616,3416,1619,3384,1623,3350,1630,3332,1644,3315,1659,3307"/>
+<area shape="rect" id="Node000080" href="$classjvm_1_1_lmul.html#adc1cdba334f5d3684ae714a7dee4caed" title="Executa lmul sobre a pilha de operandos do frame atual." alt="" coords="1427,3512,1563,3539"/>
+<area shape="poly" id="edge85_Node000072_Node000080" title=" " alt="" coords="1664,3303,1648,3319,1632,3341,1625,3364,1625,3409,1626,3432,1625,3456,1617,3479,1600,3502,1583,3514,1565,3522,1563,3517,1581,3509,1596,3498,1612,3476,1620,3455,1621,3432,1620,3409,1619,3363,1627,3339,1644,3315,1659,3306"/>
+<area shape="rect" id="Node000081" href="$classjvm_1_1_lneg.html#a1c6ff0ae9c6f2670252b874723e06d88" title="Executa lneg sobre a pilha de operandos do frame atual." alt="" coords="1427,3563,1563,3589"/>
+<area shape="poly" id="edge86_Node000072_Node000081" title=" " alt="" coords="1664,3303,1648,3319,1629,3348,1621,3376,1621,3405,1625,3434,1629,3464,1629,3493,1620,3523,1600,3553,1583,3565,1565,3573,1563,3568,1581,3560,1596,3549,1615,3521,1623,3493,1624,3464,1620,3435,1616,3406,1616,3376,1624,3346,1644,3316,1659,3306"/>
+<area shape="rect" id="Node000082" href="$classjvm_1_1_lor.html#ad56f86a6f4144f8e50c509a424afdf4c" title="Executa lor sobre a pilha de operandos do frame atual." alt="" coords="1432,3613,1558,3640"/>
+<area shape="poly" id="edge87_Node000072_Node000082" title=" " alt="" coords="1664,3303,1648,3319,1625,3354,1617,3389,1619,3424,1625,3460,1631,3495,1633,3531,1624,3567,1600,3603,1581,3617,1559,3625,1558,3620,1578,3612,1596,3599,1619,3565,1627,3531,1626,3496,1620,3461,1614,3425,1612,3389,1620,3352,1644,3316,1659,3306"/>
+<area shape="rect" id="Node000083" href="$classjvm_1_1_lrem.html#a211ce44561b665d07b90469a42a2ffc7" title="Executa lrem sobre a pilha de operandos do frame atual." alt="" coords="1426,3664,1564,3691"/>
+<area shape="poly" id="edge88_Node000072_Node000083" title=" " alt="" coords="1663,3303,1648,3319,1632,3340,1622,3361,1614,3402,1617,3444,1625,3485,1634,3527,1637,3569,1627,3611,1616,3633,1600,3654,1584,3667,1565,3675,1563,3670,1581,3662,1596,3650,1611,3630,1622,3609,1631,3568,1629,3528,1620,3486,1611,3444,1608,3402,1617,3359,1628,3337,1644,3316,1659,3305"/>
+<area shape="rect" id="Node000084" href="$classjvm_1_1_lshl.html#a9c38cf255fe9a5767facfaf795901e44" title="Executa lshl sobre a pilha de operandos do frame atual." alt="" coords="1429,3715,1561,3741"/>
+<area shape="poly" id="edge89_Node000072_Node000084" title=" " alt="" coords="1664,3302,1648,3319,1630,3343,1619,3367,1612,3391,1610,3415,1615,3463,1626,3511,1637,3558,1641,3607,1638,3631,1631,3655,1618,3680,1600,3705,1583,3718,1562,3726,1561,3721,1580,3713,1596,3701,1614,3677,1626,3653,1632,3630,1635,3607,1631,3559,1620,3512,1609,3464,1605,3415,1607,3390,1614,3366,1626,3341,1644,3316,1659,3305"/>
+<area shape="rect" id="Node000085" href="$classjvm_1_1_lshr.html#afb0e2cbebec0667e605d42bbff648ee3" title="Executa lshr sobre a pilha de operandos do frame atual." alt="" coords="1428,2939,1562,2965"/>
+<area shape="poly" id="edge90_Node000072_Node000085" title=" " alt="" coords="1741,3256,1726,3199,1698,3123,1678,3084,1655,3045,1628,3010,1596,2979,1580,2969,1562,2962,1562,2957,1582,2964,1599,2975,1632,3006,1660,3042,1683,3081,1703,3121,1731,3197,1746,3258"/>
+<area shape="rect" id="Node000086" href="$classjvm_1_1_lsub.html#a66db7e1519a90eb8c36d0e4202890298" title="Executa lsub sobre a pilha de operandos do frame atual." alt="" coords="1427,2989,1563,3016"/>
+<area shape="poly" id="edge91_Node000072_Node000086" title=" " alt="" coords="1739,3256,1720,3208,1691,3146,1649,3083,1624,3055,1596,3030,1564,3014,1563,3009,1599,3026,1628,3051,1654,3080,1695,3144,1725,3206,1744,3258"/>
+<area shape="rect" id="Node000087" href="$classjvm_1_1_lushr.html#a7de3e9247ee1d101be888fdae3df14ad" title="Executa lushr sobre a pilha de operandos do frame atual." alt="" coords="1425,3040,1565,3067"/>
+<area shape="poly" id="edge92_Node000072_Node000087" title=" " alt="" coords="1735,3257,1714,3219,1683,3170,1644,3122,1596,3081,1566,3066,1565,3061,1599,3076,1647,3118,1687,3167,1718,3216,1740,3259"/>
+<area shape="rect" id="Node000088" href="$classjvm_1_1_lxor.html#a2ddb771c839aab0252ca0304af40cfa7" title="Executa lxor sobre a pilha de operandos do frame atual." alt="" coords="1428,3091,1562,3117"/>
+<area shape="poly" id="edge93_Node000072_Node000088" title=" " alt="" coords="1729,3259,1675,3195,1638,3161,1596,3132,1562,3117,1562,3112,1599,3127,1641,3157,1679,3192,1734,3260"/>
+<area shape="poly" id="edge95_Node000089_Node000002" title=" " alt="" coords="1641,1336,1392,1297,1189,1256,989,1213,690,1141,687,1137,991,1208,1190,1251,1393,1292,1646,1334"/>
+<area shape="poly" id="edge96_Node000089_Node000020" title=" " alt="" coords="1702,1371,1599,1414,1565,1426,1562,1422,1597,1410,1706,1367"/>
+<area shape="poly" id="edge101_Node000089_Node000046" title=" " alt="" coords="1730,1378,1678,1449,1641,1489,1599,1525,1571,1543,1567,1539,1596,1521,1637,1485,1674,1445,1733,1374"/>
+<area shape="rect" id="Node000090" href="$classjvm_1_1_interpretador.html#ad268a913c7223b77003f68a057864663" title="new: cria um objeto da classe do CONSTANT_Class indice." alt="" coords="565,1555,688,1597"/>
+<area shape="poly" id="edge97_Node000089_Node000090" title=" " alt="" coords="1726,1376,1674,1429,1638,1457,1599,1481,1544,1504,1498,1514,1451,1520,1393,1532,1345,1545,1158,1567,973,1578,810,1581,690,1580,687,1576,810,1576,973,1573,1158,1562,1344,1540,1392,1527,1451,1515,1497,1509,1542,1499,1596,1476,1635,1453,1670,1425,1729,1372"/>
+<area shape="rect" id="Node000092" href="$classjvm_1_1_aconst_null.html#ab9b430ecd9ec7cc97aadd48b887b479d" title="Executa aconst_null." alt="" coords="1409,1088,1581,1115"/>
+<area shape="poly" id="edge99_Node000089_Node000092" title=" " alt="" coords="1736,1322,1716,1280,1685,1227,1645,1173,1622,1150,1596,1129,1577,1118,1575,1113,1599,1124,1625,1146,1649,1170,1690,1224,1721,1277,1741,1322"/>
+<area shape="rect" id="Node000093" href="$classjvm_1_1_anewarray.html#a27cf10f08b4457637fc8f39b6cca8f24" title="Cria o array." alt="" coords="1410,1139,1580,1165"/>
+<area shape="poly" id="edge100_Node000089_Node000093" title=" " alt="" coords="1731,1323,1708,1291,1677,1251,1640,1212,1596,1180,1574,1168,1572,1163,1599,1175,1643,1208,1681,1248,1713,1288,1736,1323"/>
+<area shape="rect" id="Node000094" href="$classjvm_1_1_multianewarray.html#acedfdd13cd945c94b8589985afb5e2d7" title="Cria o array e, recursivamente, os sub&#45;arrays das dimensões pedidas." alt="" coords="1426,1189,1564,1232"/>
+<area shape="poly" id="edge102_Node000089_Node000094" title=" " alt="" coords="1719,1327,1664,1287,1596,1246,1565,1233,1564,1228,1599,1242,1667,1283,1724,1326"/>
+<area shape="rect" id="Node000095" href="$classjvm_1_1_newarray.html#afcc20bd6c9917f89bdea47e08220d4ab" title="Cria o array com os elementos zerados." alt="" coords="1413,1256,1577,1283"/>
+<area shape="poly" id="edge103_Node000089_Node000095" title=" " alt="" coords="1689,1332,1597,1304,1541,1286,1539,1281,1598,1299,1694,1330"/>
+<area shape="rect" id="Node000096" href="$classjvm_1_1_interpretador.html#a1ae21af47bbbbb4a2e3b07e3cd0595d6" title="Procura o tratador da exceção pendente, desempilhando frames." alt="" coords="1433,1357,1557,1400"/>
+<area shape="poly" id="edge104_Node000089_Node000096" title=" " alt="" coords="1641,1363,1559,1374,1556,1369,1646,1360"/>
+<area shape="rect" id="Node000091" href="$classjvm_1_1_new.html#ac21f2bbcdf12bbd43dc93f38cec84dd0" title="Lê o índice da classe e delega a criação ao núcleo." alt="" coords="312,1567,447,1593"/>
+<area shape="poly" id="edge98_Node000090_Node000091" title=" " alt="" coords="548,1579,449,1581,446,1577,552,1575"/>
+<area shape="rect" id="Node000097" href="$classjvm_1_1_interpretador.html#a2830aefb5eb8c36983a0a7726ca9b605" title="Executa instruções até a pilha ter no máximo base frames." alt="" coords="1208,1336,1332,1379"/>
+<area shape="poly" id="edge105_Node000096_Node000097" title=" " alt="" coords="1416,1373,1333,1366,1331,1361,1420,1370"/>
+<area shape="rect" id="Node000098" href="$classjvm_1_1_interpretador.html#a1adf5bb9f633f171f9f68f87828c5c57" title="Chama um método Java (de classe do usuário) a partir de código nativo." alt="" coords="1017,1347,1140,1389"/>
+<area shape="poly" id="edge106_Node000097_Node000098" title=" " alt="" coords="1191,1363,1142,1367,1139,1362,1195,1360"/>
+<area shape="rect" id="Node000109" href="$classjvm_1_1_interpretador.html#a4eae5b699b64eef4b57ec57fe014ede1" title="Executa o método main de uma classe." alt="" coords="565,1488,688,1531"/>
+<area shape="poly" id="edge138_Node000097_Node000109" title=" " alt="" coords="1205,1387,962,1495,889,1508,816,1514,690,1515,687,1510,815,1509,889,1502,961,1489,1208,1383"/>
+<area shape="rect" id="Node000099" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a4721ea05ba3e1907d24318dfa6e038b8" title="Envia String.valueOf(obj) a um destino." alt="" coords="770,1347,962,1389"/>
+<area shape="poly" id="edge107_Node000098_Node000099" title=" " alt="" coords="999,1370,964,1370,961,1366,1004,1366"/>
+<area shape="rect" id="Node000108" href="$classjvm_1_1_interpretador.html#a9ccf056ae690ac6548a5954c5ef1caa4" title="Garante que a classe está inicializada (executa &lt;clinit&gt; das que faltam)." alt="" coords="797,1437,935,1480"/>
+<area shape="poly" id="edge128_Node000098_Node000108" title=" " alt="" coords="1011,1398,920,1439,916,1435,1014,1394"/>
+<area shape="poly" id="edge108_Node000099_Node000099" title=" " alt="" coords="899,1332,887,1328,866,1325,846,1327,834,1332,829,1338,831,1346,825,1346,824,1337,831,1328,845,1322,866,1320,889,1322,904,1330"/>
+<area shape="rect" id="Node000100" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a7bb6c024ca7dfd2629b8d07e8e993523" title="Envia String.valueOf(v) a um destino, conforme o tipo do descritor." alt="" coords="531,1347,722,1389"/>
+<area shape="poly" id="edge109_Node000099_Node000100" title=" " alt="" coords="752,1379,725,1379,721,1375,757,1375"/>
+<area shape="rect" id="Node000105" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#abc14168264412f90fba3e02f1f772ddd" title="Métodos de java/lang/Throwable e subclasses (inclusive exceções do usuário)." alt="" coords="17,1145,216,1188"/>
+<area shape="poly" id="edge127_Node000099_Node000105" title=" " alt="" coords="808,1341,664,1274,574,1239,482,1211,414,1196,344,1185,218,1172,214,1168,345,1179,415,1190,484,1205,576,1234,666,1269,813,1338"/>
+<area shape="rect" id="Node000106" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a3c2216a827289ea0b57017b56271897c" title="Métodos de java/lang/StringBuilder e java/lang/StringBuffer." alt="" coords="284,1425,475,1468"/>
+<area shape="poly" id="edge126_Node000099_Node000106" title=" " alt="" coords="760,1395,723,1404,594,1424,477,1439,474,1435,593,1419,722,1399,764,1391"/>
+<area shape="poly" id="edge110_Node000100_Node000099" title=" " alt="" coords="737,1357,772,1358,768,1361,740,1361"/>
+<area shape="poly" id="edge111_Node000100_Node000100" title=" " alt="" coords="664,1332,651,1328,627,1325,604,1327,590,1332,585,1338,587,1346,581,1346,580,1337,587,1328,603,1322,627,1320,652,1322,669,1330"/>
+<area shape="rect" id="Node000101" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#ad20a582e150c5179152b0d957aad23a4" title="Monta uma String nova com String.valueOf(v)." alt="" coords="284,1244,475,1287"/>
+<area shape="poly" id="edge112_Node000100_Node000101" title=" " alt="" coords="568,1341,482,1301,453,1290,451,1285,484,1296,573,1338"/>
+<area shape="poly" id="edge122_Node000100_Node000106" title=" " alt="" coords="541,1397,451,1427,447,1423,545,1392"/>
+<area shape="rect" id="Node000107" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a26ef3815f39115c6f54c6c0486be11ab" title="Métodos de java/io/PrintStream: print, println e flush." alt="" coords="276,1335,483,1377"/>
+<area shape="poly" id="edge124_Node000100_Node000107" title=" " alt="" coords="513,1364,485,1363,482,1359,517,1361"/>
+<area shape="poly" id="edge113_Node000101_Node000101" title=" " alt="" coords="418,1230,404,1225,379,1223,356,1225,342,1229,336,1235,338,1243,333,1244,331,1234,339,1225,355,1219,379,1217,406,1220,423,1227"/>
+<area shape="rect" id="Node000102" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a81a4528b7e88ccc86cae790287bbd46b" title="Métodos de instância das classes empacotadoras (Integer, Long, Double...)." alt="" coords="5,1236,228,1279"/>
+<area shape="poly" id="edge114_Node000101_Node000102" title=" " alt="" coords="266,1264,230,1263,227,1259,270,1260"/>
+<area shape="rect" id="Node000103" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#aafefdc84ec8ee6dfa4d4d4831dcddb88" title="Métodos estáticos das empacotadoras (valueOf, parseXxx, toString, Character.isXxx)." alt="" coords="5,1327,228,1385"/>
+<area shape="poly" id="edge116_Node000101_Node000103" title=" " alt="" coords="294,1294,277,1301,201,1328,197,1324,275,1296,297,1290"/>
+<area shape="rect" id="Node000104" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#ad37651208892ef696af3cab72ee17b7e" title="Métodos estáticos de java/lang/String (valueOf, copyValueOf)." alt="" coords="6,1433,227,1476"/>
+<area shape="poly" id="edge118_Node000101_Node000104" title=" " alt="" coords="278,1298,278,1301,260,1324,253,1348,247,1373,230,1399,205,1419,178,1434,174,1431,202,1415,226,1396,242,1371,248,1346,255,1321,274,1297,281,1293"/>
+<area shape="poly" id="edge120_Node000101_Node000105" title=" " alt="" coords="316,1239,227,1202,195,1191,192,1186,229,1198,320,1236"/>
+<area shape="poly" id="edge115_Node000102_Node000102" title=" " alt="" coords="158,1222,143,1217,116,1215,92,1217,76,1221,70,1227,72,1235,67,1236,65,1226,73,1217,91,1211,117,1209,144,1212,163,1219"/>
+<area shape="poly" id="edge117_Node000103_Node000103" title=" " alt="" coords="158,1314,143,1308,116,1305,93,1307,78,1312,71,1318,70,1327,65,1326,66,1316,76,1307,92,1302,117,1300,144,1303,162,1311"/>
+<area shape="poly" id="edge119_Node000104_Node000104" title=" " alt="" coords="158,1419,143,1414,116,1412,92,1414,76,1419,70,1425,72,1432,67,1433,65,1423,73,1414,91,1409,117,1407,144,1409,163,1416"/>
+<area shape="poly" id="edge121_Node000105_Node000105" title=" " alt="" coords="158,1131,143,1126,116,1124,92,1126,76,1131,70,1137,72,1144,67,1145,65,1135,73,1126,91,1121,117,1119,144,1121,163,1128"/>
+<area shape="poly" id="edge123_Node000106_Node000106" title=" " alt="" coords="418,1411,404,1406,379,1404,356,1406,342,1411,336,1417,338,1425,333,1425,331,1415,339,1406,355,1401,379,1399,406,1401,423,1408"/>
+<area shape="poly" id="edge125_Node000107_Node000107" title=" " alt="" coords="418,1320,404,1316,379,1313,356,1315,342,1320,336,1326,338,1334,333,1334,331,1325,339,1316,355,1310,379,1308,406,1310,423,1318"/>
+<area shape="poly" id="edge129_Node000108_Node000002" title=" " alt="" coords="802,1430,768,1403,639,1148,639,1143,772,1400,807,1428"/>
+<area shape="poly" id="edge137_Node000108_Node000016" title=" " alt="" coords="847,1496,641,1930,636,1928,849,1491"/>
+<area shape="poly" id="edge130_Node000108_Node000090" title=" " alt="" coords="817,1491,774,1519,723,1545,691,1558,687,1555,721,1540,772,1514,821,1487"/>
+<area shape="poly" id="edge136_Node000108_Node000108" title=" " alt="" coords="899,1423,887,1418,866,1416,846,1418,834,1423,829,1429,831,1437,825,1437,824,1427,831,1418,845,1413,866,1411,889,1413,904,1421"/>
+<area shape="poly" id="edge131_Node000108_Node000109" title=" " alt="" coords="780,1478,691,1498,687,1494,784,1474"/>
+<area shape="rect" id="Node000110" href="$main_8cpp.html#ab7d7f5bad824d9f23b41c987aef2520e" title="Executa o interpretador." alt="" coords="307,1516,452,1543"/>
+<area shape="poly" id="edge132_Node000109_Node000110" title=" " alt="" coords="548,1517,453,1526,450,1521,552,1514"/>
+<area shape="poly" id="edge133_Node000110_Node000110" title=" " alt="" coords="421,1502,408,1497,379,1495,353,1497,339,1501,336,1507,343,1515,337,1516,330,1507,336,1497,352,1491,379,1489,409,1492,426,1500"/>
+<area shape="rect" id="Node000111" href="$main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title="Função principal." alt="" coords="92,1524,141,1551"/>
+<area shape="poly" id="edge134_Node000110_Node000111" title=" " alt="" coords="289,1534,143,1539,140,1535,293,1530"/>
+<area shape="poly" id="edge135_Node000111_Node000111" title=" " alt="" coords="153,1524,163,1516,160,1510,145,1505,117,1503,84,1506,70,1512,70,1515,73,1519,94,1530,89,1532,69,1523,65,1516,66,1509,83,1500,116,1497,147,1500,164,1506,168,1517,158,1527"/>
+<area shape="rect" id="Node000113" href="$classjvm_1_1_instrucao_retorno_valor.html#a9127393e4be5a362f9126e4dda566d9f" title="Desempilha o valor de retorno e encerra o método." alt="" coords="1405,4013,1585,4056"/>
+<area shape="poly" id="edge140_Node000112_Node000113" title=" " alt="" coords="1671,4055,1585,4048,1585,4042,1676,4055"/>
+<area shape="rect" id="Node000114" href="$classjvm_1_1_return.html#a5243a5be3b618a1ae75ee67ba3acc7e6" title="Encerra o método sem valor de retorno." alt="" coords="1421,4080,1569,4107"/>
+<area shape="poly" id="edge141_Node000112_Node000114" title=" " alt="" coords="1677,4073,1569,4088,1569,4082,1671,4073"/>
+</map>

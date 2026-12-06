@@ -1,0 +1,25 @@
+<map id="src/numeros_java.cpp" name="src/numeros_java.cpp">
+<area shape="rect" id="Node000001" title="Implementação da conversão de bits e da formatação Float/Double.toString()." alt="" coords="232,5,381,32"/>
+<area shape="rect" id="Node000002" href="$numeros__java_8hpp.html" title="Conversão de bits e formatação de números no estilo do Java." alt="" coords="45,80,172,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="270,35,159,76,157,72,274,31"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="196,80,254,107"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="294,31,252,72,248,68,290,34"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="278,80,334,107"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="308,30,309,65,304,63,305,35"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="358,80,417,107"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="321,30,365,70,360,70,320,35"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="441,80,502,107"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="335,30,431,73,426,74,335,35"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,229,66,256"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="105,108,51,217,46,214,100,106"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="90,229,144,256"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="112,106,118,214,113,213,107,109"/>
+<area shape="rect" id="Node000005" href="$tipos_8hpp.html" title="Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto." alt="" coords="146,155,221,181"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="122,105,163,143,157,145,121,110"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="159,184,76,224,74,220,157,179"/>
+<area shape="poly" id="edge8_Node000005_Node000004" title=" " alt="" coords="174,181,140,220,137,216,169,183"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="167,229,232,256"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="188,180,196,215,191,213,185,184"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="256,229,335,256"/>
+<area shape="poly" id="edge7_Node000005_Node000007" title=" " alt="" coords="204,179,266,220,261,221,202,184"/>
+</map>

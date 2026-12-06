@@ -1,0 +1,5 @@
+<map id="jvm::InstrucaoRetornoValor" name="jvm::InstrucaoRetornoValor">
+<area shape="rect" id="Node000001" title="Base de ireturn, lreturn, freturn, dreturn e areturn (retorno com valor)." alt="" coords="5,80,185,107"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="43,5,147,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,46,97,81,93,79,93,50"/>
+</map>

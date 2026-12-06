@@ -1,0 +1,17 @@
+<map id="jvm::Faload::Faload" name="jvm::Faload::Faload">
+<area shape="rect" id="Node000001" title="Cria a instrução." alt="" coords="5,56,142,83"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao_load_array.html#a2671015afe818b8679a6c347018c0390" title="Cria a instrução." alt="" coords="190,48,353,91"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,67,177,69,171,70,142,72"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao_acesso_array.html#aabd0905ae54ceb5908b54652f53a96e5" title="Cria a instrução." alt="" coords="401,48,580,91"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="353,67,388,69,383,70,354,72"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="843,107,1022,133"/>
+<area shape="poly" id="edge8_Node000002_Node000005" title=" " alt="" coords="348,89,401,100,515,114,629,121,830,124,825,124,629,126,514,119,401,105,347,94"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="855,5,1010,32"/>
+<area shape="poly" id="edge9_Node000002_Node000006" title=" " alt="" coords="348,45,401,33,519,19,638,11,748,10,842,14,837,14,748,15,638,17,519,24,401,39,349,50"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1" title="Cria a instrução." alt="" coords="628,56,795,83"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="581,67,615,69,610,69,581,72"/>
+<area shape="poly" id="edge6_Node000003_Node000005" title=" " alt="" coords="581,85,629,92,829,114,824,114,628,97,581,90"/>
+<area shape="poly" id="edge7_Node000003_Node000006" title=" " alt="" coords="580,49,628,41,738,29,842,24,837,24,738,35,629,47,581,54"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="773,81,859,103,854,102,773,86"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="773,53,854,36,859,36,773,58"/>
+</map>

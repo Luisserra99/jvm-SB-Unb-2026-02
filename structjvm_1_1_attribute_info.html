@@ -1,0 +1,628 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência da Estrutura jvm::AttributeInfo</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('structjvm_1_1_attribute_info.html','','structjvm_1_1_attribute_info-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência da Estrutura jvm::AttributeInfo</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Um attribute_info com o conteúdo bruto e, se conhecido, decodificado.  
+ <a href="#details">Mais...</a></p>
+
+<p><code>#include &lt;<a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>&gt;</code></p>
+<div class="dynheader">
+Diagrama de colaboração para jvm::AttributeInfo:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="structjvm_1_1_attribute_info__coll__graph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legenda</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Membros Públicos</h2></td></tr>
+<tr class="memitem:a3b30c1102a9206d4a4b31afee183987f" id="r_a3b30c1102a9206d4a4b31afee183987f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a3b30c1102a9206d4a4b31afee183987f">AttributeInfo</a> ()</td></tr>
+<tr class="memdesc:a3b30c1102a9206d4a4b31afee183987f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria um atributo vazio (desconhecido, sem conteúdo).  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Atributos Públicos</h2></td></tr>
+<tr class="memitem:af72ed403f5c1c3f070b48827b8ab1bf0" id="r_af72ed403f5c1c3f070b48827b8ab1bf0"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#af72ed403f5c1c3f070b48827b8ab1bf0">attributeNameIndex</a></td></tr>
+<tr class="memitem:a64e4de6a24d6903e69a76f94772bfbd5" id="r_a64e4de6a24d6903e69a76f94772bfbd5"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a64e4de6a24d6903e69a76f94772bfbd5">attributeLength</a></td></tr>
+<tr class="memitem:a41297f087fde4147cb13b9b2d75b12e8" id="r_a41297f087fde4147cb13b9b2d75b12e8"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#a41297f087fde4147cb13b9b2d75b12e8">offset</a></td></tr>
+<tr class="memitem:a6079ccdf878b4d671eb7e60d4e92f492" id="r_a6079ccdf878b4d671eb7e60d4e92f492"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a6079ccdf878b4d671eb7e60d4e92f492">nome</a></td></tr>
+<tr class="memitem:ae3f2d343f3044c245f28a21970cd6040" id="r_ae3f2d343f3044c245f28a21970cd6040"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06">TipoAtributo</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae3f2d343f3044c245f28a21970cd6040">tipo</a></td></tr>
+<tr class="memitem:a5b8c22f42a2b57506b5cfd2c75acdd05" id="r_a5b8c22f42a2b57506b5cfd2c75acdd05"><td class="memItemLeft">std::vector&lt; <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a5b8c22f42a2b57506b5cfd2c75acdd05">info</a></td></tr>
+<tr class="memitem:a9ab70d5eff3df8b87eea56e194627129" id="r_a9ab70d5eff3df8b87eea56e194627129"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a9ab70d5eff3df8b87eea56e194627129">malformado</a></td></tr>
+<tr class="memitem:afb4f6a0a3e78d9905b0c4c237670aa92" id="r_afb4f6a0a3e78d9905b0c4c237670aa92"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#afb4f6a0a3e78d9905b0c4c237670aa92">erro</a></td></tr>
+<tr class="memitem:a4520eecfeb4798b673ff43e119ecf49d" id="r_a4520eecfeb4798b673ff43e119ecf49d"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#a4520eecfeb4798b673ff43e119ecf49d">constantValueIndex</a></td></tr>
+<tr class="memitem:aba32d3d499c57649961714b80dd74285" id="r_aba32d3d499c57649961714b80dd74285"><td class="memItemLeft">std::shared_ptr&lt; <a class="el" href="structjvm_1_1_code_attribute.html">CodeAttribute</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aba32d3d499c57649961714b80dd74285">code</a></td></tr>
+<tr class="memitem:a182289916adf6a9c6e6aeb9ece584b9b" id="r_a182289916adf6a9c6e6aeb9ece584b9b"><td class="memItemLeft">std::vector&lt; <a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a182289916adf6a9c6e6aeb9ece584b9b">exceptionIndexTable</a></td></tr>
+<tr class="memitem:a696c89d11d743527e72d32943380b4c8" id="r_a696c89d11d743527e72d32943380b4c8"><td class="memItemLeft">std::vector&lt; <a class="el" href="structjvm_1_1_inner_class_entry.html">InnerClassEntry</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a696c89d11d743527e72d32943380b4c8">classes</a></td></tr>
+<tr class="memitem:afb998ad7469e4318708ad05b0421b78e" id="r_afb998ad7469e4318708ad05b0421b78e"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#afb998ad7469e4318708ad05b0421b78e">classIndex</a></td></tr>
+<tr class="memitem:a4ebc2f1cbb9f80799fb2eb25e8ca3c56" id="r_a4ebc2f1cbb9f80799fb2eb25e8ca3c56"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#a4ebc2f1cbb9f80799fb2eb25e8ca3c56">methodIndex</a></td></tr>
+<tr class="memitem:a85121b6901acdfe437a1263e6a8a7f96" id="r_a85121b6901acdfe437a1263e6a8a7f96"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#a85121b6901acdfe437a1263e6a8a7f96">signatureIndex</a></td></tr>
+<tr class="memitem:ae4732301e4bfd60f4efca0b9604c7a04" id="r_ae4732301e4bfd60f4efca0b9604c7a04"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae4732301e4bfd60f4efca0b9604c7a04">sourceFileIndex</a></td></tr>
+<tr class="memitem:a0880d115ce5a2af39f11c5ea4be0c6c9" id="r_a0880d115ce5a2af39f11c5ea4be0c6c9"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a0880d115ce5a2af39f11c5ea4be0c6c9">debugExtension</a></td></tr>
+<tr class="memitem:a38000e3c3f6e01984b070c3d6cf32f7f" id="r_a38000e3c3f6e01984b070c3d6cf32f7f"><td class="memItemLeft">std::vector&lt; <a class="el" href="structjvm_1_1_line_number_entry.html">LineNumberEntry</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a38000e3c3f6e01984b070c3d6cf32f7f">lineNumberTable</a></td></tr>
+<tr class="memitem:a9e633344b11fea62bff3b1c9fc4e1339" id="r_a9e633344b11fea62bff3b1c9fc4e1339"><td class="memItemLeft">std::vector&lt; <a class="el" href="structjvm_1_1_local_variable_entry.html">LocalVariableEntry</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a9e633344b11fea62bff3b1c9fc4e1339">localVariableTable</a></td></tr>
+<tr class="memitem:aeec23c5df0b2f096f1b4fd23282aeeca" id="r_aeec23c5df0b2f096f1b4fd23282aeeca"><td class="memItemLeft">std::vector&lt; <a class="el" href="structjvm_1_1_stack_map_frame.html">StackMapFrame</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aeec23c5df0b2f096f1b4fd23282aeeca">entries</a></td></tr>
+<tr class="memitem:acb8282ad69bcaa9eb2f1461e91a0399a" id="r_acb8282ad69bcaa9eb2f1461e91a0399a"><td class="memItemLeft">std::vector&lt; <a class="el" href="structjvm_1_1_bootstrap_method_entry.html">BootstrapMethodEntry</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#acb8282ad69bcaa9eb2f1461e91a0399a">bootstrapMethods</a></td></tr>
+<tr class="memitem:a0abec0ddd6cfa2c4d234c96de03fc99d" id="r_a0abec0ddd6cfa2c4d234c96de03fc99d"><td class="memItemLeft">std::vector&lt; <a class="el" href="structjvm_1_1_method_parameter_entry.html">MethodParameterEntry</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a0abec0ddd6cfa2c4d234c96de03fc99d">parameters</a></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Um attribute_info com o conteúdo bruto e, se conhecido, decodificado. </p>
+<p>Estrutura "achatada": os campos tipados de todos os atributos conhecidos ficam aqui e só o grupo correspondente a tipo é preenchido (os demais ficam vazios ou zerados). O atributo Code é guardado à parte, por ponteiro, porque contém uma lista de <a class="el" href="structjvm_1_1_attribute_info.html" title="Um attribute_info com o conteúdo bruto e, se conhecido, decodificado.">AttributeInfo</a> (estrutura recursiva). </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00166">166</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Construtores e Destrutores</h2>
+<a id="a3b30c1102a9206d4a4b31afee183987f" name="a3b30c1102a9206d4a4b31afee183987f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b30c1102a9206d4a4b31afee183987f">&#9670;&#160;</a></span>AttributeInfo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">jvm::AttributeInfo::AttributeInfo </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cria um atributo vazio (desconhecido, sem conteúdo). </p>
+<p>Zera todos os índices e marca tipo = ATRIBUTO_DESCONHECIDO. </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8cpp_source.html#l00015">15</a> do arquivo <a class="el" href="atributos_8cpp_source.html">atributos.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="atributos_8hpp_source.html#l00028">jvm::ATRIBUTO_DESCONHECIDO</a>, <a class="el" href="atributos_8hpp_source.html#l00168">attributeLength</a>, <a class="el" href="atributos_8hpp_source.html#l00167">attributeNameIndex</a>, <a class="el" href="atributos_8hpp_source.html#l00180">classIndex</a>, <a class="el" href="atributos_8hpp_source.html#l00176">constantValueIndex</a>, <a class="el" href="atributos_8hpp_source.html#l00173">malformado</a>, <a class="el" href="atributos_8hpp_source.html#l00181">methodIndex</a>, <a class="el" href="atributos_8hpp_source.html#l00169">offset</a>, <a class="el" href="atributos_8hpp_source.html#l00182">signatureIndex</a>, <a class="el" href="atributos_8hpp_source.html#l00183">sourceFileIndex</a> e <a class="el" href="atributos_8hpp_source.html#l00171">tipo</a>.</p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Atributos</h2>
+<a id="af72ed403f5c1c3f070b48827b8ab1bf0" name="af72ed403f5c1c3f070b48827b8ab1bf0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af72ed403f5c1c3f070b48827b8ab1bf0">&#9670;&#160;</a></span>attributeNameIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::AttributeInfo::attributeNameIndex</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Índice do Utf8 com o nome do atributo. </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00167">167</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00015">AttributeInfo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a> e <a class="el" href="atributos_8cpp_source.html#l00385">jvm::lerAtributos()</a>.</p>
+
+</div>
+</div>
+<a id="a64e4de6a24d6903e69a76f94772bfbd5" name="a64e4de6a24d6903e69a76f94772bfbd5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a64e4de6a24d6903e69a76f94772bfbd5">&#9670;&#160;</a></span>attributeLength</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> jvm::AttributeInfo::attributeLength</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Tamanho do conteúdo, em bytes. </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00168">168</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00015">AttributeInfo()</a>, <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a> e <a class="el" href="atributos_8cpp_source.html#l00385">jvm::lerAtributos()</a>.</p>
+
+</div>
+</div>
+<a id="a41297f087fde4147cb13b9b2d75b12e8" name="a41297f087fde4147cb13b9b2d75b12e8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41297f087fde4147cb13b9b2d75b12e8">&#9670;&#160;</a></span>offset</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t jvm::AttributeInfo::offset</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Offset absoluto do início do atributo (attribute_name_index) no arquivo. </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00169">169</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00015">AttributeInfo()</a> e <a class="el" href="atributos_8cpp_source.html#l00385">jvm::lerAtributos()</a>.</p>
+
+</div>
+</div>
+<a id="a6079ccdf878b4d671eb7e60d4e92f492" name="a6079ccdf878b4d671eb7e60d4e92f492"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6079ccdf878b4d671eb7e60d4e92f492">&#9670;&#160;</a></span>nome</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string jvm::AttributeInfo::nome</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Nome resolvido (vazio se o índice não for um Utf8 válido). </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00170">170</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a> e <a class="el" href="atributos_8cpp_source.html#l00385">jvm::lerAtributos()</a>.</p>
+
+</div>
+</div>
+<a id="ae3f2d343f3044c245f28a21970cd6040" name="ae3f2d343f3044c245f28a21970cd6040"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3f2d343f3044c245f28a21970cd6040">&#9670;&#160;</a></span>tipo</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06">TipoAtributo</a> jvm::AttributeInfo::tipo</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Tipo reconhecido pelo nome. </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00171">171</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00015">AttributeInfo()</a>, <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a> e <a class="el" href="atributos_8cpp_source.html#l00385">jvm::lerAtributos()</a>.</p>
+
+</div>
+</div>
+<a id="a5b8c22f42a2b57506b5cfd2c75acdd05" name="a5b8c22f42a2b57506b5cfd2c75acdd05"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b8c22f42a2b57506b5cfd2c75acdd05">&#9670;&#160;</a></span>info</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>&gt; jvm::AttributeInfo::info</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Bytes crus do conteúdo (sempre preenchido). </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00172">172</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a> e <a class="el" href="atributos_8cpp_source.html#l00385">jvm::lerAtributos()</a>.</p>
+
+</div>
+</div>
+<a id="a9ab70d5eff3df8b87eea56e194627129" name="a9ab70d5eff3df8b87eea56e194627129"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ab70d5eff3df8b87eea56e194627129">&#9670;&#160;</a></span>malformado</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool jvm::AttributeInfo::malformado</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>true se o conteúdo não pôde ser decodificado (exibir só os bytes). </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00173">173</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00448">jvm::Interpretador::aplicarConstantValues()</a>, <a class="el" href="atributos_8cpp_source.html#l00015">AttributeInfo()</a>, <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a> e <a class="el" href="atributos_8cpp_source.html#l00385">jvm::lerAtributos()</a>.</p>
+
+</div>
+</div>
+<a id="afb4f6a0a3e78d9905b0c4c237670aa92" name="afb4f6a0a3e78d9905b0c4c237670aa92"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb4f6a0a3e78d9905b0c4c237670aa92">&#9670;&#160;</a></span>erro</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string jvm::AttributeInfo::erro</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Motivo do malformado (mensagem com offset). </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00174">174</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a> e <a class="el" href="atributos_8cpp_source.html#l00385">jvm::lerAtributos()</a>.</p>
+
+</div>
+</div>
+<a id="a4520eecfeb4798b673ff43e119ecf49d" name="a4520eecfeb4798b673ff43e119ecf49d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4520eecfeb4798b673ff43e119ecf49d">&#9670;&#160;</a></span>constantValueIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::AttributeInfo::constantValueIndex</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>ConstantValue: índice da constante. </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00176">176</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00448">jvm::Interpretador::aplicarConstantValues()</a>, <a class="el" href="atributos_8cpp_source.html#l00015">AttributeInfo()</a>, <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a> e <a class="el" href="atributos_8cpp_source.html#l00368">jvm::limparCamposTipados()</a>.</p>
+
+</div>
+</div>
+<a id="aba32d3d499c57649961714b80dd74285" name="aba32d3d499c57649961714b80dd74285"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba32d3d499c57649961714b80dd74285">&#9670;&#160;</a></span>code</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt;<a class="el" href="structjvm_1_1_code_attribute.html">CodeAttribute</a>&gt; jvm::AttributeInfo::code</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Code: conteúdo decodificado (nulo nos demais tipos). </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00177">177</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a>, <a class="el" href="atributos_8cpp_source.html#l00190">jvm::lerCode()</a>, <a class="el" href="atributos_8cpp_source.html#l00368">jvm::limparCamposTipados()</a> e <a class="el" href="class__file_8cpp_source.html#l00074">jvm::obterCode()</a>.</p>
+
+</div>
+</div>
+<a id="a182289916adf6a9c6e6aeb9ece584b9b" name="a182289916adf6a9c6e6aeb9ece584b9b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a182289916adf6a9c6e6aeb9ece584b9b">&#9670;&#160;</a></span>exceptionIndexTable</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&gt; jvm::AttributeInfo::exceptionIndexTable</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Exceptions: índices de CONSTANT_Class. </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00178">178</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a> e <a class="el" href="atributos_8cpp_source.html#l00368">jvm::limparCamposTipados()</a>.</p>
+
+</div>
+</div>
+<a id="a696c89d11d743527e72d32943380b4c8" name="a696c89d11d743527e72d32943380b4c8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a696c89d11d743527e72d32943380b4c8">&#9670;&#160;</a></span>classes</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="structjvm_1_1_inner_class_entry.html">InnerClassEntry</a>&gt; jvm::AttributeInfo::classes</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>InnerClasses: tabela de classes internas. </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00179">179</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a> e <a class="el" href="atributos_8cpp_source.html#l00368">jvm::limparCamposTipados()</a>.</p>
+
+</div>
+</div>
+<a id="afb998ad7469e4318708ad05b0421b78e" name="afb998ad7469e4318708ad05b0421b78e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb998ad7469e4318708ad05b0421b78e">&#9670;&#160;</a></span>classIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::AttributeInfo::classIndex</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>EnclosingMethod: CONSTANT_Class da classe envolvente. </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00180">180</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00015">AttributeInfo()</a>, <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a> e <a class="el" href="atributos_8cpp_source.html#l00368">jvm::limparCamposTipados()</a>.</p>
+
+</div>
+</div>
+<a id="a4ebc2f1cbb9f80799fb2eb25e8ca3c56" name="a4ebc2f1cbb9f80799fb2eb25e8ca3c56"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ebc2f1cbb9f80799fb2eb25e8ca3c56">&#9670;&#160;</a></span>methodIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::AttributeInfo::methodIndex</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>EnclosingMethod: CONSTANT_NameAndType do método (0 = nenhum). </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00181">181</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00015">AttributeInfo()</a>, <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a> e <a class="el" href="atributos_8cpp_source.html#l00368">jvm::limparCamposTipados()</a>.</p>
+
+</div>
+</div>
+<a id="a85121b6901acdfe437a1263e6a8a7f96" name="a85121b6901acdfe437a1263e6a8a7f96"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a85121b6901acdfe437a1263e6a8a7f96">&#9670;&#160;</a></span>signatureIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::AttributeInfo::signatureIndex</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Signature: Utf8 com a assinatura genérica. </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00182">182</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00015">AttributeInfo()</a>, <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a> e <a class="el" href="atributos_8cpp_source.html#l00368">jvm::limparCamposTipados()</a>.</p>
+
+</div>
+</div>
+<a id="ae4732301e4bfd60f4efca0b9604c7a04" name="ae4732301e4bfd60f4efca0b9604c7a04"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4732301e4bfd60f4efca0b9604c7a04">&#9670;&#160;</a></span>sourceFileIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::AttributeInfo::sourceFileIndex</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>SourceFile: Utf8 com o nome do arquivo-fonte. </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00183">183</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00015">AttributeInfo()</a>, <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a> e <a class="el" href="atributos_8cpp_source.html#l00368">jvm::limparCamposTipados()</a>.</p>
+
+</div>
+</div>
+<a id="a0880d115ce5a2af39f11c5ea4be0c6c9" name="a0880d115ce5a2af39f11c5ea4be0c6c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0880d115ce5a2af39f11c5ea4be0c6c9">&#9670;&#160;</a></span>debugExtension</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string jvm::AttributeInfo::debugExtension</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>SourceDebugExtension: texto decodificado (UTF-8 modificado). </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00184">184</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a> e <a class="el" href="atributos_8cpp_source.html#l00368">jvm::limparCamposTipados()</a>.</p>
+
+</div>
+</div>
+<a id="a38000e3c3f6e01984b070c3d6cf32f7f" name="a38000e3c3f6e01984b070c3d6cf32f7f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a38000e3c3f6e01984b070c3d6cf32f7f">&#9670;&#160;</a></span>lineNumberTable</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="structjvm_1_1_line_number_entry.html">LineNumberEntry</a>&gt; jvm::AttributeInfo::lineNumberTable</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>LineNumberTable. </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00185">185</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a> e <a class="el" href="atributos_8cpp_source.html#l00368">jvm::limparCamposTipados()</a>.</p>
+
+</div>
+</div>
+<a id="a9e633344b11fea62bff3b1c9fc4e1339" name="a9e633344b11fea62bff3b1c9fc4e1339"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e633344b11fea62bff3b1c9fc4e1339">&#9670;&#160;</a></span>localVariableTable</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="structjvm_1_1_local_variable_entry.html">LocalVariableEntry</a>&gt; jvm::AttributeInfo::localVariableTable</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>LocalVariableTable e LocalVariableTypeTable. </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00186">186</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a> e <a class="el" href="atributos_8cpp_source.html#l00368">jvm::limparCamposTipados()</a>.</p>
+
+</div>
+</div>
+<a id="aeec23c5df0b2f096f1b4fd23282aeeca" name="aeec23c5df0b2f096f1b4fd23282aeeca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeec23c5df0b2f096f1b4fd23282aeeca">&#9670;&#160;</a></span>entries</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="structjvm_1_1_stack_map_frame.html">StackMapFrame</a>&gt; jvm::AttributeInfo::entries</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>StackMapTable: frames. </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00187">187</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a>, <a class="el" href="atributos_8cpp_source.html#l00144">jvm::lerStackMapTable()</a> e <a class="el" href="atributos_8cpp_source.html#l00368">jvm::limparCamposTipados()</a>.</p>
+
+</div>
+</div>
+<a id="acb8282ad69bcaa9eb2f1461e91a0399a" name="acb8282ad69bcaa9eb2f1461e91a0399a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acb8282ad69bcaa9eb2f1461e91a0399a">&#9670;&#160;</a></span>bootstrapMethods</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="structjvm_1_1_bootstrap_method_entry.html">BootstrapMethodEntry</a>&gt; jvm::AttributeInfo::bootstrapMethods</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>BootstrapMethods. </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00188">188</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a> e <a class="el" href="atributos_8cpp_source.html#l00368">jvm::limparCamposTipados()</a>.</p>
+
+</div>
+</div>
+<a id="a0abec0ddd6cfa2c4d234c96de03fc99d" name="a0abec0ddd6cfa2c4d234c96de03fc99d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0abec0ddd6cfa2c4d234c96de03fc99d">&#9670;&#160;</a></span>parameters</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="structjvm_1_1_method_parameter_entry.html">MethodParameterEntry</a>&gt; jvm::AttributeInfo::parameters</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>MethodParameters. </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00189">189</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a> e <a class="el" href="atributos_8cpp_source.html#l00368">jvm::limparCamposTipados()</a>.</p>
+
+</div>
+</div>
+<hr/>A documentação para essa estrutura foi gerada a partir dos seguintes arquivos:<ul>
+<li>include/<a class="el" href="atributos_8hpp_source.html">atributos.hpp</a></li>
+<li>src/<a class="el" href="atributos_8cpp_source.html">atributos.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacejvm.html">jvm</a></li><li class="navelem"><a href="structjvm_1_1_attribute_info.html">AttributeInfo</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

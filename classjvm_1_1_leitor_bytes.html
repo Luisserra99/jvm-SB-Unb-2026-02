@@ -1,0 +1,801 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência da Classe jvm::LeitorBytes</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('classjvm_1_1_leitor_bytes.html','','classjvm_1_1_leitor_bytes-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência da Classe jvm::LeitorBytes</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Cursor de leitura sobre uma janela [dados, dados + tamanho) de um buffer.  
+ <a href="#details">Mais...</a></p>
+
+<p><code>#include &lt;<a class="el" href="leitor__bytes_8hpp_source.html">leitor_bytes.hpp</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Membros Públicos</h2></td></tr>
+<tr class="memitem:a20865f9dd7bbb992d32c7b986d16341f" id="r_a20865f9dd7bbb992d32c7b986d16341f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a20865f9dd7bbb992d32c7b986d16341f">LeitorBytes</a> (const <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> *dados, std::size_t tamanho, std::size_t deslocamentoBase=0)</td></tr>
+<tr class="memdesc:a20865f9dd7bbb992d32c7b986d16341f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria um leitor sobre a janela indicada.  <br /></td></tr>
+<tr class="memitem:ae7d5a759b33c3e392306f2216099a0dd" id="r_ae7d5a759b33c3e392306f2216099a0dd"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae7d5a759b33c3e392306f2216099a0dd">lerU1</a> (const char *campo)</td></tr>
+<tr class="memdesc:ae7d5a759b33c3e392306f2216099a0dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê um <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75" title="Inteiro sem sinal de 1 byte (notação da JVMS).">u1</a>.  <br /></td></tr>
+<tr class="memitem:ac312f18989b849cec759243c758a047e" id="r_ac312f18989b849cec759243c758a047e"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac312f18989b849cec759243c758a047e">lerU2</a> (const char *campo)</td></tr>
+<tr class="memdesc:ac312f18989b849cec759243c758a047e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê um <a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09" title="Inteiro sem sinal de 2 bytes, lido em big-endian (notação da JVMS).">u2</a> em big-endian.  <br /></td></tr>
+<tr class="memitem:a529be972ee7082086a207a09dab20757" id="r_a529be972ee7082086a207a09dab20757"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a529be972ee7082086a207a09dab20757">lerU4</a> (const char *campo)</td></tr>
+<tr class="memdesc:a529be972ee7082086a207a09dab20757"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê um <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5" title="Inteiro sem sinal de 4 bytes, lido em big-endian (notação da JVMS).">u4</a> em big-endian.  <br /></td></tr>
+<tr class="memitem:adf06756a92d7f0350cc9b849f4411261" id="r_adf06756a92d7f0350cc9b849f4411261"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#adf06756a92d7f0350cc9b849f4411261">lerBytes</a> (std::size_t n, std::vector&lt; <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> &gt; &amp;destino, const char *campo)</td></tr>
+<tr class="memdesc:adf06756a92d7f0350cc9b849f4411261"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copia n bytes para um vetor.  <br /></td></tr>
+<tr class="memitem:a120093bca65704f80a524b31fd52c5d7" id="r_a120093bca65704f80a524b31fd52c5d7"><td class="memItemLeft"><a class="el" href="#a20865f9dd7bbb992d32c7b986d16341f">LeitorBytes</a>&#160;</td><td class="memItemRight"><a class="el" href="#a120093bca65704f80a524b31fd52c5d7">extrairSubLeitor</a> (std::size_t n, const char *campo)</td></tr>
+<tr class="memdesc:a120093bca65704f80a524b31fd52c5d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria um leitor para os próximos n bytes e avança este leitor além deles.  <br /></td></tr>
+<tr class="memitem:a3cd74d1f51bb42a2d1ce58b2a7daa85b" id="r_a3cd74d1f51bb42a2d1ce58b2a7daa85b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3cd74d1f51bb42a2d1ce58b2a7daa85b">exigirBytes</a> (std::size_t n, const char *campo) const</td></tr>
+<tr class="memdesc:a3cd74d1f51bb42a2d1ce58b2a7daa85b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Garante que ainda existem pelo menos n bytes.  <br /></td></tr>
+<tr class="memitem:a810f0fd80db75c6af3164adf0d4523d1" id="r_a810f0fd80db75c6af3164adf0d4523d1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a810f0fd80db75c6af3164adf0d4523d1">exigirContagem</a> (std::size_t contagem, std::size_t bytesMinimosPorElemento, const char *campo) const</td></tr>
+<tr class="memdesc:a810f0fd80db75c6af3164adf0d4523d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Valida uma contagem de elementos antes de alocar memória para eles.  <br /></td></tr>
+<tr class="memitem:aae58da62aac3b3eb0faa2cc5e51738ec" id="r_aae58da62aac3b3eb0faa2cc5e51738ec"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#aae58da62aac3b3eb0faa2cc5e51738ec">offsetAbsoluto</a> () const</td></tr>
+<tr class="memdesc:aae58da62aac3b3eb0faa2cc5e51738ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Posição atual em relação ao início do arquivo.  <br /></td></tr>
+<tr class="memitem:a25805310b49b23deb6ad7cbf65fb1c40" id="r_a25805310b49b23deb6ad7cbf65fb1c40"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#a25805310b49b23deb6ad7cbf65fb1c40">restante</a> () const</td></tr>
+<tr class="memdesc:a25805310b49b23deb6ad7cbf65fb1c40"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bytes que ainda podem ser lidos.  <br /></td></tr>
+<tr class="memitem:a2a50a1baed4ced815244e78a7dbaa577" id="r_a2a50a1baed4ced815244e78a7dbaa577"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a2a50a1baed4ced815244e78a7dbaa577">fim</a> () const</td></tr>
+<tr class="memdesc:a2a50a1baed4ced815244e78a7dbaa577"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indica se todos os bytes da janela já foram consumidos.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Atributos Privados</h2></td></tr>
+<tr class="memitem:a327d414ce60257125a9f57316a1a093a" id="r_a327d414ce60257125a9f57316a1a093a"><td class="memItemLeft">const <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a327d414ce60257125a9f57316a1a093a">dados_</a></td></tr>
+<tr class="memitem:a8c0377a6325363d7c3ab136c92bf006c" id="r_a8c0377a6325363d7c3ab136c92bf006c"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#a8c0377a6325363d7c3ab136c92bf006c">tamanho_</a></td></tr>
+<tr class="memitem:adabfb2120107cbd748256053930b28bd" id="r_adabfb2120107cbd748256053930b28bd"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#adabfb2120107cbd748256053930b28bd">pos_</a></td></tr>
+<tr class="memitem:a66ddbf52daff739a07a84448d125bc48" id="r_a66ddbf52daff739a07a84448d125bc48"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#a66ddbf52daff739a07a84448d125bc48">base_</a></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Cursor de leitura sobre uma janela [dados, dados + tamanho) de um buffer. </p>
+<p>O leitor não é dono dos dados (só guarda o ponteiro). Um sub-leitor (<a class="el" href="#a120093bca65704f80a524b31fd52c5d7" title="Cria um leitor para os próximos n bytes e avança este leitor além deles.">extrairSubLeitor()</a>) enxerga apenas uma fatia do buffer, por exemplo o conteúdo de um atributo, e por isso não consegue ultrapassar o attribute_length declarado. O campo base_ guarda o offset da janela em relação ao início do arquivo, para que as mensagens de erro mostrem a posição absoluta. </p>
+
+<p class="definition">Definição na linha <a class="el" href="leitor__bytes_8hpp_source.html#l00030">30</a> do arquivo <a class="el" href="leitor__bytes_8hpp_source.html">leitor_bytes.hpp</a>.</p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Construtores e Destrutores</h2>
+<a id="a20865f9dd7bbb992d32c7b986d16341f" name="a20865f9dd7bbb992d32c7b986d16341f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a20865f9dd7bbb992d32c7b986d16341f">&#9670;&#160;</a></span>LeitorBytes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">jvm::LeitorBytes::LeitorBytes </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> *</td>          <td class="paramname"><span class="paramname"><em>dados</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t</td>          <td class="paramname"><span class="paramname"><em>tamanho</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t</td>          <td class="paramname"><span class="paramname"><em>deslocamentoBase</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cria um leitor sobre a janela indicada. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">dados</td><td>início da janela (pode ser nulo se tamanho == 0). </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">tamanho</td><td>quantidade de bytes da janela. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">deslocamentoBase</td><td>offset absoluto do primeiro byte da janela no arquivo.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>A posição inicial é 0. Nenhum byte é lido no construtor. </p>
+
+<p class="definition">Definição na linha <a class="el" href="leitor__bytes_8cpp_source.html#l00012">12</a> do arquivo <a class="el" href="leitor__bytes_8cpp_source.html">leitor_bytes.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="leitor__bytes_8hpp_source.html#l00141">base_</a>, <a class="el" href="leitor__bytes_8hpp_source.html#l00138">dados_</a>, <a class="el" href="leitor__bytes_8hpp_source.html#l00140">pos_</a> e <a class="el" href="leitor__bytes_8hpp_source.html#l00139">tamanho_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="leitor__bytes_8cpp_source.html#l00076">extrairSubLeitor()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_leitor_bytes_a20865f9dd7bbb992d32c7b986d16341f_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentação das funções</h2>
+<a id="ae7d5a759b33c3e392306f2216099a0dd" name="ae7d5a759b33c3e392306f2216099a0dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7d5a759b33c3e392306f2216099a0dd">&#9670;&#160;</a></span>lerU1()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> jvm::LeitorBytes::lerU1 </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>campo</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lê um <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75" title="Inteiro sem sinal de 1 byte (notação da JVMS).">u1</a>. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">campo</td><td>nome do campo lido (usado na mensagem de erro). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>o byte lido.</dd></dl>
+<p>Confere com <a class="el" href="#a3cd74d1f51bb42a2d1ce58b2a7daa85b" title="Garante que ainda existem pelo menos n bytes.">exigirBytes()</a> que existe 1 byte e avança a posição. </p><dl class="exception"><dt>Exceções</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classjvm_1_1_class_format_error.html" title="Erro de formato do arquivo .class (arquivo truncado, corrompido ou inválido).">ClassFormatError</a></td><td>se não houver bytes suficientes. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="leitor__bytes_8cpp_source.html#l00041">41</a> do arquivo <a class="el" href="leitor__bytes_8cpp_source.html">leitor_bytes.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="leitor__bytes_8hpp_source.html#l00138">dados_</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00015">exigirBytes()</a> e <a class="el" href="leitor__bytes_8hpp_source.html#l00140">pos_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00158">jvm::ConstantPool::ler()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00103">jvm::ConstantPool::lerEntrada()</a>, <a class="el" href="atributos_8cpp_source.html#l00144">jvm::lerStackMapTable()</a> e <a class="el" href="atributos_8cpp_source.html#l00099">jvm::lerTipoVerificacao()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_leitor_bytes_ae7d5a759b33c3e392306f2216099a0dd_cgraph.svg" width="100%" height="518"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_leitor_bytes_ae7d5a759b33c3e392306f2216099a0dd_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="ac312f18989b849cec759243c758a047e" name="ac312f18989b849cec759243c758a047e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac312f18989b849cec759243c758a047e">&#9670;&#160;</a></span>lerU2()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::LeitorBytes::lerU2 </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>campo</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lê um <a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09" title="Inteiro sem sinal de 2 bytes, lido em big-endian (notação da JVMS).">u2</a> em big-endian. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">campo</td><td>nome do campo lido (usado na mensagem de erro). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>o valor de 16 bits sem sinal.</dd></dl>
+<p>Confere os limites e monta <span class="tt">(b0 &lt;&lt; 8) | b1</span> em aritmética sem sinal, independentemente da endianness do host. </p><dl class="exception"><dt>Exceções</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classjvm_1_1_class_format_error.html" title="Erro de formato do arquivo .class (arquivo truncado, corrompido ou inválido).">ClassFormatError</a></td><td>se não houver bytes suficientes. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="leitor__bytes_8cpp_source.html#l00048">48</a> do arquivo <a class="el" href="leitor__bytes_8cpp_source.html">leitor_bytes.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="leitor__bytes_8hpp_source.html#l00138">dados_</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00015">exigirBytes()</a> e <a class="el" href="leitor__bytes_8hpp_source.html#l00140">pos_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00158">jvm::ConstantPool::ler()</a>, <a class="el" href="atributos_8cpp_source.html#l00385">jvm::lerAtributos()</a>, <a class="el" href="atributos_8cpp_source.html#l00190">jvm::lerCode()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00103">jvm::ConstantPool::lerEntrada()</a>, <a class="el" href="class__file_8cpp_source.html#l00090">jvm::lerMembros()</a>, <a class="el" href="atributos_8cpp_source.html#l00144">jvm::lerStackMapTable()</a>, <a class="el" href="atributos_8cpp_source.html#l00219">jvm::lerTabelaVariaveis()</a>, <a class="el" href="atributos_8cpp_source.html#l00099">jvm::lerTipoVerificacao()</a> e <a class="el" href="class__file_8cpp_source.html#l00107">jvm::parseClassFile()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_leitor_bytes_ac312f18989b849cec759243c758a047e_cgraph.svg" width="100%" height="518"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_leitor_bytes_ac312f18989b849cec759243c758a047e_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a529be972ee7082086a207a09dab20757" name="a529be972ee7082086a207a09dab20757"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a529be972ee7082086a207a09dab20757">&#9670;&#160;</a></span>lerU4()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> jvm::LeitorBytes::lerU4 </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>campo</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lê um <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5" title="Inteiro sem sinal de 4 bytes, lido em big-endian (notação da JVMS).">u4</a> em big-endian. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">campo</td><td>nome do campo lido (usado na mensagem de erro). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>o valor de 32 bits sem sinal.</dd></dl>
+<p>Confere os limites e monta <span class="tt">(b0 &lt;&lt; 24) | (b1 &lt;&lt; 16) | (b2 &lt;&lt; 8) | b3</span> em <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5" title="Inteiro sem sinal de 4 bytes, lido em big-endian (notação da JVMS).">u4</a> (sem deslocar valores com sinal, o que seria comportamento indefinido). </p><dl class="exception"><dt>Exceções</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classjvm_1_1_class_format_error.html" title="Erro de formato do arquivo .class (arquivo truncado, corrompido ou inválido).">ClassFormatError</a></td><td>se não houver bytes suficientes. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="leitor__bytes_8cpp_source.html#l00056">56</a> do arquivo <a class="el" href="leitor__bytes_8cpp_source.html">leitor_bytes.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="leitor__bytes_8hpp_source.html#l00138">dados_</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00015">exigirBytes()</a> e <a class="el" href="leitor__bytes_8hpp_source.html#l00140">pos_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00385">jvm::lerAtributos()</a>, <a class="el" href="atributos_8cpp_source.html#l00190">jvm::lerCode()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00103">jvm::ConstantPool::lerEntrada()</a> e <a class="el" href="class__file_8cpp_source.html#l00107">jvm::parseClassFile()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_leitor_bytes_a529be972ee7082086a207a09dab20757_cgraph.svg" width="100%" height="518"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_leitor_bytes_a529be972ee7082086a207a09dab20757_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="adf06756a92d7f0350cc9b849f4411261" name="adf06756a92d7f0350cc9b849f4411261"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adf06756a92d7f0350cc9b849f4411261">&#9670;&#160;</a></span>lerBytes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::LeitorBytes::lerBytes </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t</td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::vector&lt; <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>destino</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>campo</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Copia n bytes para um vetor. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>quantidade de bytes. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">destino</td><td>vetor que recebe exatamente os n bytes (o conteúdo anterior é descartado). </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">campo</td><td>nome do campo lido (usado na mensagem de erro).</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Confere os limites antes de alocar, de modo que uma contagem absurda nunca provoca uma alocação grande. </p><dl class="exception"><dt>Exceções</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classjvm_1_1_class_format_error.html" title="Erro de formato do arquivo .class (arquivo truncado, corrompido ou inválido).">ClassFormatError</a></td><td>se não houver bytes suficientes. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="leitor__bytes_8cpp_source.html#l00066">66</a> do arquivo <a class="el" href="leitor__bytes_8cpp_source.html">leitor_bytes.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="leitor__bytes_8hpp_source.html#l00138">dados_</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00015">exigirBytes()</a> e <a class="el" href="leitor__bytes_8hpp_source.html#l00140">pos_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="atributos_8cpp_source.html#l00385">jvm::lerAtributos()</a>, <a class="el" href="atributos_8cpp_source.html#l00190">jvm::lerCode()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00103">jvm::ConstantPool::lerEntrada()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_leitor_bytes_adf06756a92d7f0350cc9b849f4411261_cgraph.svg" width="100%" height="518"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_leitor_bytes_adf06756a92d7f0350cc9b849f4411261_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a120093bca65704f80a524b31fd52c5d7" name="a120093bca65704f80a524b31fd52c5d7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a120093bca65704f80a524b31fd52c5d7">&#9670;&#160;</a></span>extrairSubLeitor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a20865f9dd7bbb992d32c7b986d16341f">LeitorBytes</a> jvm::LeitorBytes::extrairSubLeitor </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t</td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>campo</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cria um leitor para os próximos n bytes e avança este leitor além deles. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>tamanho da sub-janela. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">campo</td><td>nome do trecho (usado na mensagem de erro). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>um <a class="el" href="classjvm_1_1_leitor_bytes.html" title="Cursor de leitura sobre uma janela [dados, dados + tamanho) de um buffer.">LeitorBytes</a> que só enxerga os n bytes seguintes.</dd></dl>
+<p>Usado para ler o conteúdo de um atributo dentro do seu attribute_length. O deslocamento base do sub-leitor é o offset absoluto da posição atual. </p><dl class="exception"><dt>Exceções</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classjvm_1_1_class_format_error.html" title="Erro de formato do arquivo .class (arquivo truncado, corrompido ou inválido).">ClassFormatError</a></td><td>se não houver n bytes restantes. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="leitor__bytes_8cpp_source.html#l00076">76</a> do arquivo <a class="el" href="leitor__bytes_8cpp_source.html">leitor_bytes.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="leitor__bytes_8hpp_source.html#l00138">dados_</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00015">exigirBytes()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00012">LeitorBytes()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00084">offsetAbsoluto()</a> e <a class="el" href="leitor__bytes_8hpp_source.html#l00140">pos_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00385">jvm::lerAtributos()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_leitor_bytes_a120093bca65704f80a524b31fd52c5d7_cgraph.svg" width="100%" height="484"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_leitor_bytes_a120093bca65704f80a524b31fd52c5d7_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a3cd74d1f51bb42a2d1ce58b2a7daa85b" name="a3cd74d1f51bb42a2d1ce58b2a7daa85b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3cd74d1f51bb42a2d1ce58b2a7daa85b">&#9670;&#160;</a></span>exigirBytes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::LeitorBytes::exigirBytes </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t</td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>campo</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Garante que ainda existem pelo menos n bytes. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">n</td><td>quantidade de bytes necessária. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">campo</td><td>nome do campo (usado na mensagem de erro).</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Compara n com <a class="el" href="#a25805310b49b23deb6ad7cbf65fb1c40" title="Bytes que ainda podem ser lidos.">restante()</a>; se faltar, lança o erro com o offset absoluto da posição atual e as quantidades necessária e disponível. </p><dl class="exception"><dt>Exceções</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classjvm_1_1_class_format_error.html" title="Erro de formato do arquivo .class (arquivo truncado, corrompido ou inválido).">ClassFormatError</a></td><td>se <a class="el" href="#a25805310b49b23deb6ad7cbf65fb1c40" title="Bytes que ainda podem ser lidos.">restante()</a> &lt; n. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="leitor__bytes_8cpp_source.html#l00015">15</a> do arquivo <a class="el" href="leitor__bytes_8cpp_source.html">leitor_bytes.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="tipos_8cpp_source.html#l00018">jvm::ClassFormatError::ClassFormatError()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00084">offsetAbsoluto()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00088">restante()</a> e <a class="el" href="formatacao_8cpp_source.html#l00099">jvm::texto()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="leitor__bytes_8cpp_source.html#l00076">extrairSubLeitor()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00066">lerBytes()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00041">lerU1()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00048">lerU2()</a> e <a class="el" href="leitor__bytes_8cpp_source.html#l00056">lerU4()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_leitor_bytes_a3cd74d1f51bb42a2d1ce58b2a7daa85b_cgraph.svg" width="636" height="291"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_leitor_bytes_a3cd74d1f51bb42a2d1ce58b2a7daa85b_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a810f0fd80db75c6af3164adf0d4523d1" name="a810f0fd80db75c6af3164adf0d4523d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a810f0fd80db75c6af3164adf0d4523d1">&#9670;&#160;</a></span>exigirContagem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::LeitorBytes::exigirContagem </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t</td>          <td class="paramname"><span class="paramname"><em>contagem</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t</td>          <td class="paramname"><span class="paramname"><em>bytesMinimosPorElemento</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>campo</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Valida uma contagem de elementos antes de alocar memória para eles. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">contagem</td><td>número de elementos declarado no arquivo. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">bytesMinimosPorElemento</td><td>tamanho mínimo, em bytes, de cada elemento. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">campo</td><td>nome da contagem (usado na mensagem de erro).</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Calcula contagem * bytesMinimosPorElemento em 64 bits (sem overflow) e confere com <a class="el" href="#a25805310b49b23deb6ad7cbf65fb1c40" title="Bytes que ainda podem ser lidos.">restante()</a>. Assim, um arquivo pequeno nunca consegue pedir a alocação de um vetor enorme. </p><dl class="exception"><dt>Exceções</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classjvm_1_1_class_format_error.html" title="Erro de formato do arquivo .class (arquivo truncado, corrompido ou inválido).">ClassFormatError</a></td><td>se os bytes restantes não comportam os elementos. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="leitor__bytes_8cpp_source.html#l00026">26</a> do arquivo <a class="el" href="leitor__bytes_8cpp_source.html">leitor_bytes.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="tipos_8cpp_source.html#l00018">jvm::ClassFormatError::ClassFormatError()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00084">offsetAbsoluto()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00088">restante()</a> e <a class="el" href="formatacao_8cpp_source.html#l00099">jvm::texto()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00158">jvm::ConstantPool::ler()</a>, <a class="el" href="atributos_8cpp_source.html#l00385">jvm::lerAtributos()</a>, <a class="el" href="atributos_8cpp_source.html#l00190">jvm::lerCode()</a>, <a class="el" href="atributos_8cpp_source.html#l00123">jvm::lerListaVerificacao()</a>, <a class="el" href="class__file_8cpp_source.html#l00090">jvm::lerMembros()</a>, <a class="el" href="atributos_8cpp_source.html#l00144">jvm::lerStackMapTable()</a>, <a class="el" href="atributos_8cpp_source.html#l00219">jvm::lerTabelaVariaveis()</a> e <a class="el" href="class__file_8cpp_source.html#l00107">jvm::parseClassFile()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_leitor_bytes_a810f0fd80db75c6af3164adf0d4523d1_cgraph.svg" width="636" height="291"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_leitor_bytes_a810f0fd80db75c6af3164adf0d4523d1_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="aae58da62aac3b3eb0faa2cc5e51738ec" name="aae58da62aac3b3eb0faa2cc5e51738ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae58da62aac3b3eb0faa2cc5e51738ec">&#9670;&#160;</a></span>offsetAbsoluto()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t jvm::LeitorBytes::offsetAbsoluto </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Posição atual em relação ao início do arquivo. </p>
+<dl class="section return"><dt>Retorna</dt><dd>deslocamento base + posição.</dd></dl>
+<p>Usado nas mensagens de erro e para registrar onde cada estrutura começa. </p>
+
+<p class="definition">Definição na linha <a class="el" href="leitor__bytes_8cpp_source.html#l00084">84</a> do arquivo <a class="el" href="leitor__bytes_8cpp_source.html">leitor_bytes.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="leitor__bytes_8hpp_source.html#l00141">base_</a> e <a class="el" href="leitor__bytes_8hpp_source.html#l00140">pos_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00015">exigirBytes()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00026">exigirContagem()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00076">extrairSubLeitor()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00158">jvm::ConstantPool::ler()</a>, <a class="el" href="atributos_8cpp_source.html#l00385">jvm::lerAtributos()</a>, <a class="el" href="atributos_8cpp_source.html#l00190">jvm::lerCode()</a>, <a class="el" href="class__file_8cpp_source.html#l00090">jvm::lerMembros()</a>, <a class="el" href="atributos_8cpp_source.html#l00144">jvm::lerStackMapTable()</a>, <a class="el" href="atributos_8cpp_source.html#l00099">jvm::lerTipoVerificacao()</a> e <a class="el" href="class__file_8cpp_source.html#l00107">jvm::parseClassFile()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_leitor_bytes_aae58da62aac3b3eb0faa2cc5e51738ec_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a25805310b49b23deb6ad7cbf65fb1c40" name="a25805310b49b23deb6ad7cbf65fb1c40"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25805310b49b23deb6ad7cbf65fb1c40">&#9670;&#160;</a></span>restante()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t jvm::LeitorBytes::restante </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Bytes que ainda podem ser lidos. </p>
+<dl class="section return"><dt>Retorna</dt><dd>tamanho da janela menos a posição atual.</dd></dl>
+<p>Nunca é negativo: a posição nunca passa do tamanho. </p>
+
+<p class="definition">Definição na linha <a class="el" href="leitor__bytes_8cpp_source.html#l00088">88</a> do arquivo <a class="el" href="leitor__bytes_8cpp_source.html">leitor_bytes.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="leitor__bytes_8hpp_source.html#l00140">pos_</a> e <a class="el" href="leitor__bytes_8hpp_source.html#l00139">tamanho_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00015">exigirBytes()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00026">exigirContagem()</a>, <a class="el" href="atributos_8cpp_source.html#l00385">jvm::lerAtributos()</a> e <a class="el" href="class__file_8cpp_source.html#l00107">jvm::parseClassFile()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_leitor_bytes_a25805310b49b23deb6ad7cbf65fb1c40_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a2a50a1baed4ced815244e78a7dbaa577" name="a2a50a1baed4ced815244e78a7dbaa577"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2a50a1baed4ced815244e78a7dbaa577">&#9670;&#160;</a></span>fim()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool jvm::LeitorBytes::fim </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Indica se todos os bytes da janela já foram consumidos. </p>
+<dl class="section return"><dt>Retorna</dt><dd>true se <a class="el" href="#a25805310b49b23deb6ad7cbf65fb1c40" title="Bytes que ainda podem ser lidos.">restante()</a> == 0.</dd></dl>
+<p>Usado para detectar bytes sobrando no fim de um atributo. </p>
+
+<p class="definition">Definição na linha <a class="el" href="leitor__bytes_8cpp_source.html#l00092">92</a> do arquivo <a class="el" href="leitor__bytes_8cpp_source.html">leitor_bytes.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="leitor__bytes_8hpp_source.html#l00140">pos_</a> e <a class="el" href="leitor__bytes_8hpp_source.html#l00139">tamanho_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_leitor_bytes_a2a50a1baed4ced815244e78a7dbaa577_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Atributos</h2>
+<a id="a327d414ce60257125a9f57316a1a093a" name="a327d414ce60257125a9f57316a1a093a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a327d414ce60257125a9f57316a1a093a">&#9670;&#160;</a></span>dados_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>* jvm::LeitorBytes::dados_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Início da janela (não é dono da memória). </p>
+
+<p class="definition">Definição na linha <a class="el" href="leitor__bytes_8hpp_source.html#l00138">138</a> do arquivo <a class="el" href="leitor__bytes_8hpp_source.html">leitor_bytes.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="leitor__bytes_8cpp_source.html#l00076">extrairSubLeitor()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00012">LeitorBytes()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00066">lerBytes()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00041">lerU1()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00048">lerU2()</a> e <a class="el" href="leitor__bytes_8cpp_source.html#l00056">lerU4()</a>.</p>
+
+</div>
+</div>
+<a id="a8c0377a6325363d7c3ab136c92bf006c" name="a8c0377a6325363d7c3ab136c92bf006c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c0377a6325363d7c3ab136c92bf006c">&#9670;&#160;</a></span>tamanho_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t jvm::LeitorBytes::tamanho_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Tamanho da janela em bytes. </p>
+
+<p class="definition">Definição na linha <a class="el" href="leitor__bytes_8hpp_source.html#l00139">139</a> do arquivo <a class="el" href="leitor__bytes_8hpp_source.html">leitor_bytes.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="leitor__bytes_8cpp_source.html#l00092">fim()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00012">LeitorBytes()</a> e <a class="el" href="leitor__bytes_8cpp_source.html#l00088">restante()</a>.</p>
+
+</div>
+</div>
+<a id="adabfb2120107cbd748256053930b28bd" name="adabfb2120107cbd748256053930b28bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adabfb2120107cbd748256053930b28bd">&#9670;&#160;</a></span>pos_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t jvm::LeitorBytes::pos_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Cursor: próximo byte a ler (0 &lt;= pos_ &lt;= tamanho_). </p>
+
+<p class="definition">Definição na linha <a class="el" href="leitor__bytes_8hpp_source.html#l00140">140</a> do arquivo <a class="el" href="leitor__bytes_8hpp_source.html">leitor_bytes.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="leitor__bytes_8cpp_source.html#l00076">extrairSubLeitor()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00092">fim()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00012">LeitorBytes()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00066">lerBytes()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00041">lerU1()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00048">lerU2()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00056">lerU4()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00084">offsetAbsoluto()</a> e <a class="el" href="leitor__bytes_8cpp_source.html#l00088">restante()</a>.</p>
+
+</div>
+</div>
+<a id="a66ddbf52daff739a07a84448d125bc48" name="a66ddbf52daff739a07a84448d125bc48"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a66ddbf52daff739a07a84448d125bc48">&#9670;&#160;</a></span>base_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t jvm::LeitorBytes::base_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Offset absoluto do byte dados_[0] no arquivo. </p>
+
+<p class="definition">Definição na linha <a class="el" href="leitor__bytes_8hpp_source.html#l00141">141</a> do arquivo <a class="el" href="leitor__bytes_8hpp_source.html">leitor_bytes.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="leitor__bytes_8cpp_source.html#l00012">LeitorBytes()</a> e <a class="el" href="leitor__bytes_8cpp_source.html#l00084">offsetAbsoluto()</a>.</p>
+
+</div>
+</div>
+<hr/>A documentação para essa classe foi gerada a partir dos seguintes arquivos:<ul>
+<li>include/<a class="el" href="leitor__bytes_8hpp_source.html">leitor_bytes.hpp</a></li>
+<li>src/<a class="el" href="leitor__bytes_8cpp_source.html">leitor_bytes.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacejvm.html">jvm</a></li><li class="navelem"><a href="classjvm_1_1_leitor_bytes.html">LeitorBytes</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

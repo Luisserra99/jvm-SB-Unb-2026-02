@@ -1,0 +1,11 @@
+<map id="jvm::Value::asInt" name="jvm::Value::asInt">
+<area shape="rect" id="Node000001" title="Lê o valor como int." alt="" coords="5,43,125,69"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_value.html#a74180c7a2f90e028aa2c00bc59af6b29" title="Lança ErroExecucao de tipo inesperado." alt="" coords="173,43,329,69"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,53,160,55,155,57,126,59"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="382,5,522,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="329,42,370,39,364,39,330,47"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_value.html#aceade99c17039e45a0fdb3122fa303f1" title="Nome do tipo, para mensagens de erro e rastreamento." alt="" coords="377,72,527,99"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="330,65,364,72,359,72,329,70"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_value.html#a30dccc27259b07a3725e7e9fefce385a" title="Tipo do valor." alt="" coords="575,72,691,99"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="527,83,562,85,557,85,528,88"/>
+</map>

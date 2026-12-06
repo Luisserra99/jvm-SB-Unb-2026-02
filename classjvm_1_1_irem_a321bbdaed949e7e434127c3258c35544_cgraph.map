@@ -1,0 +1,9 @@
+<map id="jvm::Irem::Irem" name="jvm::Irem::Irem">
+<area shape="rect" id="Node000001" title="Cria a instrução irem." alt="" coords="5,31,116,57"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1" title="Cria a instrução." alt="" coords="164,31,330,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,41,151,43,146,45,116,47"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="378,5,557,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="330,32,365,30,360,31,331,37"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="390,56,545,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="331,51,377,59,372,59,331,56"/>
+</map>

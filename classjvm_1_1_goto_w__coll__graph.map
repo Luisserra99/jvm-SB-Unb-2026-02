@@ -1,0 +1,5 @@
+<map id="jvm::GotoW" name="jvm::GotoW">
+<area shape="rect" id="Node000001" title="goto_w (0xC8): desvio incondicional com offset de 32 bits." alt="" coords="12,80,103,107"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="5,5,110,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="59,46,60,80,55,79,56,50"/>
+</map>

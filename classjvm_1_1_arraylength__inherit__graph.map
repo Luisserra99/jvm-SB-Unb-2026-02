@@ -1,0 +1,5 @@
+<map id="jvm::Arraylength" name="jvm::Arraylength">
+<area shape="rect" id="Node000001" title="arraylength (0xBE): comprimento de um array." alt="" coords="5,80,122,107"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="11,5,116,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="65,46,66,80,61,79,62,50"/>
+</map>

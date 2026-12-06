@@ -1,0 +1,5 @@
+<map id="jvm::InstrucaoCarregaLocal" name="jvm::InstrucaoCarregaLocal">
+<area shape="rect" id="Node000001" title="Base dos loads com índice u1 lido do bytecode (iload, lload, fload, dload, aload)." alt="" coords="5,80,187,107"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="44,5,148,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="98,46,98,81,94,79,94,50"/>
+</map>

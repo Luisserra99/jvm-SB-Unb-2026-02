@@ -1,0 +1,11 @@
+<map id="jvm::Interpretador::conferirAcessoArray" name="jvm::Interpretador::conferirAcessoArray">
+<area shape="rect" id="Node000001" title="Confere referência e índice de um acesso a array." alt="" coords="434,39,581,81"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao_load_array.html#ab77826bb754398a88409c958c5763f3d" title="Lê um elemento do array e o empilha." alt="" coords="221,5,384,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="416,46,385,43,385,37,421,45"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao_store_array.html#abb596e82cd6daba7c6b1fe144ce3ef39" title="Desempilha e confere os operandos de um xastore." alt="" coords="220,72,386,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="416,75,387,82,386,77,421,74"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_aastore.html#a3878aaaa484a7915a4ae040fdce04b28" title="Grava a referência, conferindo a compatibilidade de tipos." alt="" coords="12,51,165,77"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="201,80,166,77,166,72,207,79"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_instrucao_store_array.html#a30d22b14035c7b46fe9279ff443f29a3" title="Grava o valor do topo da pilha no array." alt="" coords="5,101,172,144"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="201,107,172,114,172,109,207,106"/>
+</map>

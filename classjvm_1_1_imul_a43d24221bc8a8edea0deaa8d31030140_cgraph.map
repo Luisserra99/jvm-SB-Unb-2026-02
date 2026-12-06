@@ -1,0 +1,9 @@
+<map id="jvm::Imul::Imul" name="jvm::Imul::Imul">
+<area shape="rect" id="Node000001" title="Cria a instrução imul." alt="" coords="5,31,114,57"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1" title="Cria a instrução." alt="" coords="162,31,328,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,41,149,43,144,45,114,47"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="376,5,555,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="328,32,363,30,358,31,329,37"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="388,56,543,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="329,51,375,59,370,59,329,56"/>
+</map>

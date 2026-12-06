@@ -1,0 +1,10 @@
+<map id="jvm::anonymous_namespace{nativos::cpp}::retornarString" name="jvm::anonymous_namespace{nativos::cpp}::retornarString">
+<area shape="rect" id="Node000001" title="Define o retorno como uma String (ou EXCECAO se a criação falhou)." alt="" coords="5,35,197,77"/>
+<area shape="poly" id="edge4_Node000001_Node000001" title=" " alt="" coords="57,34,55,25,63,16,78,10,101,8,126,10,142,19,137,19,124,16,101,13,79,15,66,20,60,26,62,35"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_interpretador.html#af5356c63ae0eb3b93b5067f701bbfef3" title="Diz se há exceção pendente." alt="" coords="266,5,400,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="196,41,253,36,248,38,197,47"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_value.html#aac5895c811dc8f7c4c6e5be8685bde05" title="Cria uma referência." alt="" coords="245,72,421,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="197,65,232,72,226,72,197,71"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_value.html#a24e953da150ccb5da466b6e2927349aa" title="Cria um valor TOP (vazio)." alt="" coords="469,72,591,99"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="421,83,456,85,451,85,421,88"/>
+</map>

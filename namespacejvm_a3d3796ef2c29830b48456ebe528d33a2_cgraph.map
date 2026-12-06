@@ -1,0 +1,6 @@
+<map id="jvm::erroFrame" name="jvm::erroFrame">
+<area shape="rect" id="Node000001" title="Lança ErroExecucao com uma mensagem e um número." alt="" coords="5,29,115,56"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="30,29,25,21,29,11,41,5,60,3,81,5,93,14,88,14,79,10,60,8,42,10,33,15,30,20,35,29"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="163,21,303,64"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="115,40,150,42,144,43,115,45"/>
+</map>

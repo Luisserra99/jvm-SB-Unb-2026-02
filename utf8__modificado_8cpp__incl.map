@@ -1,0 +1,17 @@
+<map id="src/utf8_modificado.cpp" name="src/utf8_modificado.cpp">
+<area shape="rect" id="Node000001" title="Implementação da decodificação do UTF&#45;8 modificado (JVMS 4.4.7)." alt="" coords="32,5,192,32"/>
+<area shape="rect" id="Node000002" href="$utf8__modificado_8hpp.html" title="Decodificação do &quot;UTF&#45;8 modificado&quot; da JVM (JVMS 4.4.7)." alt="" coords="43,80,181,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,30,115,65,110,64,111,35"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,229,70,256"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="108,108,53,217,48,214,103,106"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="94,229,147,256"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="115,106,121,214,116,213,111,109"/>
+<area shape="rect" id="Node000005" href="$tipos_8hpp.html" title="Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto." alt="" coords="150,155,224,181"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="126,105,166,143,161,144,125,110"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="162,184,79,224,76,220,160,180"/>
+<area shape="poly" id="edge8_Node000005_Node000004" title=" " alt="" coords="178,181,144,220,140,216,173,183"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="171,229,232,256"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="191,180,198,215,194,213,188,184"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="256,229,334,256"/>
+<area shape="poly" id="edge7_Node000005_Node000007" title=" " alt="" coords="206,179,266,220,261,220,205,184"/>
+</map>

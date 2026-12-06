@@ -1,0 +1,23 @@
+<map id="jvm::Frame::popDouble" name="jvm::Frame::popDouble">
+<area shape="rect" id="Node000001" title="Desempilha um double." alt="" coords="219,249,376,276"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_comparacao_double.html#aecc39d8a7014ac9d6e8233fe07dd7304" title="Desempilha dois doubles e empilha o resultado da comparação (int)." alt="" coords="5,5,171,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="283,235,266,198,241,151,208,104,169,62,154,51,153,46,172,58,213,100,245,148,271,195,288,235"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_d2f.html#a03e9e1b058dc2a32e22cfc4fb6725949" title="Desempilha um double e empilha o float mais próximo." alt="" coords="23,72,153,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="278,236,235,175,204,141,169,113,149,102,148,97,172,108,208,138,239,171,284,236"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_d2i.html#ad4c8634c7421e476d2808664e55576c1" title="Desempilha um double e empilha o int saturado/truncado." alt="" coords="24,123,152,149"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="270,239,225,201,169,164,145,153,143,147,172,159,229,197,275,238"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_d2l.html#a2ef5357a542d54f28c990d42ff24f00f" title="Desempilha um double e empilha o long saturado/truncado." alt="" coords="24,173,152,200"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="248,244,170,215,137,203,136,198,172,209,252,242"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_dadd.html#acb9006419012f0c23295a96bafc7a529" title="Executa dadd sobre a pilha de operandos do frame atual." alt="" coords="18,224,158,251"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="201,253,159,248,157,243,206,250"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_ddiv.html#a93e119aa553b85fd242c4343c056d586" title="Executa ddiv sobre a pilha de operandos do frame atual." alt="" coords="20,275,156,301"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="201,276,157,282,155,277,205,272"/>
+<area shape="rect" id="Node000008" href="$classjvm_1_1_dmul.html#a92867ac8a6c21eb5e1500fe1d285ad2f" title="Executa dmul sobre a pilha de operandos do frame atual." alt="" coords="18,325,158,352"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="248,284,172,316,138,327,135,322,170,311,252,281"/>
+<area shape="rect" id="Node000009" href="$classjvm_1_1_dneg.html#a6bf728c061cee2d875a72893aa4db885" title="Executa dneg sobre a pilha de operandos do frame atual." alt="" coords="18,376,158,403"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="274,285,229,328,172,366,146,378,143,373,169,362,225,324,270,288"/>
+<area shape="rect" id="Node000010" href="$classjvm_1_1_drem.html#a31314083c9d681acb746fa566b71b5c3" title="Executa drem sobre a pilha de operandos do frame atual." alt="" coords="18,427,158,453"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="283,287,239,354,208,388,172,417,150,428,147,424,169,412,204,384,235,351,279,291"/>
+<area shape="rect" id="Node000011" href="$classjvm_1_1_dsub.html#a04545af018be1de0636ec546a28720c0" title="Executa dsub sobre a pilha de operandos do frame atual." alt="" coords="18,477,158,504"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="288,288,272,331,247,378,214,426,172,467,152,479,150,474,169,463,210,423,242,375,267,328,284,292"/>
+</map>

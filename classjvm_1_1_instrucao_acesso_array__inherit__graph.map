@@ -1,0 +1,41 @@
+<map id="jvm::InstrucaoAcessoArray" name="jvm::InstrucaoAcessoArray">
+<area shape="rect" id="Node000001" title="Base das instruções que leem ou escrevem elementos de array (xaload/xastore)." alt="" coords="158,385,337,412"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao_load_array.html" title="Base das instruções xaload (iaload, laload, ..., saload)." alt="" coords="386,208,550,235"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="276,373,451,233,448,237,279,377"/>
+<area shape="rect" id="Node000012" href="$classjvm_1_1_instrucao_store_array.html" title="Base das instruções xastore (iastore, lastore, ..., sastore)." alt="" coords="385,563,551,589"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="278,420,452,561,447,563,277,425"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="5,385,110,412"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,396,159,397,155,400,127,401"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_aaload.html" title="aaload (0x32): lê uma referência de um array de referências." alt="" coords="602,5,693,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="482,193,528,121,561,79,598,42,618,31,614,34,601,46,565,83,533,124,486,196"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_baload.html" title="baload (0x33): lê um byte de byte[] ou um boolean de boolean[]." alt="" coords="602,56,693,83"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="489,194,537,145,598,93,620,81,616,85,601,97,541,149,493,198"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_caload.html" title="caload (0x34): lê um char de char[]." alt="" coords="602,107,693,133"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="504,198,598,143,622,132,618,135,601,148,507,202"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_daload.html" title="daload (0x31): lê um double de double[]." alt="" coords="602,157,693,184"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="531,201,603,182,599,185,534,206"/>
+<area shape="rect" id="Node000008" href="$classjvm_1_1_faload.html" title="faload (0x30): lê um float de float[]." alt="" coords="603,208,692,235"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="564,219,605,220,600,222,566,224"/>
+<area shape="rect" id="Node000009" href="$classjvm_1_1_iaload.html" title="iaload (0x2E): lê um int de int[]." alt="" coords="605,259,690,285"/>
+<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="532,237,607,259,602,261,533,242"/>
+<area shape="rect" id="Node000010" href="$classjvm_1_1_laload.html" title="laload (0x2F): lê um long de long[]." alt="" coords="603,309,692,336"/>
+<area shape="poly" id="edge9_Node000003_Node000010" title=" " alt="" coords="506,240,601,295,623,309,618,309,598,300,506,246"/>
+<area shape="rect" id="Node000011" href="$classjvm_1_1_saload.html" title="saload (0x35): lê um short de short[]." alt="" coords="602,360,693,387"/>
+<area shape="poly" id="edge10_Node000003_Node000011" title=" " alt="" coords="491,244,541,294,601,346,620,359,615,360,598,350,537,298,491,249"/>
+<area shape="rect" id="Node000013" href="$classjvm_1_1_aastore.html" title="aastore (0x53): grava uma referência num array de referências." alt="" coords="600,411,695,437"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="490,549,537,500,598,447,615,439,620,436,601,451,541,503,493,553"/>
+<area shape="rect" id="Node000014" href="$classjvm_1_1_bastore.html" title="bastore (0x54): grava um byte em byte[] ou um boolean em boolean[]." alt="" coords="600,461,695,488"/>
+<area shape="poly" id="edge13_Node000012_Node000014" title=" " alt="" coords="504,552,598,498,618,490,623,487,601,502,507,557"/>
+<area shape="rect" id="Node000015" href="$classjvm_1_1_castore.html" title="castore (0x55): grava um char em char[]." alt="" coords="599,512,696,539"/>
+<area shape="poly" id="edge14_Node000012_Node000015" title=" " alt="" coords="532,555,601,538,596,540,534,560"/>
+<area shape="rect" id="Node000016" href="$classjvm_1_1_dastore.html" title="dastore (0x52): grava um double em double[]." alt="" coords="599,563,696,589"/>
+<area shape="poly" id="edge15_Node000012_Node000016" title=" " alt="" coords="566,573,602,575,596,577,567,579"/>
+<area shape="rect" id="Node000017" href="$classjvm_1_1_fastore.html" title="fastore (0x51): grava um float em float[]." alt="" coords="600,613,695,640"/>
+<area shape="poly" id="edge16_Node000012_Node000017" title=" " alt="" coords="533,591,603,613,597,614,532,597"/>
+<area shape="rect" id="Node000018" href="$classjvm_1_1_iastore.html" title="iastore (0x4F): grava um int em int[]." alt="" coords="602,664,693,691"/>
+<area shape="poly" id="edge17_Node000012_Node000018" title=" " alt="" coords="506,595,601,650,623,664,618,663,598,654,505,600"/>
+<area shape="rect" id="Node000019" href="$classjvm_1_1_lastore.html" title="lastore (0x50): grava um long em long[]." alt="" coords="601,715,694,741"/>
+<area shape="poly" id="edge18_Node000012_Node000019" title=" " alt="" coords="492,599,541,649,601,701,620,715,615,714,598,705,537,652,490,604"/>
+<area shape="rect" id="Node000020" href="$classjvm_1_1_sastore.html" title="sastore (0x56): grava um short em short[]." alt="" coords="600,765,695,792"/>
+<area shape="poly" id="edge19_Node000012_Node000020" title=" " alt="" coords="485,600,533,674,565,714,601,751,618,765,613,764,598,755,561,718,528,677,483,605"/>
+</map>

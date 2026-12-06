@@ -1,0 +1,956 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência da Classe jvm::ConstantPool</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('classjvm_1_1_constant_pool.html','','classjvm_1_1_constant_pool-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência da Classe jvm::ConstantPool</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Constant pool de um arquivo .class, indexado de 1 a constant_pool_count - 1.  
+ <a href="#details">Mais...</a></p>
+
+<p><code>#include &lt;<a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>&gt;</code></p>
+<div class="dynheader">
+Diagrama de colaboração para jvm::ConstantPool:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool__coll__graph.svg" width="259" height="426"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legenda</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Membros Públicos</h2></td></tr>
+<tr class="memitem:a9b8b018898ba345156ecca65f4b67f12" id="r_a9b8b018898ba345156ecca65f4b67f12"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a9b8b018898ba345156ecca65f4b67f12">ConstantPool</a> ()</td></tr>
+<tr class="memdesc:a9b8b018898ba345156ecca65f4b67f12"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria um pool vazio (constant_pool_count = 0).  <br /></td></tr>
+<tr class="memitem:a593b68e7c7d3d7e5755a89872999dd2c" id="r_a593b68e7c7d3d7e5755a89872999dd2c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a593b68e7c7d3d7e5755a89872999dd2c">ler</a> (<a class="el" href="classjvm_1_1_leitor_bytes.html">LeitorBytes</a> &amp;leitor)</td></tr>
+<tr class="memdesc:a593b68e7c7d3d7e5755a89872999dd2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê constant_pool_count e todas as entradas.  <br /></td></tr>
+<tr class="memitem:a06c02ea4a4700d7a644c5b90a197020b" id="r_a06c02ea4a4700d7a644c5b90a197020b"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#a06c02ea4a4700d7a644c5b90a197020b">count</a> () const</td></tr>
+<tr class="memdesc:a06c02ea4a4700d7a644c5b90a197020b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Valor de constant_pool_count lido do arquivo.  <br /></td></tr>
+<tr class="memitem:a2ed3cbc0310135bd80a249b9b33ae046" id="r_a2ed3cbc0310135bd80a249b9b33ae046"><td class="memItemLeft">const <a class="el" href="structjvm_1_1_cp_info.html">CpInfo</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a2ed3cbc0310135bd80a249b9b33ae046">entrada</a> (<a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> indice) const</td></tr>
+<tr class="memdesc:a2ed3cbc0310135bd80a249b9b33ae046"><td class="mdescLeft">&#160;</td><td class="mdescRight">Entrada com índice válido e utilizável.  <br /></td></tr>
+<tr class="memitem:a1a3e743375bf1298e3da54db25c9ac22" id="r_a1a3e743375bf1298e3da54db25c9ac22"><td class="memItemLeft">const <a class="el" href="structjvm_1_1_cp_info.html">CpInfo</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a1a3e743375bf1298e3da54db25c9ac22">entrada</a> (<a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> indice, <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> tag) const</td></tr>
+<tr class="memdesc:a1a3e743375bf1298e3da54db25c9ac22"><td class="mdescLeft">&#160;</td><td class="mdescRight">Entrada com índice válido e tag esperada.  <br /></td></tr>
+<tr class="memitem:a6dd361f9b4b21734fec358a4de8f49e1" id="r_a6dd361f9b4b21734fec358a4de8f49e1"><td class="memItemLeft">const <a class="el" href="structjvm_1_1_cp_info.html">CpInfo</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a6dd361f9b4b21734fec358a4de8f49e1">slot</a> (<a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> indice) const</td></tr>
+<tr class="memdesc:a6dd361f9b4b21734fec358a4de8f49e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Entrada crua de qualquer slot (inclusive o 0 e os de continuação).  <br /></td></tr>
+<tr class="memitem:adbb9c0e092ba6059fd1508205d192e4a" id="r_adbb9c0e092ba6059fd1508205d192e4a"><td class="memItemLeft">const std::string *&#160;</td><td class="memItemRight"><a class="el" href="#adbb9c0e092ba6059fd1508205d192e4a">textoUtf8</a> (<a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> indice) const</td></tr>
+<tr class="memdesc:adbb9c0e092ba6059fd1508205d192e4a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Texto (UTF-8 padrão, sem escapes) de um CONSTANT_Utf8.  <br /></td></tr>
+<tr class="memitem:a9be83746a9ea6b2c86fc7fe46e40a658" id="r_a9be83746a9ea6b2c86fc7fe46e40a658"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a9be83746a9ea6b2c86fc7fe46e40a658">resolverUtf8</a> (<a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> indice) const</td></tr>
+<tr class="memdesc:a9be83746a9ea6b2c86fc7fe46e40a658"><td class="mdescLeft">&#160;</td><td class="mdescRight">Texto de um Utf8, escapado, pronto para exibição.  <br /></td></tr>
+<tr class="memitem:a5a67c692e17f376ee6b43ace0aa3b05c" id="r_a5a67c692e17f376ee6b43ace0aa3b05c"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a5a67c692e17f376ee6b43ace0aa3b05c">resolverClasse</a> (<a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> indice) const</td></tr>
+<tr class="memdesc:a5a67c692e17f376ee6b43ace0aa3b05c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nome de uma classe a partir de um CONSTANT_Class.  <br /></td></tr>
+<tr class="memitem:a4cace3cd2417c7cb90bbe874c30c255a" id="r_a4cace3cd2417c7cb90bbe874c30c255a"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a4cace3cd2417c7cb90bbe874c30c255a">resolverNomeETipo</a> (<a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> indice) const</td></tr>
+<tr class="memdesc:a4cace3cd2417c7cb90bbe874c30c255a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Texto "nome : descritor" de um CONSTANT_NameAndType.  <br /></td></tr>
+<tr class="memitem:ac709e38563ee3fb419e6558d5312120a" id="r_ac709e38563ee3fb419e6558d5312120a"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#ac709e38563ee3fb419e6558d5312120a">resolverMembro</a> (<a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> indice) const</td></tr>
+<tr class="memdesc:ac709e38563ee3fb419e6558d5312120a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Texto "Classe.nome : descritor" de um Fieldref/Methodref/InterfaceMethodref.  <br /></td></tr>
+<tr class="memitem:a9849977919d6367735a88467b1dc6f1f" id="r_a9849977919d6367735a88467b1dc6f1f"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a9849977919d6367735a88467b1dc6f1f">resolver</a> (<a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> indice) const</td></tr>
+<tr class="memdesc:a9849977919d6367735a88467b1dc6f1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Valor "representado" por qualquer entrada, no estilo do jclasslib.  <br /></td></tr>
+<tr class="memitem:a9b7c468ed030bcf09a127b1d8acd3712" id="r_a9b7c468ed030bcf09a127b1d8acd3712"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a9b7c468ed030bcf09a127b1d8acd3712">referencia</a> (<a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> indice) const</td></tr>
+<tr class="memdesc:a9b7c468ed030bcf09a127b1d8acd3712"><td class="mdescLeft">&#160;</td><td class="mdescRight">Referência ao pool no formato do jclasslib: "#N &lt;valor&gt;".  <br /></td></tr>
+<tr class="memitem:ab131fecbd84337a2786a2a30dbbd5794" id="r_ab131fecbd84337a2786a2a30dbbd5794"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#ab131fecbd84337a2786a2a30dbbd5794">referencia</a> (<a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> indice, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> tagsAceitas) const</td></tr>
+<tr class="memdesc:ab131fecbd84337a2786a2a30dbbd5794"><td class="mdescLeft">&#160;</td><td class="mdescRight">Referência ao pool conferindo a tag: "#N &lt;valor&gt;".  <br /></td></tr>
+<tr class="memitem:a321ed59766509782ed33e92eca4eb9f5" id="r_a321ed59766509782ed33e92eca4eb9f5"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a321ed59766509782ed33e92eca4eb9f5">motivoIndiceInvalido</a> (<a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> indice) const</td></tr>
+<tr class="memdesc:a321ed59766509782ed33e92eca4eb9f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mensagem que descreve por que um índice não é utilizável.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Membros privados</h2></td></tr>
+<tr class="memitem:a3703d573d24c72b09769929d0d227773" id="r_a3703d573d24c72b09769929d0d227773"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a3703d573d24c72b09769929d0d227773">marcadorTipoErrado</a> (<a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> indice, const char *esperado) const</td></tr>
+<tr class="memdesc:a3703d573d24c72b09769929d0d227773"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marcador de erro para um índice com tag diferente da esperada.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
+Membros privados estáticos</h2></td></tr>
+<tr class="memitem:a040980070f7b5fd67b6e7807d8280e2a" id="r_a040980070f7b5fd67b6e7807d8280e2a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a040980070f7b5fd67b6e7807d8280e2a">lerEntrada</a> (<a class="el" href="classjvm_1_1_leitor_bytes.html">LeitorBytes</a> &amp;leitor, <a class="el" href="structjvm_1_1_cp_info.html">CpInfo</a> &amp;e)</td></tr>
+<tr class="memdesc:a040980070f7b5fd67b6e7807d8280e2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê os campos de uma entrada cuja tag já foi lida.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Atributos Privados</h2></td></tr>
+<tr class="memitem:a283d4f03f2754c9b94f3f2d03f9b1267" id="r_a283d4f03f2754c9b94f3f2d03f9b1267"><td class="memItemLeft">std::vector&lt; <a class="el" href="structjvm_1_1_cp_info.html">CpInfo</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a283d4f03f2754c9b94f3f2d03f9b1267">entradas_</a></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Constant pool de um arquivo .class, indexado de 1 a constant_pool_count - 1. </p>
+<p>Guarda as entradas num vetor com constant_pool_count posições (a posição 0 não é usada). As funções resolverXxx() devolvem textos prontos para exibição e nunca falham: índices inválidos (0, fora do intervalo, slot de continuação ou tag errada) viram marcadores como <span class="tt">&lt;indice invalido #N&gt;</span>. As funções que devolvem ponteiros (<a class="el" href="#a2ed3cbc0310135bd80a249b9b33ae046" title="Entrada com índice válido e utilizável.">entrada()</a>, <a class="el" href="#adbb9c0e092ba6059fd1508205d192e4a" title="Texto (UTF-8 padrão, sem escapes) de um CONSTANT_Utf8.">textoUtf8()</a>) devolvem nullptr nos mesmos casos e servem ao interpretador. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8hpp_source.html#l00146">146</a> do arquivo <a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>.</p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Construtores e Destrutores</h2>
+<a id="a9b8b018898ba345156ecca65f4b67f12" name="a9b8b018898ba345156ecca65f4b67f12"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b8b018898ba345156ecca65f4b67f12">&#9670;&#160;</a></span>ConstantPool()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">jvm::ConstantPool::ConstantPool </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cria um pool vazio (constant_pool_count = 0). </p>
+<p>Estado válido antes de <a class="el" href="#a593b68e7c7d3d7e5755a89872999dd2c" title="Lê constant_pool_count e todas as entradas.">ler()</a>; todas as consultas devolvem "inválido". </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00101">101</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentação das funções</h2>
+<a id="a593b68e7c7d3d7e5755a89872999dd2c" name="a593b68e7c7d3d7e5755a89872999dd2c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a593b68e7c7d3d7e5755a89872999dd2c">&#9670;&#160;</a></span>ler()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::ConstantPool::ler </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classjvm_1_1_leitor_bytes.html">LeitorBytes</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>leitor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lê constant_pool_count e todas as entradas. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">leitor</td><td>leitor posicionado em constant_pool_count; avança até depois do pool.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Algoritmo:</p><ol type="1">
+<li>lê constant_pool_count (<a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09" title="Inteiro sem sinal de 2 bytes, lido em big-endian (notação da JVMS).">u2</a>), que deve ser &gt;= 1;</li>
+<li>confere que restam pelo menos 3 bytes por entrada (menor entrada possível) antes de alocar;</li>
+<li>para i = 1 .. count - 1 lê a tag e os campos da tag (<a class="el" href="#a040980070f7b5fd67b6e7807d8280e2a" title="Lê os campos de uma entrada cuja tag já foi lida.">lerEntrada()</a>); Long e Double ocupam também o índice i + 1, marcado como continuação;</li>
+<li>tags desconhecidas e Long/Double no último índice geram erro de formato. <dl class="exception"><dt>Exceções</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classjvm_1_1_class_format_error.html" title="Erro de formato do arquivo .class (arquivo truncado, corrompido ou inválido).">ClassFormatError</a></td><td>se o pool estiver truncado ou tiver tag inválida. </td></tr>
+  </table>
+  </dd>
+</dl>
+</li>
+</ol>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00158">158</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="tipos_8cpp_source.html#l00018">jvm::ClassFormatError::ClassFormatError()</a>, <a class="el" href="constant__pool_8hpp_source.html#l00026">jvm::CONSTANT_Double</a>, <a class="el" href="constant__pool_8hpp_source.html#l00025">jvm::CONSTANT_Long</a>, <a class="el" href="tipos_8cpp_source.html#l00027">jvm::ClassFormatError::descricao()</a>, <a class="el" href="constant__pool_8hpp_source.html#l00305">entradas_</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00026">jvm::LeitorBytes::exigirContagem()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00103">lerEntrada()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00041">jvm::LeitorBytes::lerU1()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00048">jvm::LeitorBytes::lerU2()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00067">jvm::nomeEstruturaTag()</a>, <a class="el" href="tipos_8cpp_source.html#l00023">jvm::ClassFormatError::offset()</a>, <a class="el" href="constant__pool_8hpp_source.html#l00061">jvm::CpInfo::offset</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00084">jvm::LeitorBytes::offsetAbsoluto()</a>, <a class="el" href="constant__pool_8hpp_source.html#l00059">jvm::CpInfo::tag</a> e <a class="el" href="formatacao_8cpp_source.html#l00099">jvm::texto()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="class__file_8cpp_source.html#l00107">jvm::parseClassFile()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a593b68e7c7d3d7e5755a89872999dd2c_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a593b68e7c7d3d7e5755a89872999dd2c_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a06c02ea4a4700d7a644c5b90a197020b" name="a06c02ea4a4700d7a644c5b90a197020b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a06c02ea4a4700d7a644c5b90a197020b">&#9670;&#160;</a></span>count()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::ConstantPool::count </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Valor de constant_pool_count lido do arquivo. </p>
+<dl class="section return"><dt>Retorna</dt><dd>o número de entradas + 1 (0 se o pool ainda não foi lido).</dd></dl>
+<p>É o tamanho do vetor interno. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00192">192</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="constant__pool_8hpp_source.html#l00305">entradas_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="exibidor_8cpp_source.html#l00320">jvm::exibirConstantPool()</a> e <a class="el" href="exibidor_8cpp_source.html#l00173">jvm::exibirInformacoesGerais()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a06c02ea4a4700d7a644c5b90a197020b_icgraph.svg" width="100%" height="402"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a2ed3cbc0310135bd80a249b9b33ae046" name="a2ed3cbc0310135bd80a249b9b33ae046"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ed3cbc0310135bd80a249b9b33ae046">&#9670;&#160;</a></span>entrada() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="structjvm_1_1_cp_info.html">CpInfo</a> * jvm::ConstantPool::entrada </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a></td>          <td class="paramname"><span class="paramname"><em>indice</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Entrada com índice válido e utilizável. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">indice</td><td>índice no pool. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>ponteiro para a entrada, ou nullptr se indice == 0, indice &gt;= <a class="el" href="#a06c02ea4a4700d7a644c5b90a197020b" title="Valor de constant_pool_count lido do arquivo.">count()</a> ou se o índice é o slot de continuação de um Long/Double.</dd></dl>
+<p>Nunca acessa o vetor fora dos limites. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00203">203</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="constant__pool_8hpp_source.html#l00060">jvm::CpInfo::continuacao</a>, <a class="el" href="constant__pool_8hpp_source.html#l00305">entradas_</a>, <a class="el" href="constant__pool_8hpp_source.html#l00059">jvm::CpInfo::tag</a> e <a class="el" href="constant__pool_8hpp_source.html#l00021">jvm::TAG_INVALIDA</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00448">jvm::Interpretador::aplicarConstantValues()</a>, <a class="el" href="interpretador_8cpp_source.html#l00587">jvm::Interpretador::carregarConstante()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00214">entrada()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00240">marcadorTipoErrado()</a>, <a class="el" href="interpretador_8cpp_source.html#l00438">jvm::Interpretador::nomeClasseCp()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00156">jvm::nomeClasseExato()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00325">referencia()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00286">resolver()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00256">resolverClasse()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00272">resolverMembro()</a>, <a class="el" href="interpretador_8cpp_source.html#l00648">jvm::resolverMembro()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00264">resolverNomeETipo()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00248">resolverUtf8()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00222">textoUtf8()</a> e <a class="el" href="interpretador_8cpp_source.html#l00287">jvm::Interpretador::tratarExcecao()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a2ed3cbc0310135bd80a249b9b33ae046_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a1a3e743375bf1298e3da54db25c9ac22" name="a1a3e743375bf1298e3da54db25c9ac22"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a3e743375bf1298e3da54db25c9ac22">&#9670;&#160;</a></span>entrada() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="structjvm_1_1_cp_info.html">CpInfo</a> * jvm::ConstantPool::entrada </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a></td>          <td class="paramname"><span class="paramname"><em>indice</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a></td>          <td class="paramname"><span class="paramname"><em>tag</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Entrada com índice válido e tag esperada. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">indice</td><td>índice no pool. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">tag</td><td>tag esperada. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>ponteiro para a entrada, ou nullptr se o índice for inválido ou a tag diferente.</dd></dl>
+<p>Chama entrada(u2) e compara a tag. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00214">214</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="constant__pool_8cpp_source.html#l00203">entrada()</a> e <a class="el" href="constant__pool_8hpp_source.html#l00059">jvm::CpInfo::tag</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a1a3e743375bf1298e3da54db25c9ac22_cgraph.svg" width="334" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a6dd361f9b4b21734fec358a4de8f49e1" name="a6dd361f9b4b21734fec358a4de8f49e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6dd361f9b4b21734fec358a4de8f49e1">&#9670;&#160;</a></span>slot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="structjvm_1_1_cp_info.html">CpInfo</a> * jvm::ConstantPool::slot </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a></td>          <td class="paramname"><span class="paramname"><em>indice</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Entrada crua de qualquer slot (inclusive o 0 e os de continuação). </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">indice</td><td>índice no pool. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>ponteiro para a entrada, ou nullptr se indice &gt;= <a class="el" href="#a06c02ea4a4700d7a644c5b90a197020b" title="Valor de constant_pool_count lido do arquivo.">count()</a>.</dd></dl>
+<p>Usada pelo exibidor para mostrar também os slots inutilizáveis. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00196">196</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="constant__pool_8hpp_source.html#l00305">entradas_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a6dd361f9b4b21734fec358a4de8f49e1_icgraph.svg" width="100%" height="402"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="adbb9c0e092ba6059fd1508205d192e4a" name="adbb9c0e092ba6059fd1508205d192e4a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adbb9c0e092ba6059fd1508205d192e4a">&#9670;&#160;</a></span>textoUtf8()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::string * jvm::ConstantPool::textoUtf8 </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a></td>          <td class="paramname"><span class="paramname"><em>indice</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Texto (UTF-8 padrão, sem escapes) de um CONSTANT_Utf8. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">indice</td><td>índice no pool. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>ponteiro para o texto, ou nullptr se o índice não for um Utf8 válido.</dd></dl>
+<p>Pensada para o interpretador, que precisa do texto exato (sem escapes). </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00222">222</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="constant__pool_8hpp_source.html#l00022">jvm::CONSTANT_Utf8</a>, <a class="el" href="constant__pool_8cpp_source.html#l00203">entrada()</a> e <a class="el" href="constant__pool_8hpp_source.html#l00074">jvm::CpInfo::utf8Texto</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00448">jvm::Interpretador::aplicarConstantValues()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00419">jvm::AreaMetodos::buscarCampo()</a>, <a class="el" href="class__file_8cpp_source.html#l00049">jvm::buscarMembro()</a>, <a class="el" href="interpretador_8cpp_source.html#l00587">jvm::Interpretador::carregarConstante()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00488">jvm::AreaMetodos::descritorMetodo()</a>, <a class="el" href="atributos_8cpp_source.html#l00385">jvm::lerAtributos()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00375">jvm::metodoDeclarado()</a>, <a class="el" href="interpretador_8cpp_source.html#l00438">jvm::Interpretador::nomeClasseCp()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00156">jvm::nomeClasseExato()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00476">jvm::AreaMetodos::nomeMetodo()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00280">jvm::AreaMetodos::preparar()</a>, <a class="el" href="interpretador_8cpp_source.html#l00648">jvm::resolverMembro()</a> e <a class="el" href="interpretador_8cpp_source.html#l00287">jvm::Interpretador::tratarExcecao()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_adbb9c0e092ba6059fd1508205d192e4a_cgraph.svg" width="334" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_adbb9c0e092ba6059fd1508205d192e4a_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a9be83746a9ea6b2c86fc7fe46e40a658" name="a9be83746a9ea6b2c86fc7fe46e40a658"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9be83746a9ea6b2c86fc7fe46e40a658">&#9670;&#160;</a></span>resolverUtf8()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string jvm::ConstantPool::resolverUtf8 </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a></td>          <td class="paramname"><span class="paramname"><em>indice</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Texto de um Utf8, escapado, pronto para exibição. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">indice</td><td>índice no pool. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>o texto, ou um marcador <span class="tt">&lt;indice invalido #N&gt;</span> / <span class="tt">&lt;#N nao e Utf8 ...&gt;</span>.</dd></dl>
+<p>Aplica <a class="el" href="namespacejvm.html#a003bc1defaef5c49f906f0660e181615" title="Escapa caracteres de controle de um texto UTF-8 para exibição.">escaparTexto()</a> ao texto decodificado. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00248">248</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="constant__pool_8hpp_source.html#l00022">jvm::CONSTANT_Utf8</a>, <a class="el" href="constant__pool_8cpp_source.html#l00203">entrada()</a>, <a class="el" href="formatacao_8cpp_source.html#l00130">jvm::escaparTexto()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00240">marcadorTipoErrado()</a> e <a class="el" href="constant__pool_8hpp_source.html#l00074">jvm::CpInfo::utf8Texto</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00781">jvm::exibirMembros()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00286">resolver()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00256">resolverClasse()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00272">resolverMembro()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00264">resolverNomeETipo()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a9be83746a9ea6b2c86fc7fe46e40a658_cgraph.svg" width="651" height="250"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a9be83746a9ea6b2c86fc7fe46e40a658_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a5a67c692e17f376ee6b43ace0aa3b05c" name="a5a67c692e17f376ee6b43ace0aa3b05c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5a67c692e17f376ee6b43ace0aa3b05c">&#9670;&#160;</a></span>resolverClasse()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string jvm::ConstantPool::resolverClasse </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a></td>          <td class="paramname"><span class="paramname"><em>indice</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Nome de uma classe a partir de um CONSTANT_Class. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">indice</td><td>índice de um CONSTANT_Class. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>o nome interno (por exemplo "java/lang/Object") ou um marcador de erro.</dd></dl>
+<p>Confere a tag Class e resolve name_index com <a class="el" href="#a9be83746a9ea6b2c86fc7fe46e40a658" title="Texto de um Utf8, escapado, pronto para exibição.">resolverUtf8()</a>. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00256">256</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="constant__pool_8hpp_source.html#l00027">jvm::CONSTANT_Class</a>, <a class="el" href="constant__pool_8cpp_source.html#l00203">entrada()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00240">marcadorTipoErrado()</a>, <a class="el" href="constant__pool_8hpp_source.html#l00062">jvm::CpInfo::nameIndex</a> e <a class="el" href="constant__pool_8cpp_source.html#l00248">resolverUtf8()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="class__file_8cpp_source.html#l00027">jvm::ClassFile::nomeClasse()</a>, <a class="el" href="class__file_8cpp_source.html#l00033">jvm::ClassFile::nomeSuperclasse()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00286">resolver()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00272">resolverMembro()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a5a67c692e17f376ee6b43ace0aa3b05c_cgraph.svg" width="100%" height="461"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a5a67c692e17f376ee6b43ace0aa3b05c_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a4cace3cd2417c7cb90bbe874c30c255a" name="a4cace3cd2417c7cb90bbe874c30c255a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4cace3cd2417c7cb90bbe874c30c255a">&#9670;&#160;</a></span>resolverNomeETipo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string jvm::ConstantPool::resolverNomeETipo </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a></td>          <td class="paramname"><span class="paramname"><em>indice</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Texto "nome : descritor" de um CONSTANT_NameAndType. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">indice</td><td>índice de um CONSTANT_NameAndType. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>por exemplo <span class="tt">"\&lt;init\&gt; : ()V"</span> ou um marcador de erro.</dd></dl>
+<p>Confere a tag e resolve name_index e descriptor_index. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00264">264</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="constant__pool_8hpp_source.html#l00032">jvm::CONSTANT_NameAndType</a>, <a class="el" href="constant__pool_8hpp_source.html#l00066">jvm::CpInfo::descriptorIndex</a>, <a class="el" href="constant__pool_8cpp_source.html#l00203">entrada()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00240">marcadorTipoErrado()</a>, <a class="el" href="constant__pool_8hpp_source.html#l00062">jvm::CpInfo::nameIndex</a> e <a class="el" href="constant__pool_8cpp_source.html#l00248">resolverUtf8()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="constant__pool_8cpp_source.html#l00286">resolver()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a4cace3cd2417c7cb90bbe874c30c255a_cgraph.svg" width="100%" height="461"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a4cace3cd2417c7cb90bbe874c30c255a_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="ac709e38563ee3fb419e6558d5312120a" name="ac709e38563ee3fb419e6558d5312120a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac709e38563ee3fb419e6558d5312120a">&#9670;&#160;</a></span>resolverMembro()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string jvm::ConstantPool::resolverMembro </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a></td>          <td class="paramname"><span class="paramname"><em>indice</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Texto "Classe.nome : descritor" de um Fieldref/Methodref/InterfaceMethodref. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">indice</td><td>índice da referência. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>por exemplo "java/io/PrintStream.println : (I)V" ou um marcador de erro.</dd></dl>
+<p>Confere se a tag é de referência a membro e resolve class_index (<a class="el" href="#a5a67c692e17f376ee6b43ace0aa3b05c" title="Nome de uma classe a partir de um CONSTANT_Class.">resolverClasse()</a>) e name_and_type_index (<a class="el" href="#a4cace3cd2417c7cb90bbe874c30c255a" title="Texto &quot;nome : descritor&quot; de um CONSTANT_NameAndType.">resolverNomeETipo()</a>). </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00272">272</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="constant__pool_8hpp_source.html#l00063">jvm::CpInfo::classIndex</a>, <a class="el" href="constant__pool_8hpp_source.html#l00029">jvm::CONSTANT_Fieldref</a>, <a class="el" href="constant__pool_8hpp_source.html#l00031">jvm::CONSTANT_InterfaceMethodref</a>, <a class="el" href="constant__pool_8hpp_source.html#l00030">jvm::CONSTANT_Methodref</a>, <a class="el" href="constant__pool_8hpp_source.html#l00032">jvm::CONSTANT_NameAndType</a>, <a class="el" href="constant__pool_8hpp_source.html#l00066">jvm::CpInfo::descriptorIndex</a>, <a class="el" href="constant__pool_8cpp_source.html#l00203">entrada()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00240">marcadorTipoErrado()</a>, <a class="el" href="constant__pool_8hpp_source.html#l00064">jvm::CpInfo::nameAndTypeIndex</a>, <a class="el" href="constant__pool_8hpp_source.html#l00062">jvm::CpInfo::nameIndex</a>, <a class="el" href="constant__pool_8cpp_source.html#l00256">resolverClasse()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00248">resolverUtf8()</a> e <a class="el" href="constant__pool_8hpp_source.html#l00059">jvm::CpInfo::tag</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="constant__pool_8cpp_source.html#l00286">resolver()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_ac709e38563ee3fb419e6558d5312120a_cgraph.svg" width="100%" height="506"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_ac709e38563ee3fb419e6558d5312120a_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a9849977919d6367735a88467b1dc6f1f" name="a9849977919d6367735a88467b1dc6f1f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9849977919d6367735a88467b1dc6f1f">&#9670;&#160;</a></span>resolver()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string jvm::ConstantPool::resolver </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a></td>          <td class="paramname"><span class="paramname"><em>indice</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Valor "representado" por qualquer entrada, no estilo do jclasslib. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">indice</td><td>índice no pool. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Utf8: o texto; Integer/Long: o número; Float/Double: o número no formato do Java; Class: o nome; String: o texto; referências: "Classe.nome : desc"; NameAndType: "nome : desc"; MethodHandle: "REF_xxx Classe.nome : desc"; MethodType: o descritor; InvokeDynamic: "bootstrap #k nome : desc". Índices inválidos viram marcadores.</dd></dl>
+<p>Cada caso resolve só índices do tipo esperado (por exemplo, um MethodHandle só segue para Fieldref/Methodref/InterfaceMethodref). Por isso não há recursão infinita mesmo com um pool malicioso que tenha ciclos. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00286">286</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="constant__pool_8hpp_source.html#l00067">jvm::CpInfo::bootstrapMethodAttrIndex</a>, <a class="el" href="constant__pool_8hpp_source.html#l00027">jvm::CONSTANT_Class</a>, <a class="el" href="constant__pool_8hpp_source.html#l00026">jvm::CONSTANT_Double</a>, <a class="el" href="constant__pool_8hpp_source.html#l00029">jvm::CONSTANT_Fieldref</a>, <a class="el" href="constant__pool_8hpp_source.html#l00024">jvm::CONSTANT_Float</a>, <a class="el" href="constant__pool_8hpp_source.html#l00023">jvm::CONSTANT_Integer</a>, <a class="el" href="constant__pool_8hpp_source.html#l00031">jvm::CONSTANT_InterfaceMethodref</a>, <a class="el" href="constant__pool_8hpp_source.html#l00035">jvm::CONSTANT_InvokeDynamic</a>, <a class="el" href="constant__pool_8hpp_source.html#l00025">jvm::CONSTANT_Long</a>, <a class="el" href="constant__pool_8hpp_source.html#l00033">jvm::CONSTANT_MethodHandle</a>, <a class="el" href="constant__pool_8hpp_source.html#l00030">jvm::CONSTANT_Methodref</a>, <a class="el" href="constant__pool_8hpp_source.html#l00034">jvm::CONSTANT_MethodType</a>, <a class="el" href="constant__pool_8hpp_source.html#l00032">jvm::CONSTANT_NameAndType</a>, <a class="el" href="constant__pool_8hpp_source.html#l00028">jvm::CONSTANT_String</a>, <a class="el" href="constant__pool_8hpp_source.html#l00022">jvm::CONSTANT_Utf8</a>, <a class="el" href="constant__pool_8hpp_source.html#l00066">jvm::CpInfo::descriptorIndex</a>, <a class="el" href="constant__pool_8cpp_source.html#l00203">entrada()</a>, <a class="el" href="numeros__java_8cpp_source.html#l00241">jvm::formatarDoubleJava()</a>, <a class="el" href="numeros__java_8cpp_source.html#l00237">jvm::formatarFloatJava()</a>, <a class="el" href="numeros__java_8cpp_source.html#l00042">jvm::formatarLong()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00227">motivoIndiceInvalido()</a>, <a class="el" href="constant__pool_8hpp_source.html#l00064">jvm::CpInfo::nameAndTypeIndex</a>, <a class="el" href="constant__pool_8cpp_source.html#l00089">jvm::nomeReferenceKind()</a>, <a class="el" href="constant__pool_8hpp_source.html#l00069">jvm::CpInfo::referenceIndex</a>, <a class="el" href="constant__pool_8hpp_source.html#l00068">jvm::CpInfo::referenceKind</a>, <a class="el" href="constant__pool_8cpp_source.html#l00256">resolverClasse()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00272">resolverMembro()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00264">resolverNomeETipo()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00248">resolverUtf8()</a>, <a class="el" href="constant__pool_8hpp_source.html#l00065">jvm::CpInfo::stringIndex</a>, <a class="el" href="constant__pool_8hpp_source.html#l00059">jvm::CpInfo::tag</a>, <a class="el" href="formatacao_8cpp_source.html#l00099">jvm::texto()</a>, <a class="el" href="formatacao_8cpp_source.html#l00105">jvm::textoComSinal()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00042">jvm::CpInfo::valorDouble()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00034">jvm::CpInfo::valorFloat()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00030">jvm::CpInfo::valorInteger()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00038">jvm::CpInfo::valorLong()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="constant__pool_8cpp_source.html#l00314">referencia()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a9849977919d6367735a88467b1dc6f1f_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a9849977919d6367735a88467b1dc6f1f_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a9b7c468ed030bcf09a127b1d8acd3712" name="a9b7c468ed030bcf09a127b1d8acd3712"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b7c468ed030bcf09a127b1d8acd3712">&#9670;&#160;</a></span>referencia() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string jvm::ConstantPool::referencia </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a></td>          <td class="paramname"><span class="paramname"><em>indice</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Referência ao pool no formato do jclasslib: "#N &lt;valor&gt;". </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">indice</td><td>índice no pool. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>"#N &lt;valor&gt;" (valor de <a class="el" href="#a9849977919d6367735a88467b1dc6f1f" title="Valor &quot;representado&quot; por qualquer entrada, no estilo do jclasslib.">resolver()</a>), ou "#N &lt;indice invalido&gt;" etc.</dd></dl>
+<p>Não confere a tag; para isso use referencia(u2, u4). </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00314">314</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="constant__pool_8hpp_source.html#l00305">entradas_</a>, <a class="el" href="constant__pool_8cpp_source.html#l00286">resolver()</a>, <a class="el" href="constant__pool_8hpp_source.html#l00021">jvm::TAG_INVALIDA</a> e <a class="el" href="formatacao_8cpp_source.html#l00099">jvm::texto()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="exibidor_8cpp_source.html#l00363">jvm::descreverTipoVerificacao()</a>, <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a>, <a class="el" href="exibidor_8cpp_source.html#l00241">jvm::exibirEntradaPool()</a>, <a class="el" href="exibidor_8cpp_source.html#l00173">jvm::exibirInformacoesGerais()</a>, <a class="el" href="exibidor_8cpp_source.html#l00340">jvm::exibirInterfaces()</a>, <a class="el" href="exibidor_8cpp_source.html#l00781">jvm::exibirMembros()</a>, <a class="el" href="exibidor_8cpp_source.html#l00537">jvm::exibirTabelaVariaveis()</a>, <a class="el" href="desmontador_8cpp_source.html#l00265">jvm::formatarInstrucao()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00325">referencia()</a> e <a class="el" href="exibidor_8cpp_source.html#l00130">jvm::referenciaOpcional()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a9b7c468ed030bcf09a127b1d8acd3712_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a9b7c468ed030bcf09a127b1d8acd3712_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="ab131fecbd84337a2786a2a30dbbd5794" name="ab131fecbd84337a2786a2a30dbbd5794"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab131fecbd84337a2786a2a30dbbd5794">&#9670;&#160;</a></span>referencia() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string jvm::ConstantPool::referencia </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a></td>          <td class="paramname"><span class="paramname"><em>indice</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a></td>          <td class="paramname"><span class="paramname"><em>tagsAceitas</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Referência ao pool conferindo a tag: "#N &lt;valor&gt;". </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">indice</td><td>índice no pool. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">tagsAceitas</td><td>conjunto de tags aceitas (OU de <a class="el" href="namespacejvm.html#aadce278e0611fc97cd01a87a2d00e4b4" title="Máscara de bit de uma tag, para montar conjuntos de tags aceitas.">bitTag()</a>). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>"#N &lt;valor&gt;" e, se a tag não for uma das aceitas, o sufixo " [tipo inesperado: CONSTANT_Xxx]".</dd></dl>
+<p>Mostra o valor mesmo com tag errada (é mais informativo) e só acrescenta o aviso. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00325">325</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="constant__pool_8hpp_source.html#l00045">jvm::bitTag()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00203">entrada()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00067">jvm::nomeEstruturaTag()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00314">referencia()</a> e <a class="el" href="constant__pool_8hpp_source.html#l00059">jvm::CpInfo::tag</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_ab131fecbd84337a2786a2a30dbbd5794_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a321ed59766509782ed33e92eca4eb9f5" name="a321ed59766509782ed33e92eca4eb9f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a321ed59766509782ed33e92eca4eb9f5">&#9670;&#160;</a></span>motivoIndiceInvalido()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string jvm::ConstantPool::motivoIndiceInvalido </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a></td>          <td class="paramname"><span class="paramname"><em>indice</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Mensagem que descreve por que um índice não é utilizável. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">indice</td><td>índice no pool. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>texto vazio se o índice é válido; senão "indice invalido #N" ou "indice invalido #N (slot de continuacao de long/double)".</dd></dl>
+<p>Base dos marcadores usados pelas funções resolverXxx(). </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00227">227</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="constant__pool_8hpp_source.html#l00305">entradas_</a>, <a class="el" href="constant__pool_8hpp_source.html#l00021">jvm::TAG_INVALIDA</a> e <a class="el" href="formatacao_8cpp_source.html#l00099">jvm::texto()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="constant__pool_8cpp_source.html#l00240">marcadorTipoErrado()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00286">resolver()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a321ed59766509782ed33e92eca4eb9f5_cgraph.svg" width="279" height="70"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a321ed59766509782ed33e92eca4eb9f5_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a040980070f7b5fd67b6e7807d8280e2a" name="a040980070f7b5fd67b6e7807d8280e2a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a040980070f7b5fd67b6e7807d8280e2a">&#9670;&#160;</a></span>lerEntrada()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::ConstantPool::lerEntrada </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classjvm_1_1_leitor_bytes.html">LeitorBytes</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>leitor</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structjvm_1_1_cp_info.html">CpInfo</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>e</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Lê os campos de uma entrada cuja tag já foi lida. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">leitor</td><td>leitor posicionado logo depois do byte da tag. </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">e</td><td>entrada a preencher (tag e offset já definidos).</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Um switch por tag lê os campos na ordem da JVMS 4.4. Utf8 lê length e os bytes e os decodifica com <a class="el" href="namespacejvm.html#aac31adad45d60f9cf9a1fef5f9c31ddb" title="Converte UTF-8 modificado diretamente para UTF-8 padrão.">utf8ModificadoParaUtf8()</a>. Uma tag fora da tabela 4.4-A (inclusive 2, 13, 14 e 17) é erro de formato. </p><dl class="exception"><dt>Exceções</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classjvm_1_1_class_format_error.html" title="Erro de formato do arquivo .class (arquivo truncado, corrompido ou inválido).">ClassFormatError</a></td><td>se a tag for desconhecida ou faltarem bytes. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00103">103</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="constant__pool_8hpp_source.html#l00067">jvm::CpInfo::bootstrapMethodAttrIndex</a>, <a class="el" href="constant__pool_8hpp_source.html#l00070">jvm::CpInfo::bytes</a>, <a class="el" href="tipos_8cpp_source.html#l00018">jvm::ClassFormatError::ClassFormatError()</a>, <a class="el" href="constant__pool_8hpp_source.html#l00063">jvm::CpInfo::classIndex</a>, <a class="el" href="constant__pool_8hpp_source.html#l00027">jvm::CONSTANT_Class</a>, <a class="el" href="constant__pool_8hpp_source.html#l00026">jvm::CONSTANT_Double</a>, <a class="el" href="constant__pool_8hpp_source.html#l00029">jvm::CONSTANT_Fieldref</a>, <a class="el" href="constant__pool_8hpp_source.html#l00024">jvm::CONSTANT_Float</a>, <a class="el" href="constant__pool_8hpp_source.html#l00023">jvm::CONSTANT_Integer</a>, <a class="el" href="constant__pool_8hpp_source.html#l00031">jvm::CONSTANT_InterfaceMethodref</a>, <a class="el" href="constant__pool_8hpp_source.html#l00035">jvm::CONSTANT_InvokeDynamic</a>, <a class="el" href="constant__pool_8hpp_source.html#l00025">jvm::CONSTANT_Long</a>, <a class="el" href="constant__pool_8hpp_source.html#l00033">jvm::CONSTANT_MethodHandle</a>, <a class="el" href="constant__pool_8hpp_source.html#l00030">jvm::CONSTANT_Methodref</a>, <a class="el" href="constant__pool_8hpp_source.html#l00034">jvm::CONSTANT_MethodType</a>, <a class="el" href="constant__pool_8hpp_source.html#l00032">jvm::CONSTANT_NameAndType</a>, <a class="el" href="constant__pool_8hpp_source.html#l00028">jvm::CONSTANT_String</a>, <a class="el" href="constant__pool_8hpp_source.html#l00022">jvm::CONSTANT_Utf8</a>, <a class="el" href="constant__pool_8hpp_source.html#l00066">jvm::CpInfo::descriptorIndex</a>, <a class="el" href="constant__pool_8hpp_source.html#l00071">jvm::CpInfo::highBytes</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00066">jvm::LeitorBytes::lerBytes()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00041">jvm::LeitorBytes::lerU1()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00048">jvm::LeitorBytes::lerU2()</a>, <a class="el" href="leitor__bytes_8cpp_source.html#l00056">jvm::LeitorBytes::lerU4()</a>, <a class="el" href="constant__pool_8hpp_source.html#l00072">jvm::CpInfo::lowBytes</a>, <a class="el" href="constant__pool_8hpp_source.html#l00064">jvm::CpInfo::nameAndTypeIndex</a>, <a class="el" href="constant__pool_8hpp_source.html#l00062">jvm::CpInfo::nameIndex</a>, <a class="el" href="constant__pool_8hpp_source.html#l00061">jvm::CpInfo::offset</a>, <a class="el" href="constant__pool_8hpp_source.html#l00069">jvm::CpInfo::referenceIndex</a>, <a class="el" href="constant__pool_8hpp_source.html#l00068">jvm::CpInfo::referenceKind</a>, <a class="el" href="constant__pool_8hpp_source.html#l00065">jvm::CpInfo::stringIndex</a>, <a class="el" href="constant__pool_8hpp_source.html#l00059">jvm::CpInfo::tag</a>, <a class="el" href="formatacao_8cpp_source.html#l00099">jvm::texto()</a>, <a class="el" href="constant__pool_8hpp_source.html#l00073">jvm::CpInfo::utf8Bytes</a>, <a class="el" href="utf8__modificado_8cpp_source.html#l00104">jvm::utf8ModificadoParaUtf8()</a>, <a class="el" href="constant__pool_8hpp_source.html#l00074">jvm::CpInfo::utf8Texto</a> e <a class="el" href="constant__pool_8hpp_source.html#l00075">jvm::CpInfo::utf8Valido</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="constant__pool_8cpp_source.html#l00158">ler()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a040980070f7b5fd67b6e7807d8280e2a_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a040980070f7b5fd67b6e7807d8280e2a_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a3703d573d24c72b09769929d0d227773" name="a3703d573d24c72b09769929d0d227773"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3703d573d24c72b09769929d0d227773">&#9670;&#160;</a></span>marcadorTipoErrado()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string jvm::ConstantPool::marcadorTipoErrado </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a></td>          <td class="paramname"><span class="paramname"><em>indice</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>esperado</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Marcador de erro para um índice com tag diferente da esperada. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">indice</td><td>índice consultado. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">esperado</td><td>nome curto do tipo esperado (por exemplo "Utf8"). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>por exemplo "&lt;#5 nao e Utf8 (e String)&gt;" ou "&lt;indice invalido #5&gt;".</dd></dl>
+<p>Usa <a class="el" href="#a321ed59766509782ed33e92eca4eb9f5" title="Mensagem que descreve por que um índice não é utilizável.">motivoIndiceInvalido()</a> quando o índice nem é utilizável. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8cpp_source.html#l00240">240</a> do arquivo <a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="constant__pool_8cpp_source.html#l00203">entrada()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00227">motivoIndiceInvalido()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00046">jvm::nomeCurtoTag()</a>, <a class="el" href="constant__pool_8hpp_source.html#l00059">jvm::CpInfo::tag</a> e <a class="el" href="formatacao_8cpp_source.html#l00099">jvm::texto()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="constant__pool_8cpp_source.html#l00256">resolverClasse()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00272">resolverMembro()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00264">resolverNomeETipo()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00248">resolverUtf8()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a3703d573d24c72b09769929d0d227773_cgraph.svg" width="466" height="246"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_constant_pool_a3703d573d24c72b09769929d0d227773_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Atributos</h2>
+<a id="a283d4f03f2754c9b94f3f2d03f9b1267" name="a283d4f03f2754c9b94f3f2d03f9b1267"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a283d4f03f2754c9b94f3f2d03f9b1267">&#9670;&#160;</a></span>entradas_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="structjvm_1_1_cp_info.html">CpInfo</a>&gt; jvm::ConstantPool::entradas_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Entradas; tamanho = constant_pool_count, posição 0 sem uso. </p>
+
+<p class="definition">Definição na linha <a class="el" href="constant__pool_8hpp_source.html#l00305">305</a> do arquivo <a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="constant__pool_8cpp_source.html#l00192">count()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00203">entrada()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00158">ler()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00227">motivoIndiceInvalido()</a>, <a class="el" href="constant__pool_8cpp_source.html#l00314">referencia()</a> e <a class="el" href="constant__pool_8cpp_source.html#l00196">slot()</a>.</p>
+
+</div>
+</div>
+<hr/>A documentação para essa classe foi gerada a partir dos seguintes arquivos:<ul>
+<li>include/<a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a></li>
+<li>src/<a class="el" href="constant__pool_8cpp_source.html">constant_pool.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacejvm.html">jvm</a></li><li class="navelem"><a href="classjvm_1_1_constant_pool.html">ConstantPool</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

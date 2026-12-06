@@ -1,0 +1,7 @@
+<map id="jvm::Lstore1" name="jvm::Lstore1">
+<area shape="rect" id="Node000001" title="lstore_1 (0x40): desempilha um valor do tipo long e grava na local 1." alt="" coords="60,155,153,181"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao_guarda_local_fixa.html" title="Base dos stores com índice fixo no opcode (xstore_0 a xstore_3)." alt="" coords="5,80,208,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,121,109,155,104,153,105,124"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="54,5,159,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="108,45,109,80,104,79,105,50"/>
+</map>

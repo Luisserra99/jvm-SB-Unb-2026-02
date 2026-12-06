@@ -1,0 +1,7 @@
+<map id="jvm::Frame::readS1" name="jvm::Frame::readS1">
+<area shape="rect" id="Node000001" title="Lê 1 byte com sinal e avança o pc." alt="" coords="202,31,338,57"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_bipush.html#a58e17d825c1c30b46f2f2039b546d335" title="Executa bipush." alt="" coords="5,5,154,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="184,33,154,31,154,26,189,32"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_iinc.html#abbf5ff383656da9b477cab575caec4d8" title="Executa o iinc." alt="" coords="15,56,144,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="184,55,145,63,144,58,189,55"/>
+</map>

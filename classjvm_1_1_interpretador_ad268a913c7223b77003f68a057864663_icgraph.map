@@ -1,0 +1,5 @@
+<map id="jvm::Interpretador::criarObjeto" name="jvm::Interpretador::criarObjeto">
+<area shape="rect" id="Node000001" title="new: cria um objeto da classe do CONSTANT_Class indice." alt="" coords="189,5,312,48"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_new.html#ac21f2bbcdf12bbd43dc93f38cec84dd0" title="Lê o índice da classe e delega a criação ao núcleo." alt="" coords="5,13,141,40"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="171,27,141,29,141,24,176,26"/>
+</map>

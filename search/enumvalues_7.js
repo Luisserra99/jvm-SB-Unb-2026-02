@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['iinc_0',['IINC',['../namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a7e6bdb393e15eb7d0880a8438debc0e2',1,'jvm']]],
+  ['instrucao_5fok_1',['INSTRUCAO_OK',['../namespacejvm.html#a138303acdea83259797f28f8df586164aea45f499d0d6ed5fe0bc98705c52e714',1,'jvm']]],
+  ['instrucao_5fopcode_5finvalido_2',['INSTRUCAO_OPCODE_INVALIDO',['../namespacejvm.html#a138303acdea83259797f28f8df586164aef0e0f0069cd2541095a597500eb378f',1,'jvm']]],
+  ['instrucao_5fswitch_5finvalido_3',['INSTRUCAO_SWITCH_INVALIDO',['../namespacejvm.html#a138303acdea83259797f28f8df586164aab162e77235d038ab6f205dd0b5b33ca',1,'jvm']]],
+  ['instrucao_5ftruncada_4',['INSTRUCAO_TRUNCADA',['../namespacejvm.html#a138303acdea83259797f28f8df586164ab0a95744bf3e3fcc4a9b1a3ecb5c35a1',1,'jvm']]],
+  ['instrucao_5fwide_5finvalido_5',['INSTRUCAO_WIDE_INVALIDO',['../namespacejvm.html#a138303acdea83259797f28f8df586164a26b170d8ce4d60c2120eb6b23fe23a7d',1,'jvm']]],
+  ['int_6',['INT',['../classjvm_1_1_value.html#a36e75b75c8460b0ab2c101e6ed8484f9a06e8448f49ce325941a34036409b5515',1,'jvm::Value']]],
+  ['invalid_7',['INVALID',['../namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861accc0377a8afbf50e7094f5c23a8af223',1,'jvm']]],
+  ['invoca_5fespecial_8',['INVOCA_ESPECIAL',['../namespacejvm.html#ae67151fd471eabd734c5acc08cbf3175ad3ca13bb1f799e728ca3b94f54b39ba5',1,'jvm']]],
+  ['invoca_5festatica_9',['INVOCA_ESTATICA',['../namespacejvm.html#ae67151fd471eabd734c5acc08cbf3175a9f0c4ab664e2adb76edf0b5c3c094013',1,'jvm']]],
+  ['invoca_5finterface_10',['INVOCA_INTERFACE',['../namespacejvm.html#ae67151fd471eabd734c5acc08cbf3175a81a91ab6ade79dd4aa035f66ae343690',1,'jvm']]],
+  ['invoca_5fvirtual_11',['INVOCA_VIRTUAL',['../namespacejvm.html#ae67151fd471eabd734c5acc08cbf3175a35ce946c5040b72e593f7f47dbe91a76',1,'jvm']]],
+  ['invokedynamic_12',['INVOKEDYNAMIC',['../namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861ad9f3bbf87a780c3ebdeed7324cf9c9c7',1,'jvm']]],
+  ['invokeinterface_13',['INVOKEINTERFACE',['../namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a8313d80ebc0b8f4f7c28022cf568d531',1,'jvm']]],
+  ['item_5fdouble_14',['ITEM_Double',['../namespacejvm.html#a8c0db04cdc3446ed2aa7693592e516b3a33175512829f622889cda18cdcb66f14',1,'jvm']]],
+  ['item_5ffloat_15',['ITEM_Float',['../namespacejvm.html#a8c0db04cdc3446ed2aa7693592e516b3a0b26de8fac771d598fdb4f5c9c6c33ab',1,'jvm']]],
+  ['item_5finteger_16',['ITEM_Integer',['../namespacejvm.html#a8c0db04cdc3446ed2aa7693592e516b3a9e49cf6847be5e6972d95408ebf5d63b',1,'jvm']]],
+  ['item_5flong_17',['ITEM_Long',['../namespacejvm.html#a8c0db04cdc3446ed2aa7693592e516b3aa55a1f1158be767f5dabe4a2f6fd96c5',1,'jvm']]],
+  ['item_5fnull_18',['ITEM_Null',['../namespacejvm.html#a8c0db04cdc3446ed2aa7693592e516b3a33b4f9e5a30018d17292a2210765e89f',1,'jvm']]],
+  ['item_5fobject_19',['ITEM_Object',['../namespacejvm.html#a8c0db04cdc3446ed2aa7693592e516b3ac199c38ab58bbd33392119bda47493f9',1,'jvm']]],
+  ['item_5ftop_20',['ITEM_Top',['../namespacejvm.html#a8c0db04cdc3446ed2aa7693592e516b3a2eddffd186d1eb0fa1f7edd5d3175d13',1,'jvm']]],
+  ['item_5funinitialized_21',['ITEM_Uninitialized',['../namespacejvm.html#a8c0db04cdc3446ed2aa7693592e516b3a4dc8f3a3390d97f445cae272481a9b33',1,'jvm']]],
+  ['item_5funinitializedthis_22',['ITEM_UninitializedThis',['../namespacejvm.html#a8c0db04cdc3446ed2aa7693592e516b3ab4275aa9db57034dbd91b9f62bd53794',1,'jvm']]]
+];

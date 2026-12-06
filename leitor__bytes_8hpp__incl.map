@@ -1,0 +1,16 @@
+<map id="include/leitor_bytes.hpp" name="include/leitor_bytes.hpp">
+<area shape="rect" id="Node000001" title="Leitor big&#45;endian com checagem de limites sobre um buffer em memória." alt="" coords="25,5,183,32"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,155,70,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,35,67,81,46,141,41,139,62,79,96,30"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="76,80,133,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="105,30,107,65,102,64,103,35"/>
+<area shape="rect" id="Node000004" href="$tipos_8hpp.html" title="Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto." alt="" coords="156,80,231,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="120,30,169,69,164,71,119,35"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="167,110,80,150,77,145,165,105"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="94,155,154,181"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="184,106,148,145,145,141,179,108"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="178,155,257,181"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="199,105,211,141,206,139,196,109"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="280,155,334,181"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="214,105,277,146,272,146,212,110"/>
+</map>

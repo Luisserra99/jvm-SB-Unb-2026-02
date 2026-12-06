@@ -1,0 +1,13 @@
+<map id="montarCaminho" name="montarCaminho">
+<area shape="rect" id="Node000001" title="Monta o caminho do arquivo a ler a partir do alvo e do classpath." alt="" coords="5,67,119,93"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="33,67,28,58,32,48,43,42,62,40,82,43,94,51,89,52,80,48,62,45,45,47,36,52,33,57,38,66"/>
+<area shape="rect" id="Node000002" href="$main_8cpp.html#a6e1c33fad9857ca0a98d315c0b89443d" title="Diz se um arquivo pode ser aberto para leitura." alt="" coords="179,29,279,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,65,166,56,161,58,120,70"/>
+<area shape="rect" id="Node000003" href="$main_8cpp.html#a532af4bad191338953e75a7cb0bef681" title="Converte um nome de classe (&quot;pacote.Classe&quot;) em caminho relativo (&quot;pacote/Classe.class&quot;)." alt="" coords="167,104,291,131"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="119,90,154,100,149,100,119,95"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="201,28,197,21,200,11,211,5,229,3,248,5,259,14,254,14,246,10,229,8,213,10,204,15,202,20,207,30"/>
+<area shape="poly" id="edge5_Node000003_Node000003" title=" " alt="" coords="202,102,197,95,200,86,211,80,229,77,248,80,259,89,254,88,246,85,229,83,213,85,204,89,202,95,206,105"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html#acf55d5127bac2db6f8452adcc5512c13" title="Diz se um texto termina com um sufixo." alt="" coords="339,104,431,131"/>
+<area shape="poly" id="edge6_Node000003_Node000004" title=" " alt="" coords="291,115,326,117,321,117,291,120"/>
+<area shape="poly" id="edge7_Node000004_Node000004" title=" " alt="" coords="358,102,353,95,357,86,368,80,385,77,404,80,415,89,410,88,402,85,385,83,369,85,361,89,359,95,363,105"/>
+</map>

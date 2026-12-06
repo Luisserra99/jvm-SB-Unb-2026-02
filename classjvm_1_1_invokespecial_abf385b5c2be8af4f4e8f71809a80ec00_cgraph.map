@@ -1,0 +1,15 @@
+<map id="jvm::Invokespecial::Invokespecial" name="jvm::Invokespecial::Invokespecial">
+<area shape="rect" id="Node000001" title="Cria a instrução." alt="" coords="5,48,136,91"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao_invocacao.html#a6bb7d40ff8690110f4ef08b86a329eb5" title="Cria a instrução." alt="" coords="184,48,348,91"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="135,67,170,68,165,70,137,72"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1" title="Cria a instrução." alt="" coords="396,31,562,57"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="348,57,383,55,378,56,349,62"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="610,5,790,32"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="310,45,351,29,395,16,446,9,498,5,597,9,592,10,498,11,447,14,397,21,352,34,312,50"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="623,56,777,83"/>
+<area shape="poly" id="edge6_Node000002_Node000005" title=" " alt="" coords="348,67,610,68,605,70,348,72"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_instrucao_invocacao.html#a88086af4238f579d8e8ce7fcf22d3f78" title="Tipo de invocação desta instrução." alt="" coords="397,132,561,175"/>
+<area shape="poly" id="edge7_Node000002_Node000006" title=" " alt="" coords="322,89,412,126,406,126,322,94"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="563,32,597,30,592,31,563,37"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="563,51,610,59,604,59,563,56"/>
+</map>

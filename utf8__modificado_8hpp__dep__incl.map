@@ -1,0 +1,9 @@
+<map id="include/utf8_modificado.hpp" name="include/utf8_modificado.hpp">
+<area shape="rect" id="Node000001" title="Decodificação do &quot;UTF&#45;8 modificado&quot; da JVM (JVMS 4.4.7)." alt="" coords="130,5,314,32"/>
+<area shape="rect" id="Node000002" href="$atributos_8cpp.html" title="Implementação da leitura e decodificação dos atributos (JVMS 4.7)." alt="" coords="5,80,124,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="183,40,93,82,91,77,179,37"/>
+<area shape="rect" id="Node000003" href="$constant__pool_8cpp.html" title="Implementação da leitura e da resolução do constant pool." alt="" coords="147,80,296,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="224,46,224,81,220,78,220,50"/>
+<area shape="rect" id="Node000004" href="$utf8__modificado_8cpp.html" title="Implementação da decodificação do UTF&#45;8 modificado (JVMS 4.4.7)." alt="" coords="320,80,481,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="267,36,372,79,366,80,266,41"/>
+</map>

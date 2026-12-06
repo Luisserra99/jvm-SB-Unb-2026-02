@@ -1,0 +1,5 @@
+<map id="jvm::AreaMetodos::novaEntrada" name="jvm::AreaMetodos::novaEntrada">
+<area shape="rect" id="Node000001" title="Ocupa a próxima entrada livre da tabela." alt="" coords="5,13,214,40"/>
+<area shape="rect" id="Node000002" href="$structjvm_1_1_classe_runtime.html#a01c3da24a9ad358d2fef2a0c7e5a1a3d" title="Cria uma entrada livre." alt="" coords="262,5,402,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="214,24,249,27,244,27,214,29"/>
+</map>

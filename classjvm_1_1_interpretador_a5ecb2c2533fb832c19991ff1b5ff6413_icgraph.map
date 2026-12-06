@@ -1,0 +1,30 @@
+<map id="jvm::Interpretador::carregarClasse" name="jvm::Interpretador::carregarClasse">
+<area shape="rect" id="Node000001" title="Carrega uma classe pelo nome interno, lançando NoClassDefFoundError se não existir." alt="" coords="529,213,652,256"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_interpretador.html#ab5ba154d51b9d8841538f81b2a6012c0" title="getstatic, putstatic, getfield e putfield." alt="" coords="308,5,432,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="572,199,536,133,510,99,479,69,456,54,432,44,431,38,459,49,483,65,514,95,540,131,577,200"/>
+<area shape="rect" id="Node000004" href="$namespacejvm_1_1anonymous__namespace_02instr__tipos_8cpp_03.html#a2889d11be4419697be2a1ac54a42c6ec" title=" " alt="" coords="272,147,468,189"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="512,212,480,204,443,192,443,187,482,199,517,211"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1anonymous__namespace_02instr__tipos_8cpp_03_1_1_instrucao_tipo.html#a06bfb8d473bb9c4374284b3eff6372c6" title="Executa a instrução sobre o frame atual." alt="" coords="5,91,211,149"/>
+<area shape="poly" id="edge9_Node000001_Node000005" title=" " alt="" coords="568,200,532,153,508,130,480,113,447,101,413,92,343,85,274,88,212,97,210,92,274,83,343,80,414,87,449,96,482,108,511,126,536,149,573,201"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_interpretador.html#ad268a913c7223b77003f68a057864663" title="new: cria um objeto da classe do CONSTANT_Class indice." alt="" coords="308,213,432,256"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="511,235,432,237,431,232,516,234"/>
+<area shape="rect" id="Node000008" href="$classjvm_1_1_anewarray.html#a27cf10f08b4457637fc8f39b6cca8f24" title="Cria o array." alt="" coords="23,376,193,403"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="566,266,529,306,482,337,429,354,354,367,194,385,193,380,354,362,428,348,480,332,525,302,561,269"/>
+<area shape="rect" id="Node000009" href="$classjvm_1_1_interpretador.html#a3fdeed1423d8560afb4e723193c6e6e2" title="invokevirtual, invokespecial, invokestatic e invokeinterface." alt="" coords="308,280,432,323"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="512,259,482,271,433,286,431,281,480,265,517,257"/>
+<area shape="rect" id="Node000012" href="$classjvm_1_1_instrucao_cria_array_referencia.html#aaa8daa4918d181a067f28f449df9de75" title="Interpreta um nome de classe de array (&quot;[I&quot;, &quot;[[Ljava/lang/String;&quot;)." alt="" coords="259,397,481,440"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="573,268,536,327,511,356,483,381,450,399,448,394,479,376,507,352,532,324,569,271"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao_campo.html#a092e5bd09d776ab3537b427d83d65f7d" title="Lê o índice do Fieldref e delega o acesso ao núcleo." alt="" coords="35,5,181,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="291,28,183,29,181,24,295,25"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="404,132,392,128,370,125,349,127,336,132,331,138,333,147,328,145,326,137,333,128,348,122,370,120,394,122,409,131"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="254,148,212,141,210,136,259,146"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_new.html#ac21f2bbcdf12bbd43dc93f38cec84dd0" title="Lê o índice da classe e delega a criação ao núcleo." alt="" coords="40,192,176,219"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="291,228,177,216,176,210,295,225"/>
+<area shape="rect" id="Node000010" href="$classjvm_1_1_instrucao_invocacao.html#a9f3608ed482bf3efabcc92b1e2f0e0f7" title="Lê o índice do Methodref e delega a invocação ao núcleo." alt="" coords="26,309,190,352"/>
+<area shape="poly" id="edge11_Node000009_Node000010" title=" " alt="" coords="290,311,192,324,190,319,295,309"/>
+<area shape="rect" id="Node000011" href="$classjvm_1_1_invokeinterface.html#a9027e92a04bb4fa0103ff2253f41dad3" title="Lê os três operandos e delega a invocação ao núcleo." alt="" coords="38,243,178,285"/>
+<area shape="poly" id="edge12_Node000009_Node000011" title=" " alt="" coords="290,292,178,277,178,271,295,289"/>
+<area shape="poly" id="edge14_Node000012_Node000008" title=" " alt="" coords="241,405,194,402,193,396,246,404"/>
+<area shape="rect" id="Node000013" href="$classjvm_1_1_multianewarray.html#acedfdd13cd945c94b8589985afb5e2d7" title="Cria o array e, recursivamente, os sub&#45;arrays das dimensões pedidas." alt="" coords="39,427,177,469"/>
+<area shape="poly" id="edge15_Node000012_Node000013" title=" " alt="" coords="241,433,178,443,177,438,246,432"/>
+</map>

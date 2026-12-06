@@ -1,0 +1,13 @@
+<map id="jvm::nomesFlags" name="jvm::nomesFlags">
+<area shape="rect" id="Node000001" title="Traduz access_flags para os nomes das flags." alt="" coords="5,67,127,93"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="34,67,28,58,32,48,45,42,66,40,88,43,102,51,96,52,87,48,66,45,47,47,36,52,34,57,39,66"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#aecfbbd12381aa0e092a49c517fff2067" title="Formata um número em hexadecimal maiúsculo com prefixo &quot;0x&quot;." alt="" coords="217,29,288,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="126,65,204,51,200,54,128,70"/>
+<area shape="rect" id="Node000004" href="$namespacejvm.html#aec33b5bcdc8758148cf7227e4263acb8" title="Escolhe a tabela de flags de um contexto." alt="" coords="175,104,330,131"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="127,89,171,100,165,101,127,95"/>
+<area shape="poly" id="edge4_Node000002_Node000002" title=" " alt="" coords="223,28,218,21,221,11,233,5,252,3,273,5,285,14,280,14,271,10,252,8,235,10,225,15,223,20,228,30"/>
+<area shape="rect" id="Node000003" href="$namespacejvm.html#aa091d5ad5f2efe73afdc7ddb1bbd69cc" title="Quantidade de dígitos decimais de um número." alt="" coords="378,29,466,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="288,40,365,42,360,43,289,45"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="393,28,388,21,391,11,403,5,422,3,443,5,455,14,450,14,441,10,422,8,405,10,395,15,393,20,398,30"/>
+<area shape="poly" id="edge7_Node000004_Node000004" title=" " alt="" coords="223,102,218,95,221,86,233,80,252,77,273,80,285,89,280,88,271,85,252,83,235,85,225,89,223,95,228,105"/>
+</map>

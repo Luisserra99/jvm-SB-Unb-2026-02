@@ -1,0 +1,229 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência do Arquivo include/interpretador.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('interpretador_8hpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência do Arquivo interpretador.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interpretador: laço de execução, exceções Java e serviços usados pelas instruções.  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &lt;cstddef&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
+<code>#include &quot;<a class="el" href="area__metodos_8hpp_source.html">area_metodos.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="area__objetos_8hpp_source.html">area_objetos.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="frame_8hpp_source.html">frame.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="instrucao_8hpp_source.html">instrucao.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="memoria__arquivo_8hpp_source.html">memoria_arquivo.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="value_8hpp_source.html">value.hpp</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependência de inclusões para interpretador.hpp:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="interpretador_8hpp__incl.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+</div><div class="textblock"><div class="dynheader">
+Este grafo mostra quais arquivos estão direta ou indiretamente relacionados com esse arquivo:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="interpretador_8hpp__dep__incl.svg" width="100%" height="440"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+</div>
+<p><a href="interpretador_8hpp_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Componentes</h2></td></tr>
+<tr class="memitem:jvm_3A_3AConfiguracaoJvm" id="r_jvm_3A_3AConfiguracaoJvm"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structjvm_1_1_configuracao_jvm.html">jvm::ConfiguracaoJvm</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opções de execução (vindas da linha de comando).  <a href="structjvm_1_1_configuracao_jvm.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AInterpretador" id="r_jvm_3A_3AInterpretador"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_interpretador.html">jvm::Interpretador</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">O interpretador da JVM.  <a href="classjvm_1_1_interpretador.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AInterpretador_3A_3AEntradaIntern" id="r_jvm_3A_3AInterpretador_3A_3AEntradaIntern"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structjvm_1_1_interpretador_1_1_entrada_intern.html">jvm::Interpretador::EntradaIntern</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Uma entrada da tabela de strings internadas.  <a href="structjvm_1_1_interpretador_1_1_entrada_intern.html#details">Mais...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:jvm" id="r_jvm"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html">jvm</a></td></tr>
+<tr class="memdesc:namespacejvm"><td class="mdescLeft">&#160;</td><td class="mdescRight">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador). <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumerações</h2></td></tr>
+<tr class="memitem:ae67151fd471eabd734c5acc08cbf3175" id="r_ae67151fd471eabd734c5acc08cbf3175"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#ae67151fd471eabd734c5acc08cbf3175">jvm::TipoInvocacao</a> { <a class="el" href="namespacejvm.html#ae67151fd471eabd734c5acc08cbf3175a35ce946c5040b72e593f7f47dbe91a76">jvm::INVOCA_VIRTUAL</a>
+, <a class="el" href="namespacejvm.html#ae67151fd471eabd734c5acc08cbf3175ad3ca13bb1f799e728ca3b94f54b39ba5">jvm::INVOCA_ESPECIAL</a>
+, <a class="el" href="namespacejvm.html#ae67151fd471eabd734c5acc08cbf3175a9f0c4ab664e2adb76edf0b5c3c094013">jvm::INVOCA_ESTATICA</a>
+, <a class="el" href="namespacejvm.html#ae67151fd471eabd734c5acc08cbf3175a81a91ab6ade79dd4aa035f66ae343690">jvm::INVOCA_INTERFACE</a>
+ }</td></tr>
+<tr class="memdesc:ae67151fd471eabd734c5acc08cbf3175"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tipo de invocação (opcode invoke*).  <a href="namespacejvm.html#ae67151fd471eabd734c5acc08cbf3175">Mais...</a><br /></td></tr>
+<tr class="memitem:a01a8b9154fa255185046980266fa09e4" id="r_a01a8b9154fa255185046980266fa09e4"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a01a8b9154fa255185046980266fa09e4">jvm::AcessoCampo</a> { <a class="el" href="namespacejvm.html#a01a8b9154fa255185046980266fa09e4aeb96693df2b6c914d6bc9a37af7b5a53">jvm::GET_STATIC</a>
+, <a class="el" href="namespacejvm.html#a01a8b9154fa255185046980266fa09e4acfc7e845f98abbb29ca2b62b28e49684">jvm::PUT_STATIC</a>
+, <a class="el" href="namespacejvm.html#a01a8b9154fa255185046980266fa09e4a2001cd6cac198e0370037eab11eec670">jvm::GET_FIELD</a>
+, <a class="el" href="namespacejvm.html#a01a8b9154fa255185046980266fa09e4a359ac6ebe0f3aa055864cc2fb3fc30b2">jvm::PUT_FIELD</a>
+ }</td></tr>
+<tr class="memdesc:a01a8b9154fa255185046980266fa09e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tipo de acesso a campo.  <a href="namespacejvm.html#a01a8b9154fa255185046980266fa09e4">Mais...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variáveis</h2></td></tr>
+<tr class="memitem:a74da9ee9729023c19e791e2f771fae62" id="r_a74da9ee9729023c19e791e2f771fae62"><td class="memItemLeft">const char *const&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a74da9ee9729023c19e791e2f771fae62">jvm::EXC_ARITMETICA</a> = &quot;java/lang/ArithmeticException&quot;</td></tr>
+<tr class="memdesc:a74da9ee9729023c19e791e2f771fae62"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nome interno de java.lang.ArithmeticException (divisão inteira por zero).  <br /></td></tr>
+<tr class="memitem:a8f9fb74eb69bece5d459ddb3c904bd5a" id="r_a8f9fb74eb69bece5d459ddb3c904bd5a"><td class="memItemLeft">const char *const&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a8f9fb74eb69bece5d459ddb3c904bd5a">jvm::EXC_PONTEIRO_NULO</a> = &quot;java/lang/NullPointerException&quot;</td></tr>
+<tr class="memdesc:a8f9fb74eb69bece5d459ddb3c904bd5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nome interno de java.lang.NullPointerException.  <br /></td></tr>
+<tr class="memitem:aec24b605216b8c845fd9bbb570995849" id="r_aec24b605216b8c845fd9bbb570995849"><td class="memItemLeft">const char *const&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#aec24b605216b8c845fd9bbb570995849">jvm::EXC_INDICE_ARRAY</a> = &quot;java/lang/ArrayIndexOutOfBoundsException&quot;</td></tr>
+<tr class="memdesc:aec24b605216b8c845fd9bbb570995849"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nome interno de java.lang.ArrayIndexOutOfBoundsException.  <br /></td></tr>
+<tr class="memitem:a154185aa34dfe7060bbc88e912088dac" id="r_a154185aa34dfe7060bbc88e912088dac"><td class="memItemLeft">const char *const&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a154185aa34dfe7060bbc88e912088dac">jvm::EXC_TAMANHO_NEGATIVO</a> = &quot;java/lang/NegativeArraySizeException&quot;</td></tr>
+<tr class="memdesc:a154185aa34dfe7060bbc88e912088dac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nome interno de java.lang.NegativeArraySizeException.  <br /></td></tr>
+<tr class="memitem:ae3a95a08014c0222c254be2200006308" id="r_ae3a95a08014c0222c254be2200006308"><td class="memItemLeft">const char *const&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#ae3a95a08014c0222c254be2200006308">jvm::EXC_ARRAY_STORE</a> = &quot;java/lang/ArrayStoreException&quot;</td></tr>
+<tr class="memdesc:ae3a95a08014c0222c254be2200006308"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nome interno de java.lang.ArrayStoreException.  <br /></td></tr>
+<tr class="memitem:aaf88eead7ccf41d20808f6db1a85f35a" id="r_aaf88eead7ccf41d20808f6db1a85f35a"><td class="memItemLeft">const char *const&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#aaf88eead7ccf41d20808f6db1a85f35a">jvm::EXC_CAST</a> = &quot;java/lang/ClassCastException&quot;</td></tr>
+<tr class="memdesc:aaf88eead7ccf41d20808f6db1a85f35a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nome interno de java.lang.ClassCastException.  <br /></td></tr>
+<tr class="memitem:a536524bbac493ce9c851aa744d9cb5dd" id="r_a536524bbac493ce9c851aa744d9cb5dd"><td class="memItemLeft">const char *const&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a536524bbac493ce9c851aa744d9cb5dd">jvm::EXC_SEM_MEMORIA</a> = &quot;java/lang/OutOfMemoryError&quot;</td></tr>
+<tr class="memdesc:a536524bbac493ce9c851aa744d9cb5dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nome interno de java.lang.OutOfMemoryError.  <br /></td></tr>
+<tr class="memitem:ad0af6f54e0d0375c7c1ed05209c5d061" id="r_ad0af6f54e0d0375c7c1ed05209c5d061"><td class="memItemLeft">const char *const&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#ad0af6f54e0d0375c7c1ed05209c5d061">jvm::EXC_ESTOURO_PILHA</a> = &quot;java/lang/StackOverflowError&quot;</td></tr>
+<tr class="memdesc:ad0af6f54e0d0375c7c1ed05209c5d061"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nome interno de java.lang.StackOverflowError.  <br /></td></tr>
+<tr class="memitem:a98960cf50cc4b42e3ec59d2859732b13" id="r_a98960cf50cc4b42e3ec59d2859732b13"><td class="memItemLeft">const char *const&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a98960cf50cc4b42e3ec59d2859732b13">jvm::EXC_CLASSE_NAO_ACHADA</a> = &quot;java/lang/NoClassDefFoundError&quot;</td></tr>
+<tr class="memdesc:a98960cf50cc4b42e3ec59d2859732b13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nome interno de java.lang.NoClassDefFoundError.  <br /></td></tr>
+<tr class="memitem:a551b0ffdbd00e6867f7ff4c0b362c086" id="r_a551b0ffdbd00e6867f7ff4c0b362c086"><td class="memItemLeft">const char *const&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a551b0ffdbd00e6867f7ff4c0b362c086">jvm::EXC_METODO_NAO_ACHADO</a> = &quot;java/lang/NoSuchMethodError&quot;</td></tr>
+<tr class="memdesc:a551b0ffdbd00e6867f7ff4c0b362c086"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nome interno de java.lang.NoSuchMethodError.  <br /></td></tr>
+<tr class="memitem:a60ca361375e4188db0a8c97d4d552ab4" id="r_a60ca361375e4188db0a8c97d4d552ab4"><td class="memItemLeft">const char *const&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a60ca361375e4188db0a8c97d4d552ab4">jvm::EXC_CAMPO_NAO_ACHADO</a> = &quot;java/lang/NoSuchFieldError&quot;</td></tr>
+<tr class="memdesc:a60ca361375e4188db0a8c97d4d552ab4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nome interno de java.lang.NoSuchFieldError.  <br /></td></tr>
+<tr class="memitem:a9d048171a1499245967e32dc38acb73f" id="r_a9d048171a1499245967e32dc38acb73f"><td class="memItemLeft">const char *const&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a9d048171a1499245967e32dc38acb73f">jvm::EXC_METODO_ABSTRATO</a> = &quot;java/lang/AbstractMethodError&quot;</td></tr>
+<tr class="memdesc:a9d048171a1499245967e32dc38acb73f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nome interno de java.lang.AbstractMethodError.  <br /></td></tr>
+<tr class="memitem:ae45e315e85c714a9fd6d1c28ceaef03a" id="r_ae45e315e85c714a9fd6d1c28ceaef03a"><td class="memItemLeft">const char *const&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#ae45e315e85c714a9fd6d1c28ceaef03a">jvm::EXC_INSTANCIACAO</a> = &quot;java/lang/InstantiationError&quot;</td></tr>
+<tr class="memdesc:ae45e315e85c714a9fd6d1c28ceaef03a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nome interno de java.lang.InstantiationError.  <br /></td></tr>
+<tr class="memitem:ac6104e1f170af34aa928db60cb9b96b6" id="r_ac6104e1f170af34aa928db60cb9b96b6"><td class="memItemLeft">const char *const&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#ac6104e1f170af34aa928db60cb9b96b6">jvm::EXC_NATIVO</a> = &quot;java/lang/UnsatisfiedLinkError&quot;</td></tr>
+<tr class="memdesc:ac6104e1f170af34aa928db60cb9b96b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nome interno de java.lang.UnsatisfiedLinkError (método da API não simulado).  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Interpretador: laço de execução, exceções Java e serviços usados pelas instruções. </p>
+<p>Organização da memória de execução (tudo em arquivos do sistema operacional, ver <a class="el" href="memoria__arquivo_8hpp.html" title="Memória da JVM guardada em arquivo binário do sistema operacional.">memoria_arquivo.hpp</a>):</p><ul>
+<li>pilha de frames: <span class="tt">jvm_frames_&lt;id&gt;.bin</span> (FrameStack);</li>
+<li>objetos, arrays e blocos de campos estáticos: <span class="tt">jvm_objetos_&lt;id&gt;.bin</span> (AreaObjetos). A área de métodos (AreaMetodos) guarda os ClassFile lidos pelo leitor numa tabela fixa.</li>
+</ul>
+<p>O laço de execução é iterativo (não usa recursão do C++ para chamadas Java): invocar um método empilha um frame no arquivo e o laço continua no novo frame; retornar desempilha. A única recursão acontece quando a biblioteca simulada precisa chamar um método Java (por exemplo, toString() de um objeto do usuário dentro de println(Object)). </p>
+
+<p class="definition">Definição no arquivo <a class="el" href="interpretador_8hpp_source.html">interpretador.hpp</a>.</p>
+</div></div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="interpretador_8hpp.html">interpretador.hpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

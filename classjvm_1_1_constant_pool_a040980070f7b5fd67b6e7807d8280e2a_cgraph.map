@@ -1,0 +1,48 @@
+<map id="jvm::ConstantPool::lerEntrada" name="jvm::ConstantPool::lerEntrada">
+<area shape="rect" id="Node000001" title="Lê os campos de uma entrada cuja tag já foi lida." alt="" coords="5,185,143,228"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_class_format_error.html#a6a16c32a9f4bc970b063d076fc1e6c0e" title="Cria o erro de formato." alt="" coords="686,51,840,93"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="85,184,125,128,155,99,189,78,251,55,315,40,381,32,446,29,569,35,674,51,669,53,569,40,446,34,381,37,316,45,252,60,192,82,158,104,129,131,90,186"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_leitor_bytes.html#adf06756a92d7f0350cc9b849f4411261" title="Copia n bytes para um vetor." alt="" coords="198,92,370,119"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="101,183,142,155,190,128,209,122,205,126,192,133,145,159,105,187"/>
+<area shape="rect" id="Node000009" href="$namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0" title="Formata um inteiro sem sinal em decimal." alt="" coords="723,295,803,321"/>
+<area shape="poly" id="edge18_Node000001_Node000009" title=" " alt="" coords="100,226,142,256,192,280,261,299,334,312,407,319,479,322,609,320,710,314,705,315,609,326,479,328,407,324,333,317,260,304,190,285,139,260,100,231"/>
+<area shape="rect" id="Node000010" href="$classjvm_1_1_leitor_bytes.html#ae7d5a759b33c3e392306f2216099a0dd" title="Lê um u1." alt="" coords="207,143,362,169"/>
+<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="142,188,213,172,209,175,145,192"/>
+<area shape="rect" id="Node000011" href="$classjvm_1_1_leitor_bytes.html#ac312f18989b849cec759243c758a047e" title="Lê um u2 em big&#45;endian." alt="" coords="207,193,362,220"/>
+<area shape="poly" id="edge14_Node000001_Node000011" title=" " alt="" coords="142,204,193,205,189,208,144,209"/>
+<area shape="rect" id="Node000012" href="$classjvm_1_1_leitor_bytes.html#a529be972ee7082086a207a09dab20757" title="Lê um u4 em big&#45;endian." alt="" coords="207,244,362,271"/>
+<area shape="poly" id="edge16_Node000001_Node000012" title=" " alt="" coords="143,221,213,238,209,241,144,226"/>
+<area shape="rect" id="Node000013" href="$namespacejvm.html#aac31adad45d60f9cf9a1fef5f9c31ddb" title="Converte UTF&#45;8 modificado diretamente para UTF&#45;8 padrão." alt="" coords="191,369,378,396"/>
+<area shape="poly" id="edge19_Node000001_Node000013" title=" " alt="" coords="93,226,138,274,192,325,245,361,240,362,189,329,134,277,93,231"/>
+<area shape="rect" id="Node000003" href="$namespacejvm.html#a002e264b2c7c2fbdfc0c149a36a76780" title="Monta a mensagem completa de um erro de formato." alt="" coords="899,29,1101,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="839,60,885,56,880,58,840,65"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_class_format_error.html#ab108864d892c7f6edb04917baa6b0099" title="Devolve o offset onde o erro foi detectado." alt="" coords="923,80,1076,123"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="839,79,911,90,906,90,840,84"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="960,28,953,21,958,11,974,5,1000,3,1028,5,1045,15,1039,15,1027,10,1000,8,975,10,961,15,958,20,965,29"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_leitor_bytes.html#a3cd74d1f51bb42a2d1ce58b2a7daa85b" title="Garante que ainda existem pelo menos n bytes." alt="" coords="449,155,604,197"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="337,117,379,128,444,149,439,151,377,133,338,122"/>
+<area shape="poly" id="edge7_Node000006_Node000002" title=" " alt="" coords="576,152,701,99,696,101,578,157"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_leitor_bytes.html#aae58da62aac3b3eb0faa2cc5e51738ec" title="Posição atual em relação ao início do arquivo." alt="" coords="685,135,841,177"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="604,167,672,163,667,165,605,172"/>
+<area shape="rect" id="Node000008" href="$classjvm_1_1_leitor_bytes.html#a25805310b49b23deb6ad7cbf65fb1c40" title="Bytes que ainda podem ser lidos." alt="" coords="677,201,849,228"/>
+<area shape="poly" id="edge9_Node000006_Node000008" title=" " alt="" coords="604,186,665,198,660,199,605,191"/>
+<area shape="poly" id="edge10_Node000006_Node000009" title=" " alt="" coords="567,195,727,287,722,287,566,200"/>
+<area shape="poly" id="edge11_Node000009_Node000009" title=" " alt="" coords="723,293,716,286,721,276,737,270,763,268,792,271,808,280,803,280,790,276,763,273,738,275,725,280,721,285,728,295"/>
+<area shape="poly" id="edge13_Node000010_Node000006" title=" " alt="" coords="362,160,436,167,431,169,363,165"/>
+<area shape="poly" id="edge15_Node000011_Node000006" title=" " alt="" coords="361,194,436,187,431,189,363,199"/>
+<area shape="poly" id="edge17_Node000012_Node000006" title=" " alt="" coords="339,241,377,229,459,202,455,205,379,235,341,246"/>
+<area shape="poly" id="edge29_Node000013_Node000013" title=" " alt="" coords="248,368,242,361,247,351,261,345,284,343,309,345,324,354,319,354,308,350,284,348,262,350,250,355,248,360,253,370"/>
+<area shape="rect" id="Node000014" href="$namespacejvm.html#a94eaaf8b1d45e485585ab624f5f2e791" title="Decodifica UTF&#45;8 modificado para uma sequência de unidades UTF&#45;16." alt="" coords="426,444,627,471"/>
+<area shape="poly" id="edge20_Node000013_Node000014" title=" " alt="" coords="331,394,469,439,464,439,330,399"/>
+<area shape="rect" id="Node000016" href="$namespacejvm.html#ae9bd92cbe1eed9442732ac981a1c3ba9" title="Converte unidades UTF&#45;16 para UTF&#45;8 padrão." alt="" coords="461,369,592,396"/>
+<area shape="poly" id="edge24_Node000013_Node000016" title=" " alt="" coords="378,380,448,382,443,383,379,385"/>
+<area shape="poly" id="edge21_Node000014_Node000014" title=" " alt="" coords="487,442,480,435,485,425,501,419,527,417,555,420,572,430,566,429,554,425,527,423,502,425,488,429,485,435,492,445"/>
+<area shape="rect" id="Node000015" href="$namespacejvm.html#a8159a56c9a213091f7ab0d53fc39666b" title="Indica se um byte é de continuação (10xxxxxx)." alt="" coords="694,444,832,471"/>
+<area shape="poly" id="edge22_Node000014_Node000015" title=" " alt="" coords="628,455,682,457,676,457,628,460"/>
+<area shape="poly" id="edge23_Node000015_Node000015" title=" " alt="" coords="723,442,716,435,721,425,737,419,763,417,792,420,808,430,803,429,790,425,763,423,738,425,725,429,721,435,728,445"/>
+<area shape="poly" id="edge27_Node000016_Node000009" title=" " alt="" coords="567,366,675,331,706,324,711,323,676,336,569,371"/>
+<area shape="poly" id="edge28_Node000016_Node000016" title=" " alt="" coords="487,368,480,361,485,351,501,345,527,343,555,345,572,355,566,354,554,350,527,348,502,350,488,355,485,360,492,370"/>
+<area shape="rect" id="Node000017" href="$namespacejvm.html#a30b4e204150d2c1bbd15bb4cbf1ff9da" title="Acrescenta a codificação UTF&#45;8 de um code point a uma string." alt="" coords="675,369,851,396"/>
+<area shape="poly" id="edge25_Node000016_Node000017" title=" " alt="" coords="592,380,663,382,657,383,593,385"/>
+<area shape="poly" id="edge26_Node000017_Node000017" title=" " alt="" coords="723,368,716,361,721,351,737,345,763,343,792,345,808,355,803,354,790,350,763,348,738,350,725,355,721,360,728,370"/>
+</map>

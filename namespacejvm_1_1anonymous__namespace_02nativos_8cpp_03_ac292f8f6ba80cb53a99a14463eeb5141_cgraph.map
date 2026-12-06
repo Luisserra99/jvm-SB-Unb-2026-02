@@ -1,0 +1,13 @@
+<map id="jvm::anonymous_namespace{nativos::cpp}::anexarHex" name="jvm::anonymous_namespace{nativos::cpp}::anexarHex">
+<area shape="rect" id="Node000001" title="Envia um número em hexadecimal minúsculo a um destino." alt="" coords="5,51,197,93"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="61,49,59,41,66,32,80,26,101,24,124,26,139,35,134,35,122,32,101,29,81,31,69,36,64,42,66,51"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_destino_texto.html#af0cf3ca538e18c237ba926aa7f889ad4" title="Envia um texto ASCII." alt="" coords="245,51,380,93"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="197,69,232,72,226,72,197,75"/>
+<area shape="rect" id="Node000003" href="$namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0" title="Formata um inteiro sem sinal em decimal." alt="" coords="611,29,691,56"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="377,47,428,36,495,32,563,36,598,40,593,40,563,41,495,38,428,41,378,53"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_destino_texto.html#ade0ba4c8f88d5a2990ac323580f000b9" title="Recebe uma unidade UTF&#45;16." alt="" coords="428,51,563,93"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="380,78,415,81,410,81,380,83"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="624,28,619,21,623,11,633,5,651,3,670,5,681,15,676,13,668,10,651,8,635,10,627,15,625,20,629,30"/>
+<area shape="poly" id="edge6_Node000004_Node000002" title=" " alt="" coords="425,63,396,66,395,60,431,63"/>
+<area shape="poly" id="edge7_Node000004_Node000003" title=" " alt="" coords="564,56,593,53,598,53,564,62"/>
+</map>

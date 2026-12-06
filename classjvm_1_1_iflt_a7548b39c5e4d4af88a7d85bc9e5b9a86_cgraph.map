@@ -1,0 +1,13 @@
+<map id="jvm::Iflt::Iflt" name="jvm::Iflt::Iflt">
+<area shape="rect" id="Node000001" title="Cria a instrução." alt="" coords="5,31,94,57"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_desvio_int_zero.html#a19fa21d757244aedf057e7a48953842c" title="Cria a instrução." alt="" coords="142,23,274,65"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,41,129,43,124,45,95,47"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1" title="Cria a instrução." alt="" coords="322,31,488,57"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="274,41,309,44,304,44,275,47"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="536,5,716,32"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="274,24,322,16,424,10,524,13,518,13,424,15,322,21,275,29"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="549,68,703,95"/>
+<area shape="poly" id="edge6_Node000002_Node000005" title=" " alt="" coords="275,58,322,67,432,76,536,82,531,82,431,82,322,72,274,63"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="489,32,523,30,518,31,489,37"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="488,55,536,66,531,66,488,61"/>
+</map>

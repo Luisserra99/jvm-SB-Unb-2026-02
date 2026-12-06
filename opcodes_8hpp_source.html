@@ -1,0 +1,263 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Código-Fonte de include/opcodes.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('opcodes_8hpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">opcodes.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="opcodes_8hpp.html">Ir para a documentação desse arquivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment"> * @file opcodes.hpp</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="comment"> * @brief Tabela única dos 256 opcodes da JVM: mnemônico e formato dos operandos.</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment"> * A tabela vem de INSTRUCOES_JVM.md (seção 4.3), que foi validada contra os</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment"> * exemplos e a JVMS SE 8 (cap. 6 e 7). O leitor-exibidor decodifica TODOS os</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment"> * opcodes definidos, inclusive os marcados como &quot;não implementar&quot; para o</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment"> * interpretador (pop/dup..., athrow, checkcast, invokedynamic, breakpoint...),</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment"> * senão a listagem do bytecode se desalinha.</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#ifndef JVM_OPCODES_HPP</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#define JVM_OPCODES_HPP</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &quot;<a class="code" href="tipos_8hpp.html">tipos.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacejvm.html">jvm</a> {</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="comment"></span> </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment"> * @brief Formato dos operandos que seguem um opcode no code[].</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00023" data-start="{" data-end="};">
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861">   23</a></span><span class="keyword">enum class</span> <a class="code hl_enumeration" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861">OperandFormat</a> : <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> {</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861ab50339a10e1de285ac99d4c3990b8693">   24</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861ab50339a10e1de285ac99d4c3990b8693">NONE</a>,             <span class="comment">/**&lt; Sem operandos. */</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a67f6274e0ac0bd892f9b1ec09a2253fc">   25</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a67f6274e0ac0bd892f9b1ec09a2253fc">S1</a>,               <span class="comment">/**&lt; 1 byte com sinal (bipush). */</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861ab9eeaf6a16ca49f37df57620aed91b62">   26</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861ab9eeaf6a16ca49f37df57620aed91b62">S2</a>,               <span class="comment">/**&lt; 2 bytes com sinal (sipush). */</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861aa2800ddc2a0dae2750d1e0f5ecb20286">   27</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861aa2800ddc2a0dae2750d1e0f5ecb20286">U1_CP</a>,            <span class="comment">/**&lt; Índice u1 no constant pool (ldc). */</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a404e2a2397fc75757b964f7b7d175a91">   28</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a404e2a2397fc75757b964f7b7d175a91">U2_CP</a>,            <span class="comment">/**&lt; Índice u2 no constant pool (ldc_w, getfield, invokevirtual, new...). */</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861ab6657cc903dcef126312c6562d819a2f">   29</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861ab6657cc903dcef126312c6562d819a2f">U1_LOCAL</a>,         <span class="comment">/**&lt; Índice u1 de variável local (iload, astore, ret...); u2 com wide. */</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a7e6bdb393e15eb7d0880a8438debc0e2">   30</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a7e6bdb393e15eb7d0880a8438debc0e2">IINC</a>,             <span class="comment">/**&lt; Índice u1 de local + constante s1 (iinc). */</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861aa8191fa5eeba470f6c2219529b9d885a">   31</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861aa8191fa5eeba470f6c2219529b9d885a">BRANCH2</a>,          <span class="comment">/**&lt; Offset de desvio s2 (if*, goto, jsr, ifnull...). */</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861afab634f18d0c7c58b4f6e49156045fa6">   32</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861afab634f18d0c7c58b4f6e49156045fa6">BRANCH4</a>,          <span class="comment">/**&lt; Offset de desvio s4 (goto_w, jsr_w). */</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a05abc6f09c753fdbbdb8bda39f85902e">   33</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a05abc6f09c753fdbbdb8bda39f85902e">TABLESWITCH</a>,      <span class="comment">/**&lt; Padding + default, low, high + offsets (tamanho variável). */</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861ac90e510c3fb9ad8948263f7055986141">   34</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861ac90e510c3fb9ad8948263f7055986141">LOOKUPSWITCH</a>,     <span class="comment">/**&lt; Padding + default, npairs + pares (tamanho variável). */</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861af888cb89de213824e1f6eda529bcdbeb">   35</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861af888cb89de213824e1f6eda529bcdbeb">WIDE</a>,             <span class="comment">/**&lt; Prefixo wide: opcode modificado + u2 [+ s2 para iinc]. */</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a8313d80ebc0b8f4f7c28022cf568d531">   36</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a8313d80ebc0b8f4f7c28022cf568d531">INVOKEINTERFACE</a>,  <span class="comment">/**&lt; u2 no constant pool + u1 count + u1 zero. */</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861ad9f3bbf87a780c3ebdeed7324cf9c9c7">   37</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861ad9f3bbf87a780c3ebdeed7324cf9c9c7">INVOKEDYNAMIC</a>,    <span class="comment">/**&lt; u2 no constant pool + dois bytes zero. */</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861aadc78a5e0d1ec07a8e7eb09e464a286d">   38</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861aadc78a5e0d1ec07a8e7eb09e464a286d">NEWARRAY</a>,         <span class="comment">/**&lt; u1 atype (código do tipo primitivo). */</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a363fee47b150ff26f5048cb781027e88">   39</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a363fee47b150ff26f5048cb781027e88">MULTIANEWARRAY</a>,   <span class="comment">/**&lt; u2 no constant pool + u1 dimensões. */</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a83c7f2aa8c3ac10ed8beb75cad162827">   40</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a83c7f2aa8c3ac10ed8beb75cad162827">RESERVED</a>,         <span class="comment">/**&lt; breakpoint, impdep1, impdep2 (reservados, não aparecem em .class válidos). */</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861accc0377a8afbf50e7094f5c23a8af223">   41</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861accc0377a8afbf50e7094f5c23a8af223">INVALID</a>           <span class="comment">/**&lt; Opcode não atribuído (0xCB a 0xFD). */</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>};</div>
+</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="comment"></span> </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="comment"> * @brief Informações fixas de um opcode.</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00047" data-start="{" data-end="};">
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="structjvm_1_1_opcode_info.html">   47</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structjvm_1_1_opcode_info.html">OpcodeInfo</a> {</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="structjvm_1_1_opcode_info.html#a06da88199ae91949ae538eb9c97d0d3f">   48</a></span>    <span class="keyword">const</span> <span class="keywordtype">char</span>* <a class="code hl_variable" href="structjvm_1_1_opcode_info.html#a06da88199ae91949ae538eb9c97d0d3f">mnemonic</a>;   <span class="comment">/**&lt; Mnemônico oficial em minúsculas (JVMS cap. 6). */</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="structjvm_1_1_opcode_info.html#ac83a8096f0f53dc4e7e9d1909ded98d6">   49</a></span>    <a class="code hl_enumeration" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861">OperandFormat</a> <a class="code hl_variable" href="structjvm_1_1_opcode_info.html#ac83a8096f0f53dc4e7e9d1909ded98d6">format</a>;   <span class="comment">/**&lt; Formato dos operandos. */</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="structjvm_1_1_opcode_info.html#a52b5fe25c0dff4cb2acc879dd15b275f">   50</a></span>    std::int8_t <a class="code hl_variable" href="structjvm_1_1_opcode_info.html#a52b5fe25c0dff4cb2acc879dd15b275f">operandBytes</a>; <span class="comment">/**&lt; Bytes de operando; -1 = variável (tableswitch, lookupswitch, wide). */</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>};</div>
+</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="comment"></span> </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="comment">/** @brief Opcode do iinc (tratado à parte pelo wide). */</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="namespacejvm.html#a44f00ea1b2760b2debdd8c77c305f1cd">   54</a></span><span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> <a class="code hl_variable" href="namespacejvm.html#a44f00ea1b2760b2debdd8c77c305f1cd">OPCODE_IINC</a> = 0x84;<span class="comment"></span></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="comment">/** @brief Opcode do prefixo wide. */</span></div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="namespacejvm.html#acd5d5372d21ebbb6c43e05a7ab3ecc28">   56</a></span><span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> <a class="code hl_variable" href="namespacejvm.html#acd5d5372d21ebbb6c43e05a7ab3ecc28">OPCODE_WIDE</a> = 0xC4;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="comment"></span> </div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="comment"> * @brief Consulta a tabela de opcodes.</span></div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="comment"> * @param[in] opcode byte do opcode (0 a 255).</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span><span class="comment"> * @return referência para a entrada da tabela (sempre existe: os 256 valores estão na tabela).</span></div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span><span class="comment"> * @details Indexação direta em um vetor estático de 256 posições.</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span><span class="keyword">const</span> <a class="code hl_struct" href="structjvm_1_1_opcode_info.html">OpcodeInfo</a>&amp; <a class="code hl_function" href="namespacejvm.html#a8ac84305484e0e79713b964473599ce5">infoOpcode</a>(<a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> opcode);</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="comment"></span> </div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span><span class="comment"> * @brief Tags do constant pool que um opcode aceita no seu operando de índice.</span></div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span><span class="comment"> * @param[in] opcode byte do opcode.</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="comment"> * @return OU de bitTag() das tags aceitas; 0 se o opcode não referencia o pool.</span></div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span><span class="comment"> * @details Segue a JVMS cap. 6: ldc/ldc_w aceitam Integer, Float, String,</span></div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span><span class="comment"> * Class, MethodType e MethodHandle; ldc2_w aceita Long e Double; get/put</span></div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span><span class="comment"> * aceitam Fieldref; invokevirtual aceita Methodref; invokespecial/invokestatic</span></div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span><span class="comment"> * aceitam Methodref e InterfaceMethodref (Java 8); invokeinterface aceita</span></div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span><span class="comment"> * InterfaceMethodref; invokedynamic aceita InvokeDynamic; new, anewarray,</span></div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span><span class="comment"> * checkcast, instanceof e multianewarray aceitam Class.</span></div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_function" href="namespacejvm.html#a2f6018aeb3260b7928dc4ae0c01bba2b">tagsCpEsperadas</a>(<a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> opcode);</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="comment"></span> </div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span><span class="comment"> * @brief Nome do tipo primitivo do operando atype do newarray (JVMS tabela 6.5.newarray-A).</span></div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span><span class="comment"> * @param[in] atype código do tipo (4 a 11).</span></div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span><span class="comment"> * @return &quot;boolean&quot;, &quot;char&quot;, &quot;float&quot;, &quot;double&quot;, &quot;byte&quot;, &quot;short&quot;, &quot;int&quot; ou</span></div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span><span class="comment"> *         &quot;long&quot;; nullptr se o código for inválido.</span></div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><span class="comment"> * @details Indexação em tabela fixa.</span></div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span><span class="keyword">const</span> <span class="keywordtype">char</span>* <a class="code hl_function" href="namespacejvm.html#a47c4f964d644568af165cef1cf820566">nomeTipoArray</a>(<a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> atype);</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span><span class="comment"></span> </div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span><span class="comment"> * @brief Diz se um opcode pode vir depois do prefixo wide.</span></div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span><span class="comment"> * @param[in] opcode opcode modificado.</span></div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span><span class="comment"> * @return true para iload, fload, aload, lload, dload, istore, fstore,</span></div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span><span class="comment"> *         astore, lstore, dstore, ret e iinc.</span></div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span><span class="comment"> * @details Lista fixa da JVMS (instrução wide).</span></div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span><span class="keywordtype">bool</span> <a class="code hl_function" href="namespacejvm.html#a2dc1813256547d1cf58a9fc9e17e874a">permitidoComWide</a>(<a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> opcode);</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span> </div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>} <span class="comment">// namespace jvm</span></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span> </div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span><span class="preprocessor">#endif </span><span class="comment">// JVM_OPCODES_HPP</span></div>
+<div class="ttc" id="anamespacejvm_html"><div class="ttname"><a href="namespacejvm.html">jvm</a></div><div class="ttdoc">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador).</div><div class="ttdef"><b>Definição</b> <a href="area__metodos_8hpp_source.html#l00024">area_metodos.hpp:24</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a1584d41dce862d8ef66d7ecc1eceea75"><div class="ttname"><a href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">jvm::u1</a></div><div class="ttdeci">std::uint8_t u1</div><div class="ttdoc">Inteiro sem sinal de 1 byte (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00023">tipos.hpp:23</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a2dc1813256547d1cf58a9fc9e17e874a"><div class="ttname"><a href="namespacejvm.html#a2dc1813256547d1cf58a9fc9e17e874a">jvm::permitidoComWide</a></div><div class="ttdeci">bool permitidoComWide(u1 opcode)</div><div class="ttdoc">Diz se um opcode pode vir depois do prefixo wide.</div><div class="ttdef"><b>Definição</b> <a href="opcodes_8cpp_source.html#l00327">opcodes.cpp:327</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a2f6018aeb3260b7928dc4ae0c01bba2b"><div class="ttname"><a href="namespacejvm.html#a2f6018aeb3260b7928dc4ae0c01bba2b">jvm::tagsCpEsperadas</a></div><div class="ttdeci">u4 tagsCpEsperadas(u1 opcode)</div><div class="ttdoc">Tags do constant pool que um opcode aceita no seu operando de índice.</div><div class="ttdef"><b>Definição</b> <a href="opcodes_8cpp_source.html#l00279">opcodes.cpp:279</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a44f00ea1b2760b2debdd8c77c305f1cd"><div class="ttname"><a href="namespacejvm.html#a44f00ea1b2760b2debdd8c77c305f1cd">jvm::OPCODE_IINC</a></div><div class="ttdeci">const u1 OPCODE_IINC</div><div class="ttdoc">Opcode do iinc (tratado à parte pelo wide).</div><div class="ttdef"><b>Definição</b> <a href="#l00054">opcodes.hpp:54</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a47c4f964d644568af165cef1cf820566"><div class="ttname"><a href="namespacejvm.html#a47c4f964d644568af165cef1cf820566">jvm::nomeTipoArray</a></div><div class="ttdeci">const char * nomeTipoArray(u1 atype)</div><div class="ttdoc">Nome do tipo primitivo do operando atype do newarray (JVMS tabela 6.5.newarray-A).</div><div class="ttdef"><b>Definição</b> <a href="opcodes_8cpp_source.html#l00313">opcodes.cpp:313</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4b592dc1f70c0c57f983dfeb6f3160f5"><div class="ttname"><a href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">jvm::u4</a></div><div class="ttdeci">std::uint32_t u4</div><div class="ttdoc">Inteiro sem sinal de 4 bytes, lido em big-endian (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00027">tipos.hpp:27</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a8ac84305484e0e79713b964473599ce5"><div class="ttname"><a href="namespacejvm.html#a8ac84305484e0e79713b964473599ce5">jvm::infoOpcode</a></div><div class="ttdeci">const OpcodeInfo &amp; infoOpcode(u1 opcode)</div><div class="ttdoc">Consulta a tabela de opcodes.</div><div class="ttdef"><b>Definição</b> <a href="opcodes_8cpp_source.html#l00275">opcodes.cpp:275</a></div></div>
+<div class="ttc" id="anamespacejvm_html_acd5d5372d21ebbb6c43e05a7ab3ecc28"><div class="ttname"><a href="namespacejvm.html#acd5d5372d21ebbb6c43e05a7ab3ecc28">jvm::OPCODE_WIDE</a></div><div class="ttdeci">const u1 OPCODE_WIDE</div><div class="ttdoc">Opcode do prefixo wide.</div><div class="ttdef"><b>Definição</b> <a href="#l00056">opcodes.hpp:56</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af0d40bc7fd505faf65c16cb20a813861"><div class="ttname"><a href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861">jvm::OperandFormat</a></div><div class="ttdeci">OperandFormat</div><div class="ttdoc">Formato dos operandos que seguem um opcode no code[].</div><div class="ttdef"><b>Definição</b> <a href="#l00023">opcodes.hpp:23</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af0d40bc7fd505faf65c16cb20a813861a05abc6f09c753fdbbdb8bda39f85902e"><div class="ttname"><a href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a05abc6f09c753fdbbdb8bda39f85902e">jvm::OperandFormat::TABLESWITCH</a></div><div class="ttdeci">@ TABLESWITCH</div><div class="ttdef"><b>Definição</b> <a href="#l00033">opcodes.hpp:33</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af0d40bc7fd505faf65c16cb20a813861a363fee47b150ff26f5048cb781027e88"><div class="ttname"><a href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a363fee47b150ff26f5048cb781027e88">jvm::OperandFormat::MULTIANEWARRAY</a></div><div class="ttdeci">@ MULTIANEWARRAY</div><div class="ttdef"><b>Definição</b> <a href="#l00039">opcodes.hpp:39</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af0d40bc7fd505faf65c16cb20a813861a404e2a2397fc75757b964f7b7d175a91"><div class="ttname"><a href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a404e2a2397fc75757b964f7b7d175a91">jvm::OperandFormat::U2_CP</a></div><div class="ttdeci">@ U2_CP</div><div class="ttdef"><b>Definição</b> <a href="#l00028">opcodes.hpp:28</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af0d40bc7fd505faf65c16cb20a813861a67f6274e0ac0bd892f9b1ec09a2253fc"><div class="ttname"><a href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a67f6274e0ac0bd892f9b1ec09a2253fc">jvm::OperandFormat::S1</a></div><div class="ttdeci">@ S1</div><div class="ttdef"><b>Definição</b> <a href="#l00025">opcodes.hpp:25</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af0d40bc7fd505faf65c16cb20a813861a7e6bdb393e15eb7d0880a8438debc0e2"><div class="ttname"><a href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a7e6bdb393e15eb7d0880a8438debc0e2">jvm::OperandFormat::IINC</a></div><div class="ttdeci">@ IINC</div><div class="ttdef"><b>Definição</b> <a href="#l00030">opcodes.hpp:30</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af0d40bc7fd505faf65c16cb20a813861a8313d80ebc0b8f4f7c28022cf568d531"><div class="ttname"><a href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a8313d80ebc0b8f4f7c28022cf568d531">jvm::OperandFormat::INVOKEINTERFACE</a></div><div class="ttdeci">@ INVOKEINTERFACE</div><div class="ttdef"><b>Definição</b> <a href="#l00036">opcodes.hpp:36</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af0d40bc7fd505faf65c16cb20a813861a83c7f2aa8c3ac10ed8beb75cad162827"><div class="ttname"><a href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a83c7f2aa8c3ac10ed8beb75cad162827">jvm::OperandFormat::RESERVED</a></div><div class="ttdeci">@ RESERVED</div><div class="ttdef"><b>Definição</b> <a href="#l00040">opcodes.hpp:40</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af0d40bc7fd505faf65c16cb20a813861aa2800ddc2a0dae2750d1e0f5ecb20286"><div class="ttname"><a href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861aa2800ddc2a0dae2750d1e0f5ecb20286">jvm::OperandFormat::U1_CP</a></div><div class="ttdeci">@ U1_CP</div><div class="ttdef"><b>Definição</b> <a href="#l00027">opcodes.hpp:27</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af0d40bc7fd505faf65c16cb20a813861aa8191fa5eeba470f6c2219529b9d885a"><div class="ttname"><a href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861aa8191fa5eeba470f6c2219529b9d885a">jvm::OperandFormat::BRANCH2</a></div><div class="ttdeci">@ BRANCH2</div><div class="ttdef"><b>Definição</b> <a href="#l00031">opcodes.hpp:31</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af0d40bc7fd505faf65c16cb20a813861aadc78a5e0d1ec07a8e7eb09e464a286d"><div class="ttname"><a href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861aadc78a5e0d1ec07a8e7eb09e464a286d">jvm::OperandFormat::NEWARRAY</a></div><div class="ttdeci">@ NEWARRAY</div><div class="ttdef"><b>Definição</b> <a href="#l00038">opcodes.hpp:38</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af0d40bc7fd505faf65c16cb20a813861ab50339a10e1de285ac99d4c3990b8693"><div class="ttname"><a href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861ab50339a10e1de285ac99d4c3990b8693">jvm::OperandFormat::NONE</a></div><div class="ttdeci">@ NONE</div><div class="ttdef"><b>Definição</b> <a href="#l00024">opcodes.hpp:24</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af0d40bc7fd505faf65c16cb20a813861ab6657cc903dcef126312c6562d819a2f"><div class="ttname"><a href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861ab6657cc903dcef126312c6562d819a2f">jvm::OperandFormat::U1_LOCAL</a></div><div class="ttdeci">@ U1_LOCAL</div><div class="ttdef"><b>Definição</b> <a href="#l00029">opcodes.hpp:29</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af0d40bc7fd505faf65c16cb20a813861ab9eeaf6a16ca49f37df57620aed91b62"><div class="ttname"><a href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861ab9eeaf6a16ca49f37df57620aed91b62">jvm::OperandFormat::S2</a></div><div class="ttdeci">@ S2</div><div class="ttdef"><b>Definição</b> <a href="#l00026">opcodes.hpp:26</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af0d40bc7fd505faf65c16cb20a813861ac90e510c3fb9ad8948263f7055986141"><div class="ttname"><a href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861ac90e510c3fb9ad8948263f7055986141">jvm::OperandFormat::LOOKUPSWITCH</a></div><div class="ttdeci">@ LOOKUPSWITCH</div><div class="ttdef"><b>Definição</b> <a href="#l00034">opcodes.hpp:34</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af0d40bc7fd505faf65c16cb20a813861accc0377a8afbf50e7094f5c23a8af223"><div class="ttname"><a href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861accc0377a8afbf50e7094f5c23a8af223">jvm::OperandFormat::INVALID</a></div><div class="ttdeci">@ INVALID</div><div class="ttdef"><b>Definição</b> <a href="#l00041">opcodes.hpp:41</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af0d40bc7fd505faf65c16cb20a813861ad9f3bbf87a780c3ebdeed7324cf9c9c7"><div class="ttname"><a href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861ad9f3bbf87a780c3ebdeed7324cf9c9c7">jvm::OperandFormat::INVOKEDYNAMIC</a></div><div class="ttdeci">@ INVOKEDYNAMIC</div><div class="ttdef"><b>Definição</b> <a href="#l00037">opcodes.hpp:37</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af0d40bc7fd505faf65c16cb20a813861af888cb89de213824e1f6eda529bcdbeb"><div class="ttname"><a href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861af888cb89de213824e1f6eda529bcdbeb">jvm::OperandFormat::WIDE</a></div><div class="ttdeci">@ WIDE</div><div class="ttdef"><b>Definição</b> <a href="#l00035">opcodes.hpp:35</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af0d40bc7fd505faf65c16cb20a813861afab634f18d0c7c58b4f6e49156045fa6"><div class="ttname"><a href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861afab634f18d0c7c58b4f6e49156045fa6">jvm::OperandFormat::BRANCH4</a></div><div class="ttdeci">@ BRANCH4</div><div class="ttdef"><b>Definição</b> <a href="#l00032">opcodes.hpp:32</a></div></div>
+<div class="ttc" id="astructjvm_1_1_opcode_info_html"><div class="ttname"><a href="structjvm_1_1_opcode_info.html">jvm::OpcodeInfo</a></div><div class="ttdoc">Informações fixas de um opcode.</div><div class="ttdef"><b>Definição</b> <a href="#l00047">opcodes.hpp:47</a></div></div>
+<div class="ttc" id="astructjvm_1_1_opcode_info_html_a06da88199ae91949ae538eb9c97d0d3f"><div class="ttname"><a href="structjvm_1_1_opcode_info.html#a06da88199ae91949ae538eb9c97d0d3f">jvm::OpcodeInfo::mnemonic</a></div><div class="ttdeci">const char * mnemonic</div><div class="ttdef"><b>Definição</b> <a href="#l00048">opcodes.hpp:48</a></div></div>
+<div class="ttc" id="astructjvm_1_1_opcode_info_html_a52b5fe25c0dff4cb2acc879dd15b275f"><div class="ttname"><a href="structjvm_1_1_opcode_info.html#a52b5fe25c0dff4cb2acc879dd15b275f">jvm::OpcodeInfo::operandBytes</a></div><div class="ttdeci">std::int8_t operandBytes</div><div class="ttdef"><b>Definição</b> <a href="#l00050">opcodes.hpp:50</a></div></div>
+<div class="ttc" id="astructjvm_1_1_opcode_info_html_ac83a8096f0f53dc4e7e9d1909ded98d6"><div class="ttname"><a href="structjvm_1_1_opcode_info.html#ac83a8096f0f53dc4e7e9d1909ded98d6">jvm::OpcodeInfo::format</a></div><div class="ttdeci">OperandFormat format</div><div class="ttdef"><b>Definição</b> <a href="#l00049">opcodes.hpp:49</a></div></div>
+<div class="ttc" id="atipos_8hpp_html"><div class="ttname"><a href="tipos_8hpp.html">tipos.hpp</a></div><div class="ttdoc">Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="opcodes_8hpp.html">opcodes.hpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

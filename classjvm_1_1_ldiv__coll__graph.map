@@ -1,0 +1,5 @@
+<map id="jvm::Ldiv" name="jvm::Ldiv">
+<area shape="rect" id="Node000001" title="ldiv: Divisão de long (opcode 0x6D)." alt="" coords="20,80,95,107"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="5,5,110,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="59,46,60,80,55,79,56,50"/>
+</map>

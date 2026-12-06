@@ -1,0 +1,7 @@
+<map id="jvm::decodificarUtf8Modificado" name="jvm::decodificarUtf8Modificado">
+<area shape="rect" id="Node000001" title="Decodifica UTF&#45;8 modificado para uma sequência de unidades UTF&#45;16." alt="" coords="5,29,207,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="69,29,63,21,67,11,82,5,106,3,132,5,147,14,142,14,130,10,106,8,83,10,71,15,68,20,74,29"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#a8159a56c9a213091f7ab0d53fc39666b" title="Indica se um byte é de continuação (10xxxxxx)." alt="" coords="255,29,392,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="207,40,242,43,237,43,207,45"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="286,28,280,21,285,11,299,5,323,3,349,5,364,14,359,14,348,10,323,8,301,10,288,15,285,20,291,30"/>
+</map>

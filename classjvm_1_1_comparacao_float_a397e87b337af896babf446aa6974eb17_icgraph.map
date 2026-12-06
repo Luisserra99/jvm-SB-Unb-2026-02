@@ -1,0 +1,11 @@
+<map id="jvm::ComparacaoFloat::resultadoNaN" name="jvm::ComparacaoFloat::resultadoNaN">
+<area shape="rect" id="Node000001" title="Valor empilhado quando algum operando é NaN." alt="" coords="393,56,546,99"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_comparacao_float.html#a1c3203c2f54457b6fa9bb9fd810b79e9" title="Cria a instrução." alt="" coords="192,23,345,65"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="375,62,345,59,345,54,381,62"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_comparacao_float.html#aefff4b962367ec9b9360d3e98f399a9c" title="Desempilha dois floats e empilha o resultado da comparação (int)." alt="" coords="192,89,345,132"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="381,92,345,101,345,95,375,93"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_fcmpg.html#a9ce708d3028d0c13c6d46968d2220a81" title="Cria a instrução." alt="" coords="5,5,144,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="174,33,144,30,144,25,179,31"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_fcmpl.html#af8160bb5633bc7d772d23996298c89f7" title="Cria a instrução." alt="" coords="9,56,140,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="174,57,140,63,139,58,179,55"/>
+</map>

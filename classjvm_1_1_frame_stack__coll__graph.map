@@ -1,0 +1,10 @@
+<map id="jvm::FrameStack" name="jvm::FrameStack">
+<area shape="rect" id="Node000001" title="Pilha LIFO dos frames ativos, guardada num arquivo." alt="" coords="108,203,229,229"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_arquivo_memoria.html" title="Uma região de memória da JVM guardada num arquivo binário." alt="" coords="5,5,150,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="69,45,64,88,65,109,71,130,85,152,104,172,146,202,141,203,101,176,81,156,66,132,59,110,58,88,67,50"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_frame.html" title="Contexto de execução de uma chamada de método (visão do frame atual)." alt="" coords="124,104,212,131"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="100,41,159,103,154,105,99,46"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_fonte_codigo.html" title="Interface para obter o bytecode de um método a partir de (classe, método)." alt="" coords="235,104,360,131"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="271,140,186,204,184,200,266,141"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="170,145,171,204,166,201,166,148"/>
+</map>

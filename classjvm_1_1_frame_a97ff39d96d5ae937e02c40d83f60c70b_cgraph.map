@@ -1,0 +1,5 @@
+<map id="jvm::Frame::readU2" name="jvm::Frame::readU2">
+<area shape="rect" id="Node000001" title="Lê 2 bytes big&#45;endian sem sinal e avança o pc." alt="" coords="5,13,143,40"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="191,5,331,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,24,178,26,172,27,143,29"/>
+</map>

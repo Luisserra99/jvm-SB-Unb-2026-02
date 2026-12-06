@@ -1,0 +1,7 @@
+<map id="jvm::ErroExecucao" name="jvm::ErroExecucao">
+<area shape="rect" id="Node000001" title="Erro interno e fatal do interpretador (bytecode inconsistente, limite excedido, opcode não implementa..." alt="" coords="5,155,138,181"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="10,80,133,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="73,121,74,155,69,153,70,124"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="20,5,123,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="72,45,74,80,69,79,71,50"/>
+</map>

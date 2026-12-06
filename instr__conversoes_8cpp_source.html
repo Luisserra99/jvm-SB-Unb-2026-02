@@ -1,0 +1,576 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Código-Fonte de src/instr_conversoes.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('instr__conversoes_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">instr_conversoes.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="instr__conversoes_8cpp.html">Ir para a documentação desse arquivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment"> * @file instr_conversoes.cpp</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="comment"> * @brief Implementação das conversões (0x85-0x93), das comparações (0x94-0x98) e de</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment"> * registrarConversoes().</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment"> * Nenhuma instrução daqui aloca memória nem usa o Interpretador: todas só desempilham,</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment"> * calculam em variáveis locais e empilham o resultado no frame.</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="instr__conversoes_8hpp.html">instr_conversoes.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;limits&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &quot;<a class="code" href="numeros__java_8hpp.html">numeros_java.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacejvm.html">jvm</a> {</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="foldopen" id="foldopen00018" data-start="{" data-end="}">
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="namespacejvm_1_1anonymous__namespace_02instr__conversoes_8cpp_03.html">   18</a></span><span class="keyword">namespace </span>{</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="comment"></span> </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment"> * @brief Converte double em int32_t com a semântica de d2i do Java.</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="comment"> * @param[in] v valor a converter.</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="comment"> * @return 0 se @p v for NaN; INT32_MAX se @p v &gt;= 2^31; INT32_MIN se @p v &lt;= -2^31;</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="comment"> * senão @p v truncado em direção a zero.</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="comment"> * @details Os limites 2147483648.0 e -2147483648.0 são exatos em double. Depois dos</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="comment"> * testes, o truncamento de @p v cabe em int32_t, então o static_cast é bem definido.</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00028" data-start="{" data-end="}">
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="namespacejvm_1_1anonymous__namespace_02instr__conversoes_8cpp_03.html#af203ee8909d384b80b19e3e00c74363a">   28</a></span>std::int32_t <a class="code hl_function" href="namespacejvm_1_1anonymous__namespace_02instr__conversoes_8cpp_03.html#af203ee8909d384b80b19e3e00c74363a">doubleParaInt</a>(<span class="keywordtype">double</span> v) {</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <span class="keywordflow">if</span> (v != v) {</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>        <span class="keywordflow">return</span> 0;</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    }</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keywordflow">if</span> (v &gt;= 2147483648.0) {</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>        <span class="keywordflow">return</span> std::numeric_limits&lt;std::int32_t&gt;::max();</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    }</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keywordflow">if</span> (v &lt;= -2147483648.0) {</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>        <span class="keywordflow">return</span> std::numeric_limits&lt;std::int32_t&gt;::min();</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    }</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span>std::int32_t<span class="keyword">&gt;</span>(v);</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>}</div>
+</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="comment"></span> </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="comment"> * @brief Converte double em int64_t com a semântica de d2l do Java.</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="comment"> * @param[in] v valor a converter.</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="comment"> * @return 0 se @p v for NaN; INT64_MAX se @p v &gt;= 2^63; INT64_MIN se @p v &lt;= -2^63;</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="comment"> * senão @p v truncado em direção a zero.</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="comment"> * @details Usa 9223372036854775808.0 (2^63, exato em double) como limite superior: o maior</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="comment"> * double abaixo dele é 2^63 - 1024, que cabe em int64_t. Comparar com (double)INT64_MAX</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="comment"> * seria errado, pois ele arredonda para 2^63 e o cast de 2^63 é indefinido.</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00050" data-start="{" data-end="}">
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="namespacejvm_1_1anonymous__namespace_02instr__conversoes_8cpp_03.html#a08973ebaf56934714619d12897d55c9f">   50</a></span>std::int64_t <a class="code hl_function" href="namespacejvm_1_1anonymous__namespace_02instr__conversoes_8cpp_03.html#a08973ebaf56934714619d12897d55c9f">doubleParaLong</a>(<span class="keywordtype">double</span> v) {</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <span class="keywordflow">if</span> (v != v) {</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        <span class="keywordflow">return</span> 0;</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    }</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keywordflow">if</span> (v &gt;= 9223372036854775808.0) {</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        <span class="keywordflow">return</span> std::numeric_limits&lt;std::int64_t&gt;::max();</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    }</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="keywordflow">if</span> (v &lt;= -9223372036854775808.0) {</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>        <span class="keywordflow">return</span> std::numeric_limits&lt;std::int64_t&gt;::min();</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    }</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span>std::int64_t<span class="keyword">&gt;</span>(v);</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>}</div>
+</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span><span class="comment"></span> </div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span><span class="comment"> * @brief Compara dois valores de ponto flutuante como fcmp&lt;op&gt;/dcmp&lt;op&gt;.</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="comment"> * @tparam T float ou double.</span></div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span><span class="comment"> * @param[in] value1 primeiro operando (o mais fundo na pilha).</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span><span class="comment"> * @param[in] value2 segundo operando (o topo).</span></div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span><span class="comment"> * @param[in] resultadoNaN valor devolvido se algum operando for NaN.</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="comment"> * @return 1, 0 ou -1, ou @p resultadoNaN.</span></div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span><span class="comment"> * @details Primeiro testa NaN (x != x só vale para NaN); depois usa as comparações IEEE 754</span></div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span><span class="comment"> * (&gt; e &lt;), nas quais +0.0 e -0.0 são iguais.</span></div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="foldopen" id="foldopen00074" data-start="{" data-end="}">
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno"><a class="line" href="namespacejvm_1_1anonymous__namespace_02instr__conversoes_8cpp_03.html#a3a857d2f5b784668bc567b2f16105b1c">   74</a></span>std::int32_t <a class="code hl_function" href="namespacejvm_1_1anonymous__namespace_02instr__conversoes_8cpp_03.html#a3a857d2f5b784668bc567b2f16105b1c">compararPontoFlutuante</a>(T value1, T value2, std::int32_t resultadoNaN) {</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    <span class="keywordflow">if</span> (value1 != value1 || value2 != value2) {</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>        <span class="keywordflow">return</span> resultadoNaN;</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    }</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    <span class="keywordflow">if</span> (value1 &gt; value2) {</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>        <span class="keywordflow">return</span> 1;</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    }</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    <span class="keywordflow">if</span> (value1 &lt; value2) {</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>        <span class="keywordflow">return</span> -1;</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    }</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    <span class="keywordflow">return</span> 0;</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>}</div>
+</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span> </div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>} <span class="comment">// namespace</span></div>
+</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span> </div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span><span class="comment">// ---------------------------------------------------------------- conversões a partir de int</span></div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span> </div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno"><a class="line" href="classjvm_1_1_i2l.html#a5944d3d80e0d08973e91219fd2079cc8">   91</a></span><a class="code hl_function" href="classjvm_1_1_i2l.html#a5944d3d80e0d08973e91219fd2079cc8">I2l::I2l</a>() : <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a>(0x85, <span class="stringliteral">&quot;i2l&quot;</span>) {}</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span> </div>
+<div class="foldopen" id="foldopen00093" data-start="{" data-end="}">
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno"><a class="line" href="classjvm_1_1_i2l.html#a19bf99e27fc5ef4e40e3e8f2771d0a70">   93</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_i2l.html#a19bf99e27fc5ef4e40e3e8f2771d0a70">I2l::executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp;, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>    <span class="keyword">const</span> std::int32_t v = frame.<a class="code hl_function" href="classjvm_1_1_frame.html#aa35cd214dd5d7e1100f63321605cc87c">popInt</a>();</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    frame.<a class="code hl_function" href="classjvm_1_1_frame.html#a92e61a21ba725ccc4e881d1cb1f89c05">pushLong</a>(<span class="keyword">static_cast&lt;</span>std::int64_t<span class="keyword">&gt;</span>(v));</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>}</div>
+</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span> </div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno"><a class="line" href="classjvm_1_1_i2f.html#a0d502d3944a858ae79417dc4819693d3">   98</a></span><a class="code hl_function" href="classjvm_1_1_i2f.html#a0d502d3944a858ae79417dc4819693d3">I2f::I2f</a>() : <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a>(0x86, <span class="stringliteral">&quot;i2f&quot;</span>) {}</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span> </div>
+<div class="foldopen" id="foldopen00100" data-start="{" data-end="}">
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno"><a class="line" href="classjvm_1_1_i2f.html#ae9278c2c1dc5ccd87f1398822d58f068">  100</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_i2f.html#ae9278c2c1dc5ccd87f1398822d58f068">I2f::executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp;, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    <span class="keyword">const</span> std::int32_t v = frame.<a class="code hl_function" href="classjvm_1_1_frame.html#aa35cd214dd5d7e1100f63321605cc87c">popInt</a>();</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    frame.<a class="code hl_function" href="classjvm_1_1_frame.html#ad15da5cd35b8ca5405e8bc1864a0fa0b">pushFloat</a>(<span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(v));</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>}</div>
+</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span> </div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno"><a class="line" href="classjvm_1_1_i2d.html#a13708c832bf4dd99402379231ef3fb21">  105</a></span><a class="code hl_function" href="classjvm_1_1_i2d.html#a13708c832bf4dd99402379231ef3fb21">I2d::I2d</a>() : <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a>(0x87, <span class="stringliteral">&quot;i2d&quot;</span>) {}</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span> </div>
+<div class="foldopen" id="foldopen00107" data-start="{" data-end="}">
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno"><a class="line" href="classjvm_1_1_i2d.html#a63b63a2f219222af8ef4efe6423065d8">  107</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_i2d.html#a63b63a2f219222af8ef4efe6423065d8">I2d::executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp;, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>    <span class="keyword">const</span> std::int32_t v = frame.<a class="code hl_function" href="classjvm_1_1_frame.html#aa35cd214dd5d7e1100f63321605cc87c">popInt</a>();</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>    frame.<a class="code hl_function" href="classjvm_1_1_frame.html#aca5a3183f5da028e3f1dd39f73fb3671">pushDouble</a>(<span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(v));</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>}</div>
+</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span> </div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span><span class="comment">// ---------------------------------------------------------------- conversões a partir de long</span></div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span> </div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno"><a class="line" href="classjvm_1_1_l2i.html#a20fe5573af7256e79a4c99031a75e890">  114</a></span><a class="code hl_function" href="classjvm_1_1_l2i.html#a20fe5573af7256e79a4c99031a75e890">L2i::L2i</a>() : <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a>(0x88, <span class="stringliteral">&quot;l2i&quot;</span>) {}</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span> </div>
+<div class="foldopen" id="foldopen00116" data-start="{" data-end="}">
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno"><a class="line" href="classjvm_1_1_l2i.html#a743dcc4154a877797cf0c55b8376b8c2">  116</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_l2i.html#a743dcc4154a877797cf0c55b8376b8c2">L2i::executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp;, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    <span class="keyword">const</span> std::uint64_t bits = <span class="keyword">static_cast&lt;</span>std::uint64_t<span class="keyword">&gt;</span>(frame.<a class="code hl_function" href="classjvm_1_1_frame.html#a8507c936bc4d4dea6d2c8d724e3b610d">popLong</a>());</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>    frame.<a class="code hl_function" href="classjvm_1_1_frame.html#ab7a1cad9a8861fe07d9025bb8181401d">pushInt</a>(<a class="code hl_function" href="namespacejvm.html#a43d65cd54e6cbc3469bd2efc1648faf4">inteiroDeBits</a>(<span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a><span class="keyword">&gt;</span>(bits &amp; 0xFFFFFFFFu)));</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>}</div>
+</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span> </div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno"><a class="line" href="classjvm_1_1_l2f.html#a85ed4c94c9c81bf4d39add4c929802fa">  121</a></span><a class="code hl_function" href="classjvm_1_1_l2f.html#a85ed4c94c9c81bf4d39add4c929802fa">L2f::L2f</a>() : <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a>(0x89, <span class="stringliteral">&quot;l2f&quot;</span>) {}</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span> </div>
+<div class="foldopen" id="foldopen00123" data-start="{" data-end="}">
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno"><a class="line" href="classjvm_1_1_l2f.html#aa4272f147c3083656fe806f28d97290b">  123</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_l2f.html#aa4272f147c3083656fe806f28d97290b">L2f::executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp;, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>    <span class="keyword">const</span> std::int64_t v = frame.<a class="code hl_function" href="classjvm_1_1_frame.html#a8507c936bc4d4dea6d2c8d724e3b610d">popLong</a>();</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    frame.<a class="code hl_function" href="classjvm_1_1_frame.html#ad15da5cd35b8ca5405e8bc1864a0fa0b">pushFloat</a>(<span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(v));</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>}</div>
+</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span> </div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno"><a class="line" href="classjvm_1_1_l2d.html#a1b58776c0b4a660beaa861d4ceec2131">  128</a></span><a class="code hl_function" href="classjvm_1_1_l2d.html#a1b58776c0b4a660beaa861d4ceec2131">L2d::L2d</a>() : <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a>(0x8A, <span class="stringliteral">&quot;l2d&quot;</span>) {}</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span> </div>
+<div class="foldopen" id="foldopen00130" data-start="{" data-end="}">
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno"><a class="line" href="classjvm_1_1_l2d.html#aad041992624fd652093fc5b421bbbed7">  130</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_l2d.html#aad041992624fd652093fc5b421bbbed7">L2d::executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp;, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    <span class="keyword">const</span> std::int64_t v = frame.<a class="code hl_function" href="classjvm_1_1_frame.html#a8507c936bc4d4dea6d2c8d724e3b610d">popLong</a>();</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>    frame.<a class="code hl_function" href="classjvm_1_1_frame.html#aca5a3183f5da028e3f1dd39f73fb3671">pushDouble</a>(<span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(v));</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>}</div>
+</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span> </div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span><span class="comment">// ---------------------------------------------------------------- conversões a partir de float</span></div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span> </div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno"><a class="line" href="classjvm_1_1_f2i.html#a2541d063e94388cd1def0792d2a91211">  137</a></span><a class="code hl_function" href="classjvm_1_1_f2i.html#a2541d063e94388cd1def0792d2a91211">F2i::F2i</a>() : <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a>(0x8B, <span class="stringliteral">&quot;f2i&quot;</span>) {}</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span> </div>
+<div class="foldopen" id="foldopen00139" data-start="{" data-end="}">
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno"><a class="line" href="classjvm_1_1_f2i.html#a880ccab177368ea03985d789ee6becdf">  139</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_f2i.html#a880ccab177368ea03985d789ee6becdf">F2i::executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp;, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> v = frame.<a class="code hl_function" href="classjvm_1_1_frame.html#a059a590a8494db14f072039337de7c4f">popFloat</a>();</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>    frame.<a class="code hl_function" href="classjvm_1_1_frame.html#ab7a1cad9a8861fe07d9025bb8181401d">pushInt</a>(doubleParaInt(<span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(v)));</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>}</div>
+</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span> </div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno"><a class="line" href="classjvm_1_1_f2l.html#a004d3906f11b1d58f9717f8d2a4cd65f">  144</a></span><a class="code hl_function" href="classjvm_1_1_f2l.html#a004d3906f11b1d58f9717f8d2a4cd65f">F2l::F2l</a>() : <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a>(0x8C, <span class="stringliteral">&quot;f2l&quot;</span>) {}</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span> </div>
+<div class="foldopen" id="foldopen00146" data-start="{" data-end="}">
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno"><a class="line" href="classjvm_1_1_f2l.html#ac7065fdc09b02d27be9bc3f843ae3a1f">  146</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_f2l.html#ac7065fdc09b02d27be9bc3f843ae3a1f">F2l::executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp;, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> v = frame.<a class="code hl_function" href="classjvm_1_1_frame.html#a059a590a8494db14f072039337de7c4f">popFloat</a>();</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>    frame.<a class="code hl_function" href="classjvm_1_1_frame.html#a92e61a21ba725ccc4e881d1cb1f89c05">pushLong</a>(doubleParaLong(<span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(v)));</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>}</div>
+</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span> </div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno"><a class="line" href="classjvm_1_1_f2d.html#a69adc2a48a327dd34eac10dbfe5abb4a">  151</a></span><a class="code hl_function" href="classjvm_1_1_f2d.html#a69adc2a48a327dd34eac10dbfe5abb4a">F2d::F2d</a>() : <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a>(0x8D, <span class="stringliteral">&quot;f2d&quot;</span>) {}</div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span> </div>
+<div class="foldopen" id="foldopen00153" data-start="{" data-end="}">
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno"><a class="line" href="classjvm_1_1_f2d.html#a49d843c04463077bf5f0e7c10163f2dc">  153</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_f2d.html#a49d843c04463077bf5f0e7c10163f2dc">F2d::executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp;, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> v = frame.<a class="code hl_function" href="classjvm_1_1_frame.html#a059a590a8494db14f072039337de7c4f">popFloat</a>();</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>    frame.<a class="code hl_function" href="classjvm_1_1_frame.html#aca5a3183f5da028e3f1dd39f73fb3671">pushDouble</a>(<span class="keyword">static_cast&lt;</span><span class="keywordtype">double</span><span class="keyword">&gt;</span>(v));</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>}</div>
+</div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span> </div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span><span class="comment">// ---------------------------------------------------------------- conversões a partir de double</span></div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span> </div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno"><a class="line" href="classjvm_1_1_d2i.html#a27b463cdaffa7a37ec2c54e2843b5974">  160</a></span><a class="code hl_function" href="classjvm_1_1_d2i.html#a27b463cdaffa7a37ec2c54e2843b5974">D2i::D2i</a>() : <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a>(0x8E, <span class="stringliteral">&quot;d2i&quot;</span>) {}</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span> </div>
+<div class="foldopen" id="foldopen00162" data-start="{" data-end="}">
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno"><a class="line" href="classjvm_1_1_d2i.html#ad4c8634c7421e476d2808664e55576c1">  162</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_d2i.html#ad4c8634c7421e476d2808664e55576c1">D2i::executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp;, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> v = frame.<a class="code hl_function" href="classjvm_1_1_frame.html#a9e29bbcaf75b9d6be46666f50e3eb3d5">popDouble</a>();</div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>    frame.<a class="code hl_function" href="classjvm_1_1_frame.html#ab7a1cad9a8861fe07d9025bb8181401d">pushInt</a>(doubleParaInt(v));</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>}</div>
+</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span> </div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno"><a class="line" href="classjvm_1_1_d2l.html#a5e65a0c6b2c3642e001758ed9a00a485">  167</a></span><a class="code hl_function" href="classjvm_1_1_d2l.html#a5e65a0c6b2c3642e001758ed9a00a485">D2l::D2l</a>() : <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a>(0x8F, <span class="stringliteral">&quot;d2l&quot;</span>) {}</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span> </div>
+<div class="foldopen" id="foldopen00169" data-start="{" data-end="}">
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno"><a class="line" href="classjvm_1_1_d2l.html#a2ef5357a542d54f28c990d42ff24f00f">  169</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_d2l.html#a2ef5357a542d54f28c990d42ff24f00f">D2l::executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp;, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> v = frame.<a class="code hl_function" href="classjvm_1_1_frame.html#a9e29bbcaf75b9d6be46666f50e3eb3d5">popDouble</a>();</div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>    frame.<a class="code hl_function" href="classjvm_1_1_frame.html#a92e61a21ba725ccc4e881d1cb1f89c05">pushLong</a>(doubleParaLong(v));</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>}</div>
+</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span> </div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno"><a class="line" href="classjvm_1_1_d2f.html#a9db8a12839ea168b893bb238dce3ddc6">  174</a></span><a class="code hl_function" href="classjvm_1_1_d2f.html#a9db8a12839ea168b893bb238dce3ddc6">D2f::D2f</a>() : <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a>(0x90, <span class="stringliteral">&quot;d2f&quot;</span>) {}</div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span> </div>
+<div class="foldopen" id="foldopen00176" data-start="{" data-end="}">
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno"><a class="line" href="classjvm_1_1_d2f.html#a03e9e1b058dc2a32e22cfc4fb6725949">  176</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_d2f.html#a03e9e1b058dc2a32e22cfc4fb6725949">D2f::executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp;, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> v = frame.<a class="code hl_function" href="classjvm_1_1_frame.html#a9e29bbcaf75b9d6be46666f50e3eb3d5">popDouble</a>();</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>    frame.<a class="code hl_function" href="classjvm_1_1_frame.html#ad15da5cd35b8ca5405e8bc1864a0fa0b">pushFloat</a>(<span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(v));</div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>}</div>
+</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span> </div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span><span class="comment">// ---------------------------------------------------------------- estreitamentos de int</span></div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span> </div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno"><a class="line" href="classjvm_1_1_i2b.html#a4de6dd39b3416b323abea6eea40f5b6e">  183</a></span><a class="code hl_function" href="classjvm_1_1_i2b.html#a4de6dd39b3416b323abea6eea40f5b6e">I2b::I2b</a>() : <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a>(0x91, <span class="stringliteral">&quot;i2b&quot;</span>) {}</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span> </div>
+<div class="foldopen" id="foldopen00185" data-start="{" data-end="}">
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno"><a class="line" href="classjvm_1_1_i2b.html#a67ca0c69bae239b9935f9a6b661b2234">  185</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_i2b.html#a67ca0c69bae239b9935f9a6b661b2234">I2b::executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp;, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>    std::uint32_t b = <span class="keyword">static_cast&lt;</span>std::uint32_t<span class="keyword">&gt;</span>(frame.<a class="code hl_function" href="classjvm_1_1_frame.html#aa35cd214dd5d7e1100f63321605cc87c">popInt</a>()) &amp; 0xFFu;</div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>    <span class="keywordflow">if</span> ((b &amp; 0x80u) != 0u) {</div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>        b |= 0xFFFFFF00u;</div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>    }</div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>    frame.<a class="code hl_function" href="classjvm_1_1_frame.html#ab7a1cad9a8861fe07d9025bb8181401d">pushInt</a>(<a class="code hl_function" href="namespacejvm.html#a43d65cd54e6cbc3469bd2efc1648faf4">inteiroDeBits</a>(b));</div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>}</div>
+</div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span> </div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno"><a class="line" href="classjvm_1_1_i2c.html#aeefbf0836b3f8a15a58a78dfb5b6264d">  193</a></span><a class="code hl_function" href="classjvm_1_1_i2c.html#aeefbf0836b3f8a15a58a78dfb5b6264d">I2c::I2c</a>() : <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a>(0x92, <span class="stringliteral">&quot;i2c&quot;</span>) {}</div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span> </div>
+<div class="foldopen" id="foldopen00195" data-start="{" data-end="}">
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno"><a class="line" href="classjvm_1_1_i2c.html#ae7233f90fd13ce9b6e757cf8708e035a">  195</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_i2c.html#ae7233f90fd13ce9b6e757cf8708e035a">I2c::executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp;, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>    <span class="keyword">const</span> std::uint32_t c = <span class="keyword">static_cast&lt;</span>std::uint32_t<span class="keyword">&gt;</span>(frame.<a class="code hl_function" href="classjvm_1_1_frame.html#aa35cd214dd5d7e1100f63321605cc87c">popInt</a>()) &amp; 0xFFFFu;</div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>    frame.<a class="code hl_function" href="classjvm_1_1_frame.html#ab7a1cad9a8861fe07d9025bb8181401d">pushInt</a>(<span class="keyword">static_cast&lt;</span>std::int32_t<span class="keyword">&gt;</span>(c));</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>}</div>
+</div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span> </div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno"><a class="line" href="classjvm_1_1_i2s.html#a7db7baa5ce7fb02d4573ccaf1f619988">  200</a></span><a class="code hl_function" href="classjvm_1_1_i2s.html#a7db7baa5ce7fb02d4573ccaf1f619988">I2s::I2s</a>() : <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a>(0x93, <span class="stringliteral">&quot;i2s&quot;</span>) {}</div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span> </div>
+<div class="foldopen" id="foldopen00202" data-start="{" data-end="}">
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno"><a class="line" href="classjvm_1_1_i2s.html#a8a4f898ea8633f2281ef2b632fb183a9">  202</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_i2s.html#a8a4f898ea8633f2281ef2b632fb183a9">I2s::executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp;, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>    std::uint32_t s = <span class="keyword">static_cast&lt;</span>std::uint32_t<span class="keyword">&gt;</span>(frame.<a class="code hl_function" href="classjvm_1_1_frame.html#aa35cd214dd5d7e1100f63321605cc87c">popInt</a>()) &amp; 0xFFFFu;</div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>    <span class="keywordflow">if</span> ((s &amp; 0x8000u) != 0u) {</div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>        s |= 0xFFFF0000u;</div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>    }</div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>    frame.<a class="code hl_function" href="classjvm_1_1_frame.html#ab7a1cad9a8861fe07d9025bb8181401d">pushInt</a>(<a class="code hl_function" href="namespacejvm.html#a43d65cd54e6cbc3469bd2efc1648faf4">inteiroDeBits</a>(s));</div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>}</div>
+</div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span> </div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span><span class="comment">// ---------------------------------------------------------------- comparações</span></div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span> </div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno"><a class="line" href="classjvm_1_1_lcmp.html#ada8bf9dd14865fe53d1536ca22ea9f39">  212</a></span><a class="code hl_function" href="classjvm_1_1_lcmp.html#ada8bf9dd14865fe53d1536ca22ea9f39">Lcmp::Lcmp</a>() : <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a>(0x94, <span class="stringliteral">&quot;lcmp&quot;</span>) {}</div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span> </div>
+<div class="foldopen" id="foldopen00214" data-start="{" data-end="}">
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno"><a class="line" href="classjvm_1_1_lcmp.html#a1943fa00ea98683f7e4ff0eecb6ac921">  214</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_lcmp.html#a1943fa00ea98683f7e4ff0eecb6ac921">Lcmp::executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp;, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>    <span class="keyword">const</span> std::int64_t value2 = frame.<a class="code hl_function" href="classjvm_1_1_frame.html#a8507c936bc4d4dea6d2c8d724e3b610d">popLong</a>();</div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>    <span class="keyword">const</span> std::int64_t value1 = frame.<a class="code hl_function" href="classjvm_1_1_frame.html#a8507c936bc4d4dea6d2c8d724e3b610d">popLong</a>();</div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>    std::int32_t resultado = 0;</div>
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>    <span class="keywordflow">if</span> (value1 &gt; value2) {</div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>        resultado = 1;</div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>    } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (value1 &lt; value2) {</div>
+<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>        resultado = -1;</div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>    }</div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>    frame.<a class="code hl_function" href="classjvm_1_1_frame.html#ab7a1cad9a8861fe07d9025bb8181401d">pushInt</a>(resultado);</div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>}</div>
+</div>
+<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span> </div>
+<div class="foldopen" id="foldopen00226" data-start="{" data-end="}">
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno"><a class="line" href="classjvm_1_1_comparacao_float.html#a1c3203c2f54457b6fa9bb9fd810b79e9">  226</a></span><a class="code hl_function" href="classjvm_1_1_comparacao_float.html#a1c3203c2f54457b6fa9bb9fd810b79e9">ComparacaoFloat::ComparacaoFloat</a>(<a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> <a class="code hl_function" href="classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19">opcode</a>, <span class="keyword">const</span> <span class="keywordtype">char</span>* <a class="code hl_function" href="classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c">mnemonico</a>, std::int32_t <a class="code hl_function" href="classjvm_1_1_comparacao_float.html#a397e87b337af896babf446aa6974eb17">resultadoNaN</a>)</div>
+<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>    : <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a>(<a class="code hl_function" href="classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19">opcode</a>, <a class="code hl_function" href="classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c">mnemonico</a>), <a class="code hl_variable" href="classjvm_1_1_comparacao_float.html#a3baadf09354905973ee91c74e48bdfe8">resultadoNaN_</a>(<a class="code hl_function" href="classjvm_1_1_comparacao_float.html#a397e87b337af896babf446aa6974eb17">resultadoNaN</a>) {}</div>
+</div>
+<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span> </div>
+<div class="foldopen" id="foldopen00229" data-start="{" data-end="}">
+<div class="line"><a id="l00229" name="l00229"></a><span class="lineno"><a class="line" href="classjvm_1_1_comparacao_float.html#a397e87b337af896babf446aa6974eb17">  229</a></span>std::int32_t <a class="code hl_function" href="classjvm_1_1_comparacao_float.html#a397e87b337af896babf446aa6974eb17">ComparacaoFloat::resultadoNaN</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="classjvm_1_1_comparacao_float.html#a3baadf09354905973ee91c74e48bdfe8">resultadoNaN_</a>;</div>
+<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>}</div>
+</div>
+<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span> </div>
+<div class="foldopen" id="foldopen00233" data-start="{" data-end="}">
+<div class="line"><a id="l00233" name="l00233"></a><span class="lineno"><a class="line" href="classjvm_1_1_comparacao_float.html#aefff4b962367ec9b9360d3e98f399a9c">  233</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_comparacao_float.html#aefff4b962367ec9b9360d3e98f399a9c">ComparacaoFloat::executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp;, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> value2 = frame.<a class="code hl_function" href="classjvm_1_1_frame.html#a059a590a8494db14f072039337de7c4f">popFloat</a>();</div>
+<div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> value1 = frame.<a class="code hl_function" href="classjvm_1_1_frame.html#a059a590a8494db14f072039337de7c4f">popFloat</a>();</div>
+<div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span>    frame.<a class="code hl_function" href="classjvm_1_1_frame.html#ab7a1cad9a8861fe07d9025bb8181401d">pushInt</a>(compararPontoFlutuante(value1, value2, <a class="code hl_function" href="classjvm_1_1_comparacao_float.html#a397e87b337af896babf446aa6974eb17">resultadoNaN</a>()));</div>
+<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span>}</div>
+</div>
+<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span> </div>
+<div class="line"><a id="l00239" name="l00239"></a><span class="lineno"><a class="line" href="classjvm_1_1_fcmpl.html#af8160bb5633bc7d772d23996298c89f7">  239</a></span><a class="code hl_function" href="classjvm_1_1_fcmpl.html#af8160bb5633bc7d772d23996298c89f7">Fcmpl::Fcmpl</a>() : <a class="code hl_function" href="classjvm_1_1_comparacao_float.html#a1c3203c2f54457b6fa9bb9fd810b79e9">ComparacaoFloat</a>(0x95, <span class="stringliteral">&quot;fcmpl&quot;</span>, -1) {}</div>
+<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span> </div>
+<div class="line"><a id="l00241" name="l00241"></a><span class="lineno"><a class="line" href="classjvm_1_1_fcmpg.html#a9ce708d3028d0c13c6d46968d2220a81">  241</a></span><a class="code hl_function" href="classjvm_1_1_fcmpg.html#a9ce708d3028d0c13c6d46968d2220a81">Fcmpg::Fcmpg</a>() : <a class="code hl_function" href="classjvm_1_1_comparacao_float.html#a1c3203c2f54457b6fa9bb9fd810b79e9">ComparacaoFloat</a>(0x96, <span class="stringliteral">&quot;fcmpg&quot;</span>, 1) {}</div>
+<div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span> </div>
+<div class="foldopen" id="foldopen00243" data-start="{" data-end="}">
+<div class="line"><a id="l00243" name="l00243"></a><span class="lineno"><a class="line" href="classjvm_1_1_comparacao_double.html#a8c12d247611bdab68d9bdc7609bafd81">  243</a></span><a class="code hl_function" href="classjvm_1_1_comparacao_double.html#a8c12d247611bdab68d9bdc7609bafd81">ComparacaoDouble::ComparacaoDouble</a>(<a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> <a class="code hl_function" href="classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19">opcode</a>, <span class="keyword">const</span> <span class="keywordtype">char</span>* <a class="code hl_function" href="classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c">mnemonico</a>, std::int32_t <a class="code hl_function" href="classjvm_1_1_comparacao_double.html#a8690b37e5332d37387635aff17fb1888">resultadoNaN</a>)</div>
+<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>    : <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a>(<a class="code hl_function" href="classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19">opcode</a>, <a class="code hl_function" href="classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c">mnemonico</a>), <a class="code hl_variable" href="classjvm_1_1_comparacao_double.html#a4a3d7c5945c0a5459433a5c15e9f59fa">resultadoNaN_</a>(<a class="code hl_function" href="classjvm_1_1_comparacao_double.html#a8690b37e5332d37387635aff17fb1888">resultadoNaN</a>) {}</div>
+</div>
+<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span> </div>
+<div class="foldopen" id="foldopen00246" data-start="{" data-end="}">
+<div class="line"><a id="l00246" name="l00246"></a><span class="lineno"><a class="line" href="classjvm_1_1_comparacao_double.html#a8690b37e5332d37387635aff17fb1888">  246</a></span>std::int32_t <a class="code hl_function" href="classjvm_1_1_comparacao_double.html#a8690b37e5332d37387635aff17fb1888">ComparacaoDouble::resultadoNaN</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="classjvm_1_1_comparacao_double.html#a4a3d7c5945c0a5459433a5c15e9f59fa">resultadoNaN_</a>;</div>
+<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span>}</div>
+</div>
+<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span> </div>
+<div class="foldopen" id="foldopen00250" data-start="{" data-end="}">
+<div class="line"><a id="l00250" name="l00250"></a><span class="lineno"><a class="line" href="classjvm_1_1_comparacao_double.html#aecc39d8a7014ac9d6e8233fe07dd7304">  250</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_comparacao_double.html#aecc39d8a7014ac9d6e8233fe07dd7304">ComparacaoDouble::executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp;, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> value2 = frame.<a class="code hl_function" href="classjvm_1_1_frame.html#a9e29bbcaf75b9d6be46666f50e3eb3d5">popDouble</a>();</div>
+<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> value1 = frame.<a class="code hl_function" href="classjvm_1_1_frame.html#a9e29bbcaf75b9d6be46666f50e3eb3d5">popDouble</a>();</div>
+<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>    frame.<a class="code hl_function" href="classjvm_1_1_frame.html#ab7a1cad9a8861fe07d9025bb8181401d">pushInt</a>(compararPontoFlutuante(value1, value2, <a class="code hl_function" href="classjvm_1_1_comparacao_double.html#a8690b37e5332d37387635aff17fb1888">resultadoNaN</a>()));</div>
+<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span>}</div>
+</div>
+<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span> </div>
+<div class="line"><a id="l00256" name="l00256"></a><span class="lineno"><a class="line" href="classjvm_1_1_dcmpl.html#a57133fbd526ee5283f28aaf8ad517ecc">  256</a></span><a class="code hl_function" href="classjvm_1_1_dcmpl.html#a57133fbd526ee5283f28aaf8ad517ecc">Dcmpl::Dcmpl</a>() : <a class="code hl_function" href="classjvm_1_1_comparacao_double.html#a8c12d247611bdab68d9bdc7609bafd81">ComparacaoDouble</a>(0x97, <span class="stringliteral">&quot;dcmpl&quot;</span>, -1) {}</div>
+<div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span> </div>
+<div class="line"><a id="l00258" name="l00258"></a><span class="lineno"><a class="line" href="classjvm_1_1_dcmpg.html#a9ba8b9068e87b238dd9983bb02b650d6">  258</a></span><a class="code hl_function" href="classjvm_1_1_dcmpg.html#a9ba8b9068e87b238dd9983bb02b650d6">Dcmpg::Dcmpg</a>() : <a class="code hl_function" href="classjvm_1_1_comparacao_double.html#a8c12d247611bdab68d9bdc7609bafd81">ComparacaoDouble</a>(0x98, <span class="stringliteral">&quot;dcmpg&quot;</span>, 1) {}</div>
+<div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span> </div>
+<div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span><span class="comment">// ---------------------------------------------------------------- registro</span></div>
+<div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span> </div>
+<div class="foldopen" id="foldopen00262" data-start="{" data-end="}">
+<div class="line"><a id="l00262" name="l00262"></a><span class="lineno"><a class="line" href="namespacejvm.html#a8c724354fa2cc51b74ddc6fb8dddb335">  262</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="namespacejvm.html#a8c724354fa2cc51b74ddc6fb8dddb335">registrarConversoes</a>(<a class="code hl_class" href="classjvm_1_1_tabela_instrucoes.html">TabelaInstrucoes</a>&amp; t) {</div>
+<div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_i2l.html">I2l</a> i2l;</div>
+<div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_i2f.html">I2f</a> i2f;</div>
+<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_i2d.html">I2d</a> i2d;</div>
+<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_l2i.html">L2i</a> l2i;</div>
+<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_l2f.html">L2f</a> l2f;</div>
+<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_l2d.html">L2d</a> l2d;</div>
+<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_f2i.html">F2i</a> f2i;</div>
+<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_f2l.html">F2l</a> f2l;</div>
+<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_f2d.html">F2d</a> f2d;</div>
+<div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_d2i.html">D2i</a> d2i;</div>
+<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_d2l.html">D2l</a> d2l;</div>
+<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_d2f.html">D2f</a> d2f;</div>
+<div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_i2b.html">I2b</a> i2b;</div>
+<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_i2c.html">I2c</a> i2c;</div>
+<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_i2s.html">I2s</a> i2s;</div>
+<div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_lcmp.html">Lcmp</a> lcmp;</div>
+<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_fcmpl.html">Fcmpl</a> fcmpl;</div>
+<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_fcmpg.html">Fcmpg</a> fcmpg;</div>
+<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_dcmpl.html">Dcmpl</a> dcmpl;</div>
+<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_dcmpg.html">Dcmpg</a> dcmpg;</div>
+<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span> </div>
+<div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span>    t.<a class="code hl_function" href="classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975">registrar</a>(i2l);</div>
+<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span>    t.<a class="code hl_function" href="classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975">registrar</a>(i2f);</div>
+<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>    t.<a class="code hl_function" href="classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975">registrar</a>(i2d);</div>
+<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span>    t.<a class="code hl_function" href="classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975">registrar</a>(l2i);</div>
+<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span>    t.<a class="code hl_function" href="classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975">registrar</a>(l2f);</div>
+<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span>    t.<a class="code hl_function" href="classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975">registrar</a>(l2d);</div>
+<div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span>    t.<a class="code hl_function" href="classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975">registrar</a>(f2i);</div>
+<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span>    t.<a class="code hl_function" href="classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975">registrar</a>(f2l);</div>
+<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span>    t.<a class="code hl_function" href="classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975">registrar</a>(f2d);</div>
+<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>    t.<a class="code hl_function" href="classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975">registrar</a>(d2i);</div>
+<div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span>    t.<a class="code hl_function" href="classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975">registrar</a>(d2l);</div>
+<div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span>    t.<a class="code hl_function" href="classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975">registrar</a>(d2f);</div>
+<div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span>    t.<a class="code hl_function" href="classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975">registrar</a>(i2b);</div>
+<div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span>    t.<a class="code hl_function" href="classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975">registrar</a>(i2c);</div>
+<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>    t.<a class="code hl_function" href="classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975">registrar</a>(i2s);</div>
+<div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>    t.<a class="code hl_function" href="classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975">registrar</a>(lcmp);</div>
+<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>    t.<a class="code hl_function" href="classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975">registrar</a>(fcmpl);</div>
+<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>    t.<a class="code hl_function" href="classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975">registrar</a>(fcmpg);</div>
+<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>    t.<a class="code hl_function" href="classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975">registrar</a>(dcmpl);</div>
+<div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span>    t.<a class="code hl_function" href="classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975">registrar</a>(dcmpg);</div>
+<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>}</div>
+</div>
+<div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span> </div>
+<div class="line"><a id="l00306" name="l00306"></a><span class="lineno">  306</span>} <span class="comment">// namespace jvm</span></div>
+<div class="ttc" id="aclassjvm_1_1_comparacao_double_html_a4a3d7c5945c0a5459433a5c15e9f59fa"><div class="ttname"><a href="classjvm_1_1_comparacao_double.html#a4a3d7c5945c0a5459433a5c15e9f59fa">jvm::ComparacaoDouble::resultadoNaN_</a></div><div class="ttdeci">std::int32_t resultadoNaN_</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00447">instr_conversoes.hpp:447</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_comparacao_double_html_a8690b37e5332d37387635aff17fb1888"><div class="ttname"><a href="classjvm_1_1_comparacao_double.html#a8690b37e5332d37387635aff17fb1888">jvm::ComparacaoDouble::resultadoNaN</a></div><div class="ttdeci">std::int32_t resultadoNaN() const</div><div class="ttdoc">Valor empilhado quando algum operando é NaN.</div><div class="ttdef"><b>Definição</b> <a href="#l00246">instr_conversoes.cpp:246</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_comparacao_double_html_a8c12d247611bdab68d9bdc7609bafd81"><div class="ttname"><a href="classjvm_1_1_comparacao_double.html#a8c12d247611bdab68d9bdc7609bafd81">jvm::ComparacaoDouble::ComparacaoDouble</a></div><div class="ttdeci">ComparacaoDouble(u1 opcode, const char *mnemonico, std::int32_t resultadoNaN)</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00243">instr_conversoes.cpp:243</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_comparacao_double_html_aecc39d8a7014ac9d6e8233fe07dd7304"><div class="ttname"><a href="classjvm_1_1_comparacao_double.html#aecc39d8a7014ac9d6e8233fe07dd7304">jvm::ComparacaoDouble::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Desempilha dois doubles e empilha o resultado da comparação (int).</div><div class="ttdef"><b>Definição</b> <a href="#l00250">instr_conversoes.cpp:250</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_comparacao_float_html_a1c3203c2f54457b6fa9bb9fd810b79e9"><div class="ttname"><a href="classjvm_1_1_comparacao_float.html#a1c3203c2f54457b6fa9bb9fd810b79e9">jvm::ComparacaoFloat::ComparacaoFloat</a></div><div class="ttdeci">ComparacaoFloat(u1 opcode, const char *mnemonico, std::int32_t resultadoNaN)</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00226">instr_conversoes.cpp:226</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_comparacao_float_html_a397e87b337af896babf446aa6974eb17"><div class="ttname"><a href="classjvm_1_1_comparacao_float.html#a397e87b337af896babf446aa6974eb17">jvm::ComparacaoFloat::resultadoNaN</a></div><div class="ttdeci">std::int32_t resultadoNaN() const</div><div class="ttdoc">Valor empilhado quando algum operando é NaN.</div><div class="ttdef"><b>Definição</b> <a href="#l00229">instr_conversoes.cpp:229</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_comparacao_float_html_a3baadf09354905973ee91c74e48bdfe8"><div class="ttname"><a href="classjvm_1_1_comparacao_float.html#a3baadf09354905973ee91c74e48bdfe8">jvm::ComparacaoFloat::resultadoNaN_</a></div><div class="ttdeci">std::int32_t resultadoNaN_</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00390">instr_conversoes.hpp:390</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_comparacao_float_html_aefff4b962367ec9b9360d3e98f399a9c"><div class="ttname"><a href="classjvm_1_1_comparacao_float.html#aefff4b962367ec9b9360d3e98f399a9c">jvm::ComparacaoFloat::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Desempilha dois floats e empilha o resultado da comparação (int).</div><div class="ttdef"><b>Definição</b> <a href="#l00233">instr_conversoes.cpp:233</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_d2f_html"><div class="ttname"><a href="classjvm_1_1_d2f.html">jvm::D2f</a></div><div class="ttdoc">d2f (0x90): converte double em float.</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00263">instr_conversoes.hpp:263</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_d2f_html_a03e9e1b058dc2a32e22cfc4fb6725949"><div class="ttname"><a href="classjvm_1_1_d2f.html#a03e9e1b058dc2a32e22cfc4fb6725949">jvm::D2f::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Desempilha um double e empilha o float mais próximo.</div><div class="ttdef"><b>Definição</b> <a href="#l00176">instr_conversoes.cpp:176</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_d2f_html_a9db8a12839ea168b893bb238dce3ddc6"><div class="ttname"><a href="classjvm_1_1_d2f.html#a9db8a12839ea168b893bb238dce3ddc6">jvm::D2f::D2f</a></div><div class="ttdeci">D2f()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00174">instr_conversoes.cpp:174</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_d2i_html"><div class="ttname"><a href="classjvm_1_1_d2i.html">jvm::D2i</a></div><div class="ttdoc">d2i (0x8E): converte double em int.</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00219">instr_conversoes.hpp:219</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_d2i_html_a27b463cdaffa7a37ec2c54e2843b5974"><div class="ttname"><a href="classjvm_1_1_d2i.html#a27b463cdaffa7a37ec2c54e2843b5974">jvm::D2i::D2i</a></div><div class="ttdeci">D2i()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00160">instr_conversoes.cpp:160</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_d2i_html_ad4c8634c7421e476d2808664e55576c1"><div class="ttname"><a href="classjvm_1_1_d2i.html#ad4c8634c7421e476d2808664e55576c1">jvm::D2i::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Desempilha um double e empilha o int saturado/truncado.</div><div class="ttdef"><b>Definição</b> <a href="#l00162">instr_conversoes.cpp:162</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_d2l_html"><div class="ttname"><a href="classjvm_1_1_d2l.html">jvm::D2l</a></div><div class="ttdoc">d2l (0x8F): converte double em long.</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00240">instr_conversoes.hpp:240</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_d2l_html_a2ef5357a542d54f28c990d42ff24f00f"><div class="ttname"><a href="classjvm_1_1_d2l.html#a2ef5357a542d54f28c990d42ff24f00f">jvm::D2l::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Desempilha um double e empilha o long saturado/truncado.</div><div class="ttdef"><b>Definição</b> <a href="#l00169">instr_conversoes.cpp:169</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_d2l_html_a5e65a0c6b2c3642e001758ed9a00a485"><div class="ttname"><a href="classjvm_1_1_d2l.html#a5e65a0c6b2c3642e001758ed9a00a485">jvm::D2l::D2l</a></div><div class="ttdeci">D2l()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00167">instr_conversoes.cpp:167</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_dcmpg_html"><div class="ttname"><a href="classjvm_1_1_dcmpg.html">jvm::Dcmpg</a></div><div class="ttdoc">dcmpg (0x98): compara dois doubles; NaN dá 1.</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00464">instr_conversoes.hpp:464</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_dcmpg_html_a9ba8b9068e87b238dd9983bb02b650d6"><div class="ttname"><a href="classjvm_1_1_dcmpg.html#a9ba8b9068e87b238dd9983bb02b650d6">jvm::Dcmpg::Dcmpg</a></div><div class="ttdeci">Dcmpg()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00258">instr_conversoes.cpp:258</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_dcmpl_html"><div class="ttname"><a href="classjvm_1_1_dcmpl.html">jvm::Dcmpl</a></div><div class="ttdoc">dcmpl (0x97): compara dois doubles; NaN dá -1.</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00454">instr_conversoes.hpp:454</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_dcmpl_html_a57133fbd526ee5283f28aaf8ad517ecc"><div class="ttname"><a href="classjvm_1_1_dcmpl.html#a57133fbd526ee5283f28aaf8ad517ecc">jvm::Dcmpl::Dcmpl</a></div><div class="ttdeci">Dcmpl()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00256">instr_conversoes.cpp:256</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_f2d_html"><div class="ttname"><a href="classjvm_1_1_f2d.html">jvm::F2d</a></div><div class="ttdoc">f2d (0x8D): converte float em double.</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00199">instr_conversoes.hpp:199</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_f2d_html_a49d843c04463077bf5f0e7c10163f2dc"><div class="ttname"><a href="classjvm_1_1_f2d.html#a49d843c04463077bf5f0e7c10163f2dc">jvm::F2d::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Desempilha um float e empilha o double equivalente.</div><div class="ttdef"><b>Definição</b> <a href="#l00153">instr_conversoes.cpp:153</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_f2d_html_a69adc2a48a327dd34eac10dbfe5abb4a"><div class="ttname"><a href="classjvm_1_1_f2d.html#a69adc2a48a327dd34eac10dbfe5abb4a">jvm::F2d::F2d</a></div><div class="ttdeci">F2d()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00151">instr_conversoes.cpp:151</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_f2i_html"><div class="ttname"><a href="classjvm_1_1_f2i.html">jvm::F2i</a></div><div class="ttdoc">f2i (0x8B): converte float em int.</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00160">instr_conversoes.hpp:160</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_f2i_html_a2541d063e94388cd1def0792d2a91211"><div class="ttname"><a href="classjvm_1_1_f2i.html#a2541d063e94388cd1def0792d2a91211">jvm::F2i::F2i</a></div><div class="ttdeci">F2i()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00137">instr_conversoes.cpp:137</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_f2i_html_a880ccab177368ea03985d789ee6becdf"><div class="ttname"><a href="classjvm_1_1_f2i.html#a880ccab177368ea03985d789ee6becdf">jvm::F2i::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Desempilha um float e empilha o int saturado/truncado.</div><div class="ttdef"><b>Definição</b> <a href="#l00139">instr_conversoes.cpp:139</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_f2l_html"><div class="ttname"><a href="classjvm_1_1_f2l.html">jvm::F2l</a></div><div class="ttdoc">f2l (0x8C): converte float em long.</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00181">instr_conversoes.hpp:181</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_f2l_html_a004d3906f11b1d58f9717f8d2a4cd65f"><div class="ttname"><a href="classjvm_1_1_f2l.html#a004d3906f11b1d58f9717f8d2a4cd65f">jvm::F2l::F2l</a></div><div class="ttdeci">F2l()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00144">instr_conversoes.cpp:144</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_f2l_html_ac7065fdc09b02d27be9bc3f843ae3a1f"><div class="ttname"><a href="classjvm_1_1_f2l.html#ac7065fdc09b02d27be9bc3f843ae3a1f">jvm::F2l::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Desempilha um float e empilha o long saturado/truncado.</div><div class="ttdef"><b>Definição</b> <a href="#l00146">instr_conversoes.cpp:146</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_fcmpg_html"><div class="ttname"><a href="classjvm_1_1_fcmpg.html">jvm::Fcmpg</a></div><div class="ttdoc">fcmpg (0x96): compara dois floats; NaN dá 1.</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00407">instr_conversoes.hpp:407</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_fcmpg_html_a9ce708d3028d0c13c6d46968d2220a81"><div class="ttname"><a href="classjvm_1_1_fcmpg.html#a9ce708d3028d0c13c6d46968d2220a81">jvm::Fcmpg::Fcmpg</a></div><div class="ttdeci">Fcmpg()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00241">instr_conversoes.cpp:241</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_fcmpl_html"><div class="ttname"><a href="classjvm_1_1_fcmpl.html">jvm::Fcmpl</a></div><div class="ttdoc">fcmpl (0x95): compara dois floats; NaN dá -1.</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00397">instr_conversoes.hpp:397</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_fcmpl_html_af8160bb5633bc7d772d23996298c89f7"><div class="ttname"><a href="classjvm_1_1_fcmpl.html#af8160bb5633bc7d772d23996298c89f7">jvm::Fcmpl::Fcmpl</a></div><div class="ttdeci">Fcmpl()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00239">instr_conversoes.cpp:239</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_frame_html"><div class="ttname"><a href="classjvm_1_1_frame.html">jvm::Frame</a></div><div class="ttdoc">Contexto de execução de uma chamada de método (visão do frame atual).</div><div class="ttdef"><b>Definição</b> <a href="frame_8hpp_source.html#l00108">frame.hpp:108</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_frame_html_a059a590a8494db14f072039337de7c4f"><div class="ttname"><a href="classjvm_1_1_frame.html#a059a590a8494db14f072039337de7c4f">jvm::Frame::popFloat</a></div><div class="ttdeci">float popFloat()</div><div class="ttdoc">Desempilha um float.</div><div class="ttdef"><b>Definição</b> <a href="frame_8cpp_source.html#l00240">frame.cpp:240</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_frame_html_a8507c936bc4d4dea6d2c8d724e3b610d"><div class="ttname"><a href="classjvm_1_1_frame.html#a8507c936bc4d4dea6d2c8d724e3b610d">jvm::Frame::popLong</a></div><div class="ttdeci">std::int64_t popLong()</div><div class="ttdoc">Desempilha um long.</div><div class="ttdef"><b>Definição</b> <a href="frame_8cpp_source.html#l00239">frame.cpp:239</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_frame_html_a92e61a21ba725ccc4e881d1cb1f89c05"><div class="ttname"><a href="classjvm_1_1_frame.html#a92e61a21ba725ccc4e881d1cb1f89c05">jvm::Frame::pushLong</a></div><div class="ttdeci">void pushLong(std::int64_t v)</div><div class="ttdoc">Empilha um long.</div><div class="ttdef"><b>Definição</b> <a href="frame_8cpp_source.html#l00234">frame.cpp:234</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_frame_html_a9e29bbcaf75b9d6be46666f50e3eb3d5"><div class="ttname"><a href="classjvm_1_1_frame.html#a9e29bbcaf75b9d6be46666f50e3eb3d5">jvm::Frame::popDouble</a></div><div class="ttdeci">double popDouble()</div><div class="ttdoc">Desempilha um double.</div><div class="ttdef"><b>Definição</b> <a href="frame_8cpp_source.html#l00241">frame.cpp:241</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_frame_html_aa35cd214dd5d7e1100f63321605cc87c"><div class="ttname"><a href="classjvm_1_1_frame.html#aa35cd214dd5d7e1100f63321605cc87c">jvm::Frame::popInt</a></div><div class="ttdeci">std::int32_t popInt()</div><div class="ttdoc">Desempilha um int.</div><div class="ttdef"><b>Definição</b> <a href="frame_8cpp_source.html#l00238">frame.cpp:238</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_frame_html_ab7a1cad9a8861fe07d9025bb8181401d"><div class="ttname"><a href="classjvm_1_1_frame.html#ab7a1cad9a8861fe07d9025bb8181401d">jvm::Frame::pushInt</a></div><div class="ttdeci">void pushInt(std::int32_t v)</div><div class="ttdoc">Empilha um int.</div><div class="ttdef"><b>Definição</b> <a href="frame_8cpp_source.html#l00233">frame.cpp:233</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_frame_html_aca5a3183f5da028e3f1dd39f73fb3671"><div class="ttname"><a href="classjvm_1_1_frame.html#aca5a3183f5da028e3f1dd39f73fb3671">jvm::Frame::pushDouble</a></div><div class="ttdeci">void pushDouble(double v)</div><div class="ttdoc">Empilha um double.</div><div class="ttdef"><b>Definição</b> <a href="frame_8cpp_source.html#l00236">frame.cpp:236</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_frame_html_ad15da5cd35b8ca5405e8bc1864a0fa0b"><div class="ttname"><a href="classjvm_1_1_frame.html#ad15da5cd35b8ca5405e8bc1864a0fa0b">jvm::Frame::pushFloat</a></div><div class="ttdeci">void pushFloat(float v)</div><div class="ttdoc">Empilha um float.</div><div class="ttdef"><b>Definição</b> <a href="frame_8cpp_source.html#l00235">frame.cpp:235</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_i2b_html"><div class="ttname"><a href="classjvm_1_1_i2b.html">jvm::I2b</a></div><div class="ttdoc">i2b (0x91): trunca um int para byte.</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00283">instr_conversoes.hpp:283</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_i2b_html_a4de6dd39b3416b323abea6eea40f5b6e"><div class="ttname"><a href="classjvm_1_1_i2b.html#a4de6dd39b3416b323abea6eea40f5b6e">jvm::I2b::I2b</a></div><div class="ttdeci">I2b()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00183">instr_conversoes.cpp:183</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_i2b_html_a67ca0c69bae239b9935f9a6b661b2234"><div class="ttname"><a href="classjvm_1_1_i2b.html#a67ca0c69bae239b9935f9a6b661b2234">jvm::I2b::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Desempilha um int e empilha o byte com sinal correspondente.</div><div class="ttdef"><b>Definição</b> <a href="#l00185">instr_conversoes.cpp:185</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_i2c_html"><div class="ttname"><a href="classjvm_1_1_i2c.html">jvm::I2c</a></div><div class="ttdoc">i2c (0x92): trunca um int para char.</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00303">instr_conversoes.hpp:303</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_i2c_html_ae7233f90fd13ce9b6e757cf8708e035a"><div class="ttname"><a href="classjvm_1_1_i2c.html#ae7233f90fd13ce9b6e757cf8708e035a">jvm::I2c::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Desempilha um int e empilha o char (zero-extend) correspondente.</div><div class="ttdef"><b>Definição</b> <a href="#l00195">instr_conversoes.cpp:195</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_i2c_html_aeefbf0836b3f8a15a58a78dfb5b6264d"><div class="ttname"><a href="classjvm_1_1_i2c.html#aeefbf0836b3f8a15a58a78dfb5b6264d">jvm::I2c::I2c</a></div><div class="ttdeci">I2c()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00193">instr_conversoes.cpp:193</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_i2d_html"><div class="ttname"><a href="classjvm_1_1_i2d.html">jvm::I2d</a></div><div class="ttdoc">i2d (0x87): converte int em double.</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00085">instr_conversoes.hpp:85</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_i2d_html_a13708c832bf4dd99402379231ef3fb21"><div class="ttname"><a href="classjvm_1_1_i2d.html#a13708c832bf4dd99402379231ef3fb21">jvm::I2d::I2d</a></div><div class="ttdeci">I2d()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00105">instr_conversoes.cpp:105</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_i2d_html_a63b63a2f219222af8ef4efe6423065d8"><div class="ttname"><a href="classjvm_1_1_i2d.html#a63b63a2f219222af8ef4efe6423065d8">jvm::I2d::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Desempilha um int e empilha o double equivalente.</div><div class="ttdef"><b>Definição</b> <a href="#l00107">instr_conversoes.cpp:107</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_i2f_html"><div class="ttname"><a href="classjvm_1_1_i2f.html">jvm::I2f</a></div><div class="ttdoc">i2f (0x86): converte int em float.</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00067">instr_conversoes.hpp:67</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_i2f_html_a0d502d3944a858ae79417dc4819693d3"><div class="ttname"><a href="classjvm_1_1_i2f.html#a0d502d3944a858ae79417dc4819693d3">jvm::I2f::I2f</a></div><div class="ttdeci">I2f()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00098">instr_conversoes.cpp:98</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_i2f_html_ae9278c2c1dc5ccd87f1398822d58f068"><div class="ttname"><a href="classjvm_1_1_i2f.html#ae9278c2c1dc5ccd87f1398822d58f068">jvm::I2f::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Desempilha um int e empilha o float mais próximo.</div><div class="ttdef"><b>Definição</b> <a href="#l00100">instr_conversoes.cpp:100</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_i2l_html"><div class="ttname"><a href="classjvm_1_1_i2l.html">jvm::I2l</a></div><div class="ttdoc">i2l (0x85): converte int em long.</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00048">instr_conversoes.hpp:48</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_i2l_html_a19bf99e27fc5ef4e40e3e8f2771d0a70"><div class="ttname"><a href="classjvm_1_1_i2l.html#a19bf99e27fc5ef4e40e3e8f2771d0a70">jvm::I2l::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Desempilha um int e empilha o long equivalente.</div><div class="ttdef"><b>Definição</b> <a href="#l00093">instr_conversoes.cpp:93</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_i2l_html_a5944d3d80e0d08973e91219fd2079cc8"><div class="ttname"><a href="classjvm_1_1_i2l.html#a5944d3d80e0d08973e91219fd2079cc8">jvm::I2l::I2l</a></div><div class="ttdeci">I2l()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00091">instr_conversoes.cpp:91</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_i2s_html"><div class="ttname"><a href="classjvm_1_1_i2s.html">jvm::I2s</a></div><div class="ttdoc">i2s (0x93): trunca um int para short.</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00322">instr_conversoes.hpp:322</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_i2s_html_a7db7baa5ce7fb02d4573ccaf1f619988"><div class="ttname"><a href="classjvm_1_1_i2s.html#a7db7baa5ce7fb02d4573ccaf1f619988">jvm::I2s::I2s</a></div><div class="ttdeci">I2s()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00200">instr_conversoes.cpp:200</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_i2s_html_a8a4f898ea8633f2281ef2b632fb183a9"><div class="ttname"><a href="classjvm_1_1_i2s.html#a8a4f898ea8633f2281ef2b632fb183a9">jvm::I2s::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Desempilha um int e empilha o short com sinal correspondente.</div><div class="ttdef"><b>Definição</b> <a href="#l00202">instr_conversoes.cpp:202</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_instrucao_html_a09cacce15337821d786f542eedc15a19"><div class="ttname"><a href="classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19">jvm::Instrucao::opcode</a></div><div class="ttdeci">u1 opcode() const</div><div class="ttdoc">Opcode da instrução.</div><div class="ttdef"><b>Definição</b> <a href="instrucao_8cpp_source.html#l00016">instrucao.cpp:16</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_instrucao_html_a5138de854dd85963fe1a6e07155742f1"><div class="ttname"><a href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">jvm::Instrucao::Instrucao</a></div><div class="ttdeci">Instrucao(u1 opcode, const char *mnemonico)</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="instrucao_8cpp_source.html#l00012">instrucao.cpp:12</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_instrucao_html_adc9528169fc50acbd4cadbab9051374c"><div class="ttname"><a href="classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c">jvm::Instrucao::mnemonico</a></div><div class="ttdeci">const char * mnemonico() const</div><div class="ttdoc">Mnemônico da instrução.</div><div class="ttdef"><b>Definição</b> <a href="instrucao_8cpp_source.html#l00020">instrucao.cpp:20</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_interpretador_html"><div class="ttname"><a href="classjvm_1_1_interpretador.html">jvm::Interpretador</a></div><div class="ttdoc">O interpretador da JVM.</div><div class="ttdef"><b>Definição</b> <a href="interpretador_8hpp_source.html#l00104">interpretador.hpp:104</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_l2d_html"><div class="ttname"><a href="classjvm_1_1_l2d.html">jvm::L2d</a></div><div class="ttdoc">l2d (0x8A): converte long em double.</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00140">instr_conversoes.hpp:140</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_l2d_html_a1b58776c0b4a660beaa861d4ceec2131"><div class="ttname"><a href="classjvm_1_1_l2d.html#a1b58776c0b4a660beaa861d4ceec2131">jvm::L2d::L2d</a></div><div class="ttdeci">L2d()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00128">instr_conversoes.cpp:128</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_l2d_html_aad041992624fd652093fc5b421bbbed7"><div class="ttname"><a href="classjvm_1_1_l2d.html#aad041992624fd652093fc5b421bbbed7">jvm::L2d::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Desempilha um long e empilha o double mais próximo.</div><div class="ttdef"><b>Definição</b> <a href="#l00130">instr_conversoes.cpp:130</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_l2f_html"><div class="ttname"><a href="classjvm_1_1_l2f.html">jvm::L2f</a></div><div class="ttdoc">l2f (0x89): converte long em float.</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00122">instr_conversoes.hpp:122</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_l2f_html_a85ed4c94c9c81bf4d39add4c929802fa"><div class="ttname"><a href="classjvm_1_1_l2f.html#a85ed4c94c9c81bf4d39add4c929802fa">jvm::L2f::L2f</a></div><div class="ttdeci">L2f()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00121">instr_conversoes.cpp:121</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_l2f_html_aa4272f147c3083656fe806f28d97290b"><div class="ttname"><a href="classjvm_1_1_l2f.html#aa4272f147c3083656fe806f28d97290b">jvm::L2f::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Desempilha um long e empilha o float mais próximo.</div><div class="ttdef"><b>Definição</b> <a href="#l00123">instr_conversoes.cpp:123</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_l2i_html"><div class="ttname"><a href="classjvm_1_1_l2i.html">jvm::L2i</a></div><div class="ttdoc">l2i (0x88): converte long em int.</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00103">instr_conversoes.hpp:103</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_l2i_html_a20fe5573af7256e79a4c99031a75e890"><div class="ttname"><a href="classjvm_1_1_l2i.html#a20fe5573af7256e79a4c99031a75e890">jvm::L2i::L2i</a></div><div class="ttdeci">L2i()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00114">instr_conversoes.cpp:114</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_l2i_html_a743dcc4154a877797cf0c55b8376b8c2"><div class="ttname"><a href="classjvm_1_1_l2i.html#a743dcc4154a877797cf0c55b8376b8c2">jvm::L2i::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Desempilha um long e empilha seus 32 bits de baixo como int.</div><div class="ttdef"><b>Definição</b> <a href="#l00116">instr_conversoes.cpp:116</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_lcmp_html"><div class="ttname"><a href="classjvm_1_1_lcmp.html">jvm::Lcmp</a></div><div class="ttdoc">lcmp (0x94): compara dois longs.</div><div class="ttdef"><b>Definição</b> <a href="instr__conversoes_8hpp_source.html#l00342">instr_conversoes.hpp:342</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_lcmp_html_a1943fa00ea98683f7e4ff0eecb6ac921"><div class="ttname"><a href="classjvm_1_1_lcmp.html#a1943fa00ea98683f7e4ff0eecb6ac921">jvm::Lcmp::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Desempilha dois longs e empilha o resultado da comparação (int).</div><div class="ttdef"><b>Definição</b> <a href="#l00214">instr_conversoes.cpp:214</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_lcmp_html_ada8bf9dd14865fe53d1536ca22ea9f39"><div class="ttname"><a href="classjvm_1_1_lcmp.html#ada8bf9dd14865fe53d1536ca22ea9f39">jvm::Lcmp::Lcmp</a></div><div class="ttdeci">Lcmp()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00212">instr_conversoes.cpp:212</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_tabela_instrucoes_html"><div class="ttname"><a href="classjvm_1_1_tabela_instrucoes.html">jvm::TabelaInstrucoes</a></div><div class="ttdoc">Tabela de despacho: opcode -&gt; instrução.</div><div class="ttdef"><b>Definição</b> <a href="instrucao_8hpp_source.html#l00089">instrucao.hpp:89</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_tabela_instrucoes_html_a19825102e422315f08c3f75cb6046975"><div class="ttname"><a href="classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975">jvm::TabelaInstrucoes::registrar</a></div><div class="ttdeci">void registrar(const Instrucao &amp;instrucao)</div><div class="ttdoc">Registra uma instrução no índice do seu opcode.</div><div class="ttdef"><b>Definição</b> <a href="instrucao_8cpp_source.html#l00030">instrucao.cpp:30</a></div></div>
+<div class="ttc" id="ainstr__conversoes_8hpp_html"><div class="ttname"><a href="instr__conversoes_8hpp.html">instr_conversoes.hpp</a></div><div class="ttdoc">Instruções de conversão de tipos (0x85-0x93) e de comparação (0x94-0x98).</div></div>
+<div class="ttc" id="anamespacejvm_1_1anonymous__namespace_02instr__conversoes_8cpp_03_html_a08973ebaf56934714619d12897d55c9f"><div class="ttname"><a href="namespacejvm_1_1anonymous__namespace_02instr__conversoes_8cpp_03.html#a08973ebaf56934714619d12897d55c9f">jvm::anonymous_namespace{instr_conversoes.cpp}::doubleParaLong</a></div><div class="ttdeci">std::int64_t doubleParaLong(double v)</div><div class="ttdoc">Converte double em int64_t com a semântica de d2l do Java.</div><div class="ttdef"><b>Definição</b> <a href="#l00050">instr_conversoes.cpp:50</a></div></div>
+<div class="ttc" id="anamespacejvm_1_1anonymous__namespace_02instr__conversoes_8cpp_03_html_a3a857d2f5b784668bc567b2f16105b1c"><div class="ttname"><a href="namespacejvm_1_1anonymous__namespace_02instr__conversoes_8cpp_03.html#a3a857d2f5b784668bc567b2f16105b1c">jvm::anonymous_namespace{instr_conversoes.cpp}::compararPontoFlutuante</a></div><div class="ttdeci">std::int32_t compararPontoFlutuante(T value1, T value2, std::int32_t resultadoNaN)</div><div class="ttdoc">Compara dois valores de ponto flutuante como fcmp&lt;op&gt;/dcmp&lt;op&gt;.</div><div class="ttdef"><b>Definição</b> <a href="#l00074">instr_conversoes.cpp:74</a></div></div>
+<div class="ttc" id="anamespacejvm_1_1anonymous__namespace_02instr__conversoes_8cpp_03_html_af203ee8909d384b80b19e3e00c74363a"><div class="ttname"><a href="namespacejvm_1_1anonymous__namespace_02instr__conversoes_8cpp_03.html#af203ee8909d384b80b19e3e00c74363a">jvm::anonymous_namespace{instr_conversoes.cpp}::doubleParaInt</a></div><div class="ttdeci">std::int32_t doubleParaInt(double v)</div><div class="ttdoc">Converte double em int32_t com a semântica de d2i do Java.</div><div class="ttdef"><b>Definição</b> <a href="#l00028">instr_conversoes.cpp:28</a></div></div>
+<div class="ttc" id="anamespacejvm_html"><div class="ttname"><a href="namespacejvm.html">jvm</a></div><div class="ttdoc">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador).</div><div class="ttdef"><b>Definição</b> <a href="area__metodos_8hpp_source.html#l00024">area_metodos.hpp:24</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a1584d41dce862d8ef66d7ecc1eceea75"><div class="ttname"><a href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">jvm::u1</a></div><div class="ttdeci">std::uint8_t u1</div><div class="ttdoc">Inteiro sem sinal de 1 byte (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00023">tipos.hpp:23</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a43d65cd54e6cbc3469bd2efc1648faf4"><div class="ttname"><a href="namespacejvm.html#a43d65cd54e6cbc3469bd2efc1648faf4">jvm::inteiroDeBits</a></div><div class="ttdeci">std::int32_t inteiroDeBits(u4 bits)</div><div class="ttdoc">Reinterpreta 32 bits como int32_t (complemento de 2).</div><div class="ttdef"><b>Definição</b> <a href="numeros__java_8cpp_source.html#l00014">numeros_java.cpp:14</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4b592dc1f70c0c57f983dfeb6f3160f5"><div class="ttname"><a href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">jvm::u4</a></div><div class="ttdeci">std::uint32_t u4</div><div class="ttdoc">Inteiro sem sinal de 4 bytes, lido em big-endian (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00027">tipos.hpp:27</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a8c724354fa2cc51b74ddc6fb8dddb335"><div class="ttname"><a href="namespacejvm.html#a8c724354fa2cc51b74ddc6fb8dddb335">jvm::registrarConversoes</a></div><div class="ttdeci">void registrarConversoes(TabelaInstrucoes &amp;t)</div><div class="ttdoc">Registra as conversões (0x85-0x93) e lcmp/fcmpl/fcmpg/dcmpl/dcmpg.</div><div class="ttdef"><b>Definição</b> <a href="#l00262">instr_conversoes.cpp:262</a></div></div>
+<div class="ttc" id="anumeros__java_8hpp_html"><div class="ttname"><a href="numeros__java_8hpp.html">numeros_java.hpp</a></div><div class="ttdoc">Conversão de bits e formatação de números no estilo do Java.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="instr__conversoes_8cpp.html">instr_conversoes.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

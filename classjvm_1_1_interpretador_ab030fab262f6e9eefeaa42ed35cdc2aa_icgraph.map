@@ -1,0 +1,7 @@
+<map id="jvm::Interpretador::retornar" name="jvm::Interpretador::retornar">
+<area shape="rect" id="Node000001" title="Retorno de método (ireturn ... return)." alt="" coords="233,35,356,77"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao_retorno_valor.html#a9127393e4be5a362f9126e4dda566d9f" title="Desempilha o valor de retorno e encerra o método." alt="" coords="5,5,185,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="215,45,185,43,185,37,220,44"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_return.html#a5243a5be3b618a1ae75ee67ba3acc7e6" title="Encerra o método sem valor de retorno." alt="" coords="21,72,169,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="220,67,170,77,169,72,215,68"/>
+</map>

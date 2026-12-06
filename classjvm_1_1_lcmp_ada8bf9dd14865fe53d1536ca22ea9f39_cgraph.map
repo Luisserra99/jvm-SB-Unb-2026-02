@@ -1,0 +1,9 @@
+<map id="jvm::Lcmp::Lcmp" name="jvm::Lcmp::Lcmp">
+<area shape="rect" id="Node000001" title="Cria a instrução." alt="" coords="5,31,128,57"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1" title="Cria a instrução." alt="" coords="176,31,342,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="128,41,163,43,158,45,128,47"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="390,5,569,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="342,32,377,30,372,31,343,37"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="402,56,557,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="343,51,389,59,384,59,343,56"/>
+</map>

@@ -1,0 +1,21 @@
+<map id="src/leitor_bytes.cpp" name="src/leitor_bytes.cpp">
+<area shape="rect" id="Node000001" title="Implementação do LeitorBytes (leitura big&#45;endian com checagem de limites)." alt="" coords="228,5,364,32"/>
+<area shape="rect" id="Node000002" href="$leitor__bytes_8hpp.html" title="Leitor big&#45;endian com checagem de limites sobre um buffer em memória." alt="" coords="110,80,224,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="272,34,204,74,201,70,276,31"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="280,229,334,256"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="299,31,308,215,303,213,295,34"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="333,80,390,107"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="308,30,343,69,338,68,307,35"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,229,70,256"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="140,109,112,129,82,156,63,186,49,216,44,213,58,183,78,153,109,125,144,105"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="93,155,150,181"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="161,105,140,143,135,140,157,109"/>
+<area shape="rect" id="Node000005" href="$tipos_8hpp.html" title="Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto." alt="" coords="174,155,248,181"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="175,105,198,142,193,141,174,110"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="182,184,83,225,81,220,180,179"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="94,229,154,256"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="198,181,152,222,149,217,193,183"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="178,229,257,256"/>
+<area shape="poly" id="edge7_Node000005_Node000007" title=" " alt="" coords="214,180,217,215,213,212,210,184"/>
+<area shape="poly" id="edge8_Node000005_Node000008" title=" " alt="" coords="228,179,281,220,275,220,227,184"/>
+</map>

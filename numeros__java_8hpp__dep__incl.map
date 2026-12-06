@@ -1,0 +1,15 @@
+<map id="include/numeros_java.hpp" name="include/numeros_java.hpp">
+<area shape="rect" id="Node000001" title="Conversão de bits e formatação de números no estilo do Java." alt="" coords="400,5,573,32"/>
+<area shape="rect" id="Node000002" href="$constant__pool_8cpp.html" title="Implementação da leitura e da resolução do constant pool." alt="" coords="5,80,155,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="401,38,152,82,151,77,400,33"/>
+<area shape="rect" id="Node000003" href="$exibidor_8cpp.html" title="Implementação do exibidor de ClassFile (saída no estilo do jclasslib)." alt="" coords="179,80,293,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="431,37,281,82,279,77,426,37"/>
+<area shape="rect" id="Node000004" href="$instr__conversoes_8cpp.html" title="Implementação das conversões (0x85&#45;0x93), das comparações (0x94&#45;0x98) e de registrarConversoes()." alt="" coords="316,80,484,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="463,41,416,82,414,77,458,43"/>
+<area shape="rect" id="Node000005" href="$instr__locais_8cpp.html" title="Implementação das instruções de variáveis locais (loads, stores, iinc e wide) e de registrarLocais()." alt="" coords="508,80,642,107"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="515,40,562,80,557,79,513,45"/>
+<area shape="rect" id="Node000006" href="$nativos_8cpp.html" title="Implementação da biblioteca Java simulada (ver nativos.hpp)." alt="" coords="666,80,776,107"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="542,34,683,79,677,79,541,40"/>
+<area shape="rect" id="Node000007" href="$numeros__java_8cpp.html" title="Implementação da conversão de bits e da formatação Float/Double.toString()." alt="" coords="800,80,949,107"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="570,33,809,79,804,80,569,38"/>
+</map>

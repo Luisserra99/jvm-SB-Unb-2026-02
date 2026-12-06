@@ -1,0 +1,27 @@
+<map id="jvm::gravarValorSlots" name="jvm::gravarValorSlots">
+<area shape="rect" id="Node000001" title="Grava um Value em slots de arquivo (formato descrito em frame.hpp)." alt="" coords="5,168,151,195"/>
+<area shape="poly" id="edge12_Node000001_Node000001" title=" " alt="" coords="43,168,38,159,42,150,56,143,78,141,102,144,116,152,111,153,100,149,78,147,57,149,46,153,43,159,49,167"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_value.html#a1d4319065901ba14f90abafdf82116ba" title="Bits crus do valor." alt="" coords="223,80,334,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="101,165,146,141,198,116,218,111,213,114,200,121,148,146,104,170"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_arquivo_memoria.html#a002fd82f6f2a070ddd7348bef8e6669d" title="Copia bytes da memória para a região." alt="" coords="207,131,351,173"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="150,168,193,164,189,166,152,173"/>
+<area shape="rect" id="Node000010" href="$classjvm_1_1_value.html#ac75b8900e38b17fcb770b685756fa429" title="Diz se o valor é de categoria 2 (long ou double)." alt="" coords="199,197,359,224"/>
+<area shape="poly" id="edge13_Node000001_Node000010" title=" " alt="" coords="151,189,185,196,180,197,151,195"/>
+<area shape="rect" id="Node000011" href="$classjvm_1_1_value.html#a30dccc27259b07a3725e7e9fefce385a" title="Tipo do valor." alt="" coords="221,248,336,275"/>
+<area shape="poly" id="edge14_Node000001_Node000011" title=" " alt="" coords="108,193,200,234,219,243,214,242,198,238,107,198"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_arquivo_memoria.html#ad2c4b677464fabc23b7f4a2f36d40937" title="Garante que a página pagina está numa moldura e devolve a moldura." alt="" coords="407,72,551,115"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="351,128,395,118,390,120,352,133"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_arquivo_memoria.html#a1f193ddd4d489fe5a65aca86b7490a6f" title="Escrita direta no arquivo (sem cache)." alt="" coords="792,83,936,125"/>
+<area shape="poly" id="edge11_Node000003_Node000006" title=" " alt="" coords="351,148,530,142,637,135,743,124,779,121,774,122,744,129,637,140,530,147,352,154"/>
+<area shape="rect" id="Node000009" href="$classjvm_1_1_arquivo_memoria.html#a462351489b545a9893f968ff474aa5c1" title="Confere que [offset, offset+n) está dentro da região em uso." alt="" coords="792,160,936,203"/>
+<area shape="poly" id="edge9_Node000003_Node000009" title=" " alt="" coords="351,161,407,168,605,178,779,182,773,183,605,183,407,173,351,167"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_arquivo_memoria.html#a7289330d34e7a53d884a068ae7cdf861" title="Grava uma moldura suja no arquivo." alt="" coords="599,72,744,115"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="551,91,587,93,581,94,552,96"/>
+<area shape="rect" id="Node000008" href="$classjvm_1_1_arquivo_memoria.html#a50933aa55a5f6d4213eaff210f61e9d0" title="Leitura direta do arquivo (sem cache)." alt="" coords="599,5,744,48"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="542,69,596,53,591,54,544,74"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="744,95,779,99,774,99,744,100"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="984,83,1124,125"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="936,101,971,104,966,104,937,107"/>
+<area shape="poly" id="edge8_Node000008_Node000007" title=" " alt="" coords="744,34,836,48,937,68,971,79,966,79,935,73,835,54,744,39"/>
+<area shape="poly" id="edge10_Node000009_Node000007" title=" " alt="" coords="918,157,983,132,988,131,919,162"/>
+</map>

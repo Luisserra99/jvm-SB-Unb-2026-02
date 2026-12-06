@@ -1,0 +1,510 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Código-Fonte de include/instr_objetos.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('instr__objetos_8hpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">instr_objetos.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="instr__objetos_8hpp.html">Ir para a documentação desse arquivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment"> * @file instr_objetos.hpp</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="comment"> * @brief Instruções de objetos e métodos: returns, get/put field/static, invokes e new.</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment"> * Estas instruções são finas de propósito: elas só leem os operandos do bytecode,</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment"> * conferem o tipo do valor (nos returns) e delegam ao núcleo (Interpretador), que faz a</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment"> * resolução simbólica no constant pool, a inicialização de classes (&amp;lt;clinit&amp;gt;), o</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment"> * despacho virtual, a simulação da API Java e a troca de frames. Como invocações,</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment"> * retornos, acessos a estáticos e new podem trocar o frame atual, nenhuma delas usa</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment"> * @p frame depois de chamar o núcleo.</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="comment"> * | Opcode | Classe | Efeito na pilha |</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment"> * |---|---|---|</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment"> * | 0xAC ireturn | Ireturn | ..., value -&gt; [vazia] (value no chamador) |</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment"> * | 0xAD lreturn | Lreturn | ..., value -&gt; [vazia] |</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="comment"> * | 0xAE freturn | Freturn | ..., value -&gt; [vazia] |</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="comment"> * | 0xAF dreturn | Dreturn | ..., value -&gt; [vazia] |</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment"> * | 0xB0 areturn | Areturn | ..., objectref -&gt; [vazia] |</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="comment"> * | 0xB1 return | Return | ... -&gt; [vazia] |</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="comment"> * | 0xB2 getstatic | Getstatic | ... -&gt; ..., value |</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment"> * | 0xB3 putstatic | Putstatic | ..., value -&gt; ... |</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="comment"> * | 0xB4 getfield | Getfield | ..., objectref -&gt; ..., value |</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="comment"> * | 0xB5 putfield | Putfield | ..., objectref, value -&gt; ... |</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="comment"> * | 0xB6 invokevirtual | Invokevirtual | ..., objectref, [arg1, ...] -&gt; ... [, result] |</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="comment"> * | 0xB7 invokespecial | Invokespecial | ..., objectref, [arg1, ...] -&gt; ... [, result] |</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="comment"> * | 0xB8 invokestatic | Invokestatic | ..., [arg1, ...] -&gt; ... [, result] |</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="comment"> * | 0xB9 invokeinterface | Invokeinterface | ..., objectref, [arg1, ...] -&gt; ... [, result] |</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="comment"> * | 0xBB new | New | ... -&gt; ..., objectref |</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="preprocessor">#ifndef JVM_INSTR_OBJETOS_HPP</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#define JVM_INSTR_OBJETOS_HPP</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="preprocessor">#include &quot;<a class="code" href="instrucao_8hpp.html">instrucao.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="preprocessor">#include &quot;<a class="code" href="interpretador_8hpp.html">interpretador.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="preprocessor">#include &quot;<a class="code" href="tipos_8hpp.html">tipos.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">#include &quot;<a class="code" href="value_8hpp.html">value.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacejvm.html">jvm</a> {</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="comment">// ====================================================================== returns</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="comment"></span> </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="comment"> * @brief Base de ireturn, lreturn, freturn, dreturn e areturn (retorno com valor).</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="comment"> * @details Guarda o tipo do Value que a instrução espera no topo da pilha.</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00047" data-start="{" data-end="};">
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="classjvm_1_1_instrucao_retorno_valor.html">   47</a></span><span class="keyword">class </span><a class="code hl_function" href="classjvm_1_1_instrucao_retorno_valor.html#a1d3b4cff67d1a8aa20b894970ba6c15d">InstrucaoRetornoValor</a> : <span class="keyword">public</span> <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a> {</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="keyword">public</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="comment">     * @brief Cria a instrução.</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="comment">     * @param[in] opcode opcode.</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="comment">     * @param[in] mnemonico mnemônico.</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="comment">     * @param[in] tipo tipo do valor de retorno (INT, LONG, FLOAT, DOUBLE ou REFERENCE).</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span><span class="comment">     * @details Não aloca memória.</span></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    <a class="code hl_function" href="classjvm_1_1_instrucao_retorno_valor.html#a1d3b4cff67d1a8aa20b894970ba6c15d">InstrucaoRetornoValor</a>(<a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> <a class="code hl_function" href="classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19">opcode</a>, <span class="keyword">const</span> <span class="keywordtype">char</span>* <a class="code hl_function" href="classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c">mnemonico</a>, <a class="code hl_enumeration" href="classjvm_1_1_value.html#a36e75b75c8460b0ab2c101e6ed8484f9">Value::Type</a> tipo);<span class="comment"></span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span><span class="comment">     * @brief Desempilha o valor de retorno e encerra o método.</span></div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="comment">     * @param[in,out] vm interpretador.</span></div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="comment">     * @param[in,out] frame frame do método que retorna (não é usado depois do retorno).</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span><span class="comment">     * @details Algoritmo: valor = pop(); confere o tipo; vm.retornar(frame, &amp;valor), que</span></div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span><span class="comment">     * desempilha o frame e empilha o valor no chamador (ou o entrega à chamada aninhada</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><span class="comment">     * feita pela biblioteca simulada).</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span><span class="comment">     * @exception ErroExecucao se o valor do topo não for do tipo da instrução.</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_instrucao_retorno_valor.html#a9127393e4be5a362f9126e4dda566d9f">executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp; vm, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span> </div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno"><a class="line" href="classjvm_1_1_instrucao_retorno_valor.html#ac4fa0adb40a9f999cc5af894f80be221">   69</a></span>    <a class="code hl_enumeration" href="classjvm_1_1_value.html#a36e75b75c8460b0ab2c101e6ed8484f9">Value::Type</a> <a class="code hl_variable" href="classjvm_1_1_instrucao_retorno_valor.html#ac4fa0adb40a9f999cc5af894f80be221">tipo_</a>;  <span class="comment">/**&lt; Tipo esperado do valor de retorno. */</span></div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>};</div>
+</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span><span class="comment"></span> </div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span><span class="comment">/** @brief ireturn (0xAC): retorna um int (também boolean, byte, char, short). @details Pilha: ..., value -&gt; [vazia]; value vai para o chamador. */</span></div>
+<div class="foldopen" id="foldopen00073" data-start="{" data-end="};">
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno"><a class="line" href="classjvm_1_1_ireturn.html">   73</a></span><span class="keyword">class </span><a class="code hl_function" href="classjvm_1_1_ireturn.html#ac86735b8af50eb3c60f028a30292ebff">Ireturn</a> : <span class="keyword">public</span> <a class="code hl_function" href="classjvm_1_1_instrucao_retorno_valor.html#a1d3b4cff67d1a8aa20b894970ba6c15d">InstrucaoRetornoValor</a> {</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span><span class="keyword">public</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span><span class="comment">    /** @brief Cria a instrução. @details Valor INT. */</span></div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    <a class="code hl_function" href="classjvm_1_1_ireturn.html#ac86735b8af50eb3c60f028a30292ebff">Ireturn</a>();</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>};</div>
+</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="comment"></span> </div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span><span class="comment">/** @brief lreturn (0xAD): retorna um long. @details Pilha: ..., value -&gt; [vazia]; value (categoria 2) vai para o chamador. */</span></div>
+<div class="foldopen" id="foldopen00080" data-start="{" data-end="};">
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno"><a class="line" href="classjvm_1_1_lreturn.html">   80</a></span><span class="keyword">class </span><a class="code hl_function" href="classjvm_1_1_lreturn.html#a0b4f9530f591434c13c5dfe78ab67d1d">Lreturn</a> : <span class="keyword">public</span> <a class="code hl_function" href="classjvm_1_1_instrucao_retorno_valor.html#a1d3b4cff67d1a8aa20b894970ba6c15d">InstrucaoRetornoValor</a> {</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span><span class="keyword">public</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span><span class="comment">    /** @brief Cria a instrução. @details Valor LONG. */</span></div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    <a class="code hl_function" href="classjvm_1_1_lreturn.html#a0b4f9530f591434c13c5dfe78ab67d1d">Lreturn</a>();</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>};</div>
+</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="comment"></span> </div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span><span class="comment">/** @brief freturn (0xAE): retorna um float. @details Pilha: ..., value -&gt; [vazia]; value vai para o chamador. */</span></div>
+<div class="foldopen" id="foldopen00087" data-start="{" data-end="};">
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno"><a class="line" href="classjvm_1_1_freturn.html">   87</a></span><span class="keyword">class </span><a class="code hl_function" href="classjvm_1_1_freturn.html#a22f67385e5254fb6724b268a92b91311">Freturn</a> : <span class="keyword">public</span> <a class="code hl_function" href="classjvm_1_1_instrucao_retorno_valor.html#a1d3b4cff67d1a8aa20b894970ba6c15d">InstrucaoRetornoValor</a> {</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span><span class="keyword">public</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span><span class="comment">    /** @brief Cria a instrução. @details Valor FLOAT. */</span></div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>    <a class="code hl_function" href="classjvm_1_1_freturn.html#a22f67385e5254fb6724b268a92b91311">Freturn</a>();</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>};</div>
+</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span><span class="comment"></span> </div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span><span class="comment">/** @brief dreturn (0xAF): retorna um double. @details Pilha: ..., value -&gt; [vazia]; value (categoria 2) vai para o chamador. */</span></div>
+<div class="foldopen" id="foldopen00094" data-start="{" data-end="};">
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="classjvm_1_1_dreturn.html">   94</a></span><span class="keyword">class </span><a class="code hl_function" href="classjvm_1_1_dreturn.html#a31373b40fcd4d7e5f5b01f84d17295ac">Dreturn</a> : <span class="keyword">public</span> <a class="code hl_function" href="classjvm_1_1_instrucao_retorno_valor.html#a1d3b4cff67d1a8aa20b894970ba6c15d">InstrucaoRetornoValor</a> {</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span><span class="keyword">public</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span><span class="comment">    /** @brief Cria a instrução. @details Valor DOUBLE. */</span></div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    <a class="code hl_function" href="classjvm_1_1_dreturn.html#a31373b40fcd4d7e5f5b01f84d17295ac">Dreturn</a>();</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>};</div>
+</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span><span class="comment"></span> </div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span><span class="comment">/** @brief areturn (0xB0): retorna uma referência. @details Pilha: ..., objectref -&gt; [vazia]; objectref vai para o chamador. */</span></div>
+<div class="foldopen" id="foldopen00101" data-start="{" data-end="};">
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno"><a class="line" href="classjvm_1_1_areturn.html">  101</a></span><span class="keyword">class </span><a class="code hl_function" href="classjvm_1_1_areturn.html#a65147ec89556297395e13c22808e3105">Areturn</a> : <span class="keyword">public</span> <a class="code hl_function" href="classjvm_1_1_instrucao_retorno_valor.html#a1d3b4cff67d1a8aa20b894970ba6c15d">InstrucaoRetornoValor</a> {</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span><span class="keyword">public</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span><span class="comment">    /** @brief Cria a instrução. @details Valor REFERENCE. */</span></div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    <a class="code hl_function" href="classjvm_1_1_areturn.html#a65147ec89556297395e13c22808e3105">Areturn</a>();</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>};</div>
+</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span><span class="comment"></span> </div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span><span class="comment"> * @brief return (0xB1): retorna de um método void.</span></div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span><span class="comment"> * @details Pilha: ... -&gt; [vazia]. Também encerra &amp;lt;init&amp;gt; e &amp;lt;clinit&amp;gt;.</span></div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00111" data-start="{" data-end="};">
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno"><a class="line" href="classjvm_1_1_return.html">  111</a></span><span class="keyword">class </span><a class="code hl_function" href="classjvm_1_1_return.html#ad0392251bcf4a9c5b352948d7afff005">Return</a> : <span class="keyword">public</span> <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a> {</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span><span class="keyword">public</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span><span class="comment">    /** @brief Cria a instrução. @details Opcode 0xB1. */</span></div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    <a class="code hl_function" href="classjvm_1_1_return.html#ad0392251bcf4a9c5b352948d7afff005">Return</a>();<span class="comment"></span></div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span><span class="comment">     * @brief Encerra o método sem valor de retorno.</span></div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span><span class="comment">     * @param[in,out] vm interpretador.</span></div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span><span class="comment">     * @param[in,out] frame frame do método que retorna.</span></div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span><span class="comment">     * @details Chama vm.retornar(frame, nullptr), que desempilha o frame.</span></div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_return.html#a5243a5be3b618a1ae75ee67ba3acc7e6">executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp; vm, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>};</div>
+</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span> </div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span><span class="comment">// ====================================================================== campos</span></div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span><span class="comment"></span> </div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span><span class="comment"> * @brief Base de getstatic, putstatic, getfield e putfield.</span></div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span><span class="comment"> * @details Operando: u2 índice de CONSTANT_Fieldref. A resolução do campo (classe dona,</span></div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span><span class="comment"> * slot e descritor), a inicialização da classe nos estáticos, o NullPointerException nos</span></div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span><span class="comment"> * de instância e o caso especial System.out/System.err ficam em</span></div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span><span class="comment"> * Interpretador::acessarCampo().</span></div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00134" data-start="{" data-end="};">
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno"><a class="line" href="classjvm_1_1_instrucao_campo.html">  134</a></span><span class="keyword">class </span><a class="code hl_function" href="classjvm_1_1_instrucao_campo.html#a2730fa90fe11a66bf8666e2752514a56">InstrucaoCampo</a> : <span class="keyword">public</span> <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a> {</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span><span class="keyword">public</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span><span class="comment">     * @brief Cria a instrução.</span></div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span><span class="comment">     * @param[in] opcode opcode.</span></div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span><span class="comment">     * @param[in] mnemonico mnemônico.</span></div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span><span class="comment">     * @param[in] modo tipo de acesso (GET_STATIC, PUT_STATIC, GET_FIELD ou PUT_FIELD).</span></div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span><span class="comment">     * @details Não aloca memória.</span></div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>    <a class="code hl_function" href="classjvm_1_1_instrucao_campo.html#a2730fa90fe11a66bf8666e2752514a56">InstrucaoCampo</a>(<a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> <a class="code hl_function" href="classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19">opcode</a>, <span class="keyword">const</span> <span class="keywordtype">char</span>* <a class="code hl_function" href="classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c">mnemonico</a>, <a class="code hl_enumeration" href="namespacejvm.html#a01a8b9154fa255185046980266fa09e4">AcessoCampo</a> modo);<span class="comment"></span></div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span><span class="comment">     * @brief Lê o índice do Fieldref e delega o acesso ao núcleo.</span></div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span><span class="comment">     * @param[in,out] vm interpretador.</span></div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span><span class="comment">     * @param[in,out] frame frame atual (não é usado depois da chamada: getstatic e</span></div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span><span class="comment">     *            putstatic podem empilhar frames de &amp;lt;clinit&amp;gt;).</span></div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span><span class="comment">     * @details Algoritmo: indice = readU2(); vm.acessarCampo(frame, indice, modo).</span></div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_instrucao_campo.html#a092e5bd09d776ab3537b427d83d65f7d">executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp; vm, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span> </div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno"><a class="line" href="classjvm_1_1_instrucao_campo.html#a02b149356834b3cbcd98604d95fd6051">  154</a></span>    <a class="code hl_enumeration" href="namespacejvm.html#a01a8b9154fa255185046980266fa09e4">AcessoCampo</a> <a class="code hl_variable" href="classjvm_1_1_instrucao_campo.html#a02b149356834b3cbcd98604d95fd6051">modo_</a>;  <span class="comment">/**&lt; Tipo de acesso. */</span></div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>};</div>
+</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span><span class="comment"></span> </div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span><span class="comment">/** @brief getstatic (0xB2): lê um campo estático. @details Operando: u2 índice de Fieldref. Pilha: ... -&gt; ..., value. Inicializa a classe se preciso. */</span></div>
+<div class="foldopen" id="foldopen00158" data-start="{" data-end="};">
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno"><a class="line" href="classjvm_1_1_getstatic.html">  158</a></span><span class="keyword">class </span><a class="code hl_function" href="classjvm_1_1_getstatic.html#ab5317c5b6c24c77d061793b6a5eacc33">Getstatic</a> : <span class="keyword">public</span> <a class="code hl_function" href="classjvm_1_1_instrucao_campo.html#a2730fa90fe11a66bf8666e2752514a56">InstrucaoCampo</a> {</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span><span class="keyword">public</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span><span class="comment">    /** @brief Cria a instrução. @details Modo GET_STATIC. */</span></div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>    <a class="code hl_function" href="classjvm_1_1_getstatic.html#ab5317c5b6c24c77d061793b6a5eacc33">Getstatic</a>();</div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>};</div>
+</div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span><span class="comment"></span> </div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span><span class="comment">/** @brief putstatic (0xB3): grava um campo estático. @details Operando: u2 índice de Fieldref. Pilha: ..., value -&gt; .... Inicializa a classe se preciso. */</span></div>
+<div class="foldopen" id="foldopen00165" data-start="{" data-end="};">
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno"><a class="line" href="classjvm_1_1_putstatic.html">  165</a></span><span class="keyword">class </span><a class="code hl_function" href="classjvm_1_1_putstatic.html#a3d419e4d50bf1e1b681594d71ab8ee0a">Putstatic</a> : <span class="keyword">public</span> <a class="code hl_function" href="classjvm_1_1_instrucao_campo.html#a2730fa90fe11a66bf8666e2752514a56">InstrucaoCampo</a> {</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span><span class="keyword">public</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span><span class="comment">    /** @brief Cria a instrução. @details Modo PUT_STATIC. */</span></div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>    <a class="code hl_function" href="classjvm_1_1_putstatic.html#a3d419e4d50bf1e1b681594d71ab8ee0a">Putstatic</a>();</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>};</div>
+</div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span><span class="comment"></span> </div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span><span class="comment">/** @brief getfield (0xB4): lê um campo de instância. @details Operando: u2 índice de Fieldref. Pilha: ..., objectref -&gt; ..., value. NullPointerException se objectref for null. */</span></div>
+<div class="foldopen" id="foldopen00172" data-start="{" data-end="};">
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno"><a class="line" href="classjvm_1_1_getfield.html">  172</a></span><span class="keyword">class </span><a class="code hl_function" href="classjvm_1_1_getfield.html#a53ee8db1d4326d2a7e654e2abb045280">Getfield</a> : <span class="keyword">public</span> <a class="code hl_function" href="classjvm_1_1_instrucao_campo.html#a2730fa90fe11a66bf8666e2752514a56">InstrucaoCampo</a> {</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span><span class="keyword">public</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span><span class="comment">    /** @brief Cria a instrução. @details Modo GET_FIELD. */</span></div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>    <a class="code hl_function" href="classjvm_1_1_getfield.html#a53ee8db1d4326d2a7e654e2abb045280">Getfield</a>();</div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>};</div>
+</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span><span class="comment"></span> </div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span><span class="comment">/** @brief putfield (0xB5): grava um campo de instância. @details Operando: u2 índice de Fieldref. Pilha: ..., objectref, value -&gt; .... NullPointerException se objectref for null. */</span></div>
+<div class="foldopen" id="foldopen00179" data-start="{" data-end="};">
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno"><a class="line" href="classjvm_1_1_putfield.html">  179</a></span><span class="keyword">class </span><a class="code hl_function" href="classjvm_1_1_putfield.html#ae5ed1d0d5036e56ab0c07f2eeb8f804b">Putfield</a> : <span class="keyword">public</span> <a class="code hl_function" href="classjvm_1_1_instrucao_campo.html#a2730fa90fe11a66bf8666e2752514a56">InstrucaoCampo</a> {</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span><span class="keyword">public</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span><span class="comment">    /** @brief Cria a instrução. @details Modo PUT_FIELD. */</span></div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>    <a class="code hl_function" href="classjvm_1_1_putfield.html#ae5ed1d0d5036e56ab0c07f2eeb8f804b">Putfield</a>();</div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>};</div>
+</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span> </div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span><span class="comment">// ====================================================================== invocações</span></div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span><span class="comment"></span> </div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span><span class="comment"> * @brief Base de invokevirtual, invokespecial e invokestatic.</span></div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span><span class="comment"> * @details Operando: u2 índice de CONSTANT_Methodref (ou InterfaceMethodref). A seleção</span></div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span><span class="comment"> * do método, o NullPointerException, o novo frame e a simulação dos métodos da API ficam</span></div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span><span class="comment"> * em Interpretador::invocar().</span></div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00194" data-start="{" data-end="};">
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno"><a class="line" href="classjvm_1_1_instrucao_invocacao.html">  194</a></span><span class="keyword">class </span><a class="code hl_function" href="classjvm_1_1_instrucao_invocacao.html#a6bb7d40ff8690110f4ef08b86a329eb5">InstrucaoInvocacao</a> : <span class="keyword">public</span> <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a> {</div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span><span class="keyword">public</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span><span class="comment">     * @brief Cria a instrução.</span></div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span><span class="comment">     * @param[in] opcode opcode.</span></div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span><span class="comment">     * @param[in] mnemonico mnemônico.</span></div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span><span class="comment">     * @param[in] tipo tipo de invocação.</span></div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span><span class="comment">     * @details Não aloca memória.</span></div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>    <a class="code hl_function" href="classjvm_1_1_instrucao_invocacao.html#a6bb7d40ff8690110f4ef08b86a329eb5">InstrucaoInvocacao</a>(<a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> <a class="code hl_function" href="classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19">opcode</a>, <span class="keyword">const</span> <span class="keywordtype">char</span>* <a class="code hl_function" href="classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c">mnemonico</a>, <a class="code hl_enumeration" href="namespacejvm.html#ae67151fd471eabd734c5acc08cbf3175">TipoInvocacao</a> <a class="code hl_function" href="classjvm_1_1_instrucao_invocacao.html#a88086af4238f579d8e8ce7fcf22d3f78">tipo</a>);<span class="comment"></span></div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span><span class="comment">     * @brief Lê o índice do Methodref e delega a invocação ao núcleo.</span></div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span><span class="comment">     * @param[in,out] vm interpretador.</span></div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span><span class="comment">     * @param[in,out] frame frame atual (os argumentos estão no topo da pilha de</span></div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span><span class="comment">     *            operandos; não é usado depois da chamada).</span></div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span><span class="comment">     * @details Algoritmo: indice = readU2(); vm.invocar(frame, indice, tipo).</span></div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_instrucao_invocacao.html#a9f3608ed482bf3efabcc92b1e2f0e0f7">executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp; vm, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span> </div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span><span class="keyword">protected</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span><span class="comment">     * @brief Tipo de invocação desta instrução.</span></div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span><span class="comment">     * @return o TipoInvocacao passado ao construtor.</span></div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span><span class="comment">     * @details Usado por Invokeinterface, que lê operandos extras.</span></div>
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>    <a class="code hl_enumeration" href="namespacejvm.html#ae67151fd471eabd734c5acc08cbf3175">TipoInvocacao</a> <a class="code hl_function" href="classjvm_1_1_instrucao_invocacao.html#a88086af4238f579d8e8ce7fcf22d3f78">tipo</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span> </div>
+<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno"><a class="line" href="classjvm_1_1_instrucao_invocacao.html#a3ac3b6c06e209f2cb0179fb506fcf8e0">  222</a></span>    <a class="code hl_enumeration" href="namespacejvm.html#ae67151fd471eabd734c5acc08cbf3175">TipoInvocacao</a> <a class="code hl_variable" href="classjvm_1_1_instrucao_invocacao.html#a3ac3b6c06e209f2cb0179fb506fcf8e0">tipo_</a>;  <span class="comment">/**&lt; Tipo de invocação. */</span></div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>};</div>
+</div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span><span class="comment"></span> </div>
+<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span><span class="comment"> * @brief invokevirtual (0xB6): chama método de instância com despacho pela classe real do objeto.</span></div>
+<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span><span class="comment"> * @details Operando: u2 índice de Methodref. Pilha: ..., objectref, [arg1, [arg2 ...]] -&gt; ...</span></div>
+<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span><span class="comment"> * (mais o resultado, se o método não for void, quando ele retornar).</span></div>
+<div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00230" data-start="{" data-end="};">
+<div class="line"><a id="l00230" name="l00230"></a><span class="lineno"><a class="line" href="classjvm_1_1_invokevirtual.html">  230</a></span><span class="keyword">class </span><a class="code hl_function" href="classjvm_1_1_invokevirtual.html#a126fc7adf67f8267e38dee06dac835b2">Invokevirtual</a> : <span class="keyword">public</span> <a class="code hl_function" href="classjvm_1_1_instrucao_invocacao.html#a6bb7d40ff8690110f4ef08b86a329eb5">InstrucaoInvocacao</a> {</div>
+<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span><span class="keyword">public</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span><span class="comment">    /** @brief Cria a instrução. @details Tipo INVOCA_VIRTUAL. */</span></div>
+<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span>    <a class="code hl_function" href="classjvm_1_1_invokevirtual.html#a126fc7adf67f8267e38dee06dac835b2">Invokevirtual</a>();</div>
+<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span>};</div>
+</div>
+<div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span><span class="comment"></span> </div>
+<div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span><span class="comment"> * @brief invokespecial (0xB7): chama construtor, método privado ou método da superclasse.</span></div>
+<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span><span class="comment"> * @details Operando: u2 índice de Methodref. Pilha: ..., objectref, [arg1, [arg2 ...]] -&gt; ...</span></div>
+<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span><span class="comment"> * (sem despacho virtual).</span></div>
+<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00241" data-start="{" data-end="};">
+<div class="line"><a id="l00241" name="l00241"></a><span class="lineno"><a class="line" href="classjvm_1_1_invokespecial.html">  241</a></span><span class="keyword">class </span><a class="code hl_function" href="classjvm_1_1_invokespecial.html#abf385b5c2be8af4f4e8f71809a80ec00">Invokespecial</a> : <span class="keyword">public</span> <a class="code hl_function" href="classjvm_1_1_instrucao_invocacao.html#a6bb7d40ff8690110f4ef08b86a329eb5">InstrucaoInvocacao</a> {</div>
+<div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span><span class="keyword">public</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span><span class="comment">    /** @brief Cria a instrução. @details Tipo INVOCA_ESPECIAL. */</span></div>
+<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>    <a class="code hl_function" href="classjvm_1_1_invokespecial.html#abf385b5c2be8af4f4e8f71809a80ec00">Invokespecial</a>();</div>
+<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>};</div>
+</div>
+<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span><span class="comment"></span> </div>
+<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span><span class="comment"> * @brief invokestatic (0xB8): chama método de classe (static).</span></div>
+<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span><span class="comment"> * @details Operando: u2 índice de Methodref. Pilha: ..., [arg1, [arg2 ...]] -&gt; ...</span></div>
+<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span><span class="comment"> * Inicializa a classe se preciso.</span></div>
+<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00252" data-start="{" data-end="};">
+<div class="line"><a id="l00252" name="l00252"></a><span class="lineno"><a class="line" href="classjvm_1_1_invokestatic.html">  252</a></span><span class="keyword">class </span><a class="code hl_function" href="classjvm_1_1_invokestatic.html#a3c6e98a09c568d5ca15cfca4f7931077">Invokestatic</a> : <span class="keyword">public</span> <a class="code hl_function" href="classjvm_1_1_instrucao_invocacao.html#a6bb7d40ff8690110f4ef08b86a329eb5">InstrucaoInvocacao</a> {</div>
+<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span><span class="keyword">public</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span><span class="comment">    /** @brief Cria a instrução. @details Tipo INVOCA_ESTATICA. */</span></div>
+<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span>    <a class="code hl_function" href="classjvm_1_1_invokestatic.html#a3c6e98a09c568d5ca15cfca4f7931077">Invokestatic</a>();</div>
+<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span>};</div>
+</div>
+<div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span><span class="comment"></span> </div>
+<div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span><span class="comment"> * @brief invokeinterface (0xB9): chama método de interface.</span></div>
+<div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span><span class="comment"> * @details Operandos: u2 índice de InterfaceMethodref, u1 count (slots dos argumentos</span></div>
+<div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span><span class="comment"> * incluindo o objectref, != 0) e u1 zero (sempre 0). Pilha: ..., objectref,</span></div>
+<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span><span class="comment"> * [arg1, [arg2 ...]] -&gt; ... (despacho pela classe real do objeto).</span></div>
+<div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00264" data-start="{" data-end="};">
+<div class="line"><a id="l00264" name="l00264"></a><span class="lineno"><a class="line" href="classjvm_1_1_invokeinterface.html">  264</a></span><span class="keyword">class </span><a class="code hl_function" href="classjvm_1_1_invokeinterface.html#a449aba6c9c4ad90e2d3f2b82cbc550c5">Invokeinterface</a> : <span class="keyword">public</span> <a class="code hl_function" href="classjvm_1_1_instrucao_invocacao.html#a6bb7d40ff8690110f4ef08b86a329eb5">InstrucaoInvocacao</a> {</div>
+<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span><span class="keyword">public</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span><span class="comment">    /** @brief Cria a instrução. @details Tipo INVOCA_INTERFACE. */</span></div>
+<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>    <a class="code hl_function" href="classjvm_1_1_invokeinterface.html#a449aba6c9c4ad90e2d3f2b82cbc550c5">Invokeinterface</a>();<span class="comment"></span></div>
+<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span><span class="comment">     * @brief Lê os três operandos e delega a invocação ao núcleo.</span></div>
+<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span><span class="comment">     * @param[in,out] vm interpretador.</span></div>
+<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span><span class="comment">     * @param[in,out] frame frame atual (não é usado depois da chamada).</span></div>
+<div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span><span class="comment">     * @details Algoritmo: indice = readU2(); count = readU1(); zero = readU1();</span></div>
+<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span><span class="comment">     * confere count != 0 e zero == 0 (JVMS 6.5.invokeinterface); vm.invocar(frame,</span></div>
+<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span><span class="comment">     * indice, INVOCA_INTERFACE). O count é redundante (o núcleo usa o descritor).</span></div>
+<div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span><span class="comment">     * @exception ErroExecucao se count == 0 ou o quarto byte não for zero.</span></div>
+<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_invokeinterface.html#a9027e92a04bb4fa0103ff2253f41dad3">executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp; vm, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span>};</div>
+</div>
+<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span> </div>
+<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span><span class="comment">// ====================================================================== new</span></div>
+<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span><span class="comment"></span> </div>
+<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span><span class="comment"> * @brief new (0xBB): cria um objeto (campos com os valores padrão).</span></div>
+<div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span><span class="comment"> * @details Operando: u2 índice de CONSTANT_Class. Pilha: ... -&gt; ..., objectref (o</span></div>
+<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span><span class="comment"> * construtor é chamado depois, por invokespecial &amp;lt;init&amp;gt;).</span></div>
+<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00287" data-start="{" data-end="};">
+<div class="line"><a id="l00287" name="l00287"></a><span class="lineno"><a class="line" href="classjvm_1_1_new.html">  287</a></span><span class="keyword">class </span><a class="code hl_function" href="classjvm_1_1_new.html#a005ae1fb2def2a38b5647f3a06cee156">New</a> : <span class="keyword">public</span> <a class="code hl_function" href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">Instrucao</a> {</div>
+<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span><span class="keyword">public</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span><span class="comment">    /** @brief Cria a instrução. @details Opcode 0xBB. */</span></div>
+<div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span>    <a class="code hl_function" href="classjvm_1_1_new.html#a005ae1fb2def2a38b5647f3a06cee156">New</a>();<span class="comment"></span></div>
+<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span><span class="comment">     * @brief Lê o índice da classe e delega a criação ao núcleo.</span></div>
+<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span><span class="comment">     * @param[in,out] vm interpretador.</span></div>
+<div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span><span class="comment">     * @param[in,out] frame frame atual (não é usado depois da chamada: a classe pode</span></div>
+<div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span><span class="comment">     *            precisar de &amp;lt;clinit&amp;gt;).</span></div>
+<div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span><span class="comment">     * @details Algoritmo: indice = readU2(); vm.criarObjeto(frame, indice), que inicializa</span></div>
+<div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span><span class="comment">     * a classe, lança InstantiationError para interfaces e classes abstratas e empilha a</span></div>
+<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span><span class="comment">     * referência.</span></div>
+<div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_new.html#ac21f2bbcdf12bbd43dc93f38cec84dd0">executar</a>(<a class="code hl_class" href="classjvm_1_1_interpretador.html">Interpretador</a>&amp; vm, <a class="code hl_class" href="classjvm_1_1_frame.html">Frame</a>&amp; frame) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>};</div>
+</div>
+<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span> </div>
+<div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span>} <span class="comment">// namespace jvm</span></div>
+<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span> </div>
+<div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span><span class="preprocessor">#endif </span><span class="comment">// JVM_INSTR_OBJETOS_HPP</span></div>
+<div class="ttc" id="aclassjvm_1_1_areturn_html_a65147ec89556297395e13c22808e3105"><div class="ttname"><a href="classjvm_1_1_areturn.html#a65147ec89556297395e13c22808e3105">jvm::Areturn::Areturn</a></div><div class="ttdeci">Areturn()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00032">instr_objetos.cpp:32</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_dreturn_html_a31373b40fcd4d7e5f5b01f84d17295ac"><div class="ttname"><a href="classjvm_1_1_dreturn.html#a31373b40fcd4d7e5f5b01f84d17295ac">jvm::Dreturn::Dreturn</a></div><div class="ttdeci">Dreturn()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00031">instr_objetos.cpp:31</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_frame_html"><div class="ttname"><a href="classjvm_1_1_frame.html">jvm::Frame</a></div><div class="ttdoc">Contexto de execução de uma chamada de método (visão do frame atual).</div><div class="ttdef"><b>Definição</b> <a href="frame_8hpp_source.html#l00108">frame.hpp:108</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_freturn_html_a22f67385e5254fb6724b268a92b91311"><div class="ttname"><a href="classjvm_1_1_freturn.html#a22f67385e5254fb6724b268a92b91311">jvm::Freturn::Freturn</a></div><div class="ttdeci">Freturn()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00030">instr_objetos.cpp:30</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_getfield_html_a53ee8db1d4326d2a7e654e2abb045280"><div class="ttname"><a href="classjvm_1_1_getfield.html#a53ee8db1d4326d2a7e654e2abb045280">jvm::Getfield::Getfield</a></div><div class="ttdeci">Getfield()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00052">instr_objetos.cpp:52</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_getstatic_html_ab5317c5b6c24c77d061793b6a5eacc33"><div class="ttname"><a href="classjvm_1_1_getstatic.html#ab5317c5b6c24c77d061793b6a5eacc33">jvm::Getstatic::Getstatic</a></div><div class="ttdeci">Getstatic()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00050">instr_objetos.cpp:50</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_instrucao_campo_html_a02b149356834b3cbcd98604d95fd6051"><div class="ttname"><a href="classjvm_1_1_instrucao_campo.html#a02b149356834b3cbcd98604d95fd6051">jvm::InstrucaoCampo::modo_</a></div><div class="ttdeci">AcessoCampo modo_</div><div class="ttdef"><b>Definição</b> <a href="#l00154">instr_objetos.hpp:154</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_instrucao_campo_html_a092e5bd09d776ab3537b427d83d65f7d"><div class="ttname"><a href="classjvm_1_1_instrucao_campo.html#a092e5bd09d776ab3537b427d83d65f7d">jvm::InstrucaoCampo::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Lê o índice do Fieldref e delega o acesso ao núcleo.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00045">instr_objetos.cpp:45</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_instrucao_campo_html_a2730fa90fe11a66bf8666e2752514a56"><div class="ttname"><a href="classjvm_1_1_instrucao_campo.html#a2730fa90fe11a66bf8666e2752514a56">jvm::InstrucaoCampo::InstrucaoCampo</a></div><div class="ttdeci">InstrucaoCampo(u1 opcode, const char *mnemonico, AcessoCampo modo)</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00042">instr_objetos.cpp:42</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_instrucao_html_a09cacce15337821d786f542eedc15a19"><div class="ttname"><a href="classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19">jvm::Instrucao::opcode</a></div><div class="ttdeci">u1 opcode() const</div><div class="ttdoc">Opcode da instrução.</div><div class="ttdef"><b>Definição</b> <a href="instrucao_8cpp_source.html#l00016">instrucao.cpp:16</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_instrucao_html_a5138de854dd85963fe1a6e07155742f1"><div class="ttname"><a href="classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1">jvm::Instrucao::Instrucao</a></div><div class="ttdeci">Instrucao(u1 opcode, const char *mnemonico)</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="instrucao_8cpp_source.html#l00012">instrucao.cpp:12</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_instrucao_html_adc9528169fc50acbd4cadbab9051374c"><div class="ttname"><a href="classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c">jvm::Instrucao::mnemonico</a></div><div class="ttdeci">const char * mnemonico() const</div><div class="ttdoc">Mnemônico da instrução.</div><div class="ttdef"><b>Definição</b> <a href="instrucao_8cpp_source.html#l00020">instrucao.cpp:20</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_instrucao_invocacao_html_a3ac3b6c06e209f2cb0179fb506fcf8e0"><div class="ttname"><a href="classjvm_1_1_instrucao_invocacao.html#a3ac3b6c06e209f2cb0179fb506fcf8e0">jvm::InstrucaoInvocacao::tipo_</a></div><div class="ttdeci">TipoInvocacao tipo_</div><div class="ttdef"><b>Definição</b> <a href="#l00222">instr_objetos.hpp:222</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_instrucao_invocacao_html_a6bb7d40ff8690110f4ef08b86a329eb5"><div class="ttname"><a href="classjvm_1_1_instrucao_invocacao.html#a6bb7d40ff8690110f4ef08b86a329eb5">jvm::InstrucaoInvocacao::InstrucaoInvocacao</a></div><div class="ttdeci">InstrucaoInvocacao(u1 opcode, const char *mnemonico, TipoInvocacao tipo)</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00057">instr_objetos.cpp:57</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_instrucao_invocacao_html_a88086af4238f579d8e8ce7fcf22d3f78"><div class="ttname"><a href="classjvm_1_1_instrucao_invocacao.html#a88086af4238f579d8e8ce7fcf22d3f78">jvm::InstrucaoInvocacao::tipo</a></div><div class="ttdeci">TipoInvocacao tipo() const</div><div class="ttdoc">Tipo de invocação desta instrução.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00065">instr_objetos.cpp:65</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_instrucao_invocacao_html_a9f3608ed482bf3efabcc92b1e2f0e0f7"><div class="ttname"><a href="classjvm_1_1_instrucao_invocacao.html#a9f3608ed482bf3efabcc92b1e2f0e0f7">jvm::InstrucaoInvocacao::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Lê o índice do Methodref e delega a invocação ao núcleo.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00060">instr_objetos.cpp:60</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_instrucao_retorno_valor_html_a1d3b4cff67d1a8aa20b894970ba6c15d"><div class="ttname"><a href="classjvm_1_1_instrucao_retorno_valor.html#a1d3b4cff67d1a8aa20b894970ba6c15d">jvm::InstrucaoRetornoValor::InstrucaoRetornoValor</a></div><div class="ttdeci">InstrucaoRetornoValor(u1 opcode, const char *mnemonico, Value::Type tipo)</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00017">instr_objetos.cpp:17</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_instrucao_retorno_valor_html_a9127393e4be5a362f9126e4dda566d9f"><div class="ttname"><a href="classjvm_1_1_instrucao_retorno_valor.html#a9127393e4be5a362f9126e4dda566d9f">jvm::InstrucaoRetornoValor::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Desempilha o valor de retorno e encerra o método.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00020">instr_objetos.cpp:20</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_instrucao_retorno_valor_html_ac4fa0adb40a9f999cc5af894f80be221"><div class="ttname"><a href="classjvm_1_1_instrucao_retorno_valor.html#ac4fa0adb40a9f999cc5af894f80be221">jvm::InstrucaoRetornoValor::tipo_</a></div><div class="ttdeci">Value::Type tipo_</div><div class="ttdef"><b>Definição</b> <a href="#l00069">instr_objetos.hpp:69</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_interpretador_html"><div class="ttname"><a href="classjvm_1_1_interpretador.html">jvm::Interpretador</a></div><div class="ttdoc">O interpretador da JVM.</div><div class="ttdef"><b>Definição</b> <a href="interpretador_8hpp_source.html#l00104">interpretador.hpp:104</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_invokeinterface_html_a449aba6c9c4ad90e2d3f2b82cbc550c5"><div class="ttname"><a href="classjvm_1_1_invokeinterface.html#a449aba6c9c4ad90e2d3f2b82cbc550c5">jvm::Invokeinterface::Invokeinterface</a></div><div class="ttdeci">Invokeinterface()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00072">instr_objetos.cpp:72</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_invokeinterface_html_a9027e92a04bb4fa0103ff2253f41dad3"><div class="ttname"><a href="classjvm_1_1_invokeinterface.html#a9027e92a04bb4fa0103ff2253f41dad3">jvm::Invokeinterface::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Lê os três operandos e delega a invocação ao núcleo.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00075">instr_objetos.cpp:75</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_invokespecial_html_abf385b5c2be8af4f4e8f71809a80ec00"><div class="ttname"><a href="classjvm_1_1_invokespecial.html#abf385b5c2be8af4f4e8f71809a80ec00">jvm::Invokespecial::Invokespecial</a></div><div class="ttdeci">Invokespecial()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00070">instr_objetos.cpp:70</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_invokestatic_html_a3c6e98a09c568d5ca15cfca4f7931077"><div class="ttname"><a href="classjvm_1_1_invokestatic.html#a3c6e98a09c568d5ca15cfca4f7931077">jvm::Invokestatic::Invokestatic</a></div><div class="ttdeci">Invokestatic()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00071">instr_objetos.cpp:71</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_invokevirtual_html_a126fc7adf67f8267e38dee06dac835b2"><div class="ttname"><a href="classjvm_1_1_invokevirtual.html#a126fc7adf67f8267e38dee06dac835b2">jvm::Invokevirtual::Invokevirtual</a></div><div class="ttdeci">Invokevirtual()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00069">instr_objetos.cpp:69</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_ireturn_html_ac86735b8af50eb3c60f028a30292ebff"><div class="ttname"><a href="classjvm_1_1_ireturn.html#ac86735b8af50eb3c60f028a30292ebff">jvm::Ireturn::Ireturn</a></div><div class="ttdeci">Ireturn()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00028">instr_objetos.cpp:28</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_lreturn_html_a0b4f9530f591434c13c5dfe78ab67d1d"><div class="ttname"><a href="classjvm_1_1_lreturn.html#a0b4f9530f591434c13c5dfe78ab67d1d">jvm::Lreturn::Lreturn</a></div><div class="ttdeci">Lreturn()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00029">instr_objetos.cpp:29</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_new_html_a005ae1fb2def2a38b5647f3a06cee156"><div class="ttname"><a href="classjvm_1_1_new.html#a005ae1fb2def2a38b5647f3a06cee156">jvm::New::New</a></div><div class="ttdeci">New()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00090">instr_objetos.cpp:90</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_new_html_ac21f2bbcdf12bbd43dc93f38cec84dd0"><div class="ttname"><a href="classjvm_1_1_new.html#ac21f2bbcdf12bbd43dc93f38cec84dd0">jvm::New::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Lê o índice da classe e delega a criação ao núcleo.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00092">instr_objetos.cpp:92</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_putfield_html_ae5ed1d0d5036e56ab0c07f2eeb8f804b"><div class="ttname"><a href="classjvm_1_1_putfield.html#ae5ed1d0d5036e56ab0c07f2eeb8f804b">jvm::Putfield::Putfield</a></div><div class="ttdeci">Putfield()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00053">instr_objetos.cpp:53</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_putstatic_html_a3d419e4d50bf1e1b681594d71ab8ee0a"><div class="ttname"><a href="classjvm_1_1_putstatic.html#a3d419e4d50bf1e1b681594d71ab8ee0a">jvm::Putstatic::Putstatic</a></div><div class="ttdeci">Putstatic()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00051">instr_objetos.cpp:51</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_return_html_a5243a5be3b618a1ae75ee67ba3acc7e6"><div class="ttname"><a href="classjvm_1_1_return.html#a5243a5be3b618a1ae75ee67ba3acc7e6">jvm::Return::executar</a></div><div class="ttdeci">void executar(Interpretador &amp;vm, Frame &amp;frame) const override</div><div class="ttdoc">Encerra o método sem valor de retorno.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00036">instr_objetos.cpp:36</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_return_html_ad0392251bcf4a9c5b352948d7afff005"><div class="ttname"><a href="classjvm_1_1_return.html#ad0392251bcf4a9c5b352948d7afff005">jvm::Return::Return</a></div><div class="ttdeci">Return()</div><div class="ttdoc">Cria a instrução.</div><div class="ttdef"><b>Definição</b> <a href="instr__objetos_8cpp_source.html#l00034">instr_objetos.cpp:34</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_value_html_a36e75b75c8460b0ab2c101e6ed8484f9"><div class="ttname"><a href="classjvm_1_1_value.html#a36e75b75c8460b0ab2c101e6ed8484f9">jvm::Value::Type</a></div><div class="ttdeci">Type</div><div class="ttdoc">Tipo do valor (o código numérico é gravado no byte de tag do slot).</div><div class="ttdef"><b>Definição</b> <a href="value_8hpp_source.html#l00045">value.hpp:45</a></div></div>
+<div class="ttc" id="ainstrucao_8hpp_html"><div class="ttname"><a href="instrucao_8hpp.html">instrucao.hpp</a></div><div class="ttdoc">Classe base das instruções e tabela de despacho por opcode.</div></div>
+<div class="ttc" id="ainterpretador_8hpp_html"><div class="ttname"><a href="interpretador_8hpp.html">interpretador.hpp</a></div><div class="ttdoc">Interpretador: laço de execução, exceções Java e serviços usados pelas instruções.</div></div>
+<div class="ttc" id="anamespacejvm_html"><div class="ttname"><a href="namespacejvm.html">jvm</a></div><div class="ttdoc">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador).</div><div class="ttdef"><b>Definição</b> <a href="area__metodos_8hpp_source.html#l00024">area_metodos.hpp:24</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a01a8b9154fa255185046980266fa09e4"><div class="ttname"><a href="namespacejvm.html#a01a8b9154fa255185046980266fa09e4">jvm::AcessoCampo</a></div><div class="ttdeci">AcessoCampo</div><div class="ttdoc">Tipo de acesso a campo.</div><div class="ttdef"><b>Definição</b> <a href="interpretador_8hpp_source.html#l00071">interpretador.hpp:71</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a1584d41dce862d8ef66d7ecc1eceea75"><div class="ttname"><a href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">jvm::u1</a></div><div class="ttdeci">std::uint8_t u1</div><div class="ttdoc">Inteiro sem sinal de 1 byte (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00023">tipos.hpp:23</a></div></div>
+<div class="ttc" id="anamespacejvm_html_ae67151fd471eabd734c5acc08cbf3175"><div class="ttname"><a href="namespacejvm.html#ae67151fd471eabd734c5acc08cbf3175">jvm::TipoInvocacao</a></div><div class="ttdeci">TipoInvocacao</div><div class="ttdoc">Tipo de invocação (opcode invoke*).</div><div class="ttdef"><b>Definição</b> <a href="interpretador_8hpp_source.html#l00063">interpretador.hpp:63</a></div></div>
+<div class="ttc" id="atipos_8hpp_html"><div class="ttname"><a href="tipos_8hpp.html">tipos.hpp</a></div><div class="ttdoc">Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto.</div></div>
+<div class="ttc" id="avalue_8hpp_html"><div class="ttname"><a href="value_8hpp.html">value.hpp</a></div><div class="ttdoc">Valor tipado da JVM (int, long, float, double, referência, returnAddress).</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="instr__objetos_8hpp.html">instr_objetos.hpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

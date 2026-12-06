@@ -1,0 +1,5 @@
+<map id="jvm::FonteCodigo" name="jvm::FonteCodigo">
+<area shape="rect" id="Node000001" title="Interface para obter o bytecode de um método a partir de (classe, método)." alt="" coords="7,5,131,32"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_area_metodos.html" title="Área de métodos: tabela de classes carregadas." alt="" coords="5,80,133,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="71,46,72,80,66,79,67,50"/>
+</map>

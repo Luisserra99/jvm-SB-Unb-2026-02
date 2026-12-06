@@ -1,0 +1,407 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Código-Fonte de src/class_file.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class__file_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">class_file.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="class__file_8cpp.html">Ir para a documentação desse arquivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment"> * @file class_file.cpp</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="comment"> * @brief Implementação do parser de ClassFile e da carga de arquivos.</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &quot;<a class="code" href="class__file_8hpp.html">class_file.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;fstream&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;utility&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &quot;<a class="code" href="formatacao_8hpp.html">formatacao.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &quot;<a class="code" href="leitor__bytes_8hpp.html">leitor_bytes.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacejvm.html">jvm</a> {</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="structjvm_1_1_member_info.html#a77141fb51482251a65c77930033ae358">   15</a></span><a class="code hl_function" href="structjvm_1_1_member_info.html#a77141fb51482251a65c77930033ae358">MemberInfo::MemberInfo</a>() : <a class="code hl_variable" href="structjvm_1_1_member_info.html#ace88c85a79a0ca0b068a12dc4cbf5924">accessFlags</a>(0), <a class="code hl_variable" href="structjvm_1_1_member_info.html#aafcc5c07a26d2099e9eebfae773d8fbf">nameIndex</a>(0), <a class="code hl_variable" href="structjvm_1_1_member_info.html#a773d19fdb1e0ae3c3709b3c7e9c6b0f8">descriptorIndex</a>(0), <a class="code hl_variable" href="structjvm_1_1_member_info.html#a33ea6a1fc88a545af989268d7d7034a5">offset</a>(0) {}</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
+<div class="foldopen" id="foldopen00017" data-start="{" data-end="}">
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="structjvm_1_1_class_file.html#a1c63752d1e5a41071f5fce4cc739604c">   17</a></span><a class="code hl_function" href="structjvm_1_1_class_file.html#a1c63752d1e5a41071f5fce4cc739604c">ClassFile::ClassFile</a>()</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    : <a class="code hl_variable" href="structjvm_1_1_class_file.html#a50f679f09200d4b3c92c1f4546be756a">magic</a>(0),</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>      <a class="code hl_variable" href="structjvm_1_1_class_file.html#adadeac89225a4266a9b240f9f05c1189">minorVersion</a>(0),</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>      <a class="code hl_variable" href="structjvm_1_1_class_file.html#a107e94140b903f220372306c926bd858">majorVersion</a>(0),</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>      <a class="code hl_variable" href="structjvm_1_1_class_file.html#ab0d54d1e0835e04da2bf1e17ffd332fb">accessFlags</a>(0),</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>      <a class="code hl_variable" href="structjvm_1_1_class_file.html#af2d752821497a3c93520484281a30649">thisClass</a>(0),</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>      <a class="code hl_variable" href="structjvm_1_1_class_file.html#a26231b90de0af5812b735e191f2d622c">superClass</a>(0),</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>      <a class="code hl_variable" href="structjvm_1_1_class_file.html#a93b65468b7631d9515a4f2cc157d2646">tamanhoArquivo</a>(0),</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>      <a class="code hl_variable" href="structjvm_1_1_class_file.html#a626c13dbc9b6f88bfed377d1b3260ff1">bytesExtras</a>(0) {}</div>
+</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
+<div class="foldopen" id="foldopen00027" data-start="{" data-end="}">
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="structjvm_1_1_class_file.html#a8ff6c740d2776525da10e6d34336da22">   27</a></span>std::string <a class="code hl_function" href="structjvm_1_1_class_file.html#a8ff6c740d2776525da10e6d34336da22">ClassFile::nomeClasse</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="structjvm_1_1_class_file.html#a2a34891c15ed79d9c5e500a0becd8481">constantPool</a>.<a class="code hl_function" href="classjvm_1_1_constant_pool.html#a5a67c692e17f376ee6b43ace0aa3b05c">resolverClasse</a>(<a class="code hl_variable" href="structjvm_1_1_class_file.html#af2d752821497a3c93520484281a30649">thisClass</a>);</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>}</div>
+</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="comment">// API do modelo reservada ao interpretador (fase 2); o exibidor ainda nao a usa.</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="comment">// cppcheck-suppress unusedFunction</span></div>
+<div class="foldopen" id="foldopen00033" data-start="{" data-end="}">
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="structjvm_1_1_class_file.html#a91bc8cfcba4f6b5ba8296f69fa36190a">   33</a></span>std::string <a class="code hl_function" href="structjvm_1_1_class_file.html#a91bc8cfcba4f6b5ba8296f69fa36190a">ClassFile::nomeSuperclasse</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="structjvm_1_1_class_file.html#a26231b90de0af5812b735e191f2d622c">superClass</a> == 0) {</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        <span class="keywordflow">return</span> std::string();</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    }</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="structjvm_1_1_class_file.html#a2a34891c15ed79d9c5e500a0becd8481">constantPool</a>.<a class="code hl_function" href="classjvm_1_1_constant_pool.html#a5a67c692e17f376ee6b43ace0aa3b05c">resolverClasse</a>(<a class="code hl_variable" href="structjvm_1_1_class_file.html#a26231b90de0af5812b735e191f2d622c">superClass</a>);</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>}</div>
+</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="comment"></span> </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="comment"> * @brief Procura um membro (campo ou método) pelo nome e descritor exatos.</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="comment"> * @param[in] cp constant pool da classe.</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="comment"> * @param[in] membros lista de fields ou de methods.</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="comment"> * @param[in] nome nome procurado.</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="comment"> * @param[in] descritor descritor procurado.</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="comment"> * @return ponteiro para o membro, ou nullptr.</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="comment"> * @details Compara os textos Utf8 (sem escapes) de name_index e descriptor_index.</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00049" data-start="{" data-end="}">
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="namespacejvm.html#a4272c5628b098de715805dff19b49ef2">   49</a></span><span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_struct" href="structjvm_1_1_member_info.html">MemberInfo</a>* <a class="code hl_function" href="namespacejvm.html#a4272c5628b098de715805dff19b49ef2">buscarMembro</a>(<span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_constant_pool.html">ConstantPool</a>&amp; cp, <span class="keyword">const</span> std::vector&lt;MemberInfo&gt;&amp; membros,</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>                                      <span class="keyword">const</span> std::string&amp; nome, <span class="keyword">const</span> std::string&amp; descritor) {</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <span class="keywordflow">for</span> (std::size_t i = 0; i &lt; membros.size(); ++i) {</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        <span class="keyword">const</span> std::string* n = cp.<a class="code hl_function" href="classjvm_1_1_constant_pool.html#adbb9c0e092ba6059fd1508205d192e4a">textoUtf8</a>(membros[i].nameIndex);</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>        <span class="keyword">const</span> std::string* d = cp.<a class="code hl_function" href="classjvm_1_1_constant_pool.html#adbb9c0e092ba6059fd1508205d192e4a">textoUtf8</a>(membros[i].descriptorIndex);</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>        <span class="keywordflow">if</span> (n != <span class="keyword">nullptr</span> &amp;&amp; d != <span class="keyword">nullptr</span> &amp;&amp; *n == nome &amp;&amp; *d == descritor) {</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>            <span class="keywordflow">return</span> &amp;membros[i];</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>        }</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    }</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>}</div>
+</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span><span class="comment">// API do modelo reservada ao interpretador (fase 2); o exibidor ainda nao a usa.</span></div>
+<div class="foldopen" id="foldopen00062" data-start="{" data-end="}">
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno"><a class="line" href="structjvm_1_1_class_file.html#affaa30cefda5693f150aa1cc1649850f">   62</a></span><span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#acbf4c87acae409119b48aa79d437907d">MethodInfo</a>* <a class="code hl_function" href="structjvm_1_1_class_file.html#affaa30cefda5693f150aa1cc1649850f">ClassFile::buscarMetodo</a>(<span class="keyword">const</span> std::string&amp; nome,</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>                                          <span class="keyword">const</span> std::string&amp; descritor)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="namespacejvm.html#a4272c5628b098de715805dff19b49ef2">buscarMembro</a>(<a class="code hl_variable" href="structjvm_1_1_class_file.html#a2a34891c15ed79d9c5e500a0becd8481">constantPool</a>, <a class="code hl_variable" href="structjvm_1_1_class_file.html#a10a40a87e62749378767a21104510a39">methods</a>, nome, descritor);</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>}</div>
+</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span> </div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span><span class="comment">// API do modelo reservada ao interpretador (fase 2); o exibidor ainda nao a usa.</span></div>
+<div class="foldopen" id="foldopen00068" data-start="{" data-end="}">
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno"><a class="line" href="structjvm_1_1_class_file.html#a6b70626a3669744b2529c3c9c7ad9f23">   68</a></span><span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a3f7679fdaa93f71fe78b7e59953e8c23">FieldInfo</a>* <a class="code hl_function" href="structjvm_1_1_class_file.html#a6b70626a3669744b2529c3c9c7ad9f23">ClassFile::buscarCampo</a>(<span class="keyword">const</span> std::string&amp; nome,</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>                                        <span class="keyword">const</span> std::string&amp; descritor)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="namespacejvm.html#a4272c5628b098de715805dff19b49ef2">buscarMembro</a>(<a class="code hl_variable" href="structjvm_1_1_class_file.html#a2a34891c15ed79d9c5e500a0becd8481">constantPool</a>, <a class="code hl_variable" href="structjvm_1_1_class_file.html#a400a0c27e56f0a688cb488006ca92ffa">fields</a>, nome, descritor);</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>}</div>
+</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span> </div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span><span class="comment">// API do modelo reservada ao interpretador (fase 2); o exibidor ainda nao a usa.</span></div>
+<div class="foldopen" id="foldopen00074" data-start="{" data-end="}">
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno"><a class="line" href="namespacejvm.html#afe15cbb493da20d9a3d7378f4da70632">   74</a></span><span class="keyword">const</span> <a class="code hl_struct" href="structjvm_1_1_code_attribute.html">CodeAttribute</a>* <a class="code hl_function" href="namespacejvm.html#afe15cbb493da20d9a3d7378f4da70632">obterCode</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#acbf4c87acae409119b48aa79d437907d">MethodInfo</a>&amp; metodo) {</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    <span class="keyword">const</span> <a class="code hl_struct" href="structjvm_1_1_attribute_info.html">AttributeInfo</a>* a = <a class="code hl_function" href="namespacejvm.html#a9e35e252ebf8d4af52a969756e6501bb">buscarAtributo</a>(metodo.<a class="code hl_variable" href="structjvm_1_1_member_info.html#a97501072eb0fd220154763d52c574815">attributes</a>, <a class="code hl_enumvalue" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06aaf51b231421d4197aa0ec5c7418489eb">ATRIBUTO_CODE</a>);</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    <span class="keywordflow">return</span> (a != <span class="keyword">nullptr</span>) ? a-&gt;<a class="code hl_variable" href="structjvm_1_1_attribute_info.html#aba32d3d499c57649961714b80dd74285">code</a>.get() : <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>}</div>
+</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="comment"></span> </div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span><span class="comment"> * @brief Lê uma lista de field_info ou method_info.</span></div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span><span class="comment"> * @param[in,out] leitor leitor posicionado em fields_count/methods_count.</span></div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span><span class="comment"> * @param[in] cp constant pool já lido.</span></div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span><span class="comment"> * @param[in] contexto CONTEXTO_CAMPO ou CONTEXTO_METODO (decide se Code é decodificado).</span></div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><span class="comment"> * @param[in] nomeContagem &quot;fields_count&quot; ou &quot;methods_count&quot; (para mensagens).</span></div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="comment"> * @param[out] membros recebe os membros lidos.</span></div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span><span class="comment"> * @details Lê a contagem, valida que cabem pelo menos 8 bytes por membro e,</span></div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span><span class="comment"> * para cada um, lê access_flags, name_index, descriptor_index e os atributos.</span></div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span><span class="comment"> * @exception ClassFormatError se a lista estiver truncada.</span></div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00090" data-start="{" data-end="}">
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno"><a class="line" href="namespacejvm.html#a4140c75397df36ef0f084a76b6538fd0">   90</a></span><span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="namespacejvm.html#a4140c75397df36ef0f084a76b6538fd0">lerMembros</a>(<a class="code hl_class" href="classjvm_1_1_leitor_bytes.html">LeitorBytes</a>&amp; leitor, <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_constant_pool.html">ConstantPool</a>&amp; cp, <a class="code hl_enumeration" href="namespacejvm.html#a4095a6ef57af82875f2916be5369137e">ContextoAtributo</a> contexto,</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>                       <span class="keyword">const</span> <span class="keywordtype">char</span>* nomeContagem, std::vector&lt;MemberInfo&gt;&amp; membros) {</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>    <span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> n = leitor.<a class="code hl_function" href="classjvm_1_1_leitor_bytes.html#ac312f18989b849cec759243c758a047e">lerU2</a>(nomeContagem);</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    leitor.<a class="code hl_function" href="classjvm_1_1_leitor_bytes.html#a810f0fd80db75c6af3164adf0d4523d1">exigirContagem</a>(n, 8, nomeContagem);</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>    membros.clear();</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    membros.reserve(n);</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> i = 0; i &lt; n; ++i) {</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>        <a class="code hl_struct" href="structjvm_1_1_member_info.html">MemberInfo</a> m;</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>        m.<a class="code hl_variable" href="structjvm_1_1_member_info.html#a33ea6a1fc88a545af989268d7d7034a5">offset</a> = leitor.<a class="code hl_function" href="classjvm_1_1_leitor_bytes.html#aae58da62aac3b3eb0faa2cc5e51738ec">offsetAbsoluto</a>();</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>        m.<a class="code hl_variable" href="structjvm_1_1_member_info.html#ace88c85a79a0ca0b068a12dc4cbf5924">accessFlags</a> = leitor.<a class="code hl_function" href="classjvm_1_1_leitor_bytes.html#ac312f18989b849cec759243c758a047e">lerU2</a>(<span class="stringliteral">&quot;access_flags&quot;</span>);</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>        m.<a class="code hl_variable" href="structjvm_1_1_member_info.html#aafcc5c07a26d2099e9eebfae773d8fbf">nameIndex</a> = leitor.<a class="code hl_function" href="classjvm_1_1_leitor_bytes.html#ac312f18989b849cec759243c758a047e">lerU2</a>(<span class="stringliteral">&quot;name_index&quot;</span>);</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>        m.<a class="code hl_variable" href="structjvm_1_1_member_info.html#a773d19fdb1e0ae3c3709b3c7e9c6b0f8">descriptorIndex</a> = leitor.<a class="code hl_function" href="classjvm_1_1_leitor_bytes.html#ac312f18989b849cec759243c758a047e">lerU2</a>(<span class="stringliteral">&quot;descriptor_index&quot;</span>);</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>        <a class="code hl_function" href="namespacejvm.html#af1e0fd53d5aabbc85d97c0e5b686f40f">lerAtributos</a>(leitor, cp, contexto, m.<a class="code hl_variable" href="structjvm_1_1_member_info.html#a97501072eb0fd220154763d52c574815">attributes</a>);</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>        membros.push_back(std::move(m));</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    }</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>}</div>
+</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span> </div>
+<div class="foldopen" id="foldopen00107" data-start="{" data-end="}">
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno"><a class="line" href="namespacejvm.html#a1b46547f371c1d0c64bb9e6f9b685522">  107</a></span><a class="code hl_struct" href="structjvm_1_1_class_file.html">ClassFile</a> <a class="code hl_function" href="namespacejvm.html#a1b46547f371c1d0c64bb9e6f9b685522">parseClassFile</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>* dados, std::size_t tamanho) {</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>    <a class="code hl_class" href="classjvm_1_1_leitor_bytes.html">LeitorBytes</a> leitor(dados, tamanho, 0);</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>    <a class="code hl_struct" href="structjvm_1_1_class_file.html">ClassFile</a> cf;</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a93b65468b7631d9515a4f2cc157d2646">tamanhoArquivo</a> = tamanho;</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span> </div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a50f679f09200d4b3c92c1f4546be756a">magic</a> = leitor.<a class="code hl_function" href="classjvm_1_1_leitor_bytes.html#a529be972ee7082086a207a09dab20757">lerU4</a>(<span class="stringliteral">&quot;magic&quot;</span>);</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>    <span class="keywordflow">if</span> (cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a50f679f09200d4b3c92c1f4546be756a">magic</a> != <a class="code hl_variable" href="namespacejvm.html#a114710c9a1c27736abb978cb75daa706">MAGIC_CLASSFILE</a>) {</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>        <span class="keywordflow">throw</span> <a class="code hl_function" href="classjvm_1_1_class_format_error.html#a6a16c32a9f4bc970b063d076fc1e6c0e">ClassFormatError</a>(<span class="stringliteral">&quot;magic invalido: &quot;</span> + <a class="code hl_function" href="namespacejvm.html#aecfbbd12381aa0e092a49c517fff2067">hex</a>(cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a50f679f09200d4b3c92c1f4546be756a">magic</a>, 8) +</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>                                   <span class="stringliteral">&quot; (esperado 0xCAFEBABE); o arquivo nao e um .class&quot;</span>,</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>                               0);</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    }</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>    cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#adadeac89225a4266a9b240f9f05c1189">minorVersion</a> = leitor.<a class="code hl_function" href="classjvm_1_1_leitor_bytes.html#ac312f18989b849cec759243c758a047e">lerU2</a>(<span class="stringliteral">&quot;minor_version&quot;</span>);</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>    cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a107e94140b903f220372306c926bd858">majorVersion</a> = leitor.<a class="code hl_function" href="classjvm_1_1_leitor_bytes.html#ac312f18989b849cec759243c758a047e">lerU2</a>(<span class="stringliteral">&quot;major_version&quot;</span>);</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="namespacejvm.html#a1916434ab0bdb4466c8de23677b46b48">versaoNoEscopo</a>(cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a107e94140b903f220372306c926bd858">majorVersion</a>)) {</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>        cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a1f71dfc5934aa38b1a25e0f7c1bfeaf7">avisos</a>.push_back(<span class="stringliteral">&quot;major_version &quot;</span> + <a class="code hl_function" href="namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0">texto</a>(cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a107e94140b903f220372306c926bd858">majorVersion</a>) + <span class="stringliteral">&quot; (&quot;</span> +</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>                            <a class="code hl_function" href="namespacejvm.html#aa7511d730e83f88448a6e0a3452c7472">nomeVersaoJava</a>(cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a107e94140b903f220372306c926bd858">majorVersion</a>) +</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>                            <span class="stringliteral">&quot;) fora do escopo Java 2-8 (major 46 a 52); exibindo mesmo assim&quot;</span>);</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>    }</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span> </div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a2a34891c15ed79d9c5e500a0becd8481">constantPool</a>.<a class="code hl_function" href="classjvm_1_1_constant_pool.html#a593b68e7c7d3d7e5755a89872999dd2c">ler</a>(leitor);</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span> </div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>    cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#ab0d54d1e0835e04da2bf1e17ffd332fb">accessFlags</a> = leitor.<a class="code hl_function" href="classjvm_1_1_leitor_bytes.html#ac312f18989b849cec759243c758a047e">lerU2</a>(<span class="stringliteral">&quot;access_flags&quot;</span>);</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>    cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#af2d752821497a3c93520484281a30649">thisClass</a> = leitor.<a class="code hl_function" href="classjvm_1_1_leitor_bytes.html#ac312f18989b849cec759243c758a047e">lerU2</a>(<span class="stringliteral">&quot;this_class&quot;</span>);</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>    cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a26231b90de0af5812b735e191f2d622c">superClass</a> = leitor.<a class="code hl_function" href="classjvm_1_1_leitor_bytes.html#ac312f18989b849cec759243c758a047e">lerU2</a>(<span class="stringliteral">&quot;super_class&quot;</span>);</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span> </div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>    <span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> nInterfaces = leitor.<a class="code hl_function" href="classjvm_1_1_leitor_bytes.html#ac312f18989b849cec759243c758a047e">lerU2</a>(<span class="stringliteral">&quot;interfaces_count&quot;</span>);</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>    leitor.<a class="code hl_function" href="classjvm_1_1_leitor_bytes.html#a810f0fd80db75c6af3164adf0d4523d1">exigirContagem</a>(nInterfaces, 2, <span class="stringliteral">&quot;interfaces_count&quot;</span>);</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>    cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a6df52d2075d114af30244232faff258f">interfaces</a>.reserve(nInterfaces);</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> i = 0; i &lt; nInterfaces; ++i) {</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>        cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a6df52d2075d114af30244232faff258f">interfaces</a>.push_back(leitor.<a class="code hl_function" href="classjvm_1_1_leitor_bytes.html#ac312f18989b849cec759243c758a047e">lerU2</a>(<span class="stringliteral">&quot;interfaces&quot;</span>));</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>    }</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span> </div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>    <a class="code hl_function" href="namespacejvm.html#a4140c75397df36ef0f084a76b6538fd0">lerMembros</a>(leitor, cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a2a34891c15ed79d9c5e500a0becd8481">constantPool</a>, <a class="code hl_enumvalue" href="namespacejvm.html#a4095a6ef57af82875f2916be5369137eab5faf9ae3b861ce3f44b7d182b2ef087">CONTEXTO_CAMPO</a>, <span class="stringliteral">&quot;fields_count&quot;</span>, cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a400a0c27e56f0a688cb488006ca92ffa">fields</a>);</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>    <a class="code hl_function" href="namespacejvm.html#a4140c75397df36ef0f084a76b6538fd0">lerMembros</a>(leitor, cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a2a34891c15ed79d9c5e500a0becd8481">constantPool</a>, <a class="code hl_enumvalue" href="namespacejvm.html#a4095a6ef57af82875f2916be5369137ea321340c28df46f3bb22a60f5347561ed">CONTEXTO_METODO</a>, <span class="stringliteral">&quot;methods_count&quot;</span>, cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a10a40a87e62749378767a21104510a39">methods</a>);</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>    <a class="code hl_function" href="namespacejvm.html#af1e0fd53d5aabbc85d97c0e5b686f40f">lerAtributos</a>(leitor, cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a2a34891c15ed79d9c5e500a0becd8481">constantPool</a>, <a class="code hl_enumvalue" href="namespacejvm.html#a4095a6ef57af82875f2916be5369137ea594a32f005d312e4c3b06c787c4e2c64">CONTEXTO_CLASSE</a>, cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a7f674b37fe06b5c30eda4ea8d4f5513e">attributes</a>);</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span> </div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>    cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a626c13dbc9b6f88bfed377d1b3260ff1">bytesExtras</a> = leitor.<a class="code hl_function" href="classjvm_1_1_leitor_bytes.html#a25805310b49b23deb6ad7cbf65fb1c40">restante</a>();</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>    <span class="keywordflow">if</span> (cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a626c13dbc9b6f88bfed377d1b3260ff1">bytesExtras</a> != 0) {</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>        cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a1f71dfc5934aa38b1a25e0f7c1bfeaf7">avisos</a>.push_back(<a class="code hl_function" href="namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0">texto</a>(cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#a626c13dbc9b6f88bfed377d1b3260ff1">bytesExtras</a>) + <span class="stringliteral">&quot; byte(s) sobrando depois do ultimo atributo &quot;</span> +</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>                            <span class="stringliteral">&quot;(a partir do offset &quot;</span> + <a class="code hl_function" href="namespacejvm.html#aecfbbd12381aa0e092a49c517fff2067">hex</a>(<span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a><span class="keyword">&gt;</span>(leitor.<a class="code hl_function" href="classjvm_1_1_leitor_bytes.html#aae58da62aac3b3eb0faa2cc5e51738ec">offsetAbsoluto</a>()), 8) +</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>                            <span class="stringliteral">&quot;)&quot;</span>);</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>    }</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>    <span class="keywordflow">return</span> cf;</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>}</div>
+</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span> </div>
+<div class="foldopen" id="foldopen00152" data-start="{" data-end="}">
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno"><a class="line" href="namespacejvm.html#a78c750f2482eb56e2ca869b70e91f2b5">  152</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="namespacejvm.html#a78c750f2482eb56e2ca869b70e91f2b5">lerArquivoBinario</a>(<span class="keyword">const</span> std::string&amp; caminho, std::vector&lt;u1&gt;&amp; dados) {</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>    std::ifstream arquivo(caminho.c_str(), std::ios::in | std::ios::binary);</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>    <span class="keywordflow">if</span> (!arquivo) {</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>        <span class="keywordflow">throw</span> <a class="code hl_function" href="classjvm_1_1_erro_arquivo.html#ad8b583cb1e63952d11402f920008539b">ErroArquivo</a>(<span class="stringliteral">&quot;nao foi possivel abrir o arquivo &#39;&quot;</span> + caminho + <span class="stringliteral">&quot;&#39;&quot;</span>);</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>    }</div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>    dados.clear();</div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>    std::vector&lt;char&gt; bloco(65536);</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>    <span class="keywordflow">for</span> (;;) {</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>        arquivo.read(&amp;bloco[0], <span class="keyword">static_cast&lt;</span>std::streamsize<span class="keyword">&gt;</span>(bloco.size()));</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>        <span class="keyword">const</span> std::streamsize lidos = arquivo.gcount();</div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>        <span class="keywordflow">if</span> (lidos &gt; 0) {</div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>            <span class="keyword">const</span> std::size_t n = <span class="keyword">static_cast&lt;</span>std::size_t<span class="keyword">&gt;</span>(lidos);</div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>            <span class="keywordflow">if</span> (dados.size() + n &gt; <a class="code hl_variable" href="namespacejvm.html#ad54b187e89ec4c26a61c99f930b7c431">TAMANHO_MAXIMO_ARQUIVO</a>) {</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>                <span class="keywordflow">throw</span> <a class="code hl_function" href="classjvm_1_1_erro_arquivo.html#ad8b583cb1e63952d11402f920008539b">ErroArquivo</a>(<span class="stringliteral">&quot;arquivo &#39;&quot;</span> + caminho + <span class="stringliteral">&quot;&#39; maior que o limite de &quot;</span> +</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>                                  <a class="code hl_function" href="namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0">texto</a>(<a class="code hl_variable" href="namespacejvm.html#ad54b187e89ec4c26a61c99f930b7c431">TAMANHO_MAXIMO_ARQUIVO</a>) + <span class="stringliteral">&quot; bytes&quot;</span>);</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>            }</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>            dados.insert(dados.end(), bloco.begin(), bloco.begin() + <span class="keyword">static_cast&lt;</span>std::ptrdiff_t<span class="keyword">&gt;</span>(n));</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>        }</div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>        <span class="keywordflow">if</span> (!arquivo) {</div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>        }</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>    }</div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>    <span class="keywordflow">if</span> (arquivo.bad()) {</div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>        <span class="keywordflow">throw</span> <a class="code hl_function" href="classjvm_1_1_erro_arquivo.html#ad8b583cb1e63952d11402f920008539b">ErroArquivo</a>(<span class="stringliteral">&quot;erro de leitura no arquivo &#39;&quot;</span> + caminho + <span class="stringliteral">&quot;&#39;&quot;</span>);</div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>    }</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>}</div>
+</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span> </div>
+<div class="foldopen" id="foldopen00179" data-start="{" data-end="}">
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno"><a class="line" href="namespacejvm.html#af31f97d9077eaf8fb528594ebd9913e2">  179</a></span><a class="code hl_struct" href="structjvm_1_1_class_file.html">ClassFile</a> <a class="code hl_function" href="namespacejvm.html#af31f97d9077eaf8fb528594ebd9913e2">loadClassFile</a>(<span class="keyword">const</span> std::string&amp; caminho) {</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>    std::vector&lt;u1&gt; dados;</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>    <a class="code hl_function" href="namespacejvm.html#a78c750f2482eb56e2ca869b70e91f2b5">lerArquivoBinario</a>(caminho, dados);</div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>    <a class="code hl_struct" href="structjvm_1_1_class_file.html">ClassFile</a> cf = <a class="code hl_function" href="namespacejvm.html#a1b46547f371c1d0c64bb9e6f9b685522">parseClassFile</a>(dados.empty() ? <span class="keyword">nullptr</span> : &amp;dados[0], dados.size());</div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>    cf.<a class="code hl_variable" href="structjvm_1_1_class_file.html#afed7fae6c40833440fccca61d2416eb7">origem</a> = caminho;</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>    <span class="keywordflow">return</span> cf;</div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>}</div>
+</div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span> </div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>} <span class="comment">// namespace jvm</span></div>
+<div class="ttc" id="aclass__file_8hpp_html"><div class="ttname"><a href="class__file_8hpp.html">class_file.hpp</a></div><div class="ttdoc">Modelo em memória de um arquivo .class (JVMS 4.1) e funções de carga.</div></div>
+<div class="ttc" id="aclassjvm_1_1_class_format_error_html_a6a16c32a9f4bc970b063d076fc1e6c0e"><div class="ttname"><a href="classjvm_1_1_class_format_error.html#a6a16c32a9f4bc970b063d076fc1e6c0e">jvm::ClassFormatError::ClassFormatError</a></div><div class="ttdeci">ClassFormatError(const std::string &amp;mensagem, std::size_t offset)</div><div class="ttdoc">Cria o erro de formato.</div><div class="ttdef"><b>Definição</b> <a href="tipos_8cpp_source.html#l00018">tipos.cpp:18</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_constant_pool_html"><div class="ttname"><a href="classjvm_1_1_constant_pool.html">jvm::ConstantPool</a></div><div class="ttdoc">Constant pool de um arquivo .class, indexado de 1 a constant_pool_count - 1.</div><div class="ttdef"><b>Definição</b> <a href="constant__pool_8hpp_source.html#l00146">constant_pool.hpp:146</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_constant_pool_html_a593b68e7c7d3d7e5755a89872999dd2c"><div class="ttname"><a href="classjvm_1_1_constant_pool.html#a593b68e7c7d3d7e5755a89872999dd2c">jvm::ConstantPool::ler</a></div><div class="ttdeci">void ler(LeitorBytes &amp;leitor)</div><div class="ttdoc">Lê constant_pool_count e todas as entradas.</div><div class="ttdef"><b>Definição</b> <a href="constant__pool_8cpp_source.html#l00158">constant_pool.cpp:158</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_constant_pool_html_a5a67c692e17f376ee6b43ace0aa3b05c"><div class="ttname"><a href="classjvm_1_1_constant_pool.html#a5a67c692e17f376ee6b43ace0aa3b05c">jvm::ConstantPool::resolverClasse</a></div><div class="ttdeci">std::string resolverClasse(u2 indice) const</div><div class="ttdoc">Nome de uma classe a partir de um CONSTANT_Class.</div><div class="ttdef"><b>Definição</b> <a href="constant__pool_8cpp_source.html#l00256">constant_pool.cpp:256</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_constant_pool_html_adbb9c0e092ba6059fd1508205d192e4a"><div class="ttname"><a href="classjvm_1_1_constant_pool.html#adbb9c0e092ba6059fd1508205d192e4a">jvm::ConstantPool::textoUtf8</a></div><div class="ttdeci">const std::string * textoUtf8(u2 indice) const</div><div class="ttdoc">Texto (UTF-8 padrão, sem escapes) de um CONSTANT_Utf8.</div><div class="ttdef"><b>Definição</b> <a href="constant__pool_8cpp_source.html#l00222">constant_pool.cpp:222</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_erro_arquivo_html_ad8b583cb1e63952d11402f920008539b"><div class="ttname"><a href="classjvm_1_1_erro_arquivo.html#ad8b583cb1e63952d11402f920008539b">jvm::ErroArquivo::ErroArquivo</a></div><div class="ttdeci">ErroArquivo(const std::string &amp;mensagem)</div><div class="ttdoc">Cria o erro de E/S.</div><div class="ttdef"><b>Definição</b> <a href="tipos_8cpp_source.html#l00031">tipos.cpp:31</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_leitor_bytes_html"><div class="ttname"><a href="classjvm_1_1_leitor_bytes.html">jvm::LeitorBytes</a></div><div class="ttdoc">Cursor de leitura sobre uma janela [dados, dados + tamanho) de um buffer.</div><div class="ttdef"><b>Definição</b> <a href="leitor__bytes_8hpp_source.html#l00030">leitor_bytes.hpp:30</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_leitor_bytes_html_a25805310b49b23deb6ad7cbf65fb1c40"><div class="ttname"><a href="classjvm_1_1_leitor_bytes.html#a25805310b49b23deb6ad7cbf65fb1c40">jvm::LeitorBytes::restante</a></div><div class="ttdeci">std::size_t restante() const</div><div class="ttdoc">Bytes que ainda podem ser lidos.</div><div class="ttdef"><b>Definição</b> <a href="leitor__bytes_8cpp_source.html#l00088">leitor_bytes.cpp:88</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_leitor_bytes_html_a529be972ee7082086a207a09dab20757"><div class="ttname"><a href="classjvm_1_1_leitor_bytes.html#a529be972ee7082086a207a09dab20757">jvm::LeitorBytes::lerU4</a></div><div class="ttdeci">u4 lerU4(const char *campo)</div><div class="ttdoc">Lê um u4 em big-endian.</div><div class="ttdef"><b>Definição</b> <a href="leitor__bytes_8cpp_source.html#l00056">leitor_bytes.cpp:56</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_leitor_bytes_html_a810f0fd80db75c6af3164adf0d4523d1"><div class="ttname"><a href="classjvm_1_1_leitor_bytes.html#a810f0fd80db75c6af3164adf0d4523d1">jvm::LeitorBytes::exigirContagem</a></div><div class="ttdeci">void exigirContagem(std::size_t contagem, std::size_t bytesMinimosPorElemento, const char *campo) const</div><div class="ttdoc">Valida uma contagem de elementos antes de alocar memória para eles.</div><div class="ttdef"><b>Definição</b> <a href="leitor__bytes_8cpp_source.html#l00026">leitor_bytes.cpp:26</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_leitor_bytes_html_aae58da62aac3b3eb0faa2cc5e51738ec"><div class="ttname"><a href="classjvm_1_1_leitor_bytes.html#aae58da62aac3b3eb0faa2cc5e51738ec">jvm::LeitorBytes::offsetAbsoluto</a></div><div class="ttdeci">std::size_t offsetAbsoluto() const</div><div class="ttdoc">Posição atual em relação ao início do arquivo.</div><div class="ttdef"><b>Definição</b> <a href="leitor__bytes_8cpp_source.html#l00084">leitor_bytes.cpp:84</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_leitor_bytes_html_ac312f18989b849cec759243c758a047e"><div class="ttname"><a href="classjvm_1_1_leitor_bytes.html#ac312f18989b849cec759243c758a047e">jvm::LeitorBytes::lerU2</a></div><div class="ttdeci">u2 lerU2(const char *campo)</div><div class="ttdoc">Lê um u2 em big-endian.</div><div class="ttdef"><b>Definição</b> <a href="leitor__bytes_8cpp_source.html#l00048">leitor_bytes.cpp:48</a></div></div>
+<div class="ttc" id="aformatacao_8hpp_html"><div class="ttname"><a href="formatacao_8hpp.html">formatacao.hpp</a></div><div class="ttdoc">Funções auxiliares de formatação: flags de acesso, versões, hexadecimal, escape de strings e tradução...</div></div>
+<div class="ttc" id="aleitor__bytes_8hpp_html"><div class="ttname"><a href="leitor__bytes_8hpp.html">leitor_bytes.hpp</a></div><div class="ttdoc">Leitor big-endian com checagem de limites sobre um buffer em memória.</div></div>
+<div class="ttc" id="anamespacejvm_html"><div class="ttname"><a href="namespacejvm.html">jvm</a></div><div class="ttdoc">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador).</div><div class="ttdef"><b>Definição</b> <a href="area__metodos_8hpp_source.html#l00024">area_metodos.hpp:24</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a114710c9a1c27736abb978cb75daa706"><div class="ttname"><a href="namespacejvm.html#a114710c9a1c27736abb978cb75daa706">jvm::MAGIC_CLASSFILE</a></div><div class="ttdeci">const u4 MAGIC_CLASSFILE</div><div class="ttdoc">Valor obrigatório dos 4 primeiros bytes de um .class.</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00024">class_file.hpp:24</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a1584d41dce862d8ef66d7ecc1eceea75"><div class="ttname"><a href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">jvm::u1</a></div><div class="ttdeci">std::uint8_t u1</div><div class="ttdoc">Inteiro sem sinal de 1 byte (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00023">tipos.hpp:23</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a1916434ab0bdb4466c8de23677b46b48"><div class="ttname"><a href="namespacejvm.html#a1916434ab0bdb4466c8de23677b46b48">jvm::versaoNoEscopo</a></div><div class="ttdeci">bool versaoNoEscopo(u2 major)</div><div class="ttdoc">Diz se a versão está no escopo do projeto (bytecode Java 2 a 8).</div><div class="ttdef"><b>Definição</b> <a href="formatacao_8cpp_source.html#l00126">formatacao.cpp:126</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a1b46547f371c1d0c64bb9e6f9b685522"><div class="ttname"><a href="namespacejvm.html#a1b46547f371c1d0c64bb9e6f9b685522">jvm::parseClassFile</a></div><div class="ttdeci">ClassFile parseClassFile(const u1 *dados, std::size_t tamanho)</div><div class="ttdoc">Lê e valida um arquivo .class a partir de um buffer em memória.</div><div class="ttdef"><b>Definição</b> <a href="#l00107">class_file.cpp:107</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a27646bacd8c73cca8e4ea89cf63e9bd0"><div class="ttname"><a href="namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0">jvm::texto</a></div><div class="ttdeci">std::string texto(unsigned long long valor)</div><div class="ttdoc">Formata um inteiro sem sinal em decimal.</div><div class="ttdef"><b>Definição</b> <a href="formatacao_8cpp_source.html#l00099">formatacao.cpp:99</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a3f7679fdaa93f71fe78b7e59953e8c23"><div class="ttname"><a href="namespacejvm.html#a3f7679fdaa93f71fe78b7e59953e8c23">jvm::FieldInfo</a></div><div class="ttdeci">MemberInfo FieldInfo</div><div class="ttdoc">field_info (JVMS 4.5).</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00047">class_file.hpp:47</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4095a6ef57af82875f2916be5369137e"><div class="ttname"><a href="namespacejvm.html#a4095a6ef57af82875f2916be5369137e">jvm::ContextoAtributo</a></div><div class="ttdeci">ContextoAtributo</div><div class="ttdoc">Onde a lista de atributos aparece.</div><div class="ttdef"><b>Definição</b> <a href="atributos_8hpp_source.html#l00053">atributos.hpp:53</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4095a6ef57af82875f2916be5369137ea321340c28df46f3bb22a60f5347561ed"><div class="ttname"><a href="namespacejvm.html#a4095a6ef57af82875f2916be5369137ea321340c28df46f3bb22a60f5347561ed">jvm::CONTEXTO_METODO</a></div><div class="ttdeci">@ CONTEXTO_METODO</div><div class="ttdef"><b>Definição</b> <a href="atributos_8hpp_source.html#l00056">atributos.hpp:56</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4095a6ef57af82875f2916be5369137ea594a32f005d312e4c3b06c787c4e2c64"><div class="ttname"><a href="namespacejvm.html#a4095a6ef57af82875f2916be5369137ea594a32f005d312e4c3b06c787c4e2c64">jvm::CONTEXTO_CLASSE</a></div><div class="ttdeci">@ CONTEXTO_CLASSE</div><div class="ttdef"><b>Definição</b> <a href="atributos_8hpp_source.html#l00054">atributos.hpp:54</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4095a6ef57af82875f2916be5369137eab5faf9ae3b861ce3f44b7d182b2ef087"><div class="ttname"><a href="namespacejvm.html#a4095a6ef57af82875f2916be5369137eab5faf9ae3b861ce3f44b7d182b2ef087">jvm::CONTEXTO_CAMPO</a></div><div class="ttdeci">@ CONTEXTO_CAMPO</div><div class="ttdef"><b>Definição</b> <a href="atributos_8hpp_source.html#l00055">atributos.hpp:55</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4140c75397df36ef0f084a76b6538fd0"><div class="ttname"><a href="namespacejvm.html#a4140c75397df36ef0f084a76b6538fd0">jvm::lerMembros</a></div><div class="ttdeci">static void lerMembros(LeitorBytes &amp;leitor, const ConstantPool &amp;cp, ContextoAtributo contexto, const char *nomeContagem, std::vector&lt; MemberInfo &gt; &amp;membros)</div><div class="ttdoc">Lê uma lista de field_info ou method_info.</div><div class="ttdef"><b>Definição</b> <a href="#l00090">class_file.cpp:90</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4272c5628b098de715805dff19b49ef2"><div class="ttname"><a href="namespacejvm.html#a4272c5628b098de715805dff19b49ef2">jvm::buscarMembro</a></div><div class="ttdeci">static const MemberInfo * buscarMembro(const ConstantPool &amp;cp, const std::vector&lt; MemberInfo &gt; &amp;membros, const std::string &amp;nome, const std::string &amp;descritor)</div><div class="ttdoc">Procura um membro (campo ou método) pelo nome e descritor exatos.</div><div class="ttdef"><b>Definição</b> <a href="#l00049">class_file.cpp:49</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4a38dbdc62adc5a8e838259831897d09"><div class="ttname"><a href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">jvm::u2</a></div><div class="ttdeci">std::uint16_t u2</div><div class="ttdoc">Inteiro sem sinal de 2 bytes, lido em big-endian (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00025">tipos.hpp:25</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4b592dc1f70c0c57f983dfeb6f3160f5"><div class="ttname"><a href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">jvm::u4</a></div><div class="ttdeci">std::uint32_t u4</div><div class="ttdoc">Inteiro sem sinal de 4 bytes, lido em big-endian (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00027">tipos.hpp:27</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4f1dcc03852655d5abcb0d7197376d06aaf51b231421d4197aa0ec5c7418489eb"><div class="ttname"><a href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06aaf51b231421d4197aa0ec5c7418489eb">jvm::ATRIBUTO_CODE</a></div><div class="ttdeci">@ ATRIBUTO_CODE</div><div class="ttdef"><b>Definição</b> <a href="atributos_8hpp_source.html#l00030">atributos.hpp:30</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a78c750f2482eb56e2ca869b70e91f2b5"><div class="ttname"><a href="namespacejvm.html#a78c750f2482eb56e2ca869b70e91f2b5">jvm::lerArquivoBinario</a></div><div class="ttdeci">void lerArquivoBinario(const std::string &amp;caminho, std::vector&lt; u1 &gt; &amp;dados)</div><div class="ttdoc">Lê um arquivo binário inteiro para a memória.</div><div class="ttdef"><b>Definição</b> <a href="#l00152">class_file.cpp:152</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a9e35e252ebf8d4af52a969756e6501bb"><div class="ttname"><a href="namespacejvm.html#a9e35e252ebf8d4af52a969756e6501bb">jvm::buscarAtributo</a></div><div class="ttdeci">const AttributeInfo * buscarAtributo(const std::vector&lt; AttributeInfo &gt; &amp;atributos, TipoAtributo tipo)</div><div class="ttdoc">Procura o primeiro atributo de um tipo numa lista.</div><div class="ttdef"><b>Definição</b> <a href="atributos_8cpp_source.html#l00421">atributos.cpp:421</a></div></div>
+<div class="ttc" id="anamespacejvm_html_aa7511d730e83f88448a6e0a3452c7472"><div class="ttname"><a href="namespacejvm.html#aa7511d730e83f88448a6e0a3452c7472">jvm::nomeVersaoJava</a></div><div class="ttdeci">std::string nomeVersaoJava(u2 major)</div><div class="ttdoc">Nome da versão do Java correspondente ao major_version.</div><div class="ttdef"><b>Definição</b> <a href="formatacao_8cpp_source.html#l00111">formatacao.cpp:111</a></div></div>
+<div class="ttc" id="anamespacejvm_html_acbf4c87acae409119b48aa79d437907d"><div class="ttname"><a href="namespacejvm.html#acbf4c87acae409119b48aa79d437907d">jvm::MethodInfo</a></div><div class="ttdeci">MemberInfo MethodInfo</div><div class="ttdoc">method_info (JVMS 4.6).</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00049">class_file.hpp:49</a></div></div>
+<div class="ttc" id="anamespacejvm_html_ad54b187e89ec4c26a61c99f930b7c431"><div class="ttname"><a href="namespacejvm.html#ad54b187e89ec4c26a61c99f930b7c431">jvm::TAMANHO_MAXIMO_ARQUIVO</a></div><div class="ttdeci">const std::size_t TAMANHO_MAXIMO_ARQUIVO</div><div class="ttdoc">Tamanho máximo aceito por loadClassFile() (proteção contra arquivos absurdos).</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00027">class_file.hpp:27</a></div></div>
+<div class="ttc" id="anamespacejvm_html_aecfbbd12381aa0e092a49c517fff2067"><div class="ttname"><a href="namespacejvm.html#aecfbbd12381aa0e092a49c517fff2067">jvm::hex</a></div><div class="ttdeci">std::string hex(u4 valor, int digitos)</div><div class="ttdoc">Formata um número em hexadecimal maiúsculo com prefixo &quot;0x&quot;.</div><div class="ttdef"><b>Definição</b> <a href="formatacao_8cpp_source.html#l00093">formatacao.cpp:93</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af1e0fd53d5aabbc85d97c0e5b686f40f"><div class="ttname"><a href="namespacejvm.html#af1e0fd53d5aabbc85d97c0e5b686f40f">jvm::lerAtributos</a></div><div class="ttdeci">void lerAtributos(LeitorBytes &amp;leitor, const ConstantPool &amp;cp, ContextoAtributo contexto, std::vector&lt; AttributeInfo &gt; &amp;atributos)</div><div class="ttdoc">Lê attributes_count e a lista de atributos que vem em seguida.</div><div class="ttdef"><b>Definição</b> <a href="atributos_8cpp_source.html#l00385">atributos.cpp:385</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af31f97d9077eaf8fb528594ebd9913e2"><div class="ttname"><a href="namespacejvm.html#af31f97d9077eaf8fb528594ebd9913e2">jvm::loadClassFile</a></div><div class="ttdeci">ClassFile loadClassFile(const std::string &amp;caminho)</div><div class="ttdoc">Lê um arquivo .class do disco e o interpreta.</div><div class="ttdef"><b>Definição</b> <a href="#l00179">class_file.cpp:179</a></div></div>
+<div class="ttc" id="anamespacejvm_html_afe15cbb493da20d9a3d7378f4da70632"><div class="ttname"><a href="namespacejvm.html#afe15cbb493da20d9a3d7378f4da70632">jvm::obterCode</a></div><div class="ttdeci">const CodeAttribute * obterCode(const MethodInfo &amp;metodo)</div><div class="ttdoc">Devolve o atributo Code decodificado de um método.</div><div class="ttdef"><b>Definição</b> <a href="#l00074">class_file.cpp:74</a></div></div>
+<div class="ttc" id="astructjvm_1_1_attribute_info_html"><div class="ttname"><a href="structjvm_1_1_attribute_info.html">jvm::AttributeInfo</a></div><div class="ttdoc">Um attribute_info com o conteúdo bruto e, se conhecido, decodificado.</div><div class="ttdef"><b>Definição</b> <a href="atributos_8hpp_source.html#l00166">atributos.hpp:166</a></div></div>
+<div class="ttc" id="astructjvm_1_1_attribute_info_html_aba32d3d499c57649961714b80dd74285"><div class="ttname"><a href="structjvm_1_1_attribute_info.html#aba32d3d499c57649961714b80dd74285">jvm::AttributeInfo::code</a></div><div class="ttdeci">std::shared_ptr&lt; CodeAttribute &gt; code</div><div class="ttdef"><b>Definição</b> <a href="atributos_8hpp_source.html#l00177">atributos.hpp:177</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html"><div class="ttname"><a href="structjvm_1_1_class_file.html">jvm::ClassFile</a></div><div class="ttdoc">Arquivo .class completo em memória (estrutura ClassFile da JVMS 4.1).</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00059">class_file.hpp:59</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a107e94140b903f220372306c926bd858"><div class="ttname"><a href="structjvm_1_1_class_file.html#a107e94140b903f220372306c926bd858">jvm::ClassFile::majorVersion</a></div><div class="ttdeci">u2 majorVersion</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00062">class_file.hpp:62</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a10a40a87e62749378767a21104510a39"><div class="ttname"><a href="structjvm_1_1_class_file.html#a10a40a87e62749378767a21104510a39">jvm::ClassFile::methods</a></div><div class="ttdeci">std::vector&lt; MethodInfo &gt; methods</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00069">class_file.hpp:69</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a1c63752d1e5a41071f5fce4cc739604c"><div class="ttname"><a href="structjvm_1_1_class_file.html#a1c63752d1e5a41071f5fce4cc739604c">jvm::ClassFile::ClassFile</a></div><div class="ttdeci">ClassFile()</div><div class="ttdoc">Cria um ClassFile vazio.</div><div class="ttdef"><b>Definição</b> <a href="#l00017">class_file.cpp:17</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a1f71dfc5934aa38b1a25e0f7c1bfeaf7"><div class="ttname"><a href="structjvm_1_1_class_file.html#a1f71dfc5934aa38b1a25e0f7c1bfeaf7">jvm::ClassFile::avisos</a></div><div class="ttdeci">std::vector&lt; std::string &gt; avisos</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00075">class_file.hpp:75</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a26231b90de0af5812b735e191f2d622c"><div class="ttname"><a href="structjvm_1_1_class_file.html#a26231b90de0af5812b735e191f2d622c">jvm::ClassFile::superClass</a></div><div class="ttdeci">u2 superClass</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00066">class_file.hpp:66</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a2a34891c15ed79d9c5e500a0becd8481"><div class="ttname"><a href="structjvm_1_1_class_file.html#a2a34891c15ed79d9c5e500a0becd8481">jvm::ClassFile::constantPool</a></div><div class="ttdeci">ConstantPool constantPool</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00063">class_file.hpp:63</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a400a0c27e56f0a688cb488006ca92ffa"><div class="ttname"><a href="structjvm_1_1_class_file.html#a400a0c27e56f0a688cb488006ca92ffa">jvm::ClassFile::fields</a></div><div class="ttdeci">std::vector&lt; FieldInfo &gt; fields</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00068">class_file.hpp:68</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a50f679f09200d4b3c92c1f4546be756a"><div class="ttname"><a href="structjvm_1_1_class_file.html#a50f679f09200d4b3c92c1f4546be756a">jvm::ClassFile::magic</a></div><div class="ttdeci">u4 magic</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00060">class_file.hpp:60</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a626c13dbc9b6f88bfed377d1b3260ff1"><div class="ttname"><a href="structjvm_1_1_class_file.html#a626c13dbc9b6f88bfed377d1b3260ff1">jvm::ClassFile::bytesExtras</a></div><div class="ttdeci">std::size_t bytesExtras</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00073">class_file.hpp:73</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a6b70626a3669744b2529c3c9c7ad9f23"><div class="ttname"><a href="structjvm_1_1_class_file.html#a6b70626a3669744b2529c3c9c7ad9f23">jvm::ClassFile::buscarCampo</a></div><div class="ttdeci">const FieldInfo * buscarCampo(const std::string &amp;nome, const std::string &amp;descritor) const</div><div class="ttdoc">Procura um campo pelo nome e pelo descritor.</div><div class="ttdef"><b>Definição</b> <a href="#l00068">class_file.cpp:68</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a6df52d2075d114af30244232faff258f"><div class="ttname"><a href="structjvm_1_1_class_file.html#a6df52d2075d114af30244232faff258f">jvm::ClassFile::interfaces</a></div><div class="ttdeci">std::vector&lt; u2 &gt; interfaces</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00067">class_file.hpp:67</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a7f674b37fe06b5c30eda4ea8d4f5513e"><div class="ttname"><a href="structjvm_1_1_class_file.html#a7f674b37fe06b5c30eda4ea8d4f5513e">jvm::ClassFile::attributes</a></div><div class="ttdeci">std::vector&lt; AttributeInfo &gt; attributes</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00070">class_file.hpp:70</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a8ff6c740d2776525da10e6d34336da22"><div class="ttname"><a href="structjvm_1_1_class_file.html#a8ff6c740d2776525da10e6d34336da22">jvm::ClassFile::nomeClasse</a></div><div class="ttdeci">std::string nomeClasse() const</div><div class="ttdoc">Nome interno desta classe (this_class resolvido), por exemplo &quot;java/lang/String&quot;.</div><div class="ttdef"><b>Definição</b> <a href="#l00027">class_file.cpp:27</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a91bc8cfcba4f6b5ba8296f69fa36190a"><div class="ttname"><a href="structjvm_1_1_class_file.html#a91bc8cfcba4f6b5ba8296f69fa36190a">jvm::ClassFile::nomeSuperclasse</a></div><div class="ttdeci">std::string nomeSuperclasse() const</div><div class="ttdoc">Nome interno da superclasse (super_class resolvido).</div><div class="ttdef"><b>Definição</b> <a href="#l00033">class_file.cpp:33</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a93b65468b7631d9515a4f2cc157d2646"><div class="ttname"><a href="structjvm_1_1_class_file.html#a93b65468b7631d9515a4f2cc157d2646">jvm::ClassFile::tamanhoArquivo</a></div><div class="ttdeci">std::size_t tamanhoArquivo</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00072">class_file.hpp:72</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_ab0d54d1e0835e04da2bf1e17ffd332fb"><div class="ttname"><a href="structjvm_1_1_class_file.html#ab0d54d1e0835e04da2bf1e17ffd332fb">jvm::ClassFile::accessFlags</a></div><div class="ttdeci">u2 accessFlags</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00064">class_file.hpp:64</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_adadeac89225a4266a9b240f9f05c1189"><div class="ttname"><a href="structjvm_1_1_class_file.html#adadeac89225a4266a9b240f9f05c1189">jvm::ClassFile::minorVersion</a></div><div class="ttdeci">u2 minorVersion</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00061">class_file.hpp:61</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_af2d752821497a3c93520484281a30649"><div class="ttname"><a href="structjvm_1_1_class_file.html#af2d752821497a3c93520484281a30649">jvm::ClassFile::thisClass</a></div><div class="ttdeci">u2 thisClass</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00065">class_file.hpp:65</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_afed7fae6c40833440fccca61d2416eb7"><div class="ttname"><a href="structjvm_1_1_class_file.html#afed7fae6c40833440fccca61d2416eb7">jvm::ClassFile::origem</a></div><div class="ttdeci">std::string origem</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00074">class_file.hpp:74</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_affaa30cefda5693f150aa1cc1649850f"><div class="ttname"><a href="structjvm_1_1_class_file.html#affaa30cefda5693f150aa1cc1649850f">jvm::ClassFile::buscarMetodo</a></div><div class="ttdeci">const MethodInfo * buscarMetodo(const std::string &amp;nome, const std::string &amp;descritor) const</div><div class="ttdoc">Procura um método pelo nome e pelo descritor.</div><div class="ttdef"><b>Definição</b> <a href="#l00062">class_file.cpp:62</a></div></div>
+<div class="ttc" id="astructjvm_1_1_code_attribute_html"><div class="ttname"><a href="structjvm_1_1_code_attribute.html">jvm::CodeAttribute</a></div><div class="ttdoc">Conteúdo decodificado de um atributo Code (JVMS 4.7.3).</div><div class="ttdef"><b>Definição</b> <a href="atributos_8hpp_source.html#l00201">atributos.hpp:201</a></div></div>
+<div class="ttc" id="astructjvm_1_1_member_info_html"><div class="ttname"><a href="structjvm_1_1_member_info.html">jvm::MemberInfo</a></div><div class="ttdoc">Um field_info ou method_info (as duas estruturas têm o mesmo layout, JVMS 4.5/4.6).</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00032">class_file.hpp:32</a></div></div>
+<div class="ttc" id="astructjvm_1_1_member_info_html_a33ea6a1fc88a545af989268d7d7034a5"><div class="ttname"><a href="structjvm_1_1_member_info.html#a33ea6a1fc88a545af989268d7d7034a5">jvm::MemberInfo::offset</a></div><div class="ttdeci">std::size_t offset</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00037">class_file.hpp:37</a></div></div>
+<div class="ttc" id="astructjvm_1_1_member_info_html_a77141fb51482251a65c77930033ae358"><div class="ttname"><a href="structjvm_1_1_member_info.html#a77141fb51482251a65c77930033ae358">jvm::MemberInfo::MemberInfo</a></div><div class="ttdeci">MemberInfo()</div><div class="ttdoc">Cria um membro vazio.</div><div class="ttdef"><b>Definição</b> <a href="#l00015">class_file.cpp:15</a></div></div>
+<div class="ttc" id="astructjvm_1_1_member_info_html_a773d19fdb1e0ae3c3709b3c7e9c6b0f8"><div class="ttname"><a href="structjvm_1_1_member_info.html#a773d19fdb1e0ae3c3709b3c7e9c6b0f8">jvm::MemberInfo::descriptorIndex</a></div><div class="ttdeci">u2 descriptorIndex</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00035">class_file.hpp:35</a></div></div>
+<div class="ttc" id="astructjvm_1_1_member_info_html_a97501072eb0fd220154763d52c574815"><div class="ttname"><a href="structjvm_1_1_member_info.html#a97501072eb0fd220154763d52c574815">jvm::MemberInfo::attributes</a></div><div class="ttdeci">std::vector&lt; AttributeInfo &gt; attributes</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00036">class_file.hpp:36</a></div></div>
+<div class="ttc" id="astructjvm_1_1_member_info_html_aafcc5c07a26d2099e9eebfae773d8fbf"><div class="ttname"><a href="structjvm_1_1_member_info.html#aafcc5c07a26d2099e9eebfae773d8fbf">jvm::MemberInfo::nameIndex</a></div><div class="ttdeci">u2 nameIndex</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00034">class_file.hpp:34</a></div></div>
+<div class="ttc" id="astructjvm_1_1_member_info_html_ace88c85a79a0ca0b068a12dc4cbf5924"><div class="ttname"><a href="structjvm_1_1_member_info.html#ace88c85a79a0ca0b068a12dc4cbf5924">jvm::MemberInfo::accessFlags</a></div><div class="ttdeci">u2 accessFlags</div><div class="ttdef"><b>Definição</b> <a href="class__file_8hpp_source.html#l00033">class_file.hpp:33</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="class__file_8cpp.html">class_file.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

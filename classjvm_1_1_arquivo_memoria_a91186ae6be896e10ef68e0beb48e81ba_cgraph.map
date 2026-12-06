@@ -1,0 +1,18 @@
+<map id="jvm::ArquivoMemoria::ler" name="jvm::ArquivoMemoria::ler">
+<area shape="rect" id="Node000001" title="Copia bytes da região para a memória." alt="" coords="5,84,172,111"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_arquivo_memoria.html#ad2c4b677464fabc23b7f4a2f36d40937" title="Garante que a página pagina está numa moldura e devolve a moldura." alt="" coords="220,17,364,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="136,81,207,62,203,65,138,86"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_arquivo_memoria.html#a50933aa55a5f6d4213eaff210f61e9d0" title="Leitura direta do arquivo (sem cache)." alt="" coords="412,72,556,115"/>
+<area shape="poly" id="edge9_Node000001_Node000006" title=" " alt="" coords="172,94,398,92,395,97,172,99"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_arquivo_memoria.html#a462351489b545a9893f968ff474aa5c1" title="Confere que [offset, offset+n) está dentro da região em uso." alt="" coords="604,131,749,173"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="172,102,589,141,588,146,172,108"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_arquivo_memoria.html#a7289330d34e7a53d884a068ae7cdf861" title="Grava uma moldura suja no arquivo." alt="" coords="412,5,556,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="364,32,399,32,394,33,365,37"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="364,57,400,69,395,69,364,62"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_arquivo_memoria.html#a1f193ddd4d489fe5a65aca86b7490a6f" title="Escrita direta no arquivo (sem cache)." alt="" coords="604,9,749,52"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="556,26,592,29,586,29,557,31"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="797,72,937,115"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="744,50,788,67,783,67,743,55"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="557,91,784,93,778,94,557,96"/>
+<area shape="poly" id="edge8_Node000007_Node000005" title=" " alt="" coords="747,128,779,120,785,119,748,133"/>
+</map>

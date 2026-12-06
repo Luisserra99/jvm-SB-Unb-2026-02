@@ -1,0 +1,25 @@
+<map id="jvm::anonymous_namespace{nativos::cpp}::tamanhoString" name="jvm::anonymous_namespace{nativos::cpp}::tamanhoString">
+<area shape="rect" id="Node000001" title="Tamanho de uma String simulada." alt="" coords="759,129,952,172"/>
+<area shape="poly" id="edge15_Node000001_Node000001" title=" " alt="" coords="893,114,880,110,855,108,833,110,818,115,813,121,814,130,810,127,808,119,816,110,831,105,856,103,881,105,899,114"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a0706e177426fcfa6cf2ea1c541ff095f" title="Procura uma substring." alt="" coords="518,29,709,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="786,123,710,93,668,75,668,70,712,88,791,123"/>
+<area shape="rect" id="Node000003" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a99f51c00aa808533da51bec6e7daa03b" title="Métodos de instância de java/lang/String." alt="" coords="276,88,467,131"/>
+<area shape="poly" id="edge16_Node000001_Node000003" title=" " alt="" coords="741,138,711,137,468,118,468,113,712,132,747,138"/>
+<area shape="rect" id="Node000004" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#ace6a005d96342b1d3e7d5e64634deaaa" title="Copia o texto de uma String para um buffer ASCII (para conversões numéricas)." alt="" coords="515,261,711,304"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="804,179,655,263,653,258,799,180"/>
+<area shape="rect" id="Node000007" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#aca8f29eae7a3a9f44bde687f59373cdc" title="Compara duas Strings." alt="" coords="518,171,709,213"/>
+<area shape="poly" id="edge12_Node000001_Node000007" title=" " alt="" coords="741,170,710,178,709,173,746,169"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="651,14,638,10,613,8,590,10,576,15,571,21,572,30,568,28,566,19,573,10,589,5,613,3,639,5,656,14"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="505,77,463,90,461,85,510,75"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="409,73,396,69,371,67,348,69,334,73,329,79,331,88,326,86,324,78,331,69,347,63,371,61,397,64,414,72"/>
+<area shape="poly" id="edge10_Node000004_Node000004" title=" " alt="" coords="651,245,638,242,613,240,590,242,576,247,571,253,572,262,568,259,566,251,573,242,589,237,613,235,639,237,656,246"/>
+<area shape="rect" id="Node000005" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#ab7941584bc51cfe420738e23bf08edd9" title="Lança NumberFormatException no formato do Java." alt="" coords="276,232,467,275"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="497,269,467,268,468,262,502,269"/>
+<area shape="rect" id="Node000006" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#aafefdc84ec8ee6dfa4d4d4831dcddb88" title="Métodos estáticos das empacotadoras (valueOf, parseXxx, toString, Character.isXxx)." alt="" coords="5,253,228,312"/>
+<area shape="poly" id="edge11_Node000004_Node000006" title=" " alt="" coords="496,286,467,289,276,289,228,288,228,283,276,284,467,284,502,286"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="409,216,396,213,371,211,348,213,334,217,329,223,330,233,326,230,324,222,331,213,347,207,371,205,397,208,414,217"/>
+<area shape="poly" id="edge8_Node000005_Node000006" title=" " alt="" coords="257,267,228,272,228,267,263,266"/>
+<area shape="poly" id="edge9_Node000006_Node000006" title=" " alt="" coords="156,239,142,235,116,232,94,234,80,239,72,245,72,254,67,252,68,243,77,234,93,229,117,227,143,229,161,239"/>
+<area shape="poly" id="edge14_Node000007_Node000003" title=" " alt="" coords="531,165,436,134,436,129,537,165"/>
+<area shape="poly" id="edge13_Node000007_Node000007" title=" " alt="" coords="651,155,638,152,613,149,590,151,576,156,571,162,572,171,568,169,566,161,573,152,589,146,613,144,639,146,656,155"/>
+</map>

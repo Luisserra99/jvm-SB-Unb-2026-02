@@ -1,0 +1,10 @@
+<map id="jvm::executarNativo" name="jvm::executarNativo">
+<area shape="rect" id="Node000001" title="Executa um método da API simulada." alt="" coords="389,47,527,73"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="487,31,478,28,458,25,440,27,430,32,427,37,432,47,427,45,422,38,426,28,438,22,458,20,480,23,492,32"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_interpretador.html#a3fdeed1423d8560afb4e723193c6e6e2" title="invokevirtual, invokespecial, invokestatic e invokeinterface." alt="" coords="218,39,341,81"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="371,60,341,63,341,57,376,60"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao_invocacao.html#a9f3608ed482bf3efabcc92b1e2f0e0f7" title="Lê o índice do Methodref e delega a invocação ao núcleo." alt="" coords="5,5,170,48"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="199,47,170,44,170,38,205,46"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_invokeinterface.html#a9027e92a04bb4fa0103ff2253f41dad3" title="Lê os três operandos e delega a invocação ao núcleo." alt="" coords="18,72,157,115"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="200,74,158,84,157,79,205,73"/>
+</map>

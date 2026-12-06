@@ -1,0 +1,237 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência do Arquivo include/instr_objetos.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('instr__objetos_8hpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência do Arquivo instr_objetos.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Instruções de objetos e métodos: returns, get/put field/static, invokes e new.  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &quot;<a class="el" href="instrucao_8hpp_source.html">instrucao.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="interpretador_8hpp_source.html">interpretador.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="tipos_8hpp_source.html">tipos.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="value_8hpp_source.html">value.hpp</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependência de inclusões para instr_objetos.hpp:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="instr__objetos_8hpp__incl.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+</div><div class="textblock"><div class="dynheader">
+Este grafo mostra quais arquivos estão direta ou indiretamente relacionados com esse arquivo:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="instr__objetos_8hpp__dep__incl.svg" width="176" height="112"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="instr__objetos_8hpp_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Componentes</h2></td></tr>
+<tr class="memitem:jvm_3A_3AInstrucaoRetornoValor" id="r_jvm_3A_3AInstrucaoRetornoValor"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_instrucao_retorno_valor.html">jvm::InstrucaoRetornoValor</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base de ireturn, lreturn, freturn, dreturn e areturn (retorno com valor).  <a href="classjvm_1_1_instrucao_retorno_valor.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIreturn" id="r_jvm_3A_3AIreturn"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_ireturn.html">jvm::Ireturn</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ireturn (0xAC): retorna um int (também boolean, byte, char, short).  <a href="classjvm_1_1_ireturn.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALreturn" id="r_jvm_3A_3ALreturn"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lreturn.html">jvm::Lreturn</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lreturn (0xAD): retorna um long.  <a href="classjvm_1_1_lreturn.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFreturn" id="r_jvm_3A_3AFreturn"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_freturn.html">jvm::Freturn</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">freturn (0xAE): retorna um float.  <a href="classjvm_1_1_freturn.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADreturn" id="r_jvm_3A_3ADreturn"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dreturn.html">jvm::Dreturn</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dreturn (0xAF): retorna um double.  <a href="classjvm_1_1_dreturn.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AAreturn" id="r_jvm_3A_3AAreturn"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_areturn.html">jvm::Areturn</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">areturn (0xB0): retorna uma referência.  <a href="classjvm_1_1_areturn.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AReturn" id="r_jvm_3A_3AReturn"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_return.html">jvm::Return</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">return (0xB1): retorna de um método void.  <a href="classjvm_1_1_return.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AInstrucaoCampo" id="r_jvm_3A_3AInstrucaoCampo"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_instrucao_campo.html">jvm::InstrucaoCampo</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base de getstatic, putstatic, getfield e putfield.  <a href="classjvm_1_1_instrucao_campo.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AGetstatic" id="r_jvm_3A_3AGetstatic"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_getstatic.html">jvm::Getstatic</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">getstatic (0xB2): lê um campo estático.  <a href="classjvm_1_1_getstatic.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3APutstatic" id="r_jvm_3A_3APutstatic"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_putstatic.html">jvm::Putstatic</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">putstatic (0xB3): grava um campo estático.  <a href="classjvm_1_1_putstatic.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AGetfield" id="r_jvm_3A_3AGetfield"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_getfield.html">jvm::Getfield</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">getfield (0xB4): lê um campo de instância.  <a href="classjvm_1_1_getfield.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3APutfield" id="r_jvm_3A_3APutfield"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_putfield.html">jvm::Putfield</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">putfield (0xB5): grava um campo de instância.  <a href="classjvm_1_1_putfield.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AInstrucaoInvocacao" id="r_jvm_3A_3AInstrucaoInvocacao"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_instrucao_invocacao.html">jvm::InstrucaoInvocacao</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base de invokevirtual, invokespecial e invokestatic.  <a href="classjvm_1_1_instrucao_invocacao.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AInvokevirtual" id="r_jvm_3A_3AInvokevirtual"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_invokevirtual.html">jvm::Invokevirtual</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">invokevirtual (0xB6): chama método de instância com despacho pela classe real do objeto.  <a href="classjvm_1_1_invokevirtual.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AInvokespecial" id="r_jvm_3A_3AInvokespecial"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_invokespecial.html">jvm::Invokespecial</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">invokespecial (0xB7): chama construtor, método privado ou método da superclasse.  <a href="classjvm_1_1_invokespecial.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AInvokestatic" id="r_jvm_3A_3AInvokestatic"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_invokestatic.html">jvm::Invokestatic</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">invokestatic (0xB8): chama método de classe (static).  <a href="classjvm_1_1_invokestatic.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AInvokeinterface" id="r_jvm_3A_3AInvokeinterface"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_invokeinterface.html">jvm::Invokeinterface</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">invokeinterface (0xB9): chama método de interface.  <a href="classjvm_1_1_invokeinterface.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ANew" id="r_jvm_3A_3ANew"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_new.html">jvm::New</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">new (0xBB): cria um objeto (campos com os valores padrão).  <a href="classjvm_1_1_new.html#details">Mais...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:jvm" id="r_jvm"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html">jvm</a></td></tr>
+<tr class="memdesc:namespacejvm"><td class="mdescLeft">&#160;</td><td class="mdescRight">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador). <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Instruções de objetos e métodos: returns, get/put field/static, invokes e new. </p>
+<p>Estas instruções são finas de propósito: elas só leem os operandos do bytecode, conferem o tipo do valor (nos returns) e delegam ao núcleo (Interpretador), que faz a resolução simbólica no constant pool, a inicialização de classes (&lt;clinit&gt;), o despacho virtual, a simulação da API Java e a troca de frames. Como invocações, retornos, acessos a estáticos e new podem trocar o frame atual, nenhuma delas usa <code class="param">frame</code> depois de chamar o núcleo.</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Opcode  </th><th class="markdownTableHeadNone">Classe  </th><th class="markdownTableHeadNone">Efeito na pilha  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0xAC ireturn  </td><td class="markdownTableBodyNone">Ireturn  </td><td class="markdownTableBodyNone">..., value -&gt; [vazia] (value no chamador)  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0xAD lreturn  </td><td class="markdownTableBodyNone">Lreturn  </td><td class="markdownTableBodyNone">..., value -&gt; [vazia]  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0xAE freturn  </td><td class="markdownTableBodyNone">Freturn  </td><td class="markdownTableBodyNone">..., value -&gt; [vazia]  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0xAF dreturn  </td><td class="markdownTableBodyNone">Dreturn  </td><td class="markdownTableBodyNone">..., value -&gt; [vazia]  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0xB0 areturn  </td><td class="markdownTableBodyNone">Areturn  </td><td class="markdownTableBodyNone">..., objectref -&gt; [vazia]  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0xB1 return  </td><td class="markdownTableBodyNone">Return  </td><td class="markdownTableBodyNone">... -&gt; [vazia]  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0xB2 getstatic  </td><td class="markdownTableBodyNone">Getstatic  </td><td class="markdownTableBodyNone">... -&gt; ..., value  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0xB3 putstatic  </td><td class="markdownTableBodyNone">Putstatic  </td><td class="markdownTableBodyNone">..., value -&gt; ...  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0xB4 getfield  </td><td class="markdownTableBodyNone">Getfield  </td><td class="markdownTableBodyNone">..., objectref -&gt; ..., value  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0xB5 putfield  </td><td class="markdownTableBodyNone">Putfield  </td><td class="markdownTableBodyNone">..., objectref, value -&gt; ...  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0xB6 invokevirtual  </td><td class="markdownTableBodyNone">Invokevirtual  </td><td class="markdownTableBodyNone">..., objectref, [arg1, ...] -&gt; ... [, result]  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0xB7 invokespecial  </td><td class="markdownTableBodyNone">Invokespecial  </td><td class="markdownTableBodyNone">..., objectref, [arg1, ...] -&gt; ... [, result]  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0xB8 invokestatic  </td><td class="markdownTableBodyNone">Invokestatic  </td><td class="markdownTableBodyNone">..., [arg1, ...] -&gt; ... [, result]  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0xB9 invokeinterface  </td><td class="markdownTableBodyNone">Invokeinterface  </td><td class="markdownTableBodyNone">..., objectref, [arg1, ...] -&gt; ... [, result]  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0xBB new  </td><td class="markdownTableBodyNone">New  </td><td class="markdownTableBodyNone">... -&gt; ..., objectref  </td></tr>
+</table>
+
+<p class="definition">Definição no arquivo <a class="el" href="instr__objetos_8hpp_source.html">instr_objetos.hpp</a>.</p>
+</div></div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="instr__objetos_8hpp.html">instr_objetos.hpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

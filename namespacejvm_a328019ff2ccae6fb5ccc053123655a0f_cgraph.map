@@ -1,0 +1,114 @@
+<map id="jvm::exibirTabelaVariaveis" name="jvm::exibirTabelaVariaveis">
+<area shape="rect" id="Node000001" title="Exibe uma LocalVariableTable ou LocalVariableTypeTable." alt="" coords="5,129,178,156"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="57,130,51,121,55,111,69,105,92,103,116,105,130,113,125,115,114,110,91,108,70,110,59,115,56,120,62,128"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#aadce278e0611fc97cd01a87a2d00e4b4" title="Máscara de bit de uma tag, para montar conjuntos de tags aceitas." alt="" coords="252,29,337,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,127,164,97,225,66,241,60,238,64,227,70,166,102,117,130"/>
+<area shape="rect" id="Node000003" href="$namespacejvm.html#ac0f0c337d259551cb1af1a81318d90cf" title="Gera uma string de espaços." alt="" coords="245,104,344,131"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="177,130,231,124,227,127,180,134"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_constant_pool.html#a9b7c468ed030bcf09a127b1d8acd3712" title="Referência ao pool no formato do jclasslib: &quot;#N &lt;valor&gt;&quot;." alt="" coords="226,651,363,693"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="99,154,282,636,277,637,97,159"/>
+<area shape="rect" id="Node000012" href="$namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0" title="Formata um inteiro sem sinal em decimal." alt="" coords="1704,556,1783,583"/>
+<area shape="poly" id="edge78_Node000001_Node000012" title=" " alt="" coords="177,149,319,160,478,165,1380,165,1466,168,1502,173,1535,181,1565,194,1595,212,1626,237,1658,269,1682,301,1702,336,1717,374,1728,412,1741,484,1744,542,1740,539,1735,485,1723,413,1712,375,1697,338,1678,304,1654,272,1622,241,1592,216,1563,198,1533,186,1501,178,1466,173,1380,171,478,171,319,165,179,154"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="262,29,257,21,261,11,274,5,294,3,317,5,330,13,325,15,315,10,294,8,275,10,265,15,262,20,268,28"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="262,104,257,95,261,86,274,79,294,77,317,80,330,88,325,90,315,85,294,83,275,85,265,89,262,95,268,103"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_constant_pool.html#a9849977919d6367735a88467b1dc6f1f" title="Valor &quot;representado&quot; por qualquer entrada, no estilo do jclasslib." alt="" coords="411,651,548,693"/>
+<area shape="poly" id="edge7_Node000004_Node000005" title=" " alt="" coords="362,670,398,671,393,673,364,674"/>
+<area shape="poly" id="edge77_Node000004_Node000012" title=" " alt="" coords="299,691,311,749,328,828,355,921,393,1019,416,1067,443,1112,473,1154,506,1190,543,1221,584,1244,629,1259,679,1264,1380,1264,1434,1258,1482,1241,1525,1214,1563,1179,1596,1137,1625,1089,1649,1037,1670,981,1702,867,1722,758,1734,665,1739,601,1743,596,1739,665,1727,759,1707,869,1675,983,1654,1039,1630,1091,1600,1140,1567,1183,1528,1218,1485,1246,1435,1263,1380,1269,679,1269,628,1264,582,1249,540,1225,502,1194,468,1157,438,1115,411,1070,388,1022,350,923,323,829,306,750,298,696"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_constant_pool.html#a2ed3cbc0310135bd80a249b9b33ae046" title="Entrada com índice válido e utilizável." alt="" coords="1517,776,1654,819"/>
+<area shape="poly" id="edge8_Node000005_Node000006" title=" " alt="" coords="548,663,716,650,917,643,1159,643,1248,641,1319,641,1387,652,1469,684,1496,700,1521,720,1562,764,1557,763,1517,724,1493,705,1467,689,1386,658,1318,646,1248,646,1160,648,918,648,717,655,550,668"/>
+<area shape="rect" id="Node000007" href="$namespacejvm.html#a06446779ecc3b5428cf2ff374e81ddeb" title="Formata um double exatamente como Double.toString() do Java." alt="" coords="596,480,764,507"/>
+<area shape="poly" id="edge9_Node000005_Node000007" title=" " alt="" coords="491,649,532,587,561,553,595,523,618,512,614,515,598,527,565,557,536,590,495,652"/>
+<area shape="poly" id="edge62_Node000005_Node000012" title=" " alt="" coords="504,648,545,619,595,594,689,563,771,544,844,533,913,529,1058,534,1242,543,1449,549,1656,560,1691,564,1686,565,1656,565,1449,554,1242,548,1058,540,913,535,844,538,772,549,691,568,597,598,548,623,508,652"/>
+<area shape="rect" id="Node000015" href="$namespacejvm.html#a8e1f9b1b27298ed47a6a102c08b3ac82" title="Formata um float exatamente como Float.toString() do Java." alt="" coords="602,405,758,432"/>
+<area shape="poly" id="edge27_Node000005_Node000015" title=" " alt="" coords="484,649,496,606,518,550,550,492,571,465,595,442,604,438,600,442,598,446,575,469,555,495,523,552,501,608,488,651"/>
+<area shape="rect" id="Node000016" href="$namespacejvm.html#a8312a1e26b0292b70cb78935d9d2130f" title="Formata um int64_t em decimal." alt="" coords="1095,581,1221,608"/>
+<area shape="poly" id="edge30_Node000005_Node000016" title=" " alt="" coords="526,648,596,624,728,602,860,591,982,588,1082,591,1077,592,982,593,861,597,728,608,597,629,528,652"/>
+<area shape="rect" id="Node000017" href="$classjvm_1_1_constant_pool.html#a321ed59766509782ed33e92eca4eb9f5" title="Mensagem que descreve por que um índice não é utilizável." alt="" coords="1516,968,1656,1011"/>
+<area shape="poly" id="edge33_Node000005_Node000017" title=" " alt="" coords="487,691,503,736,525,792,557,850,598,904,649,948,695,975,746,993,812,1012,909,1039,993,1058,1067,1069,1137,1074,1208,1072,1284,1064,1467,1032,1522,1018,1528,1016,1468,1037,1284,1070,1208,1078,1137,1079,1067,1074,992,1063,908,1044,811,1017,744,998,693,980,646,953,594,907,552,853,520,794,498,738,486,696"/>
+<area shape="rect" id="Node000018" href="$namespacejvm.html#a28a63e868331632d89af2f8c8b1f4eac" title="Nome do reference_kind de um CONSTANT_MethodHandle (JVMS tabela 5.4.3.5&#45;A)." alt="" coords="1074,280,1242,307"/>
+<area shape="poly" id="edge35_Node000005_Node000018" title=" " alt="" coords="478,649,480,583,495,491,510,442,530,395,558,352,595,316,630,299,678,287,736,279,801,275,937,276,1061,284,1056,286,937,281,801,281,736,285,679,292,631,304,598,321,562,356,535,398,515,444,500,492,486,584,483,651"/>
+<area shape="rect" id="Node000019" href="$classjvm_1_1_constant_pool.html#a5a67c692e17f376ee6b43ace0aa3b05c" title="Nome de uma classe a partir de um CONSTANT_Class." alt="" coords="850,851,988,893"/>
+<area shape="poly" id="edge38_Node000005_Node000019" title=" " alt="" coords="498,691,542,736,569,759,598,779,640,797,701,816,838,853,832,854,700,822,638,802,595,784,565,764,538,740,498,696"/>
+<area shape="rect" id="Node000022" href="$classjvm_1_1_constant_pool.html#a9be83746a9ea6b2c86fc7fe46e40a658" title="Texto de um Utf8, escapado, pronto para exibição." alt="" coords="1090,784,1227,827"/>
+<area shape="poly" id="edge61_Node000005_Node000022" title=" " alt="" coords="548,685,597,695,1076,789,1072,792,596,700,549,690"/>
+<area shape="rect" id="Node000024" href="$classjvm_1_1_constant_pool.html#ac709e38563ee3fb419e6558d5312120a" title="Texto &quot;Classe.nome : descritor&quot; de um Fieldref/Methodref/InterfaceMethodref." alt="" coords="611,851,749,893"/>
+<area shape="poly" id="edge52_Node000005_Node000024" title=" " alt="" coords="493,691,535,759,564,796,598,830,614,843,608,843,595,834,560,800,531,762,492,696"/>
+<area shape="rect" id="Node000025" href="$classjvm_1_1_constant_pool.html#a4cace3cd2417c7cb90bbe874c30c255a" title="Texto &quot;nome : descritor&quot; de um CONSTANT_NameAndType." alt="" coords="850,683,988,725"/>
+<area shape="poly" id="edge57_Node000005_Node000025" title=" " alt="" coords="548,674,837,697,832,699,549,680"/>
+<area shape="rect" id="Node000026" href="$namespacejvm.html#a7f1f8c29d7404152ab98dbce3ce8d190" title="Formata um inteiro com sinal em decimal." alt="" coords="612,1084,748,1111"/>
+<area shape="poly" id="edge63_Node000005_Node000026" title=" " alt="" coords="484,691,494,757,513,848,528,897,547,947,570,995,598,1040,616,1059,639,1076,633,1076,613,1063,594,1043,565,998,542,949,523,899,508,849,489,758,482,696"/>
+<area shape="rect" id="Node000027" href="$structjvm_1_1_cp_info.html#a7809a0d50e44b490d8d8026f1b575e27" title="Valor de um CONSTANT_Double." alt="" coords="597,1135,763,1161"/>
+<area shape="poly" id="edge65_Node000005_Node000027" title=" " alt="" coords="485,691,500,785,524,914,539,979,557,1039,577,1088,598,1121,601,1126,596,1124,594,1124,572,1090,552,1041,534,981,518,915,495,786,483,696"/>
+<area shape="rect" id="Node000029" href="$structjvm_1_1_cp_info.html#a2f12c41cb32e2b1194353a230754d49a" title="Valor de um CONSTANT_Float." alt="" coords="603,1191,757,1217"/>
+<area shape="poly" id="edge68_Node000005_Node000029" title=" " alt="" coords="484,692,498,795,522,938,537,1011,555,1079,576,1134,598,1172,609,1183,604,1182,594,1175,571,1136,550,1080,532,1013,516,939,493,796,482,696"/>
+<area shape="rect" id="Node000031" href="$structjvm_1_1_cp_info.html#a2ebc4e02d5dffcf9627363005ba67efa" title="Valor de um CONSTANT_Integer." alt="" coords="597,229,763,256"/>
+<area shape="poly" id="edge71_Node000005_Node000031" title=" " alt="" coords="478,649,482,579,498,479,512,425,533,370,560,319,594,273,611,262,607,266,598,276,564,322,538,373,518,426,503,481,488,580,483,651"/>
+<area shape="rect" id="Node000033" href="$structjvm_1_1_cp_info.html#a82cc2ea1c2bfb237a152e599b762a5cb" title="Valor de um CONSTANT_Long." alt="" coords="603,331,757,357"/>
+<area shape="poly" id="edge74_Node000005_Node000033" title=" " alt="" coords="480,649,489,593,508,518,523,477,542,437,565,400,594,367,602,364,598,368,598,371,570,403,546,440,527,479,513,519,494,595,485,651"/>
+<area shape="poly" id="edge10_Node000007_Node000007" title=" " alt="" coords="646,479,640,471,644,462,658,455,680,453,704,456,718,464,713,465,702,461,680,459,659,461,648,465,645,471,651,480"/>
+<area shape="rect" id="Node000008" href="$namespacejvm.html#a7898c371aee2c56147df1f5ee86b6ad2" title="Núcleo comum de formatarFloatJava() e formatarDoubleJava()." alt="" coords="812,443,1026,469"/>
+<area shape="poly" id="edge11_Node000007_Node000008" title=" " alt="" coords="763,478,817,471,812,474,765,483"/>
+<area shape="poly" id="edge26_Node000008_Node000008" title=" " alt="" coords="878,442,871,434,876,424,893,418,919,416,948,419,964,427,959,428,946,424,919,421,894,423,880,428,877,433,884,442"/>
+<area shape="rect" id="Node000009" href="$namespacejvm.html#a46c9dbc86a77349412ea4d203f85f8c1" title="Acha a representação decimal mais curta que identifica o valor." alt="" coords="1080,405,1236,432"/>
+<area shape="poly" id="edge12_Node000008_Node000009" title=" " alt="" coords="1008,440,1068,432,1063,434,1010,445"/>
+<area shape="rect" id="Node000014" href="$namespacejvm.html#af1ab0b6fa305b6af053817fd04924670" title="Escreve mantissa * 10^expoente10 no formato textual do Java." alt="" coords="1290,480,1468,507"/>
+<area shape="poly" id="edge23_Node000008_Node000014" title=" " alt="" coords="1026,462,1277,484,1272,486,1027,467"/>
+<area shape="poly" id="edge19_Node000009_Node000009" title=" " alt="" coords="1120,405,1114,397,1119,387,1134,381,1158,379,1184,381,1200,390,1195,390,1183,386,1158,384,1135,386,1122,391,1119,396,1126,405"/>
+<area shape="rect" id="Node000010" href="$namespacejvm.html#a20d63da2ded9ea44b7d082eaa4c1176c" title="Arredonda um número positivo para p dígitos significativos." alt="" coords="1303,405,1455,432"/>
+<area shape="poly" id="edge13_Node000009_Node000010" title=" " alt="" coords="1236,416,1290,418,1284,419,1237,421"/>
+<area shape="rect" id="Node000013" href="$namespacejvm.html#a41cd69cc29d39f18720ffb5a3f1d2c88" title="Verifica se mantissa * 10^expoente10, relido, reproduz o valor original." alt="" coords="1536,355,1636,381"/>
+<area shape="poly" id="edge20_Node000009_Node000013" title=" " alt="" coords="1186,403,1234,383,1290,367,1351,359,1412,356,1523,361,1518,363,1412,361,1351,364,1291,372,1236,388,1189,407"/>
+<area shape="poly" id="edge14_Node000010_Node000010" title=" " alt="" coords="1344,404,1338,397,1342,387,1356,381,1379,379,1404,381,1418,390,1413,390,1402,386,1379,384,1357,386,1346,391,1343,396,1349,405"/>
+<area shape="rect" id="Node000011" href="$namespacejvm.html#aa091d5ad5f2efe73afdc7ddb1bbd69cc" title="Quantidade de dígitos decimais de um número." alt="" coords="1542,480,1630,507"/>
+<area shape="poly" id="edge15_Node000010_Node000011" title=" " alt="" coords="1432,430,1469,441,1543,473,1538,474,1467,447,1432,435"/>
+<area shape="poly" id="edge17_Node000010_Node000012" title=" " alt="" coords="1455,406,1503,405,1556,409,1608,421,1657,442,1684,462,1705,488,1734,542,1729,541,1701,491,1680,466,1655,446,1607,426,1555,414,1503,411,1456,412"/>
+<area shape="poly" id="edge16_Node000011_Node000011" title=" " alt="" coords="1558,479,1554,471,1557,462,1568,456,1586,453,1605,456,1616,465,1611,465,1603,461,1586,459,1570,461,1561,465,1559,471,1563,480"/>
+<area shape="poly" id="edge18_Node000012_Node000012" title=" " alt="" coords="1716,555,1711,547,1715,538,1726,532,1744,529,1763,532,1774,541,1769,541,1761,537,1744,535,1727,537,1719,541,1717,547,1721,556"/>
+<area shape="poly" id="edge22_Node000013_Node000012" title=" " alt="" coords="1629,379,1658,398,1686,432,1709,471,1737,542,1732,540,1704,473,1682,435,1654,402,1628,385"/>
+<area shape="poly" id="edge21_Node000013_Node000013" title=" " alt="" coords="1558,353,1554,346,1557,336,1568,330,1586,328,1605,331,1616,339,1611,339,1603,336,1586,333,1570,335,1561,340,1559,345,1563,355"/>
+<area shape="poly" id="edge24_Node000014_Node000011" title=" " alt="" coords="1468,491,1529,493,1523,494,1469,496"/>
+<area shape="poly" id="edge25_Node000014_Node000014" title=" " alt="" coords="1344,479,1338,471,1342,462,1356,455,1379,453,1404,456,1418,465,1413,465,1402,461,1379,459,1357,461,1346,465,1343,471,1349,480"/>
+<area shape="poly" id="edge29_Node000015_Node000008" title=" " alt="" coords="757,428,817,439,812,441,759,433"/>
+<area shape="poly" id="edge28_Node000015_Node000015" title=" " alt="" coords="646,405,640,397,644,387,658,381,680,379,704,381,718,389,713,391,702,386,680,384,659,386,648,391,645,396,651,405"/>
+<area shape="poly" id="edge32_Node000016_Node000012" title=" " alt="" coords="1221,589,1691,571,1686,573,1222,595"/>
+<area shape="poly" id="edge31_Node000016_Node000016" title=" " alt="" coords="1120,580,1114,573,1119,563,1134,557,1158,555,1184,557,1200,566,1195,566,1183,562,1158,560,1135,562,1122,567,1119,572,1126,581"/>
+<area shape="poly" id="edge34_Node000017_Node000012" title=" " alt="" coords="1636,965,1654,948,1681,904,1701,857,1717,807,1728,758,1739,666,1742,600,1745,596,1744,667,1733,759,1722,809,1706,859,1685,907,1658,951,1638,970"/>
+<area shape="poly" id="edge37_Node000018_Node000012" title=" " alt="" coords="1208,277,1301,259,1358,252,1419,250,1482,253,1544,264,1603,285,1658,317,1682,340,1701,367,1716,397,1727,429,1740,490,1744,542,1740,539,1735,491,1722,430,1711,399,1697,370,1678,343,1654,321,1601,290,1543,269,1481,258,1419,255,1358,257,1301,264,1210,282"/>
+<area shape="poly" id="edge36_Node000018_Node000018" title=" " alt="" coords="1120,279,1114,271,1119,261,1134,255,1158,253,1184,256,1200,264,1195,265,1183,261,1158,259,1135,261,1122,265,1119,271,1126,280"/>
+<area shape="poly" id="edge39_Node000019_Node000006" title=" " alt="" coords="988,863,1242,836,1504,807,1499,808,1243,841,989,868"/>
+<area shape="rect" id="Node000020" href="$classjvm_1_1_constant_pool.html#a3703d573d24c72b09769929d0d227773" title="Marcador de erro para um índice com tag diferente da esperada." alt="" coords="1310,909,1448,952"/>
+<area shape="poly" id="edge40_Node000019_Node000020" title=" " alt="" coords="988,878,1297,919,1292,921,988,883"/>
+<area shape="poly" id="edge47_Node000019_Node000022" title=" " alt="" coords="987,850,1077,828,1072,829,989,855"/>
+<area shape="poly" id="edge41_Node000020_Node000006" title=" " alt="" coords="1437,906,1466,889,1481,874,1489,859,1499,844,1514,829,1518,828,1523,826,1517,833,1503,848,1494,862,1485,877,1469,893,1440,911"/>
+<area shape="poly" id="edge46_Node000020_Node000012" title=" " alt="" coords="1449,942,1499,946,1554,943,1607,930,1632,919,1654,903,1670,882,1685,850,1709,764,1726,671,1737,600,1741,596,1732,672,1715,765,1690,852,1675,885,1658,907,1635,924,1609,936,1555,949,1499,951,1449,947"/>
+<area shape="poly" id="edge42_Node000020_Node000017" title=" " alt="" coords="1448,948,1503,965,1498,965,1448,953"/>
+<area shape="rect" id="Node000021" href="$namespacejvm.html#aa5f09ffe1a548a39b5472304f1d6638a" title="Nome curto de uma tag (sem o prefixo CONSTANT_ e o sufixo _info)." alt="" coords="1518,867,1654,893"/>
+<area shape="poly" id="edge43_Node000020_Node000021" title=" " alt="" coords="1448,911,1511,898,1517,897,1449,916"/>
+<area shape="poly" id="edge45_Node000021_Node000012" title=" " alt="" coords="1613,864,1635,849,1654,829,1688,770,1712,706,1728,645,1737,600,1740,596,1733,646,1717,707,1693,772,1658,832,1638,853,1615,869"/>
+<area shape="poly" id="edge44_Node000021_Node000021" title=" " alt="" coords="1558,865,1554,858,1557,848,1568,842,1586,840,1605,843,1616,852,1611,851,1603,848,1586,845,1570,847,1561,852,1559,857,1563,867"/>
+<area shape="poly" id="edge48_Node000022_Node000006" title=" " alt="" coords="1227,801,1504,798,1499,800,1228,807"/>
+<area shape="poly" id="edge51_Node000022_Node000020" title=" " alt="" coords="1198,825,1330,902,1324,901,1197,830"/>
+<area shape="rect" id="Node000023" href="$namespacejvm.html#a003bc1defaef5c49f906f0660e181615" title="Escapa caracteres de controle de um texto UTF&#45;8 para exibição." alt="" coords="1315,757,1443,784"/>
+<area shape="poly" id="edge49_Node000022_Node000023" title=" " alt="" coords="1227,792,1302,782,1297,784,1228,797"/>
+<area shape="poly" id="edge50_Node000023_Node000023" title=" " alt="" coords="1344,756,1338,749,1342,739,1356,733,1379,731,1404,733,1418,742,1413,742,1402,738,1379,736,1357,738,1346,743,1343,748,1349,758"/>
+<area shape="poly" id="edge53_Node000024_Node000006" title=" " alt="" coords="722,891,780,920,858,953,950,986,1052,1013,1160,1030,1214,1032,1268,1030,1320,1023,1371,1009,1420,989,1466,962,1481,948,1488,934,1493,901,1495,866,1501,847,1514,829,1515,830,1520,827,1518,832,1506,850,1500,867,1498,902,1494,935,1485,951,1469,966,1423,994,1373,1014,1321,1028,1268,1035,1214,1038,1159,1035,1051,1019,948,991,856,958,778,925,721,897"/>
+<area shape="poly" id="edge55_Node000024_Node000019" title=" " alt="" coords="748,869,837,871,832,873,750,875"/>
+<area shape="poly" id="edge54_Node000024_Node000020" title=" " alt="" coords="749,889,812,903,943,918,1075,926,1297,932,1292,933,1075,931,943,923,811,908,749,895"/>
+<area shape="poly" id="edge56_Node000024_Node000022" title=" " alt="" coords="748,850,811,836,950,817,1077,809,1071,810,950,823,812,841,750,855"/>
+<area shape="poly" id="edge58_Node000025_Node000006" title=" " alt="" coords="987,692,1084,684,1205,681,1271,684,1338,691,1404,702,1469,719,1512,739,1550,766,1545,766,1509,743,1467,724,1403,707,1337,696,1270,690,1205,687,1084,689,989,697"/>
+<area shape="poly" id="edge59_Node000025_Node000020" title=" " alt="" coords="987,703,1046,709,1112,720,1180,740,1244,770,1280,797,1313,830,1360,896,1355,895,1308,833,1277,801,1241,774,1178,745,1110,726,1045,714,988,708"/>
+<area shape="poly" id="edge60_Node000025_Node000022" title=" " alt="" coords="980,723,1027,742,1102,777,1096,777,1025,746,980,729"/>
+<area shape="poly" id="edge64_Node000026_Node000026" title=" " alt="" coords="646,1083,640,1075,644,1066,658,1059,680,1057,704,1060,718,1069,713,1069,702,1065,680,1063,659,1065,648,1069,645,1075,651,1084"/>
+<area shape="rect" id="Node000028" href="$namespacejvm.html#aaa575299a02eff77e33e4b9f4c813e1e" title="Junta high_bytes e low_bytes num double IEEE 754 (Double.longBitsToDouble)." alt="" coords="855,1128,983,1155"/>
+<area shape="poly" id="edge66_Node000027_Node000028" title=" " alt="" coords="763,1143,842,1143,836,1144,763,1148"/>
+<area shape="poly" id="edge67_Node000028_Node000028" title=" " alt="" coords="878,1127,871,1119,876,1109,893,1103,919,1101,948,1104,964,1114,959,1113,946,1109,919,1107,894,1109,880,1113,877,1119,883,1128"/>
+<area shape="rect" id="Node000030" href="$namespacejvm.html#a38948bd03d3859f78d1db2272192e3fa" title="Reinterpreta 32 bits como float IEEE 754 (Float.intBitsToFloat)." alt="" coords="861,1203,976,1229"/>
+<area shape="poly" id="edge69_Node000029_Node000030" title=" " alt="" coords="757,1205,848,1212,843,1212,757,1211"/>
+<area shape="poly" id="edge70_Node000030_Node000030" title=" " alt="" coords="878,1201,871,1194,876,1184,893,1178,919,1176,948,1179,964,1188,959,1187,946,1184,919,1181,894,1183,880,1188,877,1193,883,1203"/>
+<area shape="rect" id="Node000032" href="$namespacejvm.html#a43d65cd54e6cbc3469bd2efc1648faf4" title="Reinterpreta 32 bits como int32_t (complemento de 2)." alt="" coords="856,229,982,256"/>
+<area shape="poly" id="edge72_Node000031_Node000032" title=" " alt="" coords="762,240,843,241,838,244,764,245"/>
+<area shape="poly" id="edge73_Node000032_Node000032" title=" " alt="" coords="878,229,871,221,876,211,893,205,919,203,948,205,964,214,959,215,946,210,919,208,894,210,880,215,877,220,884,229"/>
+<area shape="rect" id="Node000034" href="$namespacejvm.html#ae54373e79329034af327a68553dfe1bd" title="Junta high_bytes e low_bytes num int64_t (CONSTANT_Long_info)." alt="" coords="862,355,976,381"/>
+<area shape="poly" id="edge75_Node000033_Node000034" title=" " alt="" coords="756,349,848,360,844,362,758,354"/>
+<area shape="poly" id="edge76_Node000034_Node000034" title=" " alt="" coords="878,354,871,346,876,336,893,330,919,328,948,331,964,339,959,340,946,336,919,333,894,335,880,340,877,345,884,354"/>
+</map>

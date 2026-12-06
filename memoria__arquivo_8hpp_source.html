@@ -1,0 +1,405 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Código-Fonte de include/memoria_arquivo.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('memoria__arquivo_8hpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">memoria_arquivo.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="memoria__arquivo_8hpp.html">Ir para a documentação desse arquivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment"> * @file memoria_arquivo.hpp</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="comment"> * @brief Memória da JVM guardada em arquivo binário do sistema operacional.</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment"> * O interpretador não mantém uma &quot;heap&quot; em RAM: a pilha de frames, os objetos, os</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment"> * arrays e os campos estáticos ficam em arquivos binários (um por região), endereçados</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment"> * por offset. ArquivoMemoria é o &quot;disco&quot; de uma região: oferece leitura e escrita de</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment"> * bytes em qualquer offset e um alocador sequencial (bump allocator).</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment"> * Para não fazer uma chamada ao sistema a cada byte, há um cache de páginas com</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="comment"> * tamanho fixo (NUM_PAGINAS x TAM_PAGINA bytes) dentro do próprio objeto, sem alocação</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="comment"> * dinâmica: mapeamento direto (página p vai para a moldura p % NUM_PAGINAS) e escrita</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment"> * adiada (write-back) das páginas sujas. Com o cache desligado (--sem-cache), toda</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment"> * leitura e escrita vai direto ao arquivo (fseek + fread/fwrite).</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#ifndef JVM_MEMORIA_ARQUIVO_HPP</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#define JVM_MEMORIA_ARQUIVO_HPP</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="preprocessor">#include &lt;cstddef&gt;</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="preprocessor">#include &lt;cstdio&gt;</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="preprocessor">#include &quot;<a class="code" href="tipos_8hpp.html">tipos.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacejvm.html">jvm</a> {</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="comment"></span> </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="comment">/** @brief Tamanho máximo do caminho de um arquivo de memória (inclui o &#39;\\0&#39;). */</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="namespacejvm.html#a51c621ac595583c7b8e34ea4ab6a2557">   28</a></span><span class="keyword">const</span> std::size_t <a class="code hl_variable" href="namespacejvm.html#a51c621ac595583c7b8e34ea4ab6a2557">TAM_MAX_CAMINHO</a> = 1024u;</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="comment"></span> </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="comment"> * @brief Uma região de memória da JVM guardada num arquivo binário.</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="comment"> * @details Uso típico: abrir(), alocar() para reservar blocos, lerU4()/escreverU4() etc.</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="comment"> * para acessar os bytes e fechar() no fim (apagando o arquivo, salvo --manter-arquivos).</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="comment"> * Os valores multibyte são gravados em big-endian, como no .class, de modo que o</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="comment"> * arquivo tem o mesmo conteúdo em qualquer máquina (Linux ou Windows).</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="comment"> * O objeto é grande (contém o cache de páginas) e deve ter duração estática.</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00039" data-start="{" data-end="};">
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="classjvm_1_1_arquivo_memoria.html">   39</a></span><span class="keyword">class </span><a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#aa22fc49f7c6f66fba2374e52e2d69cd8">ArquivoMemoria</a> {</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="keyword">public</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="comment">    /** @brief Tamanho de uma página do cache, em bytes. */</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="classjvm_1_1_arquivo_memoria.html#ad36676fa1493a875da190ed28f249809">   42</a></span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_variable" href="classjvm_1_1_arquivo_memoria.html#ad36676fa1493a875da190ed28f249809">TAM_PAGINA</a> = 4096u;<span class="comment"></span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="comment">    /** @brief Quantidade de molduras de página do cache. */</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="classjvm_1_1_arquivo_memoria.html#a048d3acc42d2c7516637bd6cb54f047c">   44</a></span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_variable" href="classjvm_1_1_arquivo_memoria.html#a048d3acc42d2c7516637bd6cb54f047c">NUM_PAGINAS</a> = 64u;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="comment"></span> </div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="comment">     * @brief Cria uma região fechada.</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="comment">     * @details Nenhum arquivo é criado até abrir().</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#aa22fc49f7c6f66fba2374e52e2d69cd8">ArquivoMemoria</a>();<span class="comment"></span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="comment">     * @brief Fecha o arquivo, se aberto (sem apagar).</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="comment">     * @details Grava as páginas sujas antes de fechar.</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#aa22fc49f7c6f66fba2374e52e2d69cd8">~ArquivoMemoria</a>();</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span><span class="comment"></span> </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span><span class="comment">     * @brief Cria o arquivo e prepara a região.</span></div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="comment">     * @param[in] caminho caminho do arquivo a criar (sobrescrito se existir).</span></div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="comment">     * @param[in] limite tamanho máximo da região, em bytes.</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span><span class="comment">     * @param[in] usarCache false para ir sempre direto ao arquivo.</span></div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span><span class="comment">     * @param[in] reservado bytes iniciais reservados (o offset 0 nunca é devolvido por alocar()).</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><span class="comment">     * @details Abre com fopen(..., &quot;w+b&quot;) (binário: sem conversão de fim de linha no Windows),</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span><span class="comment">     * zera o cache e marca @p reservado bytes como usados.</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="comment">     * @exception ErroExecucao se o arquivo não puder ser criado.</span></div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#ac32f6013e2c7296ac5bcdfb92fecf921">abrir</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#a14f1c4d01f916d07a216b81e7b363ab6">caminho</a>, <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> limite, <span class="keywordtype">bool</span> usarCache, <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> reservado);<span class="comment"></span></div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="comment">     * @brief Grava o cache, fecha e opcionalmente apaga o arquivo.</span></div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span><span class="comment">     * @param[in] apagar true para remover o arquivo do disco.</span></div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span><span class="comment">     * @details Seguro de chamar com a região fechada.</span></div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#a3cc74f47a2cd0d5be5540781c7dfc741">fechar</a>(<span class="keywordtype">bool</span> apagar);<span class="comment"></span></div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span><span class="comment">     * @brief Diz se a região está aberta.</span></div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span><span class="comment">     * @return true entre abrir() e fechar().</span></div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><span class="comment">     * @details Apenas consulta o ponteiro do arquivo.</span></div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#a9c0d089930c71e2c2400a2b02ea51138">aberto</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span><span class="comment"></span> </div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span><span class="comment">     * @brief Reserva um bloco no fim da região e o zera.</span></div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span><span class="comment">     * @param[in] bytes tamanho do bloco.</span></div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><span class="comment">     * @param[out] offset início do bloco.</span></div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="comment">     * @return false se o limite da região seria ultrapassado (nada é reservado).</span></div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span><span class="comment">     * @details Alocador sequencial: o bloco começa em usado() e usado() avança.</span></div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span><span class="comment">     * O bloco é zerado explicitamente, pois pode reaproveitar bytes antigos (pilha).</span></div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#ac3a7c6f3a8c21712cccd1736be574af9">alocar</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> bytes, <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&amp; offset);<span class="comment"></span></div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span><span class="comment">     * @brief Devolve à região tudo o que está depois de @p novoUsado.</span></div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span><span class="comment">     * @param[in] novoUsado novo valor de usado() (deve ser &lt;= usado()).</span></div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span><span class="comment">     * @details Usada pela pilha de frames ao desempilhar. O arquivo não é truncado.</span></div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#a4bc78d14fa6284dd043d13a4fd9b70e3">liberarAte</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> novoUsado);<span class="comment"></span></div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span><span class="comment">     * @brief Bytes em uso (topo do alocador).</span></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span><span class="comment">     * @return o offset do próximo bloco a ser alocado.</span></div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span><span class="comment">     * @details Inclui os bytes reservados no início.</span></div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#a5b4fdef9f98553dc6c196a3b2466b8ef">usado</a>() <span class="keyword">const</span>;<span class="comment"></span></div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span><span class="comment">     * @brief Maior valor que usado() já atingiu.</span></div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span><span class="comment">     * @return o pico de uso, em bytes.</span></div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span><span class="comment">     * @details Estatística mostrada com --estatisticas.</span></div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>    <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#a39827a47f3b70b8369c79655bc28c1ad">pico</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span><span class="comment"></span> </div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span><span class="comment">     * @brief Copia bytes da região para a memória.</span></div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span><span class="comment">     * @param[in] offset início na região.</span></div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span><span class="comment">     * @param[out] destino buffer de destino.</span></div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span><span class="comment">     * @param[in] n quantidade de bytes.</span></div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span><span class="comment">     * @details Atravessa páginas quando necessário. Bytes nunca escritos valem 0.</span></div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span><span class="comment">     * @exception ErroExecucao se [offset, offset+n) sair da região em uso.</span></div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#a91186ae6be896e10ef68e0beb48e81ba">ler</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset, <span class="keywordtype">void</span>* destino, <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> n);<span class="comment"></span></div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span><span class="comment">     * @brief Copia bytes da memória para a região.</span></div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span><span class="comment">     * @param[in] offset início na região.</span></div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span><span class="comment">     * @param[in] origem buffer de origem.</span></div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span><span class="comment">     * @param[in] n quantidade de bytes.</span></div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span><span class="comment">     * @details Com cache, marca as páginas como sujas; sem cache, escreve no arquivo.</span></div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span><span class="comment">     * @exception ErroExecucao se [offset, offset+n) sair da região em uso.</span></div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#a002fd82f6f2a070ddd7348bef8e6669d">escrever</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset, <span class="keyword">const</span> <span class="keywordtype">void</span>* origem, <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> n);</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span><span class="comment"></span> </div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span><span class="comment">    /** @brief Lê 1 byte. @param[in] offset posição. @return o byte. @details Usa ler(). */</span></div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>    <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#a2d3b7dd26c4a3c1f2c33a5065cdedcd4">lerU1</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset);<span class="comment"></span></div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span><span class="comment">    /** @brief Lê 2 bytes big-endian. @param[in] offset posição. @return o valor. @details Usa ler(). */</span></div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    <a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#ace5553f5f4dd539965920c6dc5fe9b95">lerU2</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset);<span class="comment"></span></div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span><span class="comment">    /** @brief Lê 4 bytes big-endian. @param[in] offset posição. @return o valor. @details Usa ler(). */</span></div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>    <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#ad40b6e3a2529b9584d6aa0c24d5fe60b">lerU4</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset);<span class="comment"></span></div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span><span class="comment">    /** @brief Lê 8 bytes big-endian. @param[in] offset posição. @return o valor. @details Usa ler(). */</span></div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>    std::uint64_t <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#a062b2a82c67400b274a98a963855433b">lerU8</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset);<span class="comment"></span></div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span><span class="comment">    /** @brief Grava 1 byte. @param[in] offset posição. @param[in] v valor. @details Usa escrever(). */</span></div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#ae08537263510c4ffb04db8c722342639">escreverU1</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset, <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> v);<span class="comment"></span></div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span><span class="comment">    /** @brief Grava 2 bytes big-endian. @param[in] offset posição. @param[in] v valor. @details Usa escrever(). */</span></div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#a5507529191fe7851056e000a92fb5e35">escreverU2</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset, <a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> v);<span class="comment"></span></div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span><span class="comment">    /** @brief Grava 4 bytes big-endian. @param[in] offset posição. @param[in] v valor. @details Usa escrever(). */</span></div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#a9acc110bc3a671177fc17dd53b54e8be">escreverU4</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset, <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> v);<span class="comment"></span></div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span><span class="comment">    /** @brief Grava 8 bytes big-endian. @param[in] offset posição. @param[in] v valor. @details Usa escrever(). */</span></div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#a03621a47b7f38d6ade73ceaf49e8207b">escreverU8</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset, std::uint64_t v);</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span><span class="comment"></span> </div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span><span class="comment">     * @brief Grava no arquivo todas as páginas sujas do cache.</span></div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span><span class="comment">     * @details Chamada em fechar() e pode ser chamada a qualquer momento (por exemplo,</span></div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span><span class="comment">     * para inspecionar o arquivo com --manter-arquivos).</span></div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#a6d250d6b9074ecc4f5bf4972e9ea33f9">sincronizar</a>();</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span><span class="comment"></span> </div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span><span class="comment">     * @brief Caminho do arquivo.</span></div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span><span class="comment">     * @return o caminho passado a abrir() (&quot;&quot; se fechada).</span></div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span><span class="comment">     * @details Texto guardado num buffer fixo.</span></div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>    <span class="keyword">const</span> <span class="keywordtype">char</span>* <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#a14f1c4d01f916d07a216b81e7b363ab6">caminho</a>() <span class="keyword">const</span>;<span class="comment"></span></div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span><span class="comment">     * @brief Quantas vezes o arquivo foi lido (fread).</span></div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span><span class="comment">     * @return o contador.</span></div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span><span class="comment">     * @details Estatística mostrada com --estatisticas.</span></div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#aeff5ae868e3adb050de22e638a02fb7e">leiturasDisco</a>() <span class="keyword">const</span>;<span class="comment"></span></div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span><span class="comment">     * @brief Quantas vezes o arquivo foi escrito (fwrite).</span></div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span><span class="comment">     * @return o contador.</span></div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span><span class="comment">     * @details Estatística mostrada com --estatisticas.</span></div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#a89517eca2ae5f023f03d6f9de2bb5de5">escritasDisco</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span> </div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span><span class="keyword">private</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span><span class="comment">     * @brief Confere que [offset, offset+n) está dentro da região em uso.</span></div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span><span class="comment">     * @param[in] offset início.</span></div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span><span class="comment">     * @param[in] n tamanho.</span></div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span><span class="comment">     * @details Evita ler/escrever fora dos blocos alocados (referência inválida).</span></div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span><span class="comment">     * @exception ErroExecucao se o intervalo for inválido.</span></div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#a462351489b545a9893f968ff474aa5c1">conferirIntervalo</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset, <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> n) <span class="keyword">const</span>;<span class="comment"></span></div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span><span class="comment">     * @brief Garante que a página @p pagina está numa moldura e devolve a moldura.</span></div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span><span class="comment">     * @param[in] pagina número da página (offset / TAM_PAGINA).</span></div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span><span class="comment">     * @return índice da moldura.</span></div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span><span class="comment">     * @details Se a moldura tem outra página, grava-a (se suja) e lê a nova do arquivo</span></div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span><span class="comment">     * (completando com zeros o que estiver além do fim físico do arquivo).</span></div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>    <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#ad2c4b677464fabc23b7f4a2f36d40937">carregarPagina</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> pagina);<span class="comment"></span></div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span><span class="comment">     * @brief Grava uma moldura suja no arquivo.</span></div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span><span class="comment">     * @param[in] moldura índice da moldura.</span></div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span><span class="comment">     * @details fseek para pagina * TAM_PAGINA e fwrite da página inteira.</span></div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span><span class="comment">     * @exception ErroExecucao se a escrita falhar.</span></div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#a7289330d34e7a53d884a068ae7cdf861">gravarMoldura</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> moldura);<span class="comment"></span></div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span><span class="comment">     * @brief Leitura direta do arquivo (sem cache).</span></div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span><span class="comment">     * @param[in] offset posição.</span></div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span><span class="comment">     * @param[out] destino buffer.</span></div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span><span class="comment">     * @param[in] n quantidade de bytes.</span></div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span><span class="comment">     * @details Bytes além do fim físico do arquivo valem 0.</span></div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#a50933aa55a5f6d4213eaff210f61e9d0">lerDireto</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset, <span class="keywordtype">void</span>* destino, <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> n);<span class="comment"></span></div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span><span class="comment">     * @brief Escrita direta no arquivo (sem cache).</span></div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span><span class="comment">     * @param[in] offset posição.</span></div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span><span class="comment">     * @param[in] origem buffer.</span></div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span><span class="comment">     * @param[in] n quantidade de bytes.</span></div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span><span class="comment">     * @details fseek + fwrite; atualiza o tamanho físico.</span></div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span><span class="comment">     * @exception ErroExecucao se a escrita falhar.</span></div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classjvm_1_1_arquivo_memoria.html#a1f193ddd4d489fe5a65aca86b7490a6f">escreverDireto</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> offset, <span class="keyword">const</span> <span class="keywordtype">void</span>* origem, <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> n);</div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span> </div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno"><a class="line" href="classjvm_1_1_arquivo_memoria.html#ad282a437b93120ebc09ebcd575570e63">  213</a></span>    std::FILE* <a class="code hl_variable" href="classjvm_1_1_arquivo_memoria.html#ad282a437b93120ebc09ebcd575570e63">arquivo_</a>;                    <span class="comment">/**&lt; Arquivo aberto (nullptr se fechada). */</span></div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno"><a class="line" href="classjvm_1_1_arquivo_memoria.html#afa73dc7ad930a07b298899ee985fcea0">  214</a></span>    <span class="keywordtype">char</span> <a class="code hl_variable" href="classjvm_1_1_arquivo_memoria.html#afa73dc7ad930a07b298899ee985fcea0">caminho_</a>[<a class="code hl_variable" href="namespacejvm.html#a51c621ac595583c7b8e34ea4ab6a2557">TAM_MAX_CAMINHO</a>];         <span class="comment">/**&lt; Caminho do arquivo. */</span></div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno"><a class="line" href="classjvm_1_1_arquivo_memoria.html#a324a0b7778f7ccde74b7be5acb441e0b">  215</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_variable" href="classjvm_1_1_arquivo_memoria.html#a324a0b7778f7ccde74b7be5acb441e0b">usado_</a>;                              <span class="comment">/**&lt; Topo do alocador. */</span></div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno"><a class="line" href="classjvm_1_1_arquivo_memoria.html#ae27c49cc35b483f110e5442dfb5c4a54">  216</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_variable" href="classjvm_1_1_arquivo_memoria.html#ae27c49cc35b483f110e5442dfb5c4a54">pico_</a>;                               <span class="comment">/**&lt; Maior usado_ já visto. */</span></div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno"><a class="line" href="classjvm_1_1_arquivo_memoria.html#a838ab2e2a04cc8b183441fbd929dc718">  217</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_variable" href="classjvm_1_1_arquivo_memoria.html#a838ab2e2a04cc8b183441fbd929dc718">limite_</a>;                             <span class="comment">/**&lt; Tamanho máximo da região. */</span></div>
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno"><a class="line" href="classjvm_1_1_arquivo_memoria.html#a6b0a2af55474d6f3b2c4414ffcae0a52">  218</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_variable" href="classjvm_1_1_arquivo_memoria.html#a6b0a2af55474d6f3b2c4414ffcae0a52">tamanhoFisico_</a>;                      <span class="comment">/**&lt; Bytes já existentes no arquivo. */</span></div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno"><a class="line" href="classjvm_1_1_arquivo_memoria.html#afdf3ab424b3b3eced20871102d715747">  219</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="classjvm_1_1_arquivo_memoria.html#afdf3ab424b3b3eced20871102d715747">cache_</a>;                            <span class="comment">/**&lt; true se o cache de páginas está ativo. */</span></div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno"><a class="line" href="classjvm_1_1_arquivo_memoria.html#ab505f395e8fcb70fb100a80330e031f5">  220</a></span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <a class="code hl_variable" href="classjvm_1_1_arquivo_memoria.html#ab505f395e8fcb70fb100a80330e031f5">leituras_</a>;                <span class="comment">/**&lt; Contador de fread. */</span></div>
+<div class="line"><a id="l00221" name="l00221"></a><span class="lineno"><a class="line" href="classjvm_1_1_arquivo_memoria.html#a2dc5992b9ab6eece0b5e1a5fdae28362">  221</a></span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <a class="code hl_variable" href="classjvm_1_1_arquivo_memoria.html#a2dc5992b9ab6eece0b5e1a5fdae28362">escritas_</a>;                <span class="comment">/**&lt; Contador de fwrite. */</span></div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno"><a class="line" href="classjvm_1_1_arquivo_memoria.html#aadd75987fc76ebb10aacd22343f79c97">  222</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> <a class="code hl_variable" href="classjvm_1_1_arquivo_memoria.html#aadd75987fc76ebb10aacd22343f79c97">paginas_</a>[<a class="code hl_variable" href="classjvm_1_1_arquivo_memoria.html#a048d3acc42d2c7516637bd6cb54f047c">NUM_PAGINAS</a>][<a class="code hl_variable" href="classjvm_1_1_arquivo_memoria.html#ad36676fa1493a875da190ed28f249809">TAM_PAGINA</a>];   <span class="comment">/**&lt; Molduras do cache. */</span></div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno"><a class="line" href="classjvm_1_1_arquivo_memoria.html#a47f9a8ff6ddbeaec21fbbd45a43b6dba">  223</a></span>    std::int64_t <a class="code hl_variable" href="classjvm_1_1_arquivo_memoria.html#a47f9a8ff6ddbeaec21fbbd45a43b6dba">numeroPagina_</a>[<a class="code hl_variable" href="classjvm_1_1_arquivo_memoria.html#a048d3acc42d2c7516637bd6cb54f047c">NUM_PAGINAS</a>]; <span class="comment">/**&lt; Página em cada moldura (-1 = vazia). */</span></div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno"><a class="line" href="classjvm_1_1_arquivo_memoria.html#a399e98e32be6b19e8e224465eff441ba">  224</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="classjvm_1_1_arquivo_memoria.html#a399e98e32be6b19e8e224465eff441ba">suja_</a>[<a class="code hl_variable" href="classjvm_1_1_arquivo_memoria.html#a048d3acc42d2c7516637bd6cb54f047c">NUM_PAGINAS</a>];                <span class="comment">/**&lt; Moldura modificada desde a carga. */</span></div>
+<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>};</div>
+</div>
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span> </div>
+<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>} <span class="comment">// namespace jvm</span></div>
+<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span> </div>
+<div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span><span class="preprocessor">#endif </span><span class="comment">// JVM_MEMORIA_ARQUIVO_HPP</span></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a002fd82f6f2a070ddd7348bef8e6669d"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a002fd82f6f2a070ddd7348bef8e6669d">jvm::ArquivoMemoria::escrever</a></div><div class="ttdeci">void escrever(u4 offset, const void *origem, u4 n)</div><div class="ttdoc">Copia bytes da memória para a região.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00217">memoria_arquivo.cpp:217</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a03621a47b7f38d6ade73ceaf49e8207b"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a03621a47b7f38d6ade73ceaf49e8207b">jvm::ArquivoMemoria::escreverU8</a></div><div class="ttdeci">void escreverU8(u4 offset, std::uint64_t v)</div><div class="ttdoc">Grava 8 bytes big-endian.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00289">memoria_arquivo.cpp:289</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a048d3acc42d2c7516637bd6cb54f047c"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a048d3acc42d2c7516637bd6cb54f047c">jvm::ArquivoMemoria::NUM_PAGINAS</a></div><div class="ttdeci">static const u4 NUM_PAGINAS</div><div class="ttdoc">Quantidade de molduras de página do cache.</div><div class="ttdef"><b>Definição</b> <a href="#l00044">memoria_arquivo.hpp:44</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a062b2a82c67400b274a98a963855433b"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a062b2a82c67400b274a98a963855433b">jvm::ArquivoMemoria::lerU8</a></div><div class="ttdeci">std::uint64_t lerU8(u4 offset)</div><div class="ttdoc">Lê 8 bytes big-endian.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00259">memoria_arquivo.cpp:259</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a14f1c4d01f916d07a216b81e7b363ab6"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a14f1c4d01f916d07a216b81e7b363ab6">jvm::ArquivoMemoria::caminho</a></div><div class="ttdeci">const char * caminho() const</div><div class="ttdoc">Caminho do arquivo.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00312">memoria_arquivo.cpp:312</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a1f193ddd4d489fe5a65aca86b7490a6f"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a1f193ddd4d489fe5a65aca86b7490a6f">jvm::ArquivoMemoria::escreverDireto</a></div><div class="ttdeci">void escreverDireto(u4 offset, const void *origem, u4 n)</div><div class="ttdoc">Escrita direta no arquivo (sem cache).</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00165">memoria_arquivo.cpp:165</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a2d3b7dd26c4a3c1f2c33a5065cdedcd4"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a2d3b7dd26c4a3c1f2c33a5065cdedcd4">jvm::ArquivoMemoria::lerU1</a></div><div class="ttdeci">u1 lerU1(u4 offset)</div><div class="ttdoc">Lê 1 byte.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00240">memoria_arquivo.cpp:240</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a2dc5992b9ab6eece0b5e1a5fdae28362"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a2dc5992b9ab6eece0b5e1a5fdae28362">jvm::ArquivoMemoria::escritas_</a></div><div class="ttdeci">unsigned long escritas_</div><div class="ttdef"><b>Definição</b> <a href="#l00221">memoria_arquivo.hpp:221</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a324a0b7778f7ccde74b7be5acb441e0b"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a324a0b7778f7ccde74b7be5acb441e0b">jvm::ArquivoMemoria::usado_</a></div><div class="ttdeci">u4 usado_</div><div class="ttdef"><b>Definição</b> <a href="#l00215">memoria_arquivo.hpp:215</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a39827a47f3b70b8369c79655bc28c1ad"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a39827a47f3b70b8369c79655bc28c1ad">jvm::ArquivoMemoria::pico</a></div><div class="ttdeci">u4 pico() const</div><div class="ttdoc">Maior valor que usado() já atingiu.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00107">memoria_arquivo.cpp:107</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a399e98e32be6b19e8e224465eff441ba"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a399e98e32be6b19e8e224465eff441ba">jvm::ArquivoMemoria::suja_</a></div><div class="ttdeci">bool suja_[NUM_PAGINAS]</div><div class="ttdef"><b>Definição</b> <a href="#l00224">memoria_arquivo.hpp:224</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a3cc74f47a2cd0d5be5540781c7dfc741"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a3cc74f47a2cd0d5be5540781c7dfc741">jvm::ArquivoMemoria::fechar</a></div><div class="ttdeci">void fechar(bool apagar)</div><div class="ttdoc">Grava o cache, fecha e opcionalmente apaga o arquivo.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00059">memoria_arquivo.cpp:59</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a462351489b545a9893f968ff474aa5c1"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a462351489b545a9893f968ff474aa5c1">jvm::ArquivoMemoria::conferirIntervalo</a></div><div class="ttdeci">void conferirIntervalo(u4 offset, u4 n) const</div><div class="ttdoc">Confere que [offset, offset+n) está dentro da região em uso.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00111">memoria_arquivo.cpp:111</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a47f9a8ff6ddbeaec21fbbd45a43b6dba"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a47f9a8ff6ddbeaec21fbbd45a43b6dba">jvm::ArquivoMemoria::numeroPagina_</a></div><div class="ttdeci">std::int64_t numeroPagina_[NUM_PAGINAS]</div><div class="ttdef"><b>Definição</b> <a href="#l00223">memoria_arquivo.hpp:223</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a4bc78d14fa6284dd043d13a4fd9b70e3"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a4bc78d14fa6284dd043d13a4fd9b70e3">jvm::ArquivoMemoria::liberarAte</a></div><div class="ttdeci">void liberarAte(u4 novoUsado)</div><div class="ttdoc">Devolve à região tudo o que está depois de novoUsado.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00097">memoria_arquivo.cpp:97</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a50933aa55a5f6d4213eaff210f61e9d0"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a50933aa55a5f6d4213eaff210f61e9d0">jvm::ArquivoMemoria::lerDireto</a></div><div class="ttdeci">void lerDireto(u4 offset, void *destino, u4 n)</div><div class="ttdoc">Leitura direta do arquivo (sem cache).</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00144">memoria_arquivo.cpp:144</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a5507529191fe7851056e000a92fb5e35"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a5507529191fe7851056e000a92fb5e35">jvm::ArquivoMemoria::escreverU2</a></div><div class="ttdeci">void escreverU2(u4 offset, u2 v)</div><div class="ttdoc">Grava 2 bytes big-endian.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00273">memoria_arquivo.cpp:273</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a5b4fdef9f98553dc6c196a3b2466b8ef"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a5b4fdef9f98553dc6c196a3b2466b8ef">jvm::ArquivoMemoria::usado</a></div><div class="ttdeci">u4 usado() const</div><div class="ttdoc">Bytes em uso (topo do alocador).</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00103">memoria_arquivo.cpp:103</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a6b0a2af55474d6f3b2c4414ffcae0a52"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a6b0a2af55474d6f3b2c4414ffcae0a52">jvm::ArquivoMemoria::tamanhoFisico_</a></div><div class="ttdeci">u4 tamanhoFisico_</div><div class="ttdef"><b>Definição</b> <a href="#l00218">memoria_arquivo.hpp:218</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a6d250d6b9074ecc4f5bf4972e9ea33f9"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a6d250d6b9074ecc4f5bf4972e9ea33f9">jvm::ArquivoMemoria::sincronizar</a></div><div class="ttdeci">void sincronizar()</div><div class="ttdoc">Grava no arquivo todas as páginas sujas do cache.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00298">memoria_arquivo.cpp:298</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a7289330d34e7a53d884a068ae7cdf861"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a7289330d34e7a53d884a068ae7cdf861">jvm::ArquivoMemoria::gravarMoldura</a></div><div class="ttdeci">void gravarMoldura(u4 moldura)</div><div class="ttdoc">Grava uma moldura suja no arquivo.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00124">memoria_arquivo.cpp:124</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a838ab2e2a04cc8b183441fbd929dc718"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a838ab2e2a04cc8b183441fbd929dc718">jvm::ArquivoMemoria::limite_</a></div><div class="ttdeci">u4 limite_</div><div class="ttdef"><b>Definição</b> <a href="#l00217">memoria_arquivo.hpp:217</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a89517eca2ae5f023f03d6f9de2bb5de5"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a89517eca2ae5f023f03d6f9de2bb5de5">jvm::ArquivoMemoria::escritasDisco</a></div><div class="ttdeci">unsigned long escritasDisco() const</div><div class="ttdoc">Quantas vezes o arquivo foi escrito (fwrite).</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00320">memoria_arquivo.cpp:320</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a91186ae6be896e10ef68e0beb48e81ba"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a91186ae6be896e10ef68e0beb48e81ba">jvm::ArquivoMemoria::ler</a></div><div class="ttdeci">void ler(u4 offset, void *destino, u4 n)</div><div class="ttdoc">Copia bytes da região para a memória.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00195">memoria_arquivo.cpp:195</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a9acc110bc3a671177fc17dd53b54e8be"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a9acc110bc3a671177fc17dd53b54e8be">jvm::ArquivoMemoria::escreverU4</a></div><div class="ttdeci">void escreverU4(u4 offset, u4 v)</div><div class="ttdoc">Grava 4 bytes big-endian.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00280">memoria_arquivo.cpp:280</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_a9c0d089930c71e2c2400a2b02ea51138"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#a9c0d089930c71e2c2400a2b02ea51138">jvm::ArquivoMemoria::aberto</a></div><div class="ttdeci">bool aberto() const</div><div class="ttdoc">Diz se a região está aberta.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00071">memoria_arquivo.cpp:71</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_aa22fc49f7c6f66fba2374e52e2d69cd8"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#aa22fc49f7c6f66fba2374e52e2d69cd8">jvm::ArquivoMemoria::ArquivoMemoria</a></div><div class="ttdeci">ArquivoMemoria()</div><div class="ttdoc">Cria uma região fechada.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00012">memoria_arquivo.cpp:12</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_aadd75987fc76ebb10aacd22343f79c97"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#aadd75987fc76ebb10aacd22343f79c97">jvm::ArquivoMemoria::paginas_</a></div><div class="ttdeci">u1 paginas_[NUM_PAGINAS][TAM_PAGINA]</div><div class="ttdef"><b>Definição</b> <a href="#l00222">memoria_arquivo.hpp:222</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_ab505f395e8fcb70fb100a80330e031f5"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#ab505f395e8fcb70fb100a80330e031f5">jvm::ArquivoMemoria::leituras_</a></div><div class="ttdeci">unsigned long leituras_</div><div class="ttdef"><b>Definição</b> <a href="#l00220">memoria_arquivo.hpp:220</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_ac32f6013e2c7296ac5bcdfb92fecf921"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#ac32f6013e2c7296ac5bcdfb92fecf921">jvm::ArquivoMemoria::abrir</a></div><div class="ttdeci">void abrir(const char *caminho, u4 limite, bool usarCache, u4 reservado)</div><div class="ttdoc">Cria o arquivo e prepara a região.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00030">memoria_arquivo.cpp:30</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_ac3a7c6f3a8c21712cccd1736be574af9"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#ac3a7c6f3a8c21712cccd1736be574af9">jvm::ArquivoMemoria::alocar</a></div><div class="ttdeci">bool alocar(u4 bytes, u4 &amp;offset)</div><div class="ttdoc">Reserva um bloco no fim da região e o zera.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00075">memoria_arquivo.cpp:75</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_ace5553f5f4dd539965920c6dc5fe9b95"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#ace5553f5f4dd539965920c6dc5fe9b95">jvm::ArquivoMemoria::lerU2</a></div><div class="ttdeci">u2 lerU2(u4 offset)</div><div class="ttdoc">Lê 2 bytes big-endian.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00246">memoria_arquivo.cpp:246</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_ad282a437b93120ebc09ebcd575570e63"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#ad282a437b93120ebc09ebcd575570e63">jvm::ArquivoMemoria::arquivo_</a></div><div class="ttdeci">std::FILE * arquivo_</div><div class="ttdef"><b>Definição</b> <a href="#l00213">memoria_arquivo.hpp:213</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_ad2c4b677464fabc23b7f4a2f36d40937"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#ad2c4b677464fabc23b7f4a2f36d40937">jvm::ArquivoMemoria::carregarPagina</a></div><div class="ttdeci">u4 carregarPagina(u4 pagina)</div><div class="ttdoc">Garante que a página pagina está numa moldura e devolve a moldura.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00130">memoria_arquivo.cpp:130</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_ad36676fa1493a875da190ed28f249809"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#ad36676fa1493a875da190ed28f249809">jvm::ArquivoMemoria::TAM_PAGINA</a></div><div class="ttdeci">static const u4 TAM_PAGINA</div><div class="ttdoc">Tamanho de uma página do cache, em bytes.</div><div class="ttdef"><b>Definição</b> <a href="#l00042">memoria_arquivo.hpp:42</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_ad40b6e3a2529b9584d6aa0c24d5fe60b"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#ad40b6e3a2529b9584d6aa0c24d5fe60b">jvm::ArquivoMemoria::lerU4</a></div><div class="ttdeci">u4 lerU4(u4 offset)</div><div class="ttdoc">Lê 4 bytes big-endian.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00252">memoria_arquivo.cpp:252</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_ae08537263510c4ffb04db8c722342639"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#ae08537263510c4ffb04db8c722342639">jvm::ArquivoMemoria::escreverU1</a></div><div class="ttdeci">void escreverU1(u4 offset, u1 v)</div><div class="ttdoc">Grava 1 byte.</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00269">memoria_arquivo.cpp:269</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_ae27c49cc35b483f110e5442dfb5c4a54"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#ae27c49cc35b483f110e5442dfb5c4a54">jvm::ArquivoMemoria::pico_</a></div><div class="ttdeci">u4 pico_</div><div class="ttdef"><b>Definição</b> <a href="#l00216">memoria_arquivo.hpp:216</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_aeff5ae868e3adb050de22e638a02fb7e"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#aeff5ae868e3adb050de22e638a02fb7e">jvm::ArquivoMemoria::leiturasDisco</a></div><div class="ttdeci">unsigned long leiturasDisco() const</div><div class="ttdoc">Quantas vezes o arquivo foi lido (fread).</div><div class="ttdef"><b>Definição</b> <a href="memoria__arquivo_8cpp_source.html#l00316">memoria_arquivo.cpp:316</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_afa73dc7ad930a07b298899ee985fcea0"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#afa73dc7ad930a07b298899ee985fcea0">jvm::ArquivoMemoria::caminho_</a></div><div class="ttdeci">char caminho_[TAM_MAX_CAMINHO]</div><div class="ttdef"><b>Definição</b> <a href="#l00214">memoria_arquivo.hpp:214</a></div></div>
+<div class="ttc" id="aclassjvm_1_1_arquivo_memoria_html_afdf3ab424b3b3eced20871102d715747"><div class="ttname"><a href="classjvm_1_1_arquivo_memoria.html#afdf3ab424b3b3eced20871102d715747">jvm::ArquivoMemoria::cache_</a></div><div class="ttdeci">bool cache_</div><div class="ttdef"><b>Definição</b> <a href="#l00219">memoria_arquivo.hpp:219</a></div></div>
+<div class="ttc" id="anamespacejvm_html"><div class="ttname"><a href="namespacejvm.html">jvm</a></div><div class="ttdoc">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador).</div><div class="ttdef"><b>Definição</b> <a href="area__metodos_8hpp_source.html#l00024">area_metodos.hpp:24</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a1584d41dce862d8ef66d7ecc1eceea75"><div class="ttname"><a href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">jvm::u1</a></div><div class="ttdeci">std::uint8_t u1</div><div class="ttdoc">Inteiro sem sinal de 1 byte (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00023">tipos.hpp:23</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4a38dbdc62adc5a8e838259831897d09"><div class="ttname"><a href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">jvm::u2</a></div><div class="ttdeci">std::uint16_t u2</div><div class="ttdoc">Inteiro sem sinal de 2 bytes, lido em big-endian (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00025">tipos.hpp:25</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4b592dc1f70c0c57f983dfeb6f3160f5"><div class="ttname"><a href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">jvm::u4</a></div><div class="ttdeci">std::uint32_t u4</div><div class="ttdoc">Inteiro sem sinal de 4 bytes, lido em big-endian (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00027">tipos.hpp:27</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a51c621ac595583c7b8e34ea4ab6a2557"><div class="ttname"><a href="namespacejvm.html#a51c621ac595583c7b8e34ea4ab6a2557">jvm::TAM_MAX_CAMINHO</a></div><div class="ttdeci">const std::size_t TAM_MAX_CAMINHO</div><div class="ttdoc">Tamanho máximo do caminho de um arquivo de memória (inclui o &#39;\0&#39;).</div><div class="ttdef"><b>Definição</b> <a href="#l00028">memoria_arquivo.hpp:28</a></div></div>
+<div class="ttc" id="atipos_8hpp_html"><div class="ttname"><a href="tipos_8hpp.html">tipos.hpp</a></div><div class="ttdoc">Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="memoria__arquivo_8hpp.html">memoria_arquivo.hpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<map id="jvm::formatarFloatJava" name="jvm::formatarFloatJava">
+<area shape="rect" id="Node000001" title="Formata um float exatamente como Float.toString() do Java." alt="" coords="5,117,161,144"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="43,117,37,109,42,99,57,93,83,91,111,93,127,102,122,103,110,98,83,96,59,98,45,103,42,108,49,116"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#a7898c371aee2c56147df1f5ee86b6ad2" title="Núcleo comum de formatarFloatJava() e formatarDoubleJava()." alt="" coords="209,117,423,144"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="161,128,196,130,191,131,161,133"/>
+<area shape="poly" id="edge17_Node000002_Node000002" title=" " alt="" coords="276,116,270,109,274,99,290,93,316,91,344,93,360,103,355,102,343,98,316,96,291,98,278,103,275,108,281,118"/>
+<area shape="rect" id="Node000003" href="$namespacejvm.html#a46c9dbc86a77349412ea4d203f85f8c1" title="Acha a representação decimal mais curta que identifica o valor." alt="" coords="482,80,637,107"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="407,114,469,107,464,108,408,119"/>
+<area shape="rect" id="Node000008" href="$namespacejvm.html#af1ab0b6fa305b6af053817fd04924670" title="Escreve mantissa * 10^expoente10 no formato textual do Java." alt="" coords="471,155,648,181"/>
+<area shape="poly" id="edge14_Node000002_Node000008" title=" " alt="" coords="407,142,459,152,453,152,407,147"/>
+<area shape="poly" id="edge10_Node000003_Node000003" title=" " alt="" coords="523,79,517,71,522,62,536,55,560,53,585,56,600,65,595,64,584,61,560,59,537,61,525,65,522,71,528,80"/>
+<area shape="rect" id="Node000004" href="$namespacejvm.html#a20d63da2ded9ea44b7d082eaa4c1176c" title="Arredonda um número positivo para p dígitos significativos." alt="" coords="696,104,849,131"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="637,99,684,107,678,107,637,105"/>
+<area shape="rect" id="Node000007" href="$namespacejvm.html#a41cd69cc29d39f18720ffb5a3f1d2c88" title="Verifica se mantissa * 10^expoente10, relido, reproduz o valor original." alt="" coords="723,29,822,56"/>
+<area shape="poly" id="edge11_Node000003_Node000007" title=" " alt="" coords="618,77,705,59,710,57,620,82"/>
+<area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="743,102,738,95,742,86,754,80,773,77,793,80,805,89,800,88,791,85,772,83,755,85,746,89,744,95,748,105"/>
+<area shape="rect" id="Node000005" href="$namespacejvm.html#aa091d5ad5f2efe73afdc7ddb1bbd69cc" title="Quantidade de dígitos decimais de um número." alt="" coords="897,143,985,169"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="834,129,885,143,879,142,833,134"/>
+<area shape="rect" id="Node000006" href="$namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0" title="Formata um inteiro sem sinal em decimal." alt="" coords="901,43,980,69"/>
+<area shape="poly" id="edge8_Node000004_Node000006" title=" " alt="" coords="811,101,885,76,890,75,812,106"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="912,141,907,134,910,124,922,118,941,116,961,119,973,128,968,127,959,124,941,121,923,123,914,128,912,133,916,143"/>
+<area shape="poly" id="edge9_Node000006_Node000006" title=" " alt="" coords="912,41,907,34,910,24,922,18,941,16,961,19,973,28,968,27,959,24,941,21,923,23,914,28,912,33,916,43"/>
+<area shape="poly" id="edge13_Node000007_Node000006" title=" " alt="" coords="823,44,889,52,883,52,823,49"/>
+<area shape="poly" id="edge12_Node000007_Node000007" title=" " alt="" coords="743,28,738,21,742,11,754,5,773,3,793,5,805,15,800,14,791,10,772,8,755,10,746,15,744,20,748,30"/>
+<area shape="poly" id="edge15_Node000008_Node000005" title=" " alt="" coords="649,163,878,158,883,158,649,168"/>
+<area shape="poly" id="edge16_Node000008_Node000008" title=" " alt="" coords="523,153,517,146,522,136,536,130,560,128,585,131,600,140,595,139,584,136,560,133,537,135,525,140,522,145,528,155"/>
+</map>

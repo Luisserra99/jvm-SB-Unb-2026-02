@@ -1,0 +1,13 @@
+<map id="jvm::ConstantPool" name="jvm::ConstantPool">
+<area shape="rect" id="Node000001" title="Constant pool de um arquivo .class, indexado de 1 a constant_pool_count &#45; 1." alt="" coords="56,393,185,420"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="33,295,208,321"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,335,123,394,118,392,119,339"/>
+<area shape="rect" id="Node000003" href="$structjvm_1_1_cp_info.html" title="Uma entrada do constant pool (cp_info), com os campos de todas as tags." alt="" coords="76,196,165,223"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="122,236,123,295,118,294,119,241"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,97,127,124"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="70,136,84,171,106,195,101,196,80,173,70,142"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="150,97,230,124"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="171,139,132,197,127,194,173,135"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="127,5,253,48"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="191,61,193,98,187,96,189,66"/>
+</map>

@@ -1,0 +1,284 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência do Arquivo include/instr_locais.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('instr__locais_8hpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência do Arquivo instr_locais.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Instruções de variáveis locais: loads, stores, iinc e wide.  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &lt;cstddef&gt;</code><br />
+<code>#include &quot;<a class="el" href="instrucao_8hpp_source.html">instrucao.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="value_8hpp_source.html">value.hpp</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependência de inclusões para instr_locais.hpp:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="instr__locais_8hpp__incl.svg" width="512" height="411"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div><div class="textblock"><div class="dynheader">
+Este grafo mostra quais arquivos estão direta ou indiretamente relacionados com esse arquivo:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="instr__locais_8hpp__dep__incl.svg" width="168" height="112"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="instr__locais_8hpp_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Componentes</h2></td></tr>
+<tr class="memitem:jvm_3A_3AInstrucaoCarregaLocal" id="r_jvm_3A_3AInstrucaoCarregaLocal"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_instrucao_carrega_local.html">jvm::InstrucaoCarregaLocal</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base dos loads com índice <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75" title="Inteiro sem sinal de 1 byte (notação da JVMS).">u1</a> lido do bytecode (iload, lload, fload, dload, aload).  <a href="classjvm_1_1_instrucao_carrega_local.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AInstrucaoCarregaLocalFixa" id="r_jvm_3A_3AInstrucaoCarregaLocalFixa"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_instrucao_carrega_local_fixa.html">jvm::InstrucaoCarregaLocalFixa</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base dos loads com índice fixo no opcode (xload_0 a xload_3).  <a href="classjvm_1_1_instrucao_carrega_local_fixa.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AInstrucaoGuardaLocal" id="r_jvm_3A_3AInstrucaoGuardaLocal"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_instrucao_guarda_local.html">jvm::InstrucaoGuardaLocal</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base dos stores com índice <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75" title="Inteiro sem sinal de 1 byte (notação da JVMS).">u1</a> lido do bytecode (istore, lstore, fstore, dstore, astore).  <a href="classjvm_1_1_instrucao_guarda_local.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AInstrucaoGuardaLocalFixa" id="r_jvm_3A_3AInstrucaoGuardaLocalFixa"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_instrucao_guarda_local_fixa.html">jvm::InstrucaoGuardaLocalFixa</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base dos stores com índice fixo no opcode (xstore_0 a xstore_3).  <a href="classjvm_1_1_instrucao_guarda_local_fixa.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIload" id="r_jvm_3A_3AIload"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_iload.html">jvm::Iload</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">iload (0x15): empilha a variável local[índice] (int).  <a href="classjvm_1_1_iload.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIload0" id="r_jvm_3A_3AIload0"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_iload0.html">jvm::Iload0</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">iload_0 (0x1A): empilha a variável local 0 (int).  <a href="classjvm_1_1_iload0.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIload1" id="r_jvm_3A_3AIload1"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_iload1.html">jvm::Iload1</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">iload_1 (0x1B): empilha a variável local 1 (int).  <a href="classjvm_1_1_iload1.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIload2" id="r_jvm_3A_3AIload2"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_iload2.html">jvm::Iload2</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">iload_2 (0x1C): empilha a variável local 2 (int).  <a href="classjvm_1_1_iload2.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIload3" id="r_jvm_3A_3AIload3"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_iload3.html">jvm::Iload3</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">iload_3 (0x1D): empilha a variável local 3 (int).  <a href="classjvm_1_1_iload3.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALload" id="r_jvm_3A_3ALload"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lload.html">jvm::Lload</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lload (0x16): empilha a variável local[índice] (long).  <a href="classjvm_1_1_lload.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALload0" id="r_jvm_3A_3ALload0"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lload0.html">jvm::Lload0</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lload_0 (0x1E): empilha a variável local 0 (long).  <a href="classjvm_1_1_lload0.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALload1" id="r_jvm_3A_3ALload1"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lload1.html">jvm::Lload1</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lload_1 (0x1F): empilha a variável local 1 (long).  <a href="classjvm_1_1_lload1.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALload2" id="r_jvm_3A_3ALload2"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lload2.html">jvm::Lload2</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lload_2 (0x20): empilha a variável local 2 (long).  <a href="classjvm_1_1_lload2.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALload3" id="r_jvm_3A_3ALload3"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lload3.html">jvm::Lload3</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lload_3 (0x21): empilha a variável local 3 (long).  <a href="classjvm_1_1_lload3.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFload" id="r_jvm_3A_3AFload"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_fload.html">jvm::Fload</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">fload (0x17): empilha a variável local[índice] (float).  <a href="classjvm_1_1_fload.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFload0" id="r_jvm_3A_3AFload0"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_fload0.html">jvm::Fload0</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">fload_0 (0x22): empilha a variável local 0 (float).  <a href="classjvm_1_1_fload0.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFload1" id="r_jvm_3A_3AFload1"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_fload1.html">jvm::Fload1</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">fload_1 (0x23): empilha a variável local 1 (float).  <a href="classjvm_1_1_fload1.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFload2" id="r_jvm_3A_3AFload2"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_fload2.html">jvm::Fload2</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">fload_2 (0x24): empilha a variável local 2 (float).  <a href="classjvm_1_1_fload2.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFload3" id="r_jvm_3A_3AFload3"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_fload3.html">jvm::Fload3</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">fload_3 (0x25): empilha a variável local 3 (float).  <a href="classjvm_1_1_fload3.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADload" id="r_jvm_3A_3ADload"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dload.html">jvm::Dload</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dload (0x18): empilha a variável local[índice] (double).  <a href="classjvm_1_1_dload.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADload0" id="r_jvm_3A_3ADload0"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dload0.html">jvm::Dload0</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dload_0 (0x26): empilha a variável local 0 (double).  <a href="classjvm_1_1_dload0.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADload1" id="r_jvm_3A_3ADload1"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dload1.html">jvm::Dload1</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dload_1 (0x27): empilha a variável local 1 (double).  <a href="classjvm_1_1_dload1.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADload2" id="r_jvm_3A_3ADload2"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dload2.html">jvm::Dload2</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dload_2 (0x28): empilha a variável local 2 (double).  <a href="classjvm_1_1_dload2.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADload3" id="r_jvm_3A_3ADload3"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dload3.html">jvm::Dload3</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dload_3 (0x29): empilha a variável local 3 (double).  <a href="classjvm_1_1_dload3.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AAload" id="r_jvm_3A_3AAload"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_aload.html">jvm::Aload</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">aload (0x19): empilha a variável local[índice] (referência).  <a href="classjvm_1_1_aload.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AAload0" id="r_jvm_3A_3AAload0"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_aload0.html">jvm::Aload0</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">aload_0 (0x2A): empilha a variável local 0 (referência).  <a href="classjvm_1_1_aload0.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AAload1" id="r_jvm_3A_3AAload1"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_aload1.html">jvm::Aload1</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">aload_1 (0x2B): empilha a variável local 1 (referência).  <a href="classjvm_1_1_aload1.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AAload2" id="r_jvm_3A_3AAload2"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_aload2.html">jvm::Aload2</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">aload_2 (0x2C): empilha a variável local 2 (referência).  <a href="classjvm_1_1_aload2.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AAload3" id="r_jvm_3A_3AAload3"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_aload3.html">jvm::Aload3</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">aload_3 (0x2D): empilha a variável local 3 (referência).  <a href="classjvm_1_1_aload3.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIstore" id="r_jvm_3A_3AIstore"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_istore.html">jvm::Istore</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">istore (0x36): desempilha um valor do tipo int e grava em local[índice].  <a href="classjvm_1_1_istore.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIstore0" id="r_jvm_3A_3AIstore0"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_istore0.html">jvm::Istore0</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">istore_0 (0x3B): desempilha um valor do tipo int e grava na local 0.  <a href="classjvm_1_1_istore0.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIstore1" id="r_jvm_3A_3AIstore1"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_istore1.html">jvm::Istore1</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">istore_1 (0x3C): desempilha um valor do tipo int e grava na local 1.  <a href="classjvm_1_1_istore1.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIstore2" id="r_jvm_3A_3AIstore2"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_istore2.html">jvm::Istore2</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">istore_2 (0x3D): desempilha um valor do tipo int e grava na local 2.  <a href="classjvm_1_1_istore2.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIstore3" id="r_jvm_3A_3AIstore3"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_istore3.html">jvm::Istore3</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">istore_3 (0x3E): desempilha um valor do tipo int e grava na local 3.  <a href="classjvm_1_1_istore3.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALstore" id="r_jvm_3A_3ALstore"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lstore.html">jvm::Lstore</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lstore (0x37): desempilha um valor do tipo long e grava em local[índice].  <a href="classjvm_1_1_lstore.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALstore0" id="r_jvm_3A_3ALstore0"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lstore0.html">jvm::Lstore0</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lstore_0 (0x3F): desempilha um valor do tipo long e grava na local 0.  <a href="classjvm_1_1_lstore0.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALstore1" id="r_jvm_3A_3ALstore1"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lstore1.html">jvm::Lstore1</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lstore_1 (0x40): desempilha um valor do tipo long e grava na local 1.  <a href="classjvm_1_1_lstore1.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALstore2" id="r_jvm_3A_3ALstore2"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lstore2.html">jvm::Lstore2</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lstore_2 (0x41): desempilha um valor do tipo long e grava na local 2.  <a href="classjvm_1_1_lstore2.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALstore3" id="r_jvm_3A_3ALstore3"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lstore3.html">jvm::Lstore3</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lstore_3 (0x42): desempilha um valor do tipo long e grava na local 3.  <a href="classjvm_1_1_lstore3.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFstore" id="r_jvm_3A_3AFstore"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_fstore.html">jvm::Fstore</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">fstore (0x38): desempilha um valor do tipo float e grava em local[índice].  <a href="classjvm_1_1_fstore.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFstore0" id="r_jvm_3A_3AFstore0"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_fstore0.html">jvm::Fstore0</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">fstore_0 (0x43): desempilha um valor do tipo float e grava na local 0.  <a href="classjvm_1_1_fstore0.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFstore1" id="r_jvm_3A_3AFstore1"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_fstore1.html">jvm::Fstore1</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">fstore_1 (0x44): desempilha um valor do tipo float e grava na local 1.  <a href="classjvm_1_1_fstore1.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFstore2" id="r_jvm_3A_3AFstore2"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_fstore2.html">jvm::Fstore2</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">fstore_2 (0x45): desempilha um valor do tipo float e grava na local 2.  <a href="classjvm_1_1_fstore2.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFstore3" id="r_jvm_3A_3AFstore3"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_fstore3.html">jvm::Fstore3</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">fstore_3 (0x46): desempilha um valor do tipo float e grava na local 3.  <a href="classjvm_1_1_fstore3.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADstore" id="r_jvm_3A_3ADstore"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dstore.html">jvm::Dstore</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dstore (0x39): desempilha um valor do tipo double e grava em local[índice].  <a href="classjvm_1_1_dstore.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADstore0" id="r_jvm_3A_3ADstore0"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dstore0.html">jvm::Dstore0</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dstore_0 (0x47): desempilha um valor do tipo double e grava na local 0.  <a href="classjvm_1_1_dstore0.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADstore1" id="r_jvm_3A_3ADstore1"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dstore1.html">jvm::Dstore1</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dstore_1 (0x48): desempilha um valor do tipo double e grava na local 1.  <a href="classjvm_1_1_dstore1.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADstore2" id="r_jvm_3A_3ADstore2"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dstore2.html">jvm::Dstore2</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dstore_2 (0x49): desempilha um valor do tipo double e grava na local 2.  <a href="classjvm_1_1_dstore2.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADstore3" id="r_jvm_3A_3ADstore3"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dstore3.html">jvm::Dstore3</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dstore_3 (0x4A): desempilha um valor do tipo double e grava na local 3.  <a href="classjvm_1_1_dstore3.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AAstore" id="r_jvm_3A_3AAstore"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_astore.html">jvm::Astore</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">astore (0x3A): desempilha um valor do tipo referência e grava em local[índice].  <a href="classjvm_1_1_astore.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AAstore0" id="r_jvm_3A_3AAstore0"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_astore0.html">jvm::Astore0</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">astore_0 (0x4B): desempilha um valor do tipo referência e grava na local 0.  <a href="classjvm_1_1_astore0.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AAstore1" id="r_jvm_3A_3AAstore1"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_astore1.html">jvm::Astore1</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">astore_1 (0x4C): desempilha um valor do tipo referência e grava na local 1.  <a href="classjvm_1_1_astore1.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AAstore2" id="r_jvm_3A_3AAstore2"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_astore2.html">jvm::Astore2</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">astore_2 (0x4D): desempilha um valor do tipo referência e grava na local 2.  <a href="classjvm_1_1_astore2.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AAstore3" id="r_jvm_3A_3AAstore3"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_astore3.html">jvm::Astore3</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">astore_3 (0x4E): desempilha um valor do tipo referência e grava na local 3.  <a href="classjvm_1_1_astore3.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIinc" id="r_jvm_3A_3AIinc"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_iinc.html">jvm::Iinc</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">iinc (0x84): soma uma constante com sinal a uma local int.  <a href="classjvm_1_1_iinc.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AWide" id="r_jvm_3A_3AWide"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_wide.html">jvm::Wide</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">wide (0xC4): executa a instrução seguinte com índice de local de 16 bits.  <a href="classjvm_1_1_wide.html#details">Mais...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:jvm" id="r_jvm"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html">jvm</a></td></tr>
+<tr class="memdesc:namespacejvm"><td class="mdescLeft">&#160;</td><td class="mdescRight">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador). <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Instruções de variáveis locais: loads, stores, iinc e wide. </p>
+<p>Família "variáveis locais" (ver a tabela em <a class="el" href="instrucao_8hpp.html" title="Classe base das instruções e tabela de despacho por opcode.">instrucao.hpp</a>):</p><ul>
+<li>loads com índice u1 (iload, lload, fload, dload, aload: 0x15-0x19) e implícitos (xload_0..xload_3: 0x1A-0x2D);</li>
+<li>stores com índice u1 (istore, lstore, fstore, dstore, astore: 0x36-0x3A) e implícitos (xstore_0..xstore_3: 0x3B-0x4E);</li>
+<li>iinc (0x84) e o prefixo wide (0xC4), que estende o índice para u2 (e a constante do iinc para s2).</li>
+</ul>
+<p>Cada opcode é uma classe concreta. O código comum fica em quatro classes-base: InstrucaoCarregaLocal / InstrucaoCarregaLocalFixa (loads com índice lido do bytecode ou fixo no opcode) e InstrucaoGuardaLocal / InstrucaoGuardaLocalFixa (stores). As classes concretas só escolhem o opcode, o mnemônico, o tipo esperado e, nas formas implícitas, o índice. A forma wide reaproveita as mesmas funções auxiliares (<a class="el" href="instr__locais_8cpp.html" title="Implementação das instruções de variáveis locais (loads, stores, iinc e wide) e de registrarLocais().">instr_locais.cpp</a>).</p>
+<p>Os tipos são conferidos em tempo de execução: carregar uma local de tipo diferente do esperado pelo opcode (por exemplo iload de uma local float) ou desempilhar um valor do tipo errado num store lança ErroExecucao (bytecode inconsistente). Long e double ocupam duas locais (n e n + 1), como em JVMS 2.6.1; isso é tratado por Frame::storeLocal/loadLocal. </p>
+
+<p class="definition">Definição no arquivo <a class="el" href="instr__locais_8hpp_source.html">instr_locais.hpp</a>.</p>
+</div></div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="instr__locais_8hpp.html">instr_locais.hpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

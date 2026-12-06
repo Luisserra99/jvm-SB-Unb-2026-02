@@ -1,0 +1,8 @@
+<map id="jvm::ClassFormatError::ClassFormatError" name="jvm::ClassFormatError::ClassFormatError">
+<area shape="rect" id="Node000001" title="Cria o erro de formato." alt="" coords="5,51,159,93"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#a002e264b2c7c2fbdfc0c149a36a76780" title="Monta a mensagem completa de um erro de formato." alt="" coords="207,29,409,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="158,59,194,57,189,59,159,65"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_class_format_error.html#ab108864d892c7f6edb04917baa6b0099" title="Devolve o offset onde o erro foi detectado." alt="" coords="231,80,384,123"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="159,79,218,89,213,90,159,85"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="269,28,263,21,268,11,283,5,308,3,335,5,350,14,345,14,333,10,308,8,284,10,271,15,268,20,275,30"/>
+</map>

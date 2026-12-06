@@ -1,0 +1,9 @@
+<map id="jvm::nomeClasseExato" name="jvm::nomeClasseExato">
+<area shape="rect" id="Node000001" title="Nome exato (texto Utf8) de um CONSTANT_Class." alt="" coords="5,29,163,56"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="50,29,45,21,49,11,62,5,84,3,107,5,121,14,116,14,106,10,84,8,64,10,53,15,50,20,56,29"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_constant_pool.html#a2ed3cbc0310135bd80a249b9b33ae046" title="Entrada com índice válido e utilizável." alt="" coords="396,21,533,64"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="163,37,211,36,348,36,383,39,378,40,348,41,211,41,164,42"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_constant_pool.html#adbb9c0e092ba6059fd1508205d192e4a" title="Texto (UTF&#45;8 padrão, sem escapes) de um CONSTANT_Utf8." alt="" coords="211,51,348,93"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="163,52,198,59,193,60,163,57"/>
+<area shape="poly" id="edge4_Node000003_Node000002" title=" " alt="" coords="348,59,378,56,383,56,349,64"/>
+</map>

@@ -1,0 +1,14 @@
+<map id="include/opcodes.hpp" name="include/opcodes.hpp">
+<area shape="rect" id="Node000001" title="Tabela única dos 256 opcodes da JVM: mnemônico e formato dos operandos." alt="" coords="9,5,150,32"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,155,66,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="78,33,46,140,41,139,73,32"/>
+<area shape="rect" id="Node000003" href="$tipos_8hpp.html" title="Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto." alt="" coords="85,80,159,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="88,30,110,66,105,67,86,35"/>
+<area shape="poly" id="edge4_Node000003_Node000002" title=" " alt="" coords="110,106,64,147,60,143,105,108"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="90,155,154,181"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="124,105,125,140,120,138,120,109"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="179,155,257,181"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="140,105,192,145,187,145,138,110"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="281,155,334,181"/>
+<area shape="poly" id="edge6_Node000003_Node000006" title=" " alt="" coords="155,105,269,150,264,152,154,110"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="jvm::Frame::referenceBelow" name="jvm::Frame::referenceBelow">
+<area shape="rect" id="Node000001" title="Lê a referência que está slotsAcima slots abaixo do topo, sem desempilhar." alt="" coords="389,47,574,73"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_interpretador.html#a3fdeed1423d8560afb4e723193c6e6e2" title="invokevirtual, invokespecial, invokestatic e invokeinterface." alt="" coords="218,39,341,81"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="371,60,342,63,341,57,376,60"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao_invocacao.html#a9f3608ed482bf3efabcc92b1e2f0e0f7" title="Lê o índice do Methodref e delega a invocação ao núcleo." alt="" coords="5,5,170,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="199,47,170,44,170,38,205,46"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_invokeinterface.html#a9027e92a04bb4fa0103ff2253f41dad3" title="Lê os três operandos e delega a invocação ao núcleo." alt="" coords="18,72,157,115"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="200,74,158,84,157,79,205,73"/>
+</map>

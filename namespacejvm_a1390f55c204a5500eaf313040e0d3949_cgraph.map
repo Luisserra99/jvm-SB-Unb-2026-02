@@ -1,0 +1,26 @@
+<map id="jvm::decodificarInstrucao" name="jvm::decodificarInstrucao">
+<area shape="rect" id="Node000001" title="Decodifica a instrução que começa em pc." alt="" coords="5,213,173,240"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="51,214,45,205,49,195,65,189,89,187,115,189,131,197,126,199,114,194,89,192,66,194,53,199,50,204,56,212"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#a9a62c100cd97b38ccd6bbe280e615535" title="Decodifica tableswitch ou lookupswitch." alt="" coords="234,29,388,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="96,211,143,146,178,107,219,72,245,60,241,64,222,77,182,111,147,149,101,214"/>
+<area shape="rect" id="Node000003" href="$namespacejvm.html#a7c8c03dc74e38dccfb8a955a1e52d0d3" title="Lê um s4 big&#45;endian de uma posição já validada." alt="" coords="450,55,550,81"/>
+<area shape="poly" id="edge13_Node000001_Node000003" title=" " alt="" coords="100,211,149,164,183,138,220,116,274,96,330,82,436,69,431,72,331,87,275,101,222,121,186,142,153,168,105,214"/>
+<area shape="rect" id="Node000004" href="$namespacejvm.html#a8ac84305484e0e79713b964473599ce5" title="Consulta a tabela de opcodes." alt="" coords="253,155,369,181"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="141,210,245,184,241,188,144,215"/>
+<area shape="rect" id="Node000005" href="$structjvm_1_1_instrucao_decodificada.html#a92439fb72b02efd4886f8fe4bf0de2eb" title="Cria uma instrução zerada." alt="" coords="221,205,401,248"/>
+<area shape="poly" id="edge8_Node000001_Node000005" title=" " alt="" coords="172,224,208,225,203,228,174,229"/>
+<area shape="rect" id="Node000006" href="$namespacejvm.html#ad7fc8e1febe4c937ff9194de84df2bc6" title="Lê um s2 (u2 em complemento de 2) de uma posição já validada." alt="" coords="261,296,361,323"/>
+<area shape="poly" id="edge9_Node000001_Node000006" title=" " alt="" coords="127,238,261,289,256,292,127,243"/>
+<area shape="rect" id="Node000007" href="$namespacejvm.html#a03acb51bfc29258a43056eefe59b0675" title="Lê um u2 big&#45;endian de uma posição já validada." alt="" coords="449,321,550,348"/>
+<area shape="poly" id="edge14_Node000001_Node000007" title=" " alt="" coords="101,238,150,288,184,313,222,332,275,346,331,350,385,349,436,346,431,347,386,354,331,356,275,351,220,337,181,318,147,292,101,243"/>
+<area shape="rect" id="Node000008" href="$namespacejvm.html#a2dc1813256547d1cf58a9fc9e17e874a" title="Diz se um opcode pode vir depois do prefixo wide." alt="" coords="230,421,392,448"/>
+<area shape="poly" id="edge15_Node000001_Node000008" title=" " alt="" coords="101,238,151,302,185,340,222,377,273,413,268,413,219,381,181,344,146,305,99,243"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="278,29,273,21,277,11,290,5,311,3,333,5,347,13,342,15,332,10,311,8,291,10,281,15,278,20,283,29"/>
+<area shape="poly" id="edge4_Node000002_Node000003" title=" " alt="" coords="387,50,437,58,432,60,389,56"/>
+<area shape="poly" id="edge5_Node000003_Node000003" title=" " alt="" coords="467,54,462,46,466,36,479,30,500,28,522,31,536,39,530,40,521,36,500,33,480,35,469,40,467,45,472,55"/>
+<area shape="poly" id="edge7_Node000004_Node000004" title=" " alt="" coords="278,154,273,146,277,136,290,130,311,128,333,131,347,139,342,140,332,136,311,133,291,135,281,140,278,145,283,154"/>
+<area shape="poly" id="edge10_Node000006_Node000006" title=" " alt="" coords="278,295,273,287,277,278,290,271,311,269,333,272,347,281,342,281,332,277,311,275,291,277,281,281,278,287,283,296"/>
+<area shape="poly" id="edge11_Node000006_Node000007" title=" " alt="" coords="361,313,436,325,431,326,362,319"/>
+<area shape="poly" id="edge12_Node000007_Node000007" title=" " alt="" coords="467,320,462,313,466,303,479,297,500,295,522,297,536,306,530,306,521,302,500,300,480,302,469,307,467,312,472,322"/>
+<area shape="poly" id="edge16_Node000008_Node000008" title=" " alt="" coords="278,420,273,413,277,403,290,397,311,395,333,397,347,407,342,406,332,402,311,400,291,402,281,407,278,412,283,422"/>
+</map>

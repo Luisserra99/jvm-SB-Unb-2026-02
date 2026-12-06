@@ -1,0 +1,26 @@
+var structjvm_1_1_attribute_info =
+[
+    [ "AttributeInfo", "structjvm_1_1_attribute_info.html#a3b30c1102a9206d4a4b31afee183987f", null ],
+    [ "attributeNameIndex", "structjvm_1_1_attribute_info.html#af72ed403f5c1c3f070b48827b8ab1bf0", null ],
+    [ "attributeLength", "structjvm_1_1_attribute_info.html#a64e4de6a24d6903e69a76f94772bfbd5", null ],
+    [ "offset", "structjvm_1_1_attribute_info.html#a41297f087fde4147cb13b9b2d75b12e8", null ],
+    [ "nome", "structjvm_1_1_attribute_info.html#a6079ccdf878b4d671eb7e60d4e92f492", null ],
+    [ "tipo", "structjvm_1_1_attribute_info.html#ae3f2d343f3044c245f28a21970cd6040", null ],
+    [ "info", "structjvm_1_1_attribute_info.html#a5b8c22f42a2b57506b5cfd2c75acdd05", null ],
+    [ "malformado", "structjvm_1_1_attribute_info.html#a9ab70d5eff3df8b87eea56e194627129", null ],
+    [ "erro", "structjvm_1_1_attribute_info.html#afb4f6a0a3e78d9905b0c4c237670aa92", null ],
+    [ "constantValueIndex", "structjvm_1_1_attribute_info.html#a4520eecfeb4798b673ff43e119ecf49d", null ],
+    [ "code", "structjvm_1_1_attribute_info.html#aba32d3d499c57649961714b80dd74285", null ],
+    [ "exceptionIndexTable", "structjvm_1_1_attribute_info.html#a182289916adf6a9c6e6aeb9ece584b9b", null ],
+    [ "classes", "structjvm_1_1_attribute_info.html#a696c89d11d743527e72d32943380b4c8", null ],
+    [ "classIndex", "structjvm_1_1_attribute_info.html#afb998ad7469e4318708ad05b0421b78e", null ],
+    [ "methodIndex", "structjvm_1_1_attribute_info.html#a4ebc2f1cbb9f80799fb2eb25e8ca3c56", null ],
+    [ "signatureIndex", "structjvm_1_1_attribute_info.html#a85121b6901acdfe437a1263e6a8a7f96", null ],
+    [ "sourceFileIndex", "structjvm_1_1_attribute_info.html#ae4732301e4bfd60f4efca0b9604c7a04", null ],
+    [ "debugExtension", "structjvm_1_1_attribute_info.html#a0880d115ce5a2af39f11c5ea4be0c6c9", null ],
+    [ "lineNumberTable", "structjvm_1_1_attribute_info.html#a38000e3c3f6e01984b070c3d6cf32f7f", null ],
+    [ "localVariableTable", "structjvm_1_1_attribute_info.html#a9e633344b11fea62bff3b1c9fc4e1339", null ],
+    [ "entries", "structjvm_1_1_attribute_info.html#aeec23c5df0b2f096f1b4fd23282aeeca", null ],
+    [ "bootstrapMethods", "structjvm_1_1_attribute_info.html#acb8282ad69bcaa9eb2f1461e91a0399a", null ],
+    [ "parameters", "structjvm_1_1_attribute_info.html#a0abec0ddd6cfa2c4d234c96de03fc99d", null ]
+];

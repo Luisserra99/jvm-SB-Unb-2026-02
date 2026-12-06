@@ -1,0 +1,23 @@
+<map id="terminaCom" name="terminaCom">
+<area shape="rect" id="Node000001" title="Diz se um texto termina com um sufixo." alt="" coords="631,67,724,93"/>
+<area shape="poly" id="edge14_Node000001_Node000001" title=" " alt="" coords="703,51,695,48,678,45,662,47,653,52,651,57,655,67,650,65,646,58,649,48,660,42,678,40,697,43,708,52"/>
+<area shape="rect" id="Node000002" href="$main_8cpp.html#a532af4bad191338953e75a7cb0bef681" title="Converte um nome de classe (&quot;pacote.Classe&quot;) em caminho relativo (&quot;pacote/Classe.class&quot;)." alt="" coords="459,29,583,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="614,65,580,59,580,54,619,66"/>
+<area shape="rect" id="Node000006" href="$main_8cpp.html#aa363751c144e068631e3451559ad70fb" title="Separa um caminho de .class em diretório (classpath) e nome da classe." alt="" coords="469,104,574,131"/>
+<area shape="poly" id="edge9_Node000001_Node000006" title=" " alt="" coords="619,94,575,107,574,102,614,95"/>
+<area shape="poly" id="edge8_Node000002_Node000002" title=" " alt="" coords="546,14,538,10,521,8,505,10,497,15,495,20,499,30,494,28,489,21,493,11,504,5,521,3,540,5,551,15"/>
+<area shape="rect" id="Node000003" href="$main_8cpp.html#a6deeaa1cccfca65f295ec60d8b26442a" title="Monta o caminho do arquivo a ler a partir do alvo e do classpath." alt="" coords="298,29,411,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="441,43,412,45,411,40,446,42"/>
+<area shape="poly" id="edge7_Node000003_Node000003" title=" " alt="" coords="381,14,373,10,354,8,337,10,328,15,326,20,330,30,325,28,320,21,324,11,336,5,354,3,375,5,387,14"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html#a1799708d860d63ab1fee5c6a308387c7" title="Executa o leitor&#45;exibidor." alt="" coords="118,29,237,56"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="280,43,237,45,237,40,285,42"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="200,14,193,10,178,8,163,10,155,14,153,20,157,29,152,28,148,21,151,11,161,5,178,3,195,5,206,14"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title="Função principal." alt="" coords="8,67,57,93"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="107,62,59,76,57,71,111,58"/>
+<area shape="poly" id="edge6_Node000005_Node000005" title=" " alt="" coords="56,52,48,48,33,45,18,47,10,52,8,58,12,66,7,67,3,58,6,48,16,42,33,40,50,43,61,51"/>
+<area shape="poly" id="edge13_Node000006_Node000006" title=" " alt="" coords="546,88,538,85,521,83,505,85,497,89,495,95,499,105,494,102,489,95,493,86,504,80,521,77,540,80,551,89"/>
+<area shape="rect" id="Node000007" href="$main_8cpp.html#ab7d7f5bad824d9f23b41c987aef2520e" title="Executa o interpretador." alt="" coords="105,104,250,131"/>
+<area shape="poly" id="edge10_Node000006_Node000007" title=" " alt="" coords="450,118,250,120,250,115,456,117"/>
+<area shape="poly" id="edge12_Node000007_Node000005" title=" " alt="" coords="107,101,58,89,58,84,111,98"/>
+<area shape="poly" id="edge11_Node000007_Node000007" title=" " alt="" coords="201,88,193,85,178,83,163,85,155,89,153,95,157,105,152,102,148,95,151,86,161,80,178,77,195,80,206,89"/>
+</map>

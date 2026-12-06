@@ -1,0 +1,9 @@
+<map id="jvm::DesvioRefCmp" name="jvm::DesvioRefCmp">
+<area shape="rect" id="Node000001" title="Base dos desvios que comparam duas referências (if_acmpeq, if_acmpne)." alt="" coords="54,80,194,107"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_if_acmpeq.html" title="if_acmpeq (0xA5): desvia se value1 e value2 são a mesma referência." alt="" coords="5,155,112,181"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="105,118,72,156,68,152,100,119"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_if_acmpne.html" title="if_acmpne (0xA6): desvia se value1 e value2 são referências diferentes." alt="" coords="136,155,242,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="146,116,181,154,175,154,144,121"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="72,5,176,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,46,126,80,121,79,123,50"/>
+</map>

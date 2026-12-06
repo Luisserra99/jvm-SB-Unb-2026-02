@@ -1,0 +1,7 @@
+<map id="jvm::InstrucaoConstanteLong::InstrucaoConstanteLong" name="jvm::InstrucaoConstanteLong::InstrucaoConstanteLong">
+<area shape="rect" id="Node000001" title="Cria a instrução." alt="" coords="204,23,396,65"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_lconst0.html#a952cf08e67169e1e72212d2c98fc12d1" title="Cria a instrução lconst_0." alt="" coords="5,5,156,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="186,32,156,30,156,25,191,31"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_lconst1.html#a44d07a7959982d9c9977fc0b788702e3" title="Cria a instrução lconst_1." alt="" coords="5,56,156,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="186,57,156,63,156,58,191,57"/>
+</map>

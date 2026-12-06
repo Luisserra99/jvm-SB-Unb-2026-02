@@ -1,0 +1,9 @@
+<map id="jvm::Ldc::Ldc" name="jvm::Ldc::Ldc">
+<area shape="rect" id="Node000001" title="Cria a instrução ldc." alt="" coords="5,31,106,57"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1" title="Cria a instrução." alt="" coords="154,31,320,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,41,141,43,135,45,106,47"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="368,5,547,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="320,32,355,30,350,31,321,37"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="380,56,535,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="321,51,367,59,362,59,321,56"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="jvm::Fconst1" name="jvm::Fconst1">
+<area shape="rect" id="Node000001" title="fconst_1 (0x0C): empilha o float 1.0." alt="" coords="53,155,151,181"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao_constante_float.html" title="Base das instruções fconst_&lt;f&gt;: empilha um float fixo." alt="" coords="5,80,199,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,121,104,155,100,153,100,124"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="50,5,154,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="103,45,105,80,99,79,101,50"/>
+</map>

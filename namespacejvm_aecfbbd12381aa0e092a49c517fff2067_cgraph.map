@@ -1,0 +1,7 @@
+<map id="jvm::hex" name="jvm::hex">
+<area shape="rect" id="Node000001" title="Formata um número em hexadecimal maiúsculo com prefixo &quot;0x&quot;." alt="" coords="5,29,77,56"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="18,29,14,21,17,11,26,5,41,3,57,5,66,14,61,14,55,10,41,8,28,10,21,14,20,20,23,29"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#aa091d5ad5f2efe73afdc7ddb1bbd69cc" title="Quantidade de dígitos decimais de um número." alt="" coords="125,29,213,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="77,40,112,42,107,43,77,45"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="146,28,142,21,145,11,154,5,169,3,185,5,194,15,189,14,183,10,169,8,156,10,149,14,148,20,151,30"/>
+</map>

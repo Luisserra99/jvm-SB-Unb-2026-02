@@ -1,0 +1,29 @@
+<map id="jvm::desmontarCodigo" name="jvm::desmontarCodigo">
+<area shape="rect" id="Node000001" title="Desmonta um code[] inteiro." alt="" coords="5,213,158,240"/>
+<area shape="poly" id="edge18_Node000001_Node000001" title=" " alt="" coords="46,214,40,205,44,195,58,189,82,187,106,189,121,197,116,199,105,194,81,192,60,194,48,199,45,204,51,212"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#a1390f55c204a5500eaf313040e0d3949" title="Decodifica a instrução que começa em pc." alt="" coords="206,213,373,240"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,224,192,225,188,228,159,229"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="254,213,248,205,252,195,266,189,289,187,314,189,329,198,323,198,313,194,289,192,268,194,256,199,253,204,259,213"/>
+<area shape="rect" id="Node000003" href="$namespacejvm.html#a9a62c100cd97b38ccd6bbe280e615535" title="Decodifica tableswitch ou lookupswitch." alt="" coords="434,29,588,56"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="297,211,344,146,379,107,419,72,445,61,441,64,423,77,382,111,348,149,301,215"/>
+<area shape="rect" id="Node000004" href="$namespacejvm.html#a7c8c03dc74e38dccfb8a955a1e52d0d3" title="Lê um s4 big&#45;endian de uma posição já validada." alt="" coords="650,55,750,81"/>
+<area shape="poly" id="edge14_Node000002_Node000004" title=" " alt="" coords="301,211,349,164,383,138,420,116,474,96,531,82,636,69,632,72,532,87,476,101,422,121,386,142,353,168,305,215"/>
+<area shape="rect" id="Node000005" href="$namespacejvm.html#a8ac84305484e0e79713b964473599ce5" title="Consulta a tabela de opcodes." alt="" coords="453,155,569,181"/>
+<area shape="poly" id="edge7_Node000002_Node000005" title=" " alt="" coords="342,210,446,184,441,187,344,215"/>
+<area shape="rect" id="Node000006" href="$structjvm_1_1_instrucao_decodificada.html#a92439fb72b02efd4886f8fe4bf0de2eb" title="Cria uma instrução zerada." alt="" coords="421,205,601,248"/>
+<area shape="poly" id="edge9_Node000002_Node000006" title=" " alt="" coords="373,224,408,226,403,227,374,229"/>
+<area shape="rect" id="Node000007" href="$namespacejvm.html#ad7fc8e1febe4c937ff9194de84df2bc6" title="Lê um s2 (u2 em complemento de 2) de uma posição já validada." alt="" coords="461,296,561,323"/>
+<area shape="poly" id="edge10_Node000002_Node000007" title=" " alt="" coords="328,238,461,289,456,291,327,243"/>
+<area shape="rect" id="Node000008" href="$namespacejvm.html#a03acb51bfc29258a43056eefe59b0675" title="Lê um u2 big&#45;endian de uma posição já validada." alt="" coords="649,321,751,348"/>
+<area shape="poly" id="edge15_Node000002_Node000008" title=" " alt="" coords="302,238,351,288,384,313,422,332,476,346,532,350,586,349,636,346,631,347,586,354,532,356,475,351,420,337,381,318,347,292,301,243"/>
+<area shape="rect" id="Node000009" href="$namespacejvm.html#a2dc1813256547d1cf58a9fc9e17e874a" title="Diz se um opcode pode vir depois do prefixo wide." alt="" coords="430,421,592,448"/>
+<area shape="poly" id="edge16_Node000002_Node000009" title=" " alt="" coords="301,238,351,302,385,340,423,377,473,414,468,413,419,381,381,344,347,305,299,243"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="479,29,473,21,477,11,490,5,511,3,534,5,547,14,542,14,532,10,511,8,492,10,481,15,478,20,484,29"/>
+<area shape="poly" id="edge5_Node000003_Node000004" title=" " alt="" coords="588,50,637,59,632,60,589,56"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="667,54,662,46,666,36,679,30,700,28,723,31,736,39,731,39,721,36,700,33,680,35,670,40,667,45,673,55"/>
+<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="479,154,473,146,477,136,490,130,511,128,534,131,547,139,542,139,532,136,511,133,492,135,481,140,478,145,484,155"/>
+<area shape="poly" id="edge11_Node000007_Node000007" title=" " alt="" coords="479,295,473,287,477,278,490,271,511,269,534,272,547,281,542,281,532,277,511,275,492,277,481,281,478,287,484,296"/>
+<area shape="poly" id="edge12_Node000007_Node000008" title=" " alt="" coords="562,313,637,326,631,326,562,319"/>
+<area shape="poly" id="edge13_Node000008_Node000008" title=" " alt="" coords="668,320,662,313,666,303,679,297,700,295,723,297,736,306,731,306,721,302,700,300,680,302,670,307,667,312,672,322"/>
+<area shape="poly" id="edge17_Node000009_Node000009" title=" " alt="" coords="479,420,473,413,477,403,490,397,511,395,534,397,547,407,542,406,532,402,511,400,492,402,481,407,478,412,484,422"/>
+</map>

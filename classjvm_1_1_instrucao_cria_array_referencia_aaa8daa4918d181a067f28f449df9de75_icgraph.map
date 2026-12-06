@@ -1,0 +1,7 @@
+<map id="jvm::InstrucaoCriaArrayReferencia::resolverDescritorArray" name="jvm::InstrucaoCriaArrayReferencia::resolverDescritorArray">
+<area shape="rect" id="Node000001" title="Interpreta um nome de classe de array (&quot;[I&quot;, &quot;[[Ljava/lang/String;&quot;)." alt="" coords="224,27,446,69"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_anewarray.html#a27cf10f08b4457637fc8f39b6cca8f24" title="Cria o array." alt="" coords="5,5,176,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="205,33,176,32,176,26,211,32"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_multianewarray.html#acedfdd13cd945c94b8589985afb5e2d7" title="Cria o array e, recursivamente, os sub&#45;arrays das dimensões pedidas." alt="" coords="21,56,160,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="205,64,160,72,160,66,211,63"/>
+</map>

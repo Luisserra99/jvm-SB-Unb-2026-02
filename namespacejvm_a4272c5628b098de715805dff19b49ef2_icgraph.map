@@ -1,0 +1,8 @@
+<map id="jvm::buscarMembro" name="jvm::buscarMembro">
+<area shape="rect" id="Node000001" title="Procura um membro (campo ou método) pelo nome e descritor exatos." alt="" coords="249,31,385,57"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="352,15,341,12,317,9,294,11,282,16,279,21,285,31,280,29,274,22,279,12,293,6,317,4,342,7,357,16"/>
+<area shape="rect" id="Node000002" href="$structjvm_1_1_class_file.html#a6b70626a3669744b2529c3c9c7ad9f23" title="Procura um campo pelo nome e pelo descritor." alt="" coords="6,5,200,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="230,34,201,33,201,28,236,34"/>
+<area shape="rect" id="Node000003" href="$structjvm_1_1_class_file.html#affaa30cefda5693f150aa1cc1649850f" title="Procura um método pelo nome e pelo descritor." alt="" coords="5,56,201,83"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="230,54,201,60,201,55,236,54"/>
+</map>

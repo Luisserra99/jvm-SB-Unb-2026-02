@@ -1,0 +1,194 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência do Arquivo src/instr_aritmetica.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('instr__aritmetica_8cpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência do Arquivo instr_aritmetica.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Implementação das instruções aritméticas e lógicas (opcodes 0x60 a 0x83).  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &quot;<a class="el" href="instr__aritmetica_8hpp_source.html">instr_aritmetica.hpp</a>&quot;</code><br />
+<code>#include &lt;cmath&gt;</code><br />
+<code>#include &lt;cstdint&gt;</code><br />
+<code>#include &lt;cstring&gt;</code><br />
+<code>#include &quot;<a class="el" href="frame_8hpp_source.html">frame.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="interpretador_8hpp_source.html">interpretador.hpp</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependência de inclusões para instr_aritmetica.cpp:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="instr__aritmetica_8cpp__incl.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+</div>
+<p><a href="instr__aritmetica_8cpp_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:jvm" id="r_jvm"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html">jvm</a></td></tr>
+<tr class="memdesc:namespacejvm"><td class="mdescLeft">&#160;</td><td class="mdescRight">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador). <br /></td></tr>
+<tr class="memitem:jvm_3A_3Aanonymous_5Fnamespace_7Binstr_5Faritmetica_2Ecpp_7D" id="r_jvm_3A_3Aanonymous_5Fnamespace_7Binstr_5Faritmetica_2Ecpp_7D"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03.html">jvm::anonymous_namespace{instr_aritmetica.cpp}</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:a62bb59fe1e65aeddf0501e0ebc1ad950" id="r_a62bb59fe1e65aeddf0501e0ebc1ad950"><td class="memItemLeft">std::int32_t&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03.html#a62bb59fe1e65aeddf0501e0ebc1ad950">jvm::anonymous_namespace{instr_aritmetica.cpp}::paraInt</a> (std::uint32_t bits)</td></tr>
+<tr class="memdesc:a62bb59fe1e65aeddf0501e0ebc1ad950"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reinterpreta 32 bits sem sinal como int32_t (complemento de 2).  <br /></td></tr>
+<tr class="memitem:af781b80c9896fd7c84f07f709f053536" id="r_af781b80c9896fd7c84f07f709f053536"><td class="memItemLeft">std::int64_t&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03.html#af781b80c9896fd7c84f07f709f053536">jvm::anonymous_namespace{instr_aritmetica.cpp}::paraLong</a> (std::uint64_t bits)</td></tr>
+<tr class="memdesc:af781b80c9896fd7c84f07f709f053536"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reinterpreta 64 bits sem sinal como int64_t (complemento de 2).  <br /></td></tr>
+<tr class="memitem:aa09339155c756a40daf38ebe87fe7b66" id="r_aa09339155c756a40daf38ebe87fe7b66"><td class="memItemLeft">std::uint32_t&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03.html#aa09339155c756a40daf38ebe87fe7b66">jvm::anonymous_namespace{instr_aritmetica.cpp}::bitsInt</a> (std::int32_t v)</td></tr>
+<tr class="memdesc:aa09339155c756a40daf38ebe87fe7b66"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bits de um int32_t como uint32_t.  <br /></td></tr>
+<tr class="memitem:a020d67f4b97e40001517464905595ebe" id="r_a020d67f4b97e40001517464905595ebe"><td class="memItemLeft">std::uint64_t&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03.html#a020d67f4b97e40001517464905595ebe">jvm::anonymous_namespace{instr_aritmetica.cpp}::bitsLong</a> (std::int64_t v)</td></tr>
+<tr class="memdesc:a020d67f4b97e40001517464905595ebe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bits de um int64_t como uint64_t.  <br /></td></tr>
+<tr class="memitem:a4b0a059e6c92314ff13b1307b726ef55" id="r_a4b0a059e6c92314ff13b1307b726ef55"><td class="memItemLeft">std::int32_t&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03.html#a4b0a059e6c92314ff13b1307b726ef55">jvm::anonymous_namespace{instr_aritmetica.cpp}::shiftAritmeticoInt</a> (std::int32_t x, unsigned s)</td></tr>
+<tr class="memdesc:a4b0a059e6c92314ff13b1307b726ef55"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deslocamento aritmético à direita de 32 bits (&gt;&gt; do Java).  <br /></td></tr>
+<tr class="memitem:a0d5d31948ee3e109cfb729c23518d0be" id="r_a0d5d31948ee3e109cfb729c23518d0be"><td class="memItemLeft">std::int64_t&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03.html#a0d5d31948ee3e109cfb729c23518d0be">jvm::anonymous_namespace{instr_aritmetica.cpp}::shiftAritmeticoLong</a> (std::int64_t x, unsigned s)</td></tr>
+<tr class="memdesc:a0d5d31948ee3e109cfb729c23518d0be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deslocamento aritmético à direita de 64 bits (&gt;&gt; do Java para long).  <br /></td></tr>
+<tr class="memitem:a774cf5506dd054d06c6f4255eaf2f739" id="r_a774cf5506dd054d06c6f4255eaf2f739"><td class="memItemLeft">unsigned&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03.html#a774cf5506dd054d06c6f4255eaf2f739">jvm::anonymous_namespace{instr_aritmetica.cpp}::quantidadeInt</a> (std::int32_t v)</td></tr>
+<tr class="memdesc:a774cf5506dd054d06c6f4255eaf2f739"><td class="mdescLeft">&#160;</td><td class="mdescRight">Quantidade de deslocamento de int (5 bits baixos de value2).  <br /></td></tr>
+<tr class="memitem:a12c492147eef3994320f0653cf6a56e8" id="r_a12c492147eef3994320f0653cf6a56e8"><td class="memItemLeft">unsigned&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03.html#a12c492147eef3994320f0653cf6a56e8">jvm::anonymous_namespace{instr_aritmetica.cpp}::quantidadeLong</a> (std::int32_t v)</td></tr>
+<tr class="memdesc:a12c492147eef3994320f0653cf6a56e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Quantidade de deslocamento de long (6 bits baixos de value2, que é int).  <br /></td></tr>
+<tr class="memitem:adff4eb8163b1e5c74af6473725a95485" id="r_adff4eb8163b1e5c74af6473725a95485"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#adff4eb8163b1e5c74af6473725a95485">jvm::registrarAritmetica</a> (<a class="el" href="classjvm_1_1_tabela_instrucoes.html">TabelaInstrucoes</a> &amp;t)</td></tr>
+<tr class="memdesc:adff4eb8163b1e5c74af6473725a95485"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registra as instruções aritméticas e lógicas (0x60-0x83).  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variáveis</h2></td></tr>
+<tr class="memitem:aa167461198fd46557b9ec7ac11fbee94" id="r_aa167461198fd46557b9ec7ac11fbee94"><td class="memItemLeft">const char *const&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03.html#aa167461198fd46557b9ec7ac11fbee94">jvm::anonymous_namespace{instr_aritmetica.cpp}::MSG_DIVISAO_POR_ZERO</a> = &quot;/ by zero&quot;</td></tr>
+<tr class="memdesc:aa167461198fd46557b9ec7ac11fbee94"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mensagem da ArithmeticException de divisão inteira por zero (igual à do Java).  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Implementação das instruções aritméticas e lógicas (opcodes 0x60 a 0x83). </p>
+<p>Regras seguidas (JVMS SE 8, cap. 6, e INSTRUCOES_JVM.md, seção 5.4):</p><ul>
+<li>value2 é desempilhado primeiro e value1 depois; o resultado é value1 op value2;</li>
+<li>int/long: soma, subtração, multiplicação e negação em uint32_t/uint64_t (o estouro com sinal é indefinido em C++); a volta para o tipo com sinal é feita com memcpy;</li>
+<li>divisão/resto inteiros: divisor 0 lança ArithmeticException; MIN / -1 = MIN e MIN % -1 = 0 são tratados antes de usar os operadores do C++;</li>
+<li>deslocamentos mascarados com &amp; 0x1F (int) ou &amp; 0x3F (long); o shift aritmético à direita não depende do &gt;&gt; de negativos do C++;</li>
+<li>float/double seguem o IEEE 754 (sem exceções); frem/drem usam std::fmod. </li>
+</ul>
+
+<p class="definition">Definição no arquivo <a class="el" href="instr__aritmetica_8cpp_source.html">instr_aritmetica.cpp</a>.</p>
+</div></div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="instr__aritmetica_8cpp.html">instr_aritmetica.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

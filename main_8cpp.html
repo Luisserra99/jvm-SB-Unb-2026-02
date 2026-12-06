@@ -1,0 +1,854 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência do Arquivo src/main.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('main_8cpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência do Arquivo main.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Ponto de entrada: linha de comando do leitor-exibidor (e, no futuro, do interpretador).  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &lt;fstream&gt;</code><br />
+<code>#include &lt;iostream&gt;</code><br />
+<code>#include &lt;new&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
+<code>#include &quot;<a class="el" href="class__file_8hpp_source.html">class_file.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="exibidor_8hpp_source.html">exibidor.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="interpretador_8hpp_source.html">interpretador.hpp</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependência de inclusões para main.cpp:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="main_8cpp__incl.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+</div>
+<p><a href="main_8cpp_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Componentes</h2></td></tr>
+<tr class="memitem:OpcoesLinhaComando" id="r_OpcoesLinhaComando"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_opcoes_linha_comando.html">OpcoesLinhaComando</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opções lidas da linha de comando.  <a href="struct_opcoes_linha_comando.html#details">Mais...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumerações</h2></td></tr>
+<tr class="memitem:abba3b0b259f330b085cc72e297b60f37" id="r_abba3b0b259f330b085cc72e297b60f37"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="#abba3b0b259f330b085cc72e297b60f37">ModoExecucao</a> { <a class="el" href="#abba3b0b259f330b085cc72e297b60f37aee2891878f3de2faafdc0dac41a78acb">MODO_PADRAO</a>
+, <a class="el" href="#abba3b0b259f330b085cc72e297b60f37a849091ceccbc1b2507d7792e32edf46e">MODO_EXIBIR</a>
+, <a class="el" href="#abba3b0b259f330b085cc72e297b60f37a4e5ccd58763d07223b59635d080d6632">MODO_INTERPRETAR</a>
+ }</td></tr>
+<tr class="memdesc:abba3b0b259f330b085cc72e297b60f37"><td class="mdescLeft">&#160;</td><td class="mdescRight">Modo de operação escolhido na linha de comando.  <a href="#abba3b0b259f330b085cc72e297b60f37">Mais...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:a09cf695e035524c7ec92765d72486585" id="r_a09cf695e035524c7ec92765d72486585"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a09cf695e035524c7ec92765d72486585">imprimirAjuda</a> (std::ostream &amp;out)</td></tr>
+<tr class="memdesc:a09cf695e035524c7ec92765d72486585"><td class="mdescLeft">&#160;</td><td class="mdescRight">Escreve o texto de ajuda.  <br /></td></tr>
+<tr class="memitem:ae13e4711aac6081c8ee74370a063fc58" id="r_ae13e4711aac6081c8ee74370a063fc58"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#ae13e4711aac6081c8ee74370a063fc58">analisarArgumentos</a> (int argc, char **argv, <a class="el" href="struct_opcoes_linha_comando.html">OpcoesLinhaComando</a> &amp;op, std::string &amp;erro)</td></tr>
+<tr class="memdesc:ae13e4711aac6081c8ee74370a063fc58"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê os argumentos da linha de comando.  <br /></td></tr>
+<tr class="memitem:acf55d5127bac2db6f8452adcc5512c13" id="r_acf55d5127bac2db6f8452adcc5512c13"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#acf55d5127bac2db6f8452adcc5512c13">terminaCom</a> (const std::string &amp;t, const std::string &amp;sufixo)</td></tr>
+<tr class="memdesc:acf55d5127bac2db6f8452adcc5512c13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Diz se um texto termina com um sufixo.  <br /></td></tr>
+<tr class="memitem:a6e1c33fad9857ca0a98d315c0b89443d" id="r_a6e1c33fad9857ca0a98d315c0b89443d"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a6e1c33fad9857ca0a98d315c0b89443d">arquivoExiste</a> (const std::string &amp;caminho)</td></tr>
+<tr class="memdesc:a6e1c33fad9857ca0a98d315c0b89443d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Diz se um arquivo pode ser aberto para leitura.  <br /></td></tr>
+<tr class="memitem:a532af4bad191338953e75a7cb0bef681" id="r_a532af4bad191338953e75a7cb0bef681"><td class="memItemLeft">static std::string&#160;</td><td class="memItemRight"><a class="el" href="#a532af4bad191338953e75a7cb0bef681">nomeParaArquivo</a> (const std::string &amp;nome)</td></tr>
+<tr class="memdesc:a532af4bad191338953e75a7cb0bef681"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converte um nome de classe ("pacote.Classe") em caminho relativo ("pacote/Classe.class").  <br /></td></tr>
+<tr class="memitem:a6deeaa1cccfca65f295ec60d8b26442a" id="r_a6deeaa1cccfca65f295ec60d8b26442a"><td class="memItemLeft">static std::string&#160;</td><td class="memItemRight"><a class="el" href="#a6deeaa1cccfca65f295ec60d8b26442a">montarCaminho</a> (const <a class="el" href="struct_opcoes_linha_comando.html">OpcoesLinhaComando</a> &amp;op)</td></tr>
+<tr class="memdesc:a6deeaa1cccfca65f295ec60d8b26442a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Monta o caminho do arquivo a ler a partir do alvo e do classpath.  <br /></td></tr>
+<tr class="memitem:a1799708d860d63ab1fee5c6a308387c7" id="r_a1799708d860d63ab1fee5c6a308387c7"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a1799708d860d63ab1fee5c6a308387c7">executarExibidor</a> (const <a class="el" href="struct_opcoes_linha_comando.html">OpcoesLinhaComando</a> &amp;op)</td></tr>
+<tr class="memdesc:a1799708d860d63ab1fee5c6a308387c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Executa o leitor-exibidor.  <br /></td></tr>
+<tr class="memitem:aa363751c144e068631e3451559ad70fb" id="r_aa363751c144e068631e3451559ad70fb"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aa363751c144e068631e3451559ad70fb">separarClasse</a> (const <a class="el" href="struct_opcoes_linha_comando.html">OpcoesLinhaComando</a> &amp;op, std::string &amp;classpath, std::string &amp;classe)</td></tr>
+<tr class="memdesc:aa363751c144e068631e3451559ad70fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Separa um caminho de .class em diretório (classpath) e nome da classe.  <br /></td></tr>
+<tr class="memitem:ab7d7f5bad824d9f23b41c987aef2520e" id="r_ab7d7f5bad824d9f23b41c987aef2520e"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#ab7d7f5bad824d9f23b41c987aef2520e">executarInterpretador</a> (const <a class="el" href="struct_opcoes_linha_comando.html">OpcoesLinhaComando</a> &amp;op)</td></tr>
+<tr class="memdesc:ab7d7f5bad824d9f23b41c987aef2520e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Executa o interpretador.  <br /></td></tr>
+<tr class="memitem:a3c04138a5bfe5d72780bb7e82a18e627" id="r_a3c04138a5bfe5d72780bb7e82a18e627"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a3c04138a5bfe5d72780bb7e82a18e627">main</a> (int argc, char **argv)</td></tr>
+<tr class="memdesc:a3c04138a5bfe5d72780bb7e82a18e627"><td class="mdescLeft">&#160;</td><td class="mdescRight">Função principal.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variáveis</h2></td></tr>
+<tr class="memitem:accf91d19f05e9a46ce0c5a2d963392ef" id="r_accf91d19f05e9a46ce0c5a2d963392ef"><td class="memItemLeft">static const int&#160;</td><td class="memItemRight"><a class="el" href="#accf91d19f05e9a46ce0c5a2d963392ef">SAIDA_SUCESSO</a> = 0</td></tr>
+<tr class="memdesc:accf91d19f05e9a46ce0c5a2d963392ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Código de saída: sucesso.  <br /></td></tr>
+<tr class="memitem:a2108dba18e119b4d32e3ac5ca147b913" id="r_a2108dba18e119b4d32e3ac5ca147b913"><td class="memItemLeft">static const int&#160;</td><td class="memItemRight"><a class="el" href="#a2108dba18e119b4d32e3ac5ca147b913">SAIDA_ERRO</a> = 1</td></tr>
+<tr class="memdesc:a2108dba18e119b4d32e3ac5ca147b913"><td class="mdescLeft">&#160;</td><td class="mdescRight">Código de saída: erro de formato do .class ou de entrada/saída.  <br /></td></tr>
+<tr class="memitem:a2d24a8ad32eaf1bc0fd301d64ba6837e" id="r_a2d24a8ad32eaf1bc0fd301d64ba6837e"><td class="memItemLeft">static const int&#160;</td><td class="memItemRight"><a class="el" href="#a2d24a8ad32eaf1bc0fd301d64ba6837e">SAIDA_USO</a> = 2</td></tr>
+<tr class="memdesc:a2d24a8ad32eaf1bc0fd301d64ba6837e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Código de saída: uso inválido da linha de comando ou modo não implementado.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Ponto de entrada: linha de comando do leitor-exibidor (e, no futuro, do interpretador). </p>
+<p>Uso: <span class="tt"><a class="el" href="namespacejvm.html" title="Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador).">jvm</a> [-e | -i] [opcoes] &lt;arquivo.class | NomeDaClasse&gt; [argumentos do <a class="el" href="#a3c04138a5bfe5d72780bb7e82a18e627" title="Função principal.">main</a>]</span>. Códigos de saída: 0 sucesso, 1 erro de formato, de E/S ou exceção não tratada, 2 uso inválido. No interpretador, System.exit(n) devolve n. Mensagens de erro vão para o stderr; o stdout recebe a saída do exibidor ou do programa Java. </p>
+
+<p class="definition">Definição no arquivo <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
+</div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumerações</h2>
+<a id="abba3b0b259f330b085cc72e297b60f37" name="abba3b0b259f330b085cc72e297b60f37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abba3b0b259f330b085cc72e297b60f37">&#9670;&#160;</a></span>ModoExecucao</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="#abba3b0b259f330b085cc72e297b60f37">ModoExecucao</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Modo de operação escolhido na linha de comando. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumeradores</th></tr><tr><td class="fieldname"><a id="abba3b0b259f330b085cc72e297b60f37aee2891878f3de2faafdc0dac41a78acb" name="abba3b0b259f330b085cc72e297b60f37aee2891878f3de2faafdc0dac41a78acb"></a>MODO_PADRAO&#160;</td><td class="fielddoc"><p>Nenhum modo informado (equivale a MODO_EXIBIR). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="abba3b0b259f330b085cc72e297b60f37a849091ceccbc1b2507d7792e32edf46e" name="abba3b0b259f330b085cc72e297b60f37a849091ceccbc1b2507d7792e32edf46e"></a>MODO_EXIBIR&#160;</td><td class="fielddoc"><p>-e: leitor-exibidor. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="abba3b0b259f330b085cc72e297b60f37a4e5ccd58763d07223b59635d080d6632" name="abba3b0b259f330b085cc72e297b60f37a4e5ccd58763d07223b59635d080d6632"></a>MODO_INTERPRETAR&#160;</td><td class="fielddoc"><p>-i: interpretador. </p>
+</td></tr>
+</table>
+
+<p class="definition">Definição na linha <a class="el" href="main_8cpp_source.html#l00040">40</a> do arquivo <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Funções</h2>
+<a id="a09cf695e035524c7ec92765d72486585" name="a09cf695e035524c7ec92765d72486585"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09cf695e035524c7ec92765d72486585">&#9670;&#160;</a></span>imprimirAjuda()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void imprimirAjuda </td>
+          <td>(</td>
+          <td class="paramtype">std::ostream &amp;</td>          <td class="paramname"><span class="paramname"><em>out</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Escreve o texto de ajuda. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[out]</td><td class="paramname">out</td><td>fluxo que recebe a ajuda (stdout para -h, stderr em erro de uso).</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Lista os modos, as opções, exemplos e os códigos de saída. O texto é ASCII (sem acentos) para aparecer corretamente em qualquer console. </p>
+
+<p class="definition">Definição na linha <a class="el" href="main_8cpp_source.html#l00077">77</a> do arquivo <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="main_8cpp_source.html#l00077">imprimirAjuda()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="main_8cpp_source.html#l00077">imprimirAjuda()</a> e <a class="el" href="main_8cpp_source.html#l00365">main()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="main_8cpp_a09cf695e035524c7ec92765d72486585_cgraph.svg" width="111" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="main_8cpp_a09cf695e035524c7ec92765d72486585_icgraph.svg" width="208" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ae13e4711aac6081c8ee74370a063fc58" name="ae13e4711aac6081c8ee74370a063fc58"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae13e4711aac6081c8ee74370a063fc58">&#9670;&#160;</a></span>analisarArgumentos()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool analisarArgumentos </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>argc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char **</td>          <td class="paramname"><span class="paramname"><em>argv</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_opcoes_linha_comando.html">OpcoesLinhaComando</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>op</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>erro</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Lê os argumentos da linha de comando. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">argc</td><td>quantidade de argumentos. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">argv</td><td>vetor de argumentos. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">op</td><td>opções reconhecidas. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">erro</td><td>mensagem de erro de uso (preenchida quando a função devolve false). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>true se os argumentos são válidos.</dd></dl>
+<p>Percorre argv uma vez. Reconhece -e/&ndash;exibir, -i/&ndash;interpretar (não podem aparecer os dois), -cp/&ndash;classpath e -o/&ndash;saida (que exigem um valor no argumento seguinte) e -h/&ndash;help. Qualquer outro argumento que comece com '-' é opção desconhecida; os demais são o alvo (só um é aceito). </p>
+
+<p class="definition">Definição na linha <a class="el" href="main_8cpp_source.html#l00128">128</a> do arquivo <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="main_8cpp_source.html#l00060">OpcoesLinhaComando::ajuda</a>, <a class="el" href="main_8cpp_source.html#l00053">OpcoesLinhaComando::alvo</a>, <a class="el" href="main_8cpp_source.html#l00128">analisarArgumentos()</a>, <a class="el" href="main_8cpp_source.html#l00054">OpcoesLinhaComando::argumentosPrograma</a>, <a class="el" href="main_8cpp_source.html#l00051">OpcoesLinhaComando::classpath</a>, <a class="el" href="main_8cpp_source.html#l00055">OpcoesLinhaComando::dirMemoria</a>, <a class="el" href="main_8cpp_source.html#l00059">OpcoesLinhaComando::estatisticas</a>, <a class="el" href="main_8cpp_source.html#l00056">OpcoesLinhaComando::manterArquivos</a>, <a class="el" href="main_8cpp_source.html#l00050">OpcoesLinhaComando::modo</a>, <a class="el" href="main_8cpp_source.html#l00042">MODO_EXIBIR</a>, <a class="el" href="main_8cpp_source.html#l00043">MODO_INTERPRETAR</a>, <a class="el" href="main_8cpp_source.html#l00041">MODO_PADRAO</a>, <a class="el" href="main_8cpp_source.html#l00058">OpcoesLinhaComando::rastrear</a>, <a class="el" href="main_8cpp_source.html#l00052">OpcoesLinhaComando::saida</a> e <a class="el" href="main_8cpp_source.html#l00057">OpcoesLinhaComando::semCache</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="main_8cpp_source.html#l00128">analisarArgumentos()</a> e <a class="el" href="main_8cpp_source.html#l00365">main()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="main_8cpp_ae13e4711aac6081c8ee74370a063fc58_cgraph.svg" width="147" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="main_8cpp_ae13e4711aac6081c8ee74370a063fc58_icgraph.svg" width="247" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="acf55d5127bac2db6f8452adcc5512c13" name="acf55d5127bac2db6f8452adcc5512c13"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf55d5127bac2db6f8452adcc5512c13">&#9670;&#160;</a></span>terminaCom()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool terminaCom </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>t</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>sufixo</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Diz se um texto termina com um sufixo. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">t</td><td>texto. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">sufixo</td><td>sufixo procurado. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>true se t termina com sufixo.</dd></dl>
+<p>Compara o final de t com std::string::compare. </p>
+
+<p class="definition">Definição na linha <a class="el" href="main_8cpp_source.html#l00192">192</a> do arquivo <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="main_8cpp_source.html#l00192">terminaCom()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="main_8cpp_source.html#l00214">nomeParaArquivo()</a>, <a class="el" href="main_8cpp_source.html#l00304">separarClasse()</a> e <a class="el" href="main_8cpp_source.html#l00192">terminaCom()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="main_8cpp_acf55d5127bac2db6f8452adcc5512c13_cgraph.svg" width="103" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="main_8cpp_acf55d5127bac2db6f8452adcc5512c13_icgraph.svg" width="100%" height="402"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a6e1c33fad9857ca0a98d315c0b89443d" name="a6e1c33fad9857ca0a98d315c0b89443d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6e1c33fad9857ca0a98d315c0b89443d">&#9670;&#160;</a></span>arquivoExiste()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool arquivoExiste </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>caminho</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Diz se um arquivo pode ser aberto para leitura. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">caminho</td><td>caminho do arquivo. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>true se a abertura em modo binário funcionou.</dd></dl>
+<p>Usa std::ifstream (só biblioteca padrão, portável para o Windows). </p>
+
+<p class="definition">Definição na linha <a class="el" href="main_8cpp_source.html#l00202">202</a> do arquivo <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="main_8cpp_source.html#l00202">arquivoExiste()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="main_8cpp_source.html#l00202">arquivoExiste()</a> e <a class="el" href="main_8cpp_source.html#l00236">montarCaminho()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="main_8cpp_a6e1c33fad9857ca0a98d315c0b89443d_cgraph.svg" width="111" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="main_8cpp_a6e1c33fad9857ca0a98d315c0b89443d_icgraph.svg" width="536" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a532af4bad191338953e75a7cb0bef681" name="a532af4bad191338953e75a7cb0bef681"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a532af4bad191338953e75a7cb0bef681">&#9670;&#160;</a></span>nomeParaArquivo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string nomeParaArquivo </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>nome</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Converte um nome de classe ("pacote.Classe") em caminho relativo ("pacote/Classe.class"). </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">nome</td><td>nome da classe ou do arquivo. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>o nome com ".class" no final; se ele não terminava com ".class", os pontos viram '/'.</dd></dl>
+<p>Nomes que já terminam com ".class" são devolvidos sem mudança. </p>
+
+<p class="definition">Definição na linha <a class="el" href="main_8cpp_source.html#l00214">214</a> do arquivo <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="main_8cpp_source.html#l00214">nomeParaArquivo()</a> e <a class="el" href="main_8cpp_source.html#l00192">terminaCom()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="main_8cpp_source.html#l00236">montarCaminho()</a> e <a class="el" href="main_8cpp_source.html#l00214">nomeParaArquivo()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="main_8cpp_a532af4bad191338953e75a7cb0bef681_cgraph.svg" width="276" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="main_8cpp_a532af4bad191338953e75a7cb0bef681_icgraph.svg" width="560" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a6deeaa1cccfca65f295ec60d8b26442a" name="a6deeaa1cccfca65f295ec60d8b26442a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6deeaa1cccfca65f295ec60d8b26442a">&#9670;&#160;</a></span>montarCaminho()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string montarCaminho </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_opcoes_linha_comando.html">OpcoesLinhaComando</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>op</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Monta o caminho do arquivo a ler a partir do alvo e do classpath. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">op</td><td>opções da linha de comando. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>caminho a ser passado para loadClassFile().</dd></dl>
+<p>Com -cp: <span class="tt">&lt;dir&gt;/&lt;nomeParaArquivo(alvo)&gt;</span>, sem duplicar o separador se o diretório já termina com '/' ou '\' (os dois funcionam no Windows). Sem -cp: usa o alvo como está se o arquivo existir; senão tenta nomeParaArquivo(alvo) relativo ao diretório atual. </p>
+
+<p class="definition">Definição na linha <a class="el" href="main_8cpp_source.html#l00236">236</a> do arquivo <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="main_8cpp_source.html#l00053">OpcoesLinhaComando::alvo</a>, <a class="el" href="main_8cpp_source.html#l00202">arquivoExiste()</a>, <a class="el" href="main_8cpp_source.html#l00051">OpcoesLinhaComando::classpath</a>, <a class="el" href="main_8cpp_source.html#l00236">montarCaminho()</a> e <a class="el" href="main_8cpp_source.html#l00214">nomeParaArquivo()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="main_8cpp_source.html#l00258">executarExibidor()</a> e <a class="el" href="main_8cpp_source.html#l00236">montarCaminho()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="main_8cpp_a6deeaa1cccfca65f295ec60d8b26442a_cgraph.svg" width="438" height="136"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="main_8cpp_a6deeaa1cccfca65f295ec60d8b26442a_icgraph.svg" width="388" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a1799708d860d63ab1fee5c6a308387c7" name="a1799708d860d63ab1fee5c6a308387c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1799708d860d63ab1fee5c6a308387c7">&#9670;&#160;</a></span>executarExibidor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int executarExibidor </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_opcoes_linha_comando.html">OpcoesLinhaComando</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>op</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Executa o leitor-exibidor. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">op</td><td>opções da linha de comando. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>SAIDA_SUCESSO, ou SAIDA_ERRO em erro de formato/E-S.</dd></dl>
+<p>Carrega o arquivo com loadClassFile() e chama displayClassFile() sobre std::cout ou sobre o arquivo indicado por -o. Erros de formato (ClassFormatError), de E/S (ErroArquivo) e falta de memória são informados no stderr. Também confere se a escrita da saída funcionou. </p>
+
+<p class="definition">Definição na linha <a class="el" href="main_8cpp_source.html#l00258">258</a> do arquivo <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="exibidor_8cpp_source.html#l00824">jvm::displayClassFile()</a>, <a class="el" href="main_8cpp_source.html#l00258">executarExibidor()</a>, <a class="el" href="class__file_8cpp_source.html#l00179">jvm::loadClassFile()</a>, <a class="el" href="main_8cpp_source.html#l00236">montarCaminho()</a>, <a class="el" href="main_8cpp_source.html#l00052">OpcoesLinhaComando::saida</a>, <a class="el" href="main_8cpp_source.html#l00033">SAIDA_ERRO</a> e <a class="el" href="main_8cpp_source.html#l00031">SAIDA_SUCESSO</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="main_8cpp_source.html#l00258">executarExibidor()</a> e <a class="el" href="main_8cpp_source.html#l00365">main()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="main_8cpp_a1799708d860d63ab1fee5c6a308387c7_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="main_8cpp_a1799708d860d63ab1fee5c6a308387c7_icgraph.svg" width="227" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aa363751c144e068631e3451559ad70fb" name="aa363751c144e068631e3451559ad70fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa363751c144e068631e3451559ad70fb">&#9670;&#160;</a></span>separarClasse()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void separarClasse </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_opcoes_linha_comando.html">OpcoesLinhaComando</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>op</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>classpath</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>classe</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Separa um caminho de .class em diretório (classpath) e nome da classe. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">op</td><td>opções da linha de comando. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">classpath</td><td>diretório dos .class. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">classe</td><td>nome interno da classe (com '/').</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Com -cp: o alvo é o nome da classe ("pacote.Classe", com ou sem ".class"). Sem -cp: se o alvo é um caminho de arquivo ("dir/fatorial.class"), o classpath é o diretório dele e a classe é o nome do arquivo sem ".class"; senão o classpath é ".". </p>
+
+<p class="definition">Definição na linha <a class="el" href="main_8cpp_source.html#l00304">304</a> do arquivo <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="main_8cpp_source.html#l00053">OpcoesLinhaComando::alvo</a>, <a class="el" href="main_8cpp_source.html#l00051">OpcoesLinhaComando::classpath</a>, <a class="el" href="main_8cpp_source.html#l00304">separarClasse()</a> e <a class="el" href="main_8cpp_source.html#l00192">terminaCom()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="main_8cpp_source.html#l00342">executarInterpretador()</a> e <a class="el" href="main_8cpp_source.html#l00304">separarClasse()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="main_8cpp_aa363751c144e068631e3451559ad70fb_cgraph.svg" width="256" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="main_8cpp_aa363751c144e068631e3451559ad70fb_icgraph.svg" width="408" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ab7d7f5bad824d9f23b41c987aef2520e" name="ab7d7f5bad824d9f23b41c987aef2520e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab7d7f5bad824d9f23b41c987aef2520e">&#9670;&#160;</a></span>executarInterpretador()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int executarInterpretador </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_opcoes_linha_comando.html">OpcoesLinhaComando</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>op</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Executa o interpretador. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">op</td><td>opções da linha de comando. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>código de saída do programa Java (0, 1 em exceção/erro, ou o de System.exit()).</dd></dl>
+<p>Monta a ConfiguracaoJvm e chama Interpretador::executar(). O interpretador é estático: ele contém os caches de páginas dos arquivos de memória e a tabela de classes, que não devem ficar na pilha do C++ nem na heap. </p>
+
+<p class="definition">Definição na linha <a class="el" href="main_8cpp_source.html#l00342">342</a> do arquivo <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="main_8cpp_source.html#l00054">OpcoesLinhaComando::argumentosPrograma</a>, <a class="el" href="interpretador_8hpp_source.html#l00080">jvm::ConfiguracaoJvm::classpath</a>, <a class="el" href="interpretador_8hpp_source.html#l00081">jvm::ConfiguracaoJvm::dirMemoria</a>, <a class="el" href="main_8cpp_source.html#l00055">OpcoesLinhaComando::dirMemoria</a>, <a class="el" href="interpretador_8hpp_source.html#l00085">jvm::ConfiguracaoJvm::estatisticas</a>, <a class="el" href="main_8cpp_source.html#l00059">OpcoesLinhaComando::estatisticas</a>, <a class="el" href="interpretador_8cpp_source.html#l00144">jvm::Interpretador::executar()</a>, <a class="el" href="main_8cpp_source.html#l00342">executarInterpretador()</a>, <a class="el" href="interpretador_8hpp_source.html#l00082">jvm::ConfiguracaoJvm::manterArquivos</a>, <a class="el" href="main_8cpp_source.html#l00056">OpcoesLinhaComando::manterArquivos</a>, <a class="el" href="interpretador_8hpp_source.html#l00084">jvm::ConfiguracaoJvm::rastrear</a>, <a class="el" href="main_8cpp_source.html#l00058">OpcoesLinhaComando::rastrear</a>, <a class="el" href="main_8cpp_source.html#l00057">OpcoesLinhaComando::semCache</a>, <a class="el" href="main_8cpp_source.html#l00304">separarClasse()</a> e <a class="el" href="interpretador_8hpp_source.html#l00083">jvm::ConfiguracaoJvm::usarCache</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="main_8cpp_source.html#l00342">executarInterpretador()</a> e <a class="el" href="main_8cpp_source.html#l00365">main()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="main_8cpp_ab7d7f5bad824d9f23b41c987aef2520e_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="main_8cpp_ab7d7f5bad824d9f23b41c987aef2520e_icgraph.svg" width="255" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a3c04138a5bfe5d72780bb7e82a18e627" name="a3c04138a5bfe5d72780bb7e82a18e627"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c04138a5bfe5d72780bb7e82a18e627">&#9670;&#160;</a></span>main()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int main </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>argc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char **</td>          <td class="paramname"><span class="paramname"><em>argv</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Função principal. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">argc</td><td>quantidade de argumentos. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">argv</td><td>argumentos da linha de comando. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>código de saída (0 sucesso, 1 erro de formato/E-S, 2 uso inválido/não implementado).</dd></dl>
+<p>No Windows, muda a página de código do console para UTF-8 (SetConsoleOutputCP), para que strings não-ASCII do constant pool apareçam corretamente. Depois analisa os argumentos (<a class="el" href="#ae13e4711aac6081c8ee74370a063fc58" title="Lê os argumentos da linha de comando.">analisarArgumentos()</a>), mostra a ajuda se pedida e despacha para o exibidor ou para o interpretador. </p>
+
+<p class="definition">Definição na linha <a class="el" href="main_8cpp_source.html#l00365">365</a> do arquivo <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="main_8cpp_source.html#l00060">OpcoesLinhaComando::ajuda</a>, <a class="el" href="main_8cpp_source.html#l00128">analisarArgumentos()</a>, <a class="el" href="main_8cpp_source.html#l00258">executarExibidor()</a>, <a class="el" href="main_8cpp_source.html#l00342">executarInterpretador()</a>, <a class="el" href="main_8cpp_source.html#l00077">imprimirAjuda()</a>, <a class="el" href="main_8cpp_source.html#l00365">main()</a>, <a class="el" href="main_8cpp_source.html#l00050">OpcoesLinhaComando::modo</a>, <a class="el" href="main_8cpp_source.html#l00043">MODO_INTERPRETAR</a>, <a class="el" href="main_8cpp_source.html#l00052">OpcoesLinhaComando::saida</a>, <a class="el" href="main_8cpp_source.html#l00031">SAIDA_SUCESSO</a> e <a class="el" href="main_8cpp_source.html#l00035">SAIDA_USO</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="main_8cpp_source.html#l00365">main()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="main_8cpp_a3c04138a5bfe5d72780bb7e82a18e627_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="main_8cpp_a3c04138a5bfe5d72780bb7e82a18e627_icgraph.svg" width="60" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Variáveis</h2>
+<a id="accf91d19f05e9a46ce0c5a2d963392ef" name="accf91d19f05e9a46ce0c5a2d963392ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#accf91d19f05e9a46ce0c5a2d963392ef">&#9670;&#160;</a></span>SAIDA_SUCESSO</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int SAIDA_SUCESSO = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Código de saída: sucesso. </p>
+
+<p class="definition">Definição na linha <a class="el" href="main_8cpp_source.html#l00031">31</a> do arquivo <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="main_8cpp_source.html#l00258">executarExibidor()</a> e <a class="el" href="main_8cpp_source.html#l00365">main()</a>.</p>
+
+</div>
+</div>
+<a id="a2108dba18e119b4d32e3ac5ca147b913" name="a2108dba18e119b4d32e3ac5ca147b913"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2108dba18e119b4d32e3ac5ca147b913">&#9670;&#160;</a></span>SAIDA_ERRO</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int SAIDA_ERRO = 1</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Código de saída: erro de formato do .class ou de entrada/saída. </p>
+
+<p class="definition">Definição na linha <a class="el" href="main_8cpp_source.html#l00033">33</a> do arquivo <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="main_8cpp_source.html#l00258">executarExibidor()</a>.</p>
+
+</div>
+</div>
+<a id="a2d24a8ad32eaf1bc0fd301d64ba6837e" name="a2d24a8ad32eaf1bc0fd301d64ba6837e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d24a8ad32eaf1bc0fd301d64ba6837e">&#9670;&#160;</a></span>SAIDA_USO</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int SAIDA_USO = 2</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Código de saída: uso inválido da linha de comando ou modo não implementado. </p>
+
+<p class="definition">Definição na linha <a class="el" href="main_8cpp_source.html#l00035">35</a> do arquivo <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="main_8cpp_source.html#l00365">main()</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="main_8cpp.html">main.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<map id="jvm::ConstantPool::resolverNomeETipo" name="jvm::ConstantPool::resolverNomeETipo">
+<area shape="rect" id="Node000001" title="Texto &quot;nome : descritor&quot; de um CONSTANT_NameAndType." alt="" coords="5,84,143,127"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_constant_pool.html#a2ed3cbc0310135bd80a249b9b33ae046" title="Entrada com índice válido e utilizável." alt="" coords="564,5,701,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,83,190,69,282,42,322,31,376,23,445,20,514,23,551,25,545,26,514,28,445,25,376,28,324,37,283,47,191,75,144,88"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_constant_pool.html#a3703d573d24c72b09769929d0d227773" title="Marcador de erro para um índice com tag diferente da esperada." alt="" coords="376,143,514,185"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="143,124,191,136,278,149,363,159,358,160,278,154,190,141,143,130"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_constant_pool.html#a9be83746a9ea6b2c86fc7fe46e40a658" title="Texto de um Utf8, escapado, pronto para exibição." alt="" coords="191,84,328,127"/>
+<area shape="poly" id="edge11_Node000001_Node000007" title=" " alt="" coords="142,103,178,104,173,106,143,108"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="497,140,513,129,528,111,536,94,545,77,560,58,564,58,569,56,564,62,549,79,541,96,532,114,516,133,499,145"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_constant_pool.html#a321ed59766509782ed33e92eca4eb9f5" title="Mensagem que descreve por que um índice não é utilizável." alt="" coords="562,147,703,189"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="515,163,550,166,544,166,515,168"/>
+<area shape="rect" id="Node000005" href="$namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0" title="Formata um inteiro sem sinal em decimal." alt="" coords="751,155,830,181"/>
+<area shape="poly" id="edge10_Node000003_Node000005" title=" " alt="" coords="503,183,563,199,633,207,702,199,744,188,750,187,703,204,633,212,562,204,502,188"/>
+<area shape="rect" id="Node000006" href="$namespacejvm.html#aa5f09ffe1a548a39b5472304f1d6638a" title="Nome curto de uma tag (sem o prefixo CONSTANT_ e o sufixo _info)." alt="" coords="565,96,700,123"/>
+<area shape="poly" id="edge7_Node000003_Node000006" title=" " alt="" coords="514,141,567,128,572,127,515,146"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="703,165,738,168,733,168,703,171"/>
+<area shape="poly" id="edge6_Node000005_Node000005" title=" " alt="" coords="763,153,758,146,761,136,773,130,790,128,809,131,821,140,816,139,808,136,790,133,774,135,766,140,763,145,768,155"/>
+<area shape="poly" id="edge9_Node000006_Node000005" title=" " alt="" coords="672,121,704,132,742,149,737,148,702,137,672,126"/>
+<area shape="poly" id="edge8_Node000006_Node000006" title=" " alt="" coords="605,94,600,87,604,78,615,72,633,69,652,72,663,81,658,80,650,77,632,75,616,77,608,81,606,87,610,97"/>
+<area shape="poly" id="edge12_Node000007_Node000002" title=" " alt="" coords="302,81,375,53,464,36,551,29,546,31,465,41,377,59,304,86"/>
+<area shape="poly" id="edge15_Node000007_Node000003" title=" " alt="" coords="329,124,364,138,359,138,328,130"/>
+<area shape="rect" id="Node000008" href="$namespacejvm.html#a003bc1defaef5c49f906f0660e181615" title="Escapa caracteres de controle de um texto UTF&#45;8 para exibição." alt="" coords="381,92,509,119"/>
+<area shape="poly" id="edge13_Node000007_Node000008" title=" " alt="" coords="328,103,368,105,363,106,329,108"/>
+<area shape="poly" id="edge14_Node000008_Node000008" title=" " alt="" coords="413,91,408,83,412,74,424,67,445,65,467,68,481,77,475,76,466,73,445,71,426,73,415,77,413,83,418,92"/>
+</map>

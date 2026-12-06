@@ -1,0 +1,106 @@
+<map id="jvm::AreaObjetos::classeDe" name="jvm::AreaObjetos::classeDe">
+<area shape="rect" id="Node000001" title="Classe de um objeto." alt="" coords="1707,540,1892,567"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a4721ea05ba3e1907d24318dfa6e038b8" title="Envia String.valueOf(obj) a um destino." alt="" coords="772,255,963,297"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1794,523,1784,458,1762,371,1744,326,1721,282,1692,243,1657,210,1575,157,1536,139,1499,125,1462,116,1426,111,1353,112,1278,125,1198,146,1014,203,953,227,902,256,899,252,951,222,1012,197,1197,141,1277,119,1353,107,1426,106,1463,111,1500,120,1538,134,1578,153,1660,206,1696,240,1726,280,1749,324,1767,369,1789,457,1798,526"/>
+<area shape="rect" id="Node000005" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a81a4528b7e88ccc86cae790287bbd46b" title="Métodos de instância das classes empacotadoras (Integer, Long, Double...)." alt="" coords="5,29,228,72"/>
+<area shape="poly" id="edge61_Node000001_Node000005" title=" " alt="" coords="1795,523,1787,449,1765,347,1748,292,1724,239,1694,188,1657,145,1616,109,1578,83,1542,65,1504,54,1465,47,1422,44,1318,44,625,44,229,50,227,45,625,39,1318,39,1422,39,1465,42,1506,48,1543,60,1581,78,1619,105,1661,141,1699,185,1729,236,1753,290,1771,346,1792,448,1799,526"/>
+<area shape="rect" id="Node000008" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#abc14168264412f90fba3e02f1f772ddd" title="Métodos de java/lang/Throwable e subclasses (inclusive exceções do usuário)." alt="" coords="17,343,216,385"/>
+<area shape="poly" id="edge68_Node000001_Node000008" title=" " alt="" coords="1758,532,1712,512,1658,493,1523,477,1264,451,869,417,625,417,515,414,405,405,217,382,215,377,406,400,516,409,625,412,869,412,1265,446,1524,471,1659,488,1714,507,1763,533"/>
+<area shape="rect" id="Node000011" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a1ece5fc2439a98e19d3c6c2bf1878c82" title="Texto padrão de Object.toString(): &quot;Classe@hash&quot; (arrays: &quot;[I@hash&quot;)." alt="" coords="1467,244,1659,287"/>
+<area shape="poly" id="edge22_Node000001_Node000011" title=" " alt="" coords="1780,526,1729,446,1694,398,1657,351,1623,318,1592,290,1593,285,1627,314,1661,348,1699,394,1733,443,1785,527"/>
+<area shape="rect" id="Node000013" href="$namespacejvm.html#a0930456da9c5e6d570c5c0e5fe43f722" title="Retorna o descritor da classe real de uma referência não nula." alt="" coords="1481,892,1645,919"/>
+<area shape="poly" id="edge27_Node000001_Node000013" title=" " alt="" coords="1790,580,1743,696,1706,765,1661,830,1624,866,1587,894,1585,889,1620,862,1657,826,1701,762,1738,693,1786,583"/>
+<area shape="rect" id="Node000018" href="$namespacejvm.html#a77c53dba6f7eec6b4cae0980d3db11cc" title="Executa um método da API simulada." alt="" coords="1020,695,1158,721"/>
+<area shape="poly" id="edge34_Node000001_Node000018" title=" " alt="" coords="1775,576,1724,619,1693,639,1660,654,1593,676,1524,692,1454,703,1386,710,1259,716,1159,715,1158,710,1259,711,1385,705,1454,698,1523,686,1592,671,1658,650,1690,634,1721,615,1771,578"/>
+<area shape="rect" id="Node000019" href="$classjvm_1_1_interpretador.html#a3fdeed1423d8560afb4e723193c6e6e2" title="invokevirtual, invokespecial, invokestatic e invokeinterface." alt="" coords="565,687,688,729"/>
+<area shape="poly" id="edge58_Node000001_Node000019" title=" " alt="" coords="1784,579,1734,645,1699,678,1660,705,1613,728,1571,744,1532,755,1495,760,1417,763,1318,761,1088,761,977,757,867,747,689,722,689,716,868,742,977,752,1088,756,1318,756,1417,757,1495,755,1531,750,1569,739,1610,723,1657,700,1696,674,1730,641,1779,581"/>
+<area shape="rect" id="Node000022" href="$classjvm_1_1_interpretador.html#a9ccf056ae690ac6548a5954c5ef1caa4" title="Garante que a classe está inicializada (executa &lt;clinit&gt; das que faltam)." alt="" coords="799,476,936,519"/>
+<area shape="poly" id="edge39_Node000001_Node000022" title=" " alt="" coords="1688,557,1659,560,1436,567,1339,568,1214,560,1064,540,937,515,936,510,1065,535,1214,555,1339,562,1436,562,1659,555,1694,556"/>
+<area shape="rect" id="Node000030" href="$classjvm_1_1_interpretador.html#abee57e75cd31a59e5d81a308035629bf" title="Imprime a exceção não tratada no stderr, como a JVM real." alt="" coords="770,603,965,645"/>
+<area shape="poly" id="edge51_Node000001_Node000030" title=" " alt="" coords="1689,567,1659,572,1274,602,965,621,965,616,1274,597,1658,567,1694,566"/>
+<area shape="rect" id="Node000031" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a9f2d67a5a77e0fb23ae8b3760686f640" title="Diz se uma referência é de uma classe (ou subclasse) com o nome dado." alt="" coords="1467,385,1659,428"/>
+<area shape="poly" id="edge53_Node000001_Node000031" title=" " alt="" coords="1768,529,1719,491,1657,449,1622,431,1623,426,1660,444,1722,486,1774,530"/>
+<area shape="rect" id="Node000033" href="$classjvm_1_1_aastore.html#a4b3f34f32f301723e1bdd0295748127d" title="Monta o nome Java (com &#39;.&#39;) da classe de um objeto ou array." alt="" coords="1214,796,1419,823"/>
+<area shape="poly" id="edge59_Node000001_Node000033" title=" " alt="" coords="1792,580,1775,628,1748,682,1710,736,1687,760,1660,780,1602,806,1540,821,1477,826,1420,825,1419,820,1477,821,1539,815,1600,801,1657,775,1683,756,1706,733,1743,679,1770,625,1788,583"/>
+<area shape="rect" id="Node000034" href="$classjvm_1_1_interpretador.html#a1ae21af47bbbbb4a2e3b07e3cd0595d6" title="Procura o tratador da exceção pendente, desempilhando frames." alt="" coords="1501,503,1625,545"/>
+<area shape="poly" id="edge62_Node000001_Node000034" title=" " alt="" coords="1689,540,1625,534,1625,529,1694,540"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="902,240,890,236,867,233,847,235,834,240,829,246,830,255,825,253,824,245,831,236,845,230,868,228,891,230,907,239"/>
+<area shape="rect" id="Node000003" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a7bb6c024ca7dfd2629b8d07e8e993523" title="Envia String.valueOf(v) a um destino, conforme o tipo do descritor." alt="" coords="531,225,722,268"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="754,272,724,270,722,265,759,270"/>
+<area shape="poly" id="edge21_Node000002_Node000008" title=" " alt="" coords="754,297,723,304,603,325,483,341,344,354,217,362,215,357,343,349,483,336,603,319,722,299,759,294"/>
+<area shape="rect" id="Node000009" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a3c2216a827289ea0b57017b56271897c" title="Métodos de java/lang/StringBuilder e java/lang/StringBuffer." alt="" coords="284,284,475,327"/>
+<area shape="poly" id="edge20_Node000002_Node000009" title=" " alt="" coords="754,284,477,302,475,297,759,281"/>
+<area shape="poly" id="edge4_Node000003_Node000002" title=" " alt="" coords="737,249,774,255,769,256,739,254"/>
+<area shape="poly" id="edge5_Node000003_Node000003" title=" " alt="" coords="664,210,651,206,627,204,604,206,590,211,584,217,586,225,581,224,579,215,587,206,603,201,627,199,652,201,669,209"/>
+<area shape="rect" id="Node000004" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#ad20a582e150c5179152b0d957aad23a4" title="Monta uma String nova com String.valueOf(v)." alt="" coords="284,193,475,236"/>
+<area shape="poly" id="edge6_Node000003_Node000004" title=" " alt="" coords="513,234,477,230,474,225,518,231"/>
+<area shape="poly" id="edge16_Node000003_Node000009" title=" " alt="" coords="517,274,474,286,471,281,521,271"/>
+<area shape="rect" id="Node000010" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a26ef3815f39115c6f54c6c0486be11ab" title="Métodos de java/io/PrintStream: print, println e flush." alt="" coords="276,103,483,145"/>
+<area shape="poly" id="edge18_Node000003_Node000010" title=" " alt="" coords="581,217,535,188,482,160,456,148,454,143,484,155,537,184,586,216"/>
+<area shape="poly" id="edge7_Node000004_Node000004" title=" " alt="" coords="418,179,404,174,379,172,356,174,342,179,336,185,338,193,333,193,331,183,339,174,355,169,379,167,406,169,423,177"/>
+<area shape="poly" id="edge8_Node000004_Node000005" title=" " alt="" coords="314,187,274,159,259,142,250,125,241,110,226,94,195,75,193,70,229,90,246,106,255,123,263,139,277,155,319,185"/>
+<area shape="rect" id="Node000006" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#aafefdc84ec8ee6dfa4d4d4831dcddb88" title="Métodos estáticos das empacotadoras (valueOf, parseXxx, toString, Character.isXxx)." alt="" coords="5,219,228,277"/>
+<area shape="poly" id="edge10_Node000004_Node000006" title=" " alt="" coords="267,230,230,236,227,232,270,227"/>
+<area shape="rect" id="Node000007" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#ad37651208892ef696af3cab72ee17b7e" title="Métodos estáticos de java/lang/String (valueOf, copyValueOf)." alt="" coords="6,128,227,171"/>
+<area shape="poly" id="edge12_Node000004_Node000007" title=" " alt="" coords="274,191,207,174,204,169,278,188"/>
+<area shape="poly" id="edge14_Node000004_Node000008" title=" " alt="" coords="284,245,277,250,253,269,229,291,154,344,150,340,226,287,249,265,274,246,288,241"/>
+<area shape="poly" id="edge9_Node000005_Node000005" title=" " alt="" coords="158,15,143,10,116,8,92,10,76,15,70,21,72,29,67,29,65,19,73,10,91,5,117,3,144,5,163,12"/>
+<area shape="poly" id="edge11_Node000006_Node000006" title=" " alt="" coords="158,206,143,200,116,197,93,199,78,204,71,210,70,219,65,218,66,208,76,199,92,194,117,192,144,195,162,203"/>
+<area shape="poly" id="edge13_Node000007_Node000007" title=" " alt="" coords="158,114,143,109,116,107,92,109,76,113,70,119,72,127,67,128,65,118,73,109,91,103,117,101,144,104,163,111"/>
+<area shape="poly" id="edge15_Node000008_Node000008" title=" " alt="" coords="158,328,143,324,116,321,92,323,76,328,70,334,72,342,67,342,65,333,73,324,91,318,117,316,144,318,163,326"/>
+<area shape="poly" id="edge17_Node000009_Node000009" title=" " alt="" coords="418,269,404,265,379,263,356,265,342,269,336,275,338,284,333,283,331,274,339,265,355,259,379,257,406,260,423,267"/>
+<area shape="poly" id="edge19_Node000010_Node000010" title=" " alt="" coords="418,88,404,84,379,81,356,83,342,88,336,94,338,102,333,102,331,93,339,84,355,78,379,76,406,78,423,86"/>
+<area shape="poly" id="edge23_Node000011_Node000002" title=" " alt="" coords="1504,237,1463,223,1419,211,1353,202,1286,199,1219,202,1153,210,1032,232,938,256,936,252,1031,227,1152,204,1218,197,1286,194,1354,196,1420,205,1465,218,1509,237"/>
+<area shape="poly" id="edge24_Node000011_Node000011" title=" " alt="" coords="1600,229,1587,225,1563,223,1541,225,1527,229,1522,235,1523,245,1518,242,1516,234,1524,225,1540,219,1563,217,1588,220,1605,228"/>
+<area shape="rect" id="Node000012" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a1e61d2dd48a506edd5acd3f0296ba6a2" title="Métodos de java/lang/Object (para qualquer receptor)." alt="" coords="1221,244,1412,287"/>
+<area shape="poly" id="edge25_Node000011_Node000012" title=" " alt="" coords="1449,266,1413,268,1412,263,1454,265"/>
+<area shape="poly" id="edge26_Node000012_Node000012" title=" " alt="" coords="1352,229,1340,225,1317,223,1295,225,1282,229,1277,235,1279,244,1274,242,1272,234,1279,225,1294,219,1317,217,1341,220,1357,228"/>
+<area shape="poly" id="edge30_Node000013_Node000013" title=" " alt="" coords="1603,877,1590,873,1563,871,1538,873,1525,877,1521,883,1528,893,1523,891,1516,883,1521,873,1537,867,1563,865,1592,868,1608,878"/>
+<area shape="rect" id="Node000014" href="$classjvm_1_1_aastore.html#a7236088f1d0ab6b7c930ab9d157c2d11" title="Diz se valor pode ser guardado no array ref." alt="" coords="1234,847,1400,873"/>
+<area shape="poly" id="edge28_Node000013_Node000014" title=" " alt="" coords="1469,889,1393,877,1393,871,1474,889"/>
+<area shape="rect" id="Node000016" href="$classjvm_1_1anonymous__namespace_02instr__tipos_8cpp_03_1_1_instrucao_tipo.html#a06bfb8d473bb9c4374284b3eff6372c6" title="Executa a instrução sobre o frame atual." alt="" coords="1214,897,1419,956"/>
+<area shape="poly" id="edge31_Node000013_Node000016" title=" " alt="" coords="1463,914,1420,920,1420,915,1469,913"/>
+<area shape="rect" id="Node000017" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a9b79b394132ecf8014d4f057f825a3e5" title="Métodos estáticos de java/lang/System." alt="" coords="1221,1004,1412,1047"/>
+<area shape="poly" id="edge32_Node000013_Node000017" title=" " alt="" coords="1523,925,1363,1006,1362,1001,1518,926"/>
+<area shape="rect" id="Node000015" href="$classjvm_1_1_aastore.html#a3878aaaa484a7915a4ae040fdce04b28" title="Grava a referência, conferindo a compatibilidade de tipos." alt="" coords="1013,821,1166,848"/>
+<area shape="poly" id="edge29_Node000014_Node000015" title=" " alt="" coords="1215,849,1166,846,1166,841,1221,849"/>
+<area shape="poly" id="edge33_Node000017_Node000017" title=" " alt="" coords="1352,988,1340,985,1317,983,1295,985,1282,989,1277,995,1278,1005,1274,1002,1272,994,1279,985,1294,979,1317,977,1341,980,1357,989"/>
+<area shape="poly" id="edge35_Node000018_Node000018" title=" " alt="" coords="1126,679,1114,676,1089,673,1066,675,1053,680,1050,685,1057,695,1052,693,1045,686,1050,676,1065,670,1089,668,1116,671,1131,680"/>
+<area shape="poly" id="edge36_Node000018_Node000019" title=" " alt="" coords="1002,709,689,711,688,705,1007,707"/>
+<area shape="rect" id="Node000020" href="$classjvm_1_1_instrucao_invocacao.html#a9f3608ed482bf3efabcc92b1e2f0e0f7" title="Lê o índice do Methodref e delega a invocação ao núcleo." alt="" coords="297,669,462,712"/>
+<area shape="poly" id="edge37_Node000019_Node000020" title=" " alt="" coords="547,704,463,699,462,694,552,702"/>
+<area shape="rect" id="Node000021" href="$classjvm_1_1_invokeinterface.html#a9027e92a04bb4fa0103ff2253f41dad3" title="Lê os três operandos e delega a invocação ao núcleo." alt="" coords="310,736,449,779"/>
+<area shape="poly" id="edge38_Node000019_Node000021" title=" " alt="" coords="548,724,450,746,449,741,552,722"/>
+<area shape="poly" id="edge50_Node000022_Node000019" title=" " alt="" coords="834,528,772,593,749,618,724,643,664,688,661,684,721,639,745,615,768,589,830,531"/>
+<area shape="poly" id="edge49_Node000022_Node000022" title=" " alt="" coords="902,461,890,457,867,455,847,457,834,461,829,467,830,476,825,474,824,466,831,457,845,451,868,449,891,452,907,460"/>
+<area shape="rect" id="Node000023" href="$classjvm_1_1_interpretador.html#ab5ba154d51b9d8841538f81b2a6012c0" title="getstatic, putstatic, getfield e putfield." alt="" coords="565,452,688,495"/>
+<area shape="poly" id="edge40_Node000022_Node000023" title=" " alt="" coords="781,490,689,482,688,477,786,488"/>
+<area shape="rect" id="Node000025" href="$classjvm_1_1_interpretador.html#ad268a913c7223b77003f68a057864663" title="new: cria um objeto da classe do CONSTANT_Class indice." alt="" coords="565,519,688,561"/>
+<area shape="poly" id="edge42_Node000022_Node000025" title=" " alt="" coords="781,513,690,532,688,527,786,511"/>
+<area shape="rect" id="Node000027" href="$classjvm_1_1_interpretador.html#a4eae5b699b64eef4b57ec57fe014ede1" title="Executa o método main de uma classe." alt="" coords="565,587,688,629"/>
+<area shape="poly" id="edge44_Node000022_Node000027" title=" " alt="" coords="791,527,772,540,748,558,724,576,690,591,687,586,721,571,745,553,769,535,796,524"/>
+<area shape="rect" id="Node000024" href="$classjvm_1_1_instrucao_campo.html#a092e5bd09d776ab3537b427d83d65f7d" title="Lê o índice do Fieldref e delega o acesso ao núcleo." alt="" coords="306,452,452,495"/>
+<area shape="poly" id="edge41_Node000023_Node000024" title=" " alt="" coords="547,475,454,476,452,471,552,472"/>
+<area shape="rect" id="Node000026" href="$classjvm_1_1_new.html#ac21f2bbcdf12bbd43dc93f38cec84dd0" title="Lê o índice da classe e delega a criação ao núcleo." alt="" coords="312,523,447,549"/>
+<area shape="poly" id="edge43_Node000025_Node000026" title=" " alt="" coords="547,540,448,540,446,535,552,538"/>
+<area shape="rect" id="Node000028" href="$main_8cpp.html#ab7d7f5bad824d9f23b41c987aef2520e" title="Executa o interpretador." alt="" coords="307,597,452,624"/>
+<area shape="poly" id="edge45_Node000027_Node000028" title=" " alt="" coords="547,610,453,612,451,607,552,608"/>
+<area shape="poly" id="edge46_Node000028_Node000028" title=" " alt="" coords="421,583,408,578,379,576,353,578,339,583,336,588,343,597,337,597,330,589,336,579,352,573,379,571,409,573,426,582"/>
+<area shape="rect" id="Node000029" href="$main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title="Função principal." alt="" coords="92,597,141,624"/>
+<area shape="poly" id="edge47_Node000028_Node000029" title=" " alt="" coords="289,613,143,613,141,608,293,609"/>
+<area shape="poly" id="edge48_Node000029_Node000029" title=" " alt="" coords="153,597,163,589,160,583,145,578,117,576,84,579,70,586,70,588,73,592,94,603,89,606,69,596,65,589,66,582,83,574,116,571,147,573,164,580,168,590,157,600"/>
+<area shape="poly" id="edge52_Node000030_Node000027" title=" " alt="" coords="753,617,689,615,688,609,758,616"/>
+<area shape="poly" id="edge54_Node000031_Node000002" title=" " alt="" coords="1499,379,1419,352,1297,325,1174,306,964,284,963,279,1175,300,1298,320,1420,347,1505,379"/>
+<area shape="poly" id="edge55_Node000031_Node000031" title=" " alt="" coords="1600,370,1587,366,1563,364,1541,366,1527,371,1522,377,1523,386,1518,384,1516,375,1524,366,1540,361,1563,359,1588,361,1605,370"/>
+<area shape="rect" id="Node000032" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a99f51c00aa808533da51bec6e7daa03b" title="Métodos de instância de java/lang/String." alt="" coords="1221,385,1412,428"/>
+<area shape="poly" id="edge56_Node000031_Node000032" title=" " alt="" coords="1449,407,1413,409,1412,404,1454,406"/>
+<area shape="poly" id="edge57_Node000032_Node000032" title=" " alt="" coords="1352,370,1340,366,1317,364,1295,366,1282,371,1277,377,1278,386,1274,384,1272,375,1279,366,1294,361,1317,359,1341,361,1357,370"/>
+<area shape="poly" id="edge60_Node000033_Node000015" title=" " alt="" coords="1196,823,1167,829,1166,823,1202,822"/>
+<area shape="rect" id="Node000035" href="$classjvm_1_1_interpretador.html#a2830aefb5eb8c36983a0a7726ca9b605" title="Executa instruções até a pilha ter no máximo base frames." alt="" coords="1255,503,1378,545"/>
+<area shape="poly" id="edge63_Node000034_Node000035" title=" " alt="" coords="1483,525,1379,527,1379,521,1488,523"/>
+<area shape="poly" id="edge67_Node000035_Node000027" title=" " alt="" coords="1237,535,689,603,688,598,1241,532"/>
+<area shape="rect" id="Node000036" href="$classjvm_1_1_interpretador.html#a1adf5bb9f633f171f9f68f87828c5c57" title="Chama um método Java (de classe do usuário) a partir de código nativo." alt="" coords="1028,452,1151,495"/>
+<area shape="poly" id="edge64_Node000035_Node000036" title=" " alt="" coords="1237,507,1152,490,1151,484,1243,507"/>
+<area shape="poly" id="edge65_Node000036_Node000002" title=" " alt="" coords="1050,442,893,301,894,295,1055,441"/>
+<area shape="poly" id="edge66_Node000036_Node000022" title=" " alt="" coords="1010,482,938,492,936,487,1015,481"/>
+</map>

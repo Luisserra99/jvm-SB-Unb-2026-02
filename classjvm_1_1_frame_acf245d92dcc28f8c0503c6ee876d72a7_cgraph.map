@@ -1,0 +1,5 @@
+<map id="jvm::Frame::readS4" name="jvm::Frame::readS4">
+<area shape="rect" id="Node000001" title="Lê 4 bytes big&#45;endian com sinal e avança o pc." alt="" coords="5,13,142,40"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="190,5,330,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,24,177,26,172,27,142,29"/>
+</map>

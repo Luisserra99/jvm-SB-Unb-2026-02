@@ -1,0 +1,533 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Refência do Namespace jvm::anonymous_namespace{instr_aritmetica.cpp}</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Refência do Namespace jvm::anonymous_namespace{instr_aritmetica.cpp}</div></div>
+</div><!--header-->
+<div class="contents">
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:a62bb59fe1e65aeddf0501e0ebc1ad950" id="r_a62bb59fe1e65aeddf0501e0ebc1ad950"><td class="memItemLeft">std::int32_t&#160;</td><td class="memItemRight"><a class="el" href="#a62bb59fe1e65aeddf0501e0ebc1ad950">paraInt</a> (std::uint32_t bits)</td></tr>
+<tr class="memdesc:a62bb59fe1e65aeddf0501e0ebc1ad950"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reinterpreta 32 bits sem sinal como int32_t (complemento de 2).  <br /></td></tr>
+<tr class="memitem:af781b80c9896fd7c84f07f709f053536" id="r_af781b80c9896fd7c84f07f709f053536"><td class="memItemLeft">std::int64_t&#160;</td><td class="memItemRight"><a class="el" href="#af781b80c9896fd7c84f07f709f053536">paraLong</a> (std::uint64_t bits)</td></tr>
+<tr class="memdesc:af781b80c9896fd7c84f07f709f053536"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reinterpreta 64 bits sem sinal como int64_t (complemento de 2).  <br /></td></tr>
+<tr class="memitem:aa09339155c756a40daf38ebe87fe7b66" id="r_aa09339155c756a40daf38ebe87fe7b66"><td class="memItemLeft">std::uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#aa09339155c756a40daf38ebe87fe7b66">bitsInt</a> (std::int32_t v)</td></tr>
+<tr class="memdesc:aa09339155c756a40daf38ebe87fe7b66"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bits de um int32_t como uint32_t.  <br /></td></tr>
+<tr class="memitem:a020d67f4b97e40001517464905595ebe" id="r_a020d67f4b97e40001517464905595ebe"><td class="memItemLeft">std::uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a020d67f4b97e40001517464905595ebe">bitsLong</a> (std::int64_t v)</td></tr>
+<tr class="memdesc:a020d67f4b97e40001517464905595ebe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bits de um int64_t como uint64_t.  <br /></td></tr>
+<tr class="memitem:a4b0a059e6c92314ff13b1307b726ef55" id="r_a4b0a059e6c92314ff13b1307b726ef55"><td class="memItemLeft">std::int32_t&#160;</td><td class="memItemRight"><a class="el" href="#a4b0a059e6c92314ff13b1307b726ef55">shiftAritmeticoInt</a> (std::int32_t x, unsigned s)</td></tr>
+<tr class="memdesc:a4b0a059e6c92314ff13b1307b726ef55"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deslocamento aritmético à direita de 32 bits (&gt;&gt; do Java).  <br /></td></tr>
+<tr class="memitem:a0d5d31948ee3e109cfb729c23518d0be" id="r_a0d5d31948ee3e109cfb729c23518d0be"><td class="memItemLeft">std::int64_t&#160;</td><td class="memItemRight"><a class="el" href="#a0d5d31948ee3e109cfb729c23518d0be">shiftAritmeticoLong</a> (std::int64_t x, unsigned s)</td></tr>
+<tr class="memdesc:a0d5d31948ee3e109cfb729c23518d0be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deslocamento aritmético à direita de 64 bits (&gt;&gt; do Java para long).  <br /></td></tr>
+<tr class="memitem:a774cf5506dd054d06c6f4255eaf2f739" id="r_a774cf5506dd054d06c6f4255eaf2f739"><td class="memItemLeft">unsigned&#160;</td><td class="memItemRight"><a class="el" href="#a774cf5506dd054d06c6f4255eaf2f739">quantidadeInt</a> (std::int32_t v)</td></tr>
+<tr class="memdesc:a774cf5506dd054d06c6f4255eaf2f739"><td class="mdescLeft">&#160;</td><td class="mdescRight">Quantidade de deslocamento de int (5 bits baixos de value2).  <br /></td></tr>
+<tr class="memitem:a12c492147eef3994320f0653cf6a56e8" id="r_a12c492147eef3994320f0653cf6a56e8"><td class="memItemLeft">unsigned&#160;</td><td class="memItemRight"><a class="el" href="#a12c492147eef3994320f0653cf6a56e8">quantidadeLong</a> (std::int32_t v)</td></tr>
+<tr class="memdesc:a12c492147eef3994320f0653cf6a56e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Quantidade de deslocamento de long (6 bits baixos de value2, que é int).  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variáveis</h2></td></tr>
+<tr class="memitem:aa167461198fd46557b9ec7ac11fbee94" id="r_aa167461198fd46557b9ec7ac11fbee94"><td class="memItemLeft">const char *const&#160;</td><td class="memItemRight"><a class="el" href="#aa167461198fd46557b9ec7ac11fbee94">MSG_DIVISAO_POR_ZERO</a> = &quot;/ by zero&quot;</td></tr>
+<tr class="memdesc:aa167461198fd46557b9ec7ac11fbee94"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mensagem da ArithmeticException de divisão inteira por zero (igual à do Java).  <br /></td></tr>
+</table>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Funções</h2>
+<a id="a62bb59fe1e65aeddf0501e0ebc1ad950" name="a62bb59fe1e65aeddf0501e0ebc1ad950"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a62bb59fe1e65aeddf0501e0ebc1ad950">&#9670;&#160;</a></span>paraInt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::int32_t jvm::anonymous_namespace{instr_aritmetica.cpp}::paraInt </td>
+          <td>(</td>
+          <td class="paramtype">std::uint32_t</td>          <td class="paramname"><span class="paramname"><em>bits</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Reinterpreta 32 bits sem sinal como int32_t (complemento de 2). </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">bits</td><td>valor sem sinal. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>o int32_t com os mesmos bits.</dd></dl>
+<p>Usa memcpy: a conversão direta de um uint32_t acima de INT32_MAX é definida pela implementação em C++11. </p>
+
+<p class="definition">Definição na linha <a class="el" href="instr__aritmetica_8cpp_source.html#l00038">38</a> do arquivo <a class="el" href="instr__aritmetica_8cpp_source.html">instr_aritmetica.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="instr__aritmetica_8cpp_source.html#l00038">paraInt()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="instr__aritmetica_8cpp_source.html#l00038">paraInt()</a> e <a class="el" href="instr__aritmetica_8cpp_source.html#l00084">shiftAritmeticoInt()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03_a62bb59fe1e65aeddf0501e0ebc1ad950_cgraph.svg" width="203" height="94"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03_a62bb59fe1e65aeddf0501e0ebc1ad950_icgraph.svg" width="442" height="94"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="af781b80c9896fd7c84f07f709f053536" name="af781b80c9896fd7c84f07f709f053536"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af781b80c9896fd7c84f07f709f053536">&#9670;&#160;</a></span>paraLong()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::int64_t jvm::anonymous_namespace{instr_aritmetica.cpp}::paraLong </td>
+          <td>(</td>
+          <td class="paramtype">std::uint64_t</td>          <td class="paramname"><span class="paramname"><em>bits</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Reinterpreta 64 bits sem sinal como int64_t (complemento de 2). </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">bits</td><td>valor sem sinal. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>o int64_t com os mesmos bits.</dd></dl>
+<p>Usa memcpy, pelo mesmo motivo de <a class="el" href="#a62bb59fe1e65aeddf0501e0ebc1ad950" title="Reinterpreta 32 bits sem sinal como int32_t (complemento de 2).">paraInt()</a>. </p>
+
+<p class="definition">Definição na linha <a class="el" href="instr__aritmetica_8cpp_source.html#l00050">50</a> do arquivo <a class="el" href="instr__aritmetica_8cpp_source.html">instr_aritmetica.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="instr__aritmetica_8cpp_source.html#l00050">paraLong()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="instr__aritmetica_8cpp_source.html#l00050">paraLong()</a> e <a class="el" href="instr__aritmetica_8cpp_source.html#l00099">shiftAritmeticoLong()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03_af781b80c9896fd7c84f07f709f053536_cgraph.svg" width="203" height="94"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03_af781b80c9896fd7c84f07f709f053536_icgraph.svg" width="442" height="94"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aa09339155c756a40daf38ebe87fe7b66" name="aa09339155c756a40daf38ebe87fe7b66"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa09339155c756a40daf38ebe87fe7b66">&#9670;&#160;</a></span>bitsInt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::uint32_t jvm::anonymous_namespace{instr_aritmetica.cpp}::bitsInt </td>
+          <td>(</td>
+          <td class="paramtype">std::int32_t</td>          <td class="paramname"><span class="paramname"><em>v</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Bits de um int32_t como uint32_t. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>valor com sinal. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>o valor módulo 2^32 (conversão sempre definida em C++).</dd></dl>
+<p>Atalho para static_cast&lt;std::uint32_t&gt;. </p>
+
+<p class="definition">Definição na linha <a class="el" href="instr__aritmetica_8cpp_source.html#l00062">62</a> do arquivo <a class="el" href="instr__aritmetica_8cpp_source.html">instr_aritmetica.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="instr__aritmetica_8cpp_source.html#l00062">bitsInt()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="instr__aritmetica_8cpp_source.html#l00062">bitsInt()</a>, <a class="el" href="instr__aritmetica_8cpp_source.html#l00113">quantidadeInt()</a>, <a class="el" href="instr__aritmetica_8cpp_source.html#l00123">quantidadeLong()</a> e <a class="el" href="instr__aritmetica_8cpp_source.html#l00084">shiftAritmeticoInt()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03_aa09339155c756a40daf38ebe87fe7b66_cgraph.svg" width="203" height="94"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03_aa09339155c756a40daf38ebe87fe7b66_icgraph.svg" width="442" height="307"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a020d67f4b97e40001517464905595ebe" name="a020d67f4b97e40001517464905595ebe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a020d67f4b97e40001517464905595ebe">&#9670;&#160;</a></span>bitsLong()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::uint64_t jvm::anonymous_namespace{instr_aritmetica.cpp}::bitsLong </td>
+          <td>(</td>
+          <td class="paramtype">std::int64_t</td>          <td class="paramname"><span class="paramname"><em>v</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Bits de um int64_t como uint64_t. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>valor com sinal. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>o valor módulo 2^64 (conversão sempre definida em C++).</dd></dl>
+<p>Atalho para static_cast&lt;std::uint64_t&gt;. </p>
+
+<p class="definition">Definição na linha <a class="el" href="instr__aritmetica_8cpp_source.html#l00072">72</a> do arquivo <a class="el" href="instr__aritmetica_8cpp_source.html">instr_aritmetica.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="instr__aritmetica_8cpp_source.html#l00072">bitsLong()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="instr__aritmetica_8cpp_source.html#l00072">bitsLong()</a> e <a class="el" href="instr__aritmetica_8cpp_source.html#l00099">shiftAritmeticoLong()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03_a020d67f4b97e40001517464905595ebe_cgraph.svg" width="203" height="94"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03_a020d67f4b97e40001517464905595ebe_icgraph.svg" width="442" height="94"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a4b0a059e6c92314ff13b1307b726ef55" name="a4b0a059e6c92314ff13b1307b726ef55"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b0a059e6c92314ff13b1307b726ef55">&#9670;&#160;</a></span>shiftAritmeticoInt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::int32_t jvm::anonymous_namespace{instr_aritmetica.cpp}::shiftAritmeticoInt </td>
+          <td>(</td>
+          <td class="paramtype">std::int32_t</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned</td>          <td class="paramname"><span class="paramname"><em>s</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Deslocamento aritmético à direita de 32 bits (&gt;&gt; do Java). </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>valor deslocado. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">s</td><td>quantidade, já mascarada (0 a 31). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>x &gt;&gt; s com extensão de sinal.</dd></dl>
+<p>Para x negativo calcula ~((~x) &gt;&gt; s) em uint32_t: ~x é não negativo, então o shift lógico preenche com zeros e o complemento final transforma-os nos uns da extensão de sinal. </p>
+
+<p class="definition">Definição na linha <a class="el" href="instr__aritmetica_8cpp_source.html#l00084">84</a> do arquivo <a class="el" href="instr__aritmetica_8cpp_source.html">instr_aritmetica.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="instr__aritmetica_8cpp_source.html#l00062">bitsInt()</a>, <a class="el" href="instr__aritmetica_8cpp_source.html#l00038">paraInt()</a> e <a class="el" href="instr__aritmetica_8cpp_source.html#l00084">shiftAritmeticoInt()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="instr__aritmetica_8cpp_source.html#l00084">shiftAritmeticoInt()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03_a4b0a059e6c92314ff13b1307b726ef55_cgraph.svg" width="442" height="200"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03_a4b0a059e6c92314ff13b1307b726ef55_icgraph.svg" width="203" height="94"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a0d5d31948ee3e109cfb729c23518d0be" name="a0d5d31948ee3e109cfb729c23518d0be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d5d31948ee3e109cfb729c23518d0be">&#9670;&#160;</a></span>shiftAritmeticoLong()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::int64_t jvm::anonymous_namespace{instr_aritmetica.cpp}::shiftAritmeticoLong </td>
+          <td>(</td>
+          <td class="paramtype">std::int64_t</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned</td>          <td class="paramname"><span class="paramname"><em>s</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Deslocamento aritmético à direita de 64 bits (&gt;&gt; do Java para long). </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>valor deslocado. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">s</td><td>quantidade, já mascarada (0 a 63). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>x &gt;&gt; s com extensão de sinal.</dd></dl>
+<p>Mesmo algoritmo de <a class="el" href="#a4b0a059e6c92314ff13b1307b726ef55" title="Deslocamento aritmético à direita de 32 bits (&gt;&gt; do Java).">shiftAritmeticoInt()</a>, em uint64_t. </p>
+
+<p class="definition">Definição na linha <a class="el" href="instr__aritmetica_8cpp_source.html#l00099">99</a> do arquivo <a class="el" href="instr__aritmetica_8cpp_source.html">instr_aritmetica.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="instr__aritmetica_8cpp_source.html#l00072">bitsLong()</a>, <a class="el" href="instr__aritmetica_8cpp_source.html#l00050">paraLong()</a> e <a class="el" href="instr__aritmetica_8cpp_source.html#l00099">shiftAritmeticoLong()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="instr__aritmetica_8cpp_source.html#l00099">shiftAritmeticoLong()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03_a0d5d31948ee3e109cfb729c23518d0be_cgraph.svg" width="442" height="200"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03_a0d5d31948ee3e109cfb729c23518d0be_icgraph.svg" width="203" height="94"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a774cf5506dd054d06c6f4255eaf2f739" name="a774cf5506dd054d06c6f4255eaf2f739"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a774cf5506dd054d06c6f4255eaf2f739">&#9670;&#160;</a></span>quantidadeInt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned jvm::anonymous_namespace{instr_aritmetica.cpp}::quantidadeInt </td>
+          <td>(</td>
+          <td class="paramtype">std::int32_t</td>          <td class="paramname"><span class="paramname"><em>v</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Quantidade de deslocamento de int (5 bits baixos de value2). </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>value2 desempilhado. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>v &amp; 0x1F.</dd></dl>
+<p>Evita o UB de deslocar por quantidade &gt;= largura do tipo. </p>
+
+<p class="definition">Definição na linha <a class="el" href="instr__aritmetica_8cpp_source.html#l00113">113</a> do arquivo <a class="el" href="instr__aritmetica_8cpp_source.html">instr_aritmetica.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="instr__aritmetica_8cpp_source.html#l00062">bitsInt()</a> e <a class="el" href="instr__aritmetica_8cpp_source.html#l00113">quantidadeInt()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="instr__aritmetica_8cpp_source.html#l00113">quantidadeInt()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03_a774cf5506dd054d06c6f4255eaf2f739_cgraph.svg" width="442" height="94"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03_a774cf5506dd054d06c6f4255eaf2f739_icgraph.svg" width="203" height="94"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a12c492147eef3994320f0653cf6a56e8" name="a12c492147eef3994320f0653cf6a56e8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a12c492147eef3994320f0653cf6a56e8">&#9670;&#160;</a></span>quantidadeLong()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned jvm::anonymous_namespace{instr_aritmetica.cpp}::quantidadeLong </td>
+          <td>(</td>
+          <td class="paramtype">std::int32_t</td>          <td class="paramname"><span class="paramname"><em>v</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Quantidade de deslocamento de long (6 bits baixos de value2, que é int). </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>value2 desempilhado. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>v &amp; 0x3F.</dd></dl>
+<p>Evita o UB de deslocar por quantidade &gt;= largura do tipo. </p>
+
+<p class="definition">Definição na linha <a class="el" href="instr__aritmetica_8cpp_source.html#l00123">123</a> do arquivo <a class="el" href="instr__aritmetica_8cpp_source.html">instr_aritmetica.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="instr__aritmetica_8cpp_source.html#l00062">bitsInt()</a> e <a class="el" href="instr__aritmetica_8cpp_source.html#l00123">quantidadeLong()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="instr__aritmetica_8cpp_source.html#l00123">quantidadeLong()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03_a12c492147eef3994320f0653cf6a56e8_cgraph.svg" width="442" height="94"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03_a12c492147eef3994320f0653cf6a56e8_icgraph.svg" width="203" height="94"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Variáveis</h2>
+<a id="aa167461198fd46557b9ec7ac11fbee94" name="aa167461198fd46557b9ec7ac11fbee94"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa167461198fd46557b9ec7ac11fbee94">&#9670;&#160;</a></span>MSG_DIVISAO_POR_ZERO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const char* const jvm::anonymous_namespace{instr_aritmetica.cpp}::MSG_DIVISAO_POR_ZERO = &quot;/ by zero&quot;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Mensagem da ArithmeticException de divisão inteira por zero (igual à do Java). </p>
+
+<p class="definition">Definição na linha <a class="el" href="instr__aritmetica_8cpp_source.html#l00029">29</a> do arquivo <a class="el" href="instr__aritmetica_8cpp_source.html">instr_aritmetica.cpp</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacejvm.html">jvm</a></li><li class="navelem"><a href="namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03.html">anonymous_namespace{instr_aritmetica.cpp}</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,7 @@
+<map id="jvm::InstrucaoStoreArray::prepararStore" name="jvm::InstrucaoStoreArray::prepararStore">
+<area shape="rect" id="Node000001" title="Desempilha e confere os operandos de um xastore." alt="" coords="220,27,386,69"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_aastore.html#a3878aaaa484a7915a4ae040fdce04b28" title="Grava a referência, conferindo a compatibilidade de tipos." alt="" coords="12,5,165,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="201,35,166,32,166,27,207,34"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao_store_array.html#a30d22b14035c7b46fe9279ff443f29a3" title="Grava o valor do topo da pilha no array." alt="" coords="5,56,172,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="201,62,172,69,172,63,207,61"/>
+</map>

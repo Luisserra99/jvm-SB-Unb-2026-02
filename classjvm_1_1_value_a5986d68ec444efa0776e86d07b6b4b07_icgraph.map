@@ -1,0 +1,7 @@
+<map id="jvm::Value::asReturnAddress" name="jvm::Value::asReturnAddress">
+<area shape="rect" id="Node000001" title="Lê o valor como returnAddress." alt="" coords="192,31,383,57"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_ret.html#ad87bbec2fec0af913686b5aa4a5b9ccc" title="Executa o ret." alt="" coords="10,5,139,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="174,31,139,29,139,24,179,30"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_wide.html#aecf612d0c3810fba20de9e80d63688ee" title="Executa a instrução modificada." alt="" coords="5,56,144,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="174,58,145,64,144,58,179,57"/>
+</map>

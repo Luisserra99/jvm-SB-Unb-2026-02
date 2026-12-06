@@ -1,0 +1,7 @@
+<map id="jvm::Fload1" name="jvm::Fload1">
+<area shape="rect" id="Node000001" title="fload_1 (0x23): empilha a variável local 1 (float)." alt="" coords="64,155,153,181"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao_carrega_local_fixa.html" title="Base dos loads com índice fixo no opcode (xload_0 a xload_3)." alt="" coords="5,80,212,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="110,121,111,155,106,153,107,124"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="56,5,161,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="110,45,111,80,106,79,107,50"/>
+</map>

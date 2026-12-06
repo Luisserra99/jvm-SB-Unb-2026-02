@@ -1,0 +1,5 @@
+<map id="jvm::Interpretador::lancarReferencia" name="jvm::Interpretador::lancarReferencia">
+<area shape="rect" id="Node000001" title="Lança uma exceção já existente, como na instrução athrow." alt="" coords="245,13,372,56"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1anonymous__namespace_02instr__excecoes_8cpp_03_1_1_athrow.html#a7c488bf10950bd041e7cbfc66f8a2339" title="Executa a instrução sobre o frame atual." alt="" coords="5,5,197,64"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="227,35,197,37,197,32,232,34"/>
+</map>

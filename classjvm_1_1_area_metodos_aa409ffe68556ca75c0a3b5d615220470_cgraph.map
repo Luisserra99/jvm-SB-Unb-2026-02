@@ -1,0 +1,13 @@
+<map id="jvm::AreaMetodos::code" name="jvm::AreaMetodos::code">
+<area shape="rect" id="Node000001" title="Devolve o atributo Code de um método." alt="" coords="5,55,169,81"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_area_metodos.html#a4b144c01c89eaff93f36f154a6b5d2c7" title="Acesso a uma classe carregada." alt="" coords="217,16,390,43"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="165,51,213,45,208,47,166,57"/>
+<area shape="rect" id="Node000004" href="$namespacejvm.html#afe15cbb493da20d9a3d7378f4da70632" title="Devolve o atributo Code decodificado de um método." alt="" coords="248,92,358,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="168,79,236,93,230,94,168,85"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="438,5,578,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="390,26,425,27,420,28,391,31"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="268,91,262,83,267,74,281,67,303,65,328,68,342,77,337,76,326,73,303,71,282,73,270,77,268,83,273,93"/>
+<area shape="rect" id="Node000005" href="$namespacejvm.html#a9e35e252ebf8d4af52a969756e6501bb" title="Procura o primeiro atributo de um tipo numa lista." alt="" coords="441,96,575,123"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="359,104,428,108,423,108,359,109"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="473,94,467,87,471,78,485,71,508,69,533,72,547,81,542,80,531,77,508,75,487,77,475,81,472,87,478,97"/>
+</map>

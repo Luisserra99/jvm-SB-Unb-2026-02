@@ -1,0 +1,7 @@
+<map id="separarClasse" name="separarClasse">
+<area shape="rect" id="Node000001" title="Separa um caminho de .class em diretório (classpath) e nome da classe." alt="" coords="5,29,111,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="32,29,28,21,31,11,41,5,58,3,76,5,87,14,81,14,74,10,58,8,43,10,35,14,33,20,37,29"/>
+<area shape="rect" id="Node000002" href="$main_8cpp.html#acf55d5127bac2db6f8452adcc5512c13" title="Diz se um texto termina com um sufixo." alt="" coords="159,29,251,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="111,40,146,42,140,43,111,45"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="179,28,175,21,178,11,188,5,205,3,223,5,233,15,228,14,221,10,205,8,190,10,182,14,180,20,184,30"/>
+</map>

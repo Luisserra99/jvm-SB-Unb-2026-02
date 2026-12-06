@@ -1,0 +1,11 @@
+<map id="jvm::AreaMetodos::nomeMetodo" name="jvm::AreaMetodos::nomeMetodo">
+<area shape="rect" id="Node000001" title="Nome de um método (texto Utf8 exato)." alt="" coords="5,47,216,73"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_area_metodos.html#a4b144c01c89eaff93f36f154a6b5d2c7" title="Acesso a uma classe carregada." alt="" coords="264,16,437,43"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="216,44,250,42,245,43,217,49"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_constant_pool.html#adbb9c0e092ba6059fd1508205d192e4a" title="Texto (UTF&#45;8 padrão, sem escapes) de um CONSTANT_Utf8." alt="" coords="282,68,419,111"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="216,70,269,79,263,79,216,76"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="485,5,625,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="437,26,472,27,467,28,438,31"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_constant_pool.html#a2ed3cbc0310135bd80a249b9b33ae046" title="Entrada com índice válido e utilizável." alt="" coords="486,72,624,115"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="420,88,474,92,469,92,420,93"/>
+</map>

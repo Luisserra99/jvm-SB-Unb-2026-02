@@ -1,0 +1,259 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Código-Fonte de src/utf8_modificado.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('utf8__modificado_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">utf8_modificado.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="utf8__modificado_8cpp.html">Ir para a documentação desse arquivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment"> * @file utf8_modificado.cpp</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="comment"> * @brief Implementação da decodificação do UTF-8 modificado (JVMS 4.4.7).</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &quot;<a class="code" href="utf8__modificado_8hpp.html">utf8_modificado.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacejvm.html">jvm</a> {</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment"></span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment"> * @brief Indica se um byte é de continuação (`10xxxxxx`).</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="comment"> * @param[in] b byte a testar.</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="comment"> * @return true se os dois bits mais altos são `10`.</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment"> * @details Compara `b &amp; 0xC0` com `0x80`.</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00015" data-start="{" data-end="}">
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="namespacejvm.html#a8159a56c9a213091f7ab0d53fc39666b">   15</a></span><span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="namespacejvm.html#a8159a56c9a213091f7ab0d53fc39666b">ehContinuacao</a>(<a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> b) {</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keywordflow">return</span> (b &amp; 0xC0u) == 0x80u;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>}</div>
+</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
+<div class="foldopen" id="foldopen00019" data-start="{" data-end="}">
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="namespacejvm.html#a94eaaf8b1d45e485585ab624f5f2e791">   19</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="namespacejvm.html#a94eaaf8b1d45e485585ab624f5f2e791">decodificarUtf8Modificado</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>* bytes, std::size_t n, std::u16string&amp; saida) {</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    saida.clear();</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="keywordflow">if</span> (bytes == <span class="keyword">nullptr</span> || n == 0) {</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    }</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    saida.reserve(n);</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <span class="keywordtype">bool</span> valido = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    std::size_t i = 0;</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <span class="keywordflow">while</span> (i &lt; n) {</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>        <span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> b0 = bytes[i];</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        <span class="keywordflow">if</span> (b0 &gt;= 0x01 &amp;&amp; b0 &lt;= 0x7F) {</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>            saida.push_back(<span class="keyword">static_cast&lt;</span><span class="keywordtype">char16_t</span><span class="keyword">&gt;</span>(b0));</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>            i += 1;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>        } <span class="keywordflow">else</span> <span class="keywordflow">if</span> ((b0 &amp; 0xE0u) == 0xC0u &amp;&amp; i + 1 &lt; n &amp;&amp; <a class="code hl_function" href="namespacejvm.html#a8159a56c9a213091f7ab0d53fc39666b">ehContinuacao</a>(bytes[i + 1])) {</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>            <span class="keyword">const</span> <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> unidade =</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>                ((<span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span> <span class="keywordtype">int</span><span class="keyword">&gt;</span>(b0) &amp; 0x1Fu) &lt;&lt; 6) |</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>                (<span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span> <span class="keywordtype">int</span><span class="keyword">&gt;</span>(bytes[i + 1]) &amp; 0x3Fu);</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>            saida.push_back(<span class="keyword">static_cast&lt;</span><span class="keywordtype">char16_t</span><span class="keyword">&gt;</span>(unidade));</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>            i += 2;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        } <span class="keywordflow">else</span> <span class="keywordflow">if</span> ((b0 &amp; 0xF0u) == 0xE0u &amp;&amp; i + 2 &lt; n &amp;&amp; <a class="code hl_function" href="namespacejvm.html#a8159a56c9a213091f7ab0d53fc39666b">ehContinuacao</a>(bytes[i + 1]) &amp;&amp;</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>                   <a class="code hl_function" href="namespacejvm.html#a8159a56c9a213091f7ab0d53fc39666b">ehContinuacao</a>(bytes[i + 2])) {</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>            <span class="keyword">const</span> <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> unidade =</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>                ((<span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span> <span class="keywordtype">int</span><span class="keyword">&gt;</span>(b0) &amp; 0x0Fu) &lt;&lt; 12) |</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>                ((<span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span> <span class="keywordtype">int</span><span class="keyword">&gt;</span>(bytes[i + 1]) &amp; 0x3Fu) &lt;&lt; 6) |</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>                (<span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span> <span class="keywordtype">int</span><span class="keyword">&gt;</span>(bytes[i + 2]) &amp; 0x3Fu);</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>            saida.push_back(<span class="keyword">static_cast&lt;</span><span class="keywordtype">char16_t</span><span class="keyword">&gt;</span>(unidade));</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>            i += 3;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>            <span class="comment">// 0x00, continuação solta, 0xF0..0xFF ou sequência truncada.</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>            saida.push_back(<a class="code hl_variable" href="namespacejvm.html#ac4943f0746c23bdbc76c4666e6562d1f">CARACTERE_SUBSTITUICAO</a>);</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>            valido = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>            i += 1;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        }</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    }</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <span class="keywordflow">return</span> valido;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>}</div>
+</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
+<div class="foldopen" id="foldopen00056" data-start="{" data-end="}">
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="namespacejvm.html#a30b4e204150d2c1bbd15bb4cbf1ff9da">   56</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="namespacejvm.html#a30b4e204150d2c1bbd15bb4cbf1ff9da">anexarCodePointUtf8</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> codePoint, std::string&amp; saida) {</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="keywordflow">if</span> (codePoint &gt; 0x10FFFFu || (codePoint &gt;= 0xD800u &amp;&amp; codePoint &lt;= 0xDFFFu)) {</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>        codePoint = 0xFFFDu;</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    }</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keywordflow">if</span> (codePoint &lt;= 0x7Fu) {</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>        saida.push_back(<span class="keyword">static_cast&lt;</span><span class="keywordtype">char</span><span class="keyword">&gt;</span>(codePoint));</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (codePoint &lt;= 0x7FFu) {</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>        saida.push_back(<span class="keyword">static_cast&lt;</span><span class="keywordtype">char</span><span class="keyword">&gt;</span>(0xC0u | (codePoint &gt;&gt; 6)));</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        saida.push_back(<span class="keyword">static_cast&lt;</span><span class="keywordtype">char</span><span class="keyword">&gt;</span>(0x80u | (codePoint &amp; 0x3Fu)));</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (codePoint &lt;= 0xFFFFu) {</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>        saida.push_back(<span class="keyword">static_cast&lt;</span><span class="keywordtype">char</span><span class="keyword">&gt;</span>(0xE0u | (codePoint &gt;&gt; 12)));</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>        saida.push_back(<span class="keyword">static_cast&lt;</span><span class="keywordtype">char</span><span class="keyword">&gt;</span>(0x80u | ((codePoint &gt;&gt; 6) &amp; 0x3Fu)));</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>        saida.push_back(<span class="keyword">static_cast&lt;</span><span class="keywordtype">char</span><span class="keyword">&gt;</span>(0x80u | (codePoint &amp; 0x3Fu)));</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        saida.push_back(<span class="keyword">static_cast&lt;</span><span class="keywordtype">char</span><span class="keyword">&gt;</span>(0xF0u | (codePoint &gt;&gt; 18)));</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>        saida.push_back(<span class="keyword">static_cast&lt;</span><span class="keywordtype">char</span><span class="keyword">&gt;</span>(0x80u | ((codePoint &gt;&gt; 12) &amp; 0x3Fu)));</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>        saida.push_back(<span class="keyword">static_cast&lt;</span><span class="keywordtype">char</span><span class="keyword">&gt;</span>(0x80u | ((codePoint &gt;&gt; 6) &amp; 0x3Fu)));</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>        saida.push_back(<span class="keyword">static_cast&lt;</span><span class="keywordtype">char</span><span class="keyword">&gt;</span>(0x80u | (codePoint &amp; 0x3Fu)));</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    }</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>}</div>
+</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span> </div>
+<div class="foldopen" id="foldopen00077" data-start="{" data-end="}">
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno"><a class="line" href="namespacejvm.html#ae9bd92cbe1eed9442732ac981a1c3ba9">   77</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="namespacejvm.html#ae9bd92cbe1eed9442732ac981a1c3ba9">utf16ParaUtf8</a>(<span class="keyword">const</span> std::u16string&amp; <a class="code hl_function" href="namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0">texto</a>, std::string&amp; saida) {</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    saida.clear();</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    saida.reserve(<a class="code hl_function" href="namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0">texto</a>.size());</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <span class="keywordtype">bool</span> valido = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    std::size_t i = 0;</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    <span class="keywordflow">while</span> (i &lt; <a class="code hl_function" href="namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0">texto</a>.size()) {</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>        <span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> u = <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a><span class="keyword">&gt;</span>(<a class="code hl_function" href="namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0">texto</a>[i]);</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>        <span class="keywordflow">if</span> (u &gt;= 0xD800u &amp;&amp; u &lt;= 0xDBFFu &amp;&amp; i + 1 &lt; <a class="code hl_function" href="namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0">texto</a>.size()) {</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>            <span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> baixo = <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a><span class="keyword">&gt;</span>(<a class="code hl_function" href="namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0">texto</a>[i + 1]);</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>            <span class="keywordflow">if</span> (baixo &gt;= 0xDC00u &amp;&amp; baixo &lt;= 0xDFFFu) {</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>                <span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> codePoint = 0x10000u + ((u - 0xD800u) &lt;&lt; 10) + (baixo - 0xDC00u);</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>                <a class="code hl_function" href="namespacejvm.html#a30b4e204150d2c1bbd15bb4cbf1ff9da">anexarCodePointUtf8</a>(codePoint, saida);</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>                i += 2;</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>            }</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>        }</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>        <span class="keywordflow">if</span> (u &gt;= 0xD800u &amp;&amp; u &lt;= 0xDFFFu) {</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>            <a class="code hl_function" href="namespacejvm.html#a30b4e204150d2c1bbd15bb4cbf1ff9da">anexarCodePointUtf8</a>(0xFFFDu, saida);</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>            valido = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>        } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>            <a class="code hl_function" href="namespacejvm.html#a30b4e204150d2c1bbd15bb4cbf1ff9da">anexarCodePointUtf8</a>(u, saida);</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>        }</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>        i += 1;</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    }</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    <span class="keywordflow">return</span> valido;</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>}</div>
+</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span> </div>
+<div class="foldopen" id="foldopen00104" data-start="{" data-end="}">
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno"><a class="line" href="namespacejvm.html#aac31adad45d60f9cf9a1fef5f9c31ddb">  104</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="namespacejvm.html#aac31adad45d60f9cf9a1fef5f9c31ddb">utf8ModificadoParaUtf8</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>* bytes, std::size_t n, std::string&amp; saida) {</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>    std::u16string unidades;</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> bytesValidos = <a class="code hl_function" href="namespacejvm.html#a94eaaf8b1d45e485585ab624f5f2e791">decodificarUtf8Modificado</a>(bytes, n, unidades);</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> paresValidos = <a class="code hl_function" href="namespacejvm.html#ae9bd92cbe1eed9442732ac981a1c3ba9">utf16ParaUtf8</a>(unidades, saida);</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>    <span class="keywordflow">return</span> bytesValidos &amp;&amp; paresValidos;</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>}</div>
+</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span> </div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>} <span class="comment">// namespace jvm</span></div>
+<div class="ttc" id="anamespacejvm_html"><div class="ttname"><a href="namespacejvm.html">jvm</a></div><div class="ttdoc">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador).</div><div class="ttdef"><b>Definição</b> <a href="area__metodos_8hpp_source.html#l00024">area_metodos.hpp:24</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a1584d41dce862d8ef66d7ecc1eceea75"><div class="ttname"><a href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">jvm::u1</a></div><div class="ttdeci">std::uint8_t u1</div><div class="ttdoc">Inteiro sem sinal de 1 byte (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00023">tipos.hpp:23</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a27646bacd8c73cca8e4ea89cf63e9bd0"><div class="ttname"><a href="namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0">jvm::texto</a></div><div class="ttdeci">std::string texto(unsigned long long valor)</div><div class="ttdoc">Formata um inteiro sem sinal em decimal.</div><div class="ttdef"><b>Definição</b> <a href="formatacao_8cpp_source.html#l00099">formatacao.cpp:99</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a30b4e204150d2c1bbd15bb4cbf1ff9da"><div class="ttname"><a href="namespacejvm.html#a30b4e204150d2c1bbd15bb4cbf1ff9da">jvm::anexarCodePointUtf8</a></div><div class="ttdeci">void anexarCodePointUtf8(u4 codePoint, std::string &amp;saida)</div><div class="ttdoc">Acrescenta a codificação UTF-8 de um code point a uma string.</div><div class="ttdef"><b>Definição</b> <a href="#l00056">utf8_modificado.cpp:56</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4b592dc1f70c0c57f983dfeb6f3160f5"><div class="ttname"><a href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">jvm::u4</a></div><div class="ttdeci">std::uint32_t u4</div><div class="ttdoc">Inteiro sem sinal de 4 bytes, lido em big-endian (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00027">tipos.hpp:27</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a8159a56c9a213091f7ab0d53fc39666b"><div class="ttname"><a href="namespacejvm.html#a8159a56c9a213091f7ab0d53fc39666b">jvm::ehContinuacao</a></div><div class="ttdeci">static bool ehContinuacao(u1 b)</div><div class="ttdoc">Indica se um byte é de continuação (10xxxxxx).</div><div class="ttdef"><b>Definição</b> <a href="#l00015">utf8_modificado.cpp:15</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a94eaaf8b1d45e485585ab624f5f2e791"><div class="ttname"><a href="namespacejvm.html#a94eaaf8b1d45e485585ab624f5f2e791">jvm::decodificarUtf8Modificado</a></div><div class="ttdeci">bool decodificarUtf8Modificado(const u1 *bytes, std::size_t n, std::u16string &amp;saida)</div><div class="ttdoc">Decodifica UTF-8 modificado para uma sequência de unidades UTF-16.</div><div class="ttdef"><b>Definição</b> <a href="#l00019">utf8_modificado.cpp:19</a></div></div>
+<div class="ttc" id="anamespacejvm_html_aac31adad45d60f9cf9a1fef5f9c31ddb"><div class="ttname"><a href="namespacejvm.html#aac31adad45d60f9cf9a1fef5f9c31ddb">jvm::utf8ModificadoParaUtf8</a></div><div class="ttdeci">bool utf8ModificadoParaUtf8(const u1 *bytes, std::size_t n, std::string &amp;saida)</div><div class="ttdoc">Converte UTF-8 modificado diretamente para UTF-8 padrão.</div><div class="ttdef"><b>Definição</b> <a href="#l00104">utf8_modificado.cpp:104</a></div></div>
+<div class="ttc" id="anamespacejvm_html_ac4943f0746c23bdbc76c4666e6562d1f"><div class="ttname"><a href="namespacejvm.html#ac4943f0746c23bdbc76c4666e6562d1f">jvm::CARACTERE_SUBSTITUICAO</a></div><div class="ttdeci">const char16_t CARACTERE_SUBSTITUICAO</div><div class="ttdoc">Unidade de código usada para caracteres inválidos (U+FFFD, &quot;replacement character&quot;).</div><div class="ttdef"><b>Definição</b> <a href="utf8__modificado_8hpp_source.html#l00024">utf8_modificado.hpp:24</a></div></div>
+<div class="ttc" id="anamespacejvm_html_ae9bd92cbe1eed9442732ac981a1c3ba9"><div class="ttname"><a href="namespacejvm.html#ae9bd92cbe1eed9442732ac981a1c3ba9">jvm::utf16ParaUtf8</a></div><div class="ttdeci">bool utf16ParaUtf8(const std::u16string &amp;texto, std::string &amp;saida)</div><div class="ttdoc">Converte unidades UTF-16 para UTF-8 padrão.</div><div class="ttdef"><b>Definição</b> <a href="#l00077">utf8_modificado.cpp:77</a></div></div>
+<div class="ttc" id="autf8__modificado_8hpp_html"><div class="ttname"><a href="utf8__modificado_8hpp.html">utf8_modificado.hpp</a></div><div class="ttdoc">Decodificação do &quot;UTF-8 modificado&quot; da JVM (JVMS 4.4.7).</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="utf8__modificado_8cpp.html">utf8_modificado.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

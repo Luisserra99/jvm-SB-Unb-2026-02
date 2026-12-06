@@ -1,0 +1,6 @@
+<map id="jvm::tipoRetorno" name="jvm::tipoRetorno">
+<area shape="rect" id="Node000001" title="Tipo de retorno de um descritor de método." alt="" coords="5,29,123,56"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="33,29,28,21,32,11,44,5,64,3,85,5,98,14,93,14,84,10,64,8,46,10,36,15,34,20,39,29"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="171,21,311,64"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,40,158,42,153,43,123,45"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="jvm::Ifnonnull" name="jvm::Ifnonnull">
+<area shape="rect" id="Node000001" title="ifnonnull (0xC7): desvia se value não é null." alt="" coords="25,155,125,181"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_desvio_ref_nulo.html" title="Base dos desvios que comparam uma referência com null (ifnull, ifnonnull)." alt="" coords="5,80,145,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="77,121,78,155,72,153,73,124"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="23,5,127,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="76,45,78,80,72,79,74,50"/>
+</map>

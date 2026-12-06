@@ -1,0 +1,8 @@
+<map id="jvm::Frame::setPc" name="jvm::Frame::setPc">
+<area shape="rect" id="Node000001" title="Muda o pc." alt="" coords="5,29,135,56"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#a3d3796ef2c29830b48456ebe528d33a2" title="Lança ErroExecucao com uma mensagem e um número." alt="" coords="183,29,292,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="135,40,170,42,164,43,135,45"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="208,28,203,21,207,11,219,5,237,3,258,5,270,14,264,14,256,10,237,8,220,10,211,15,209,20,213,30"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="340,21,480,64"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="292,40,327,43,322,43,293,45"/>
+</map>

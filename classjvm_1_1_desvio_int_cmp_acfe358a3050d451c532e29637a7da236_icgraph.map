@@ -1,0 +1,15 @@
+<map id="jvm::DesvioIntCmp::DesvioIntCmp" name="jvm::DesvioIntCmp::DesvioIntCmp">
+<area shape="rect" id="Node000001" title="Cria a instrução." alt="" coords="214,124,356,167"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_if_icmpeq.html#a20d80a06a9681c3b138dd462ba6c38ad" title="Cria a instrução." alt="" coords="5,5,166,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="250,113,211,79,164,46,141,35,140,30,167,42,215,75,255,112"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_if_icmpge.html#af3760988573447ea71538692be01f2bd" title="Cria a instrução." alt="" coords="5,56,166,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="219,118,165,97,133,86,132,81,167,92,224,117"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_if_icmpgt.html#a61927fff31b6decc5097f61d74c710ab" title="Cria a instrução." alt="" coords="8,107,163,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="196,135,164,132,163,127,200,133"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_if_icmple.html#a94b7e5a39deebf8d28b92d9ad04d44a6" title="Cria a instrução." alt="" coords="9,157,162,184"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="196,158,163,163,161,158,200,155"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_if_icmplt.html#a3aca74023c5b5ce987115c63efafb35f" title="Cria a instrução." alt="" coords="12,208,159,235"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="219,174,167,198,134,210,131,205,165,194,224,172"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_if_icmpne.html#acedfa2ebf2f307fcd5b3d63e51b607f0" title="Cria a instrução." alt="" coords="5,259,166,285"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="255,177,215,216,167,249,141,261,139,256,164,244,211,212,250,179"/>
+</map>

@@ -1,0 +1,435 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência da Estrutura jvm::InstrucaoDecodificada</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('structjvm_1_1_instrucao_decodificada.html','','structjvm_1_1_instrucao_decodificada-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência da Estrutura jvm::InstrucaoDecodificada</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Uma instrução decodificada.  
+ <a href="#details">Mais...</a></p>
+
+<p><code>#include &lt;<a class="el" href="desmontador_8hpp_source.html">desmontador.hpp</a>&gt;</code></p>
+<div class="dynheader">
+Diagrama de colaboração para jvm::InstrucaoDecodificada:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structjvm_1_1_instrucao_decodificada__coll__graph.svg" width="207" height="235"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legenda</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Membros Públicos</h2></td></tr>
+<tr class="memitem:a92439fb72b02efd4886f8fe4bf0de2eb" id="r_a92439fb72b02efd4886f8fe4bf0de2eb"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a92439fb72b02efd4886f8fe4bf0de2eb">InstrucaoDecodificada</a> ()</td></tr>
+<tr class="memdesc:a92439fb72b02efd4886f8fe4bf0de2eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria uma instrução zerada.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Atributos Públicos</h2></td></tr>
+<tr class="memitem:a1683701495cb178a4623b288f859de70" id="r_a1683701495cb178a4623b288f859de70"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1683701495cb178a4623b288f859de70">pc</a></td></tr>
+<tr class="memitem:a54a994089a135ec20ae742f8c8351bc1" id="r_a54a994089a135ec20ae742f8c8351bc1"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>&#160;</td><td class="memItemRight"><a class="el" href="#a54a994089a135ec20ae742f8c8351bc1">opcode</a></td></tr>
+<tr class="memitem:abf6f2eb1f0fc4823761bb150f7f65b94" id="r_abf6f2eb1f0fc4823761bb150f7f65b94"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="#abf6f2eb1f0fc4823761bb150f7f65b94">tamanho</a></td></tr>
+<tr class="memitem:a123e23a863c9ac2ab69d71b12968522f" id="r_a123e23a863c9ac2ab69d71b12968522f"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>&#160;</td><td class="memItemRight"><a class="el" href="#a123e23a863c9ac2ab69d71b12968522f">opcodeModificado</a></td></tr>
+<tr class="memitem:ac64e038bcb0c29ec0f6fc6b0858edf7c" id="r_ac64e038bcb0c29ec0f6fc6b0858edf7c"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac64e038bcb0c29ec0f6fc6b0858edf7c">indiceCp</a></td></tr>
+<tr class="memitem:a08c45930d02835fe8397931468e4968e" id="r_a08c45930d02835fe8397931468e4968e"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#a08c45930d02835fe8397931468e4968e">indiceLocal</a></td></tr>
+<tr class="memitem:adbfa3a77fc96537c5dc1e3cef4e133f2" id="r_adbfa3a77fc96537c5dc1e3cef4e133f2"><td class="memItemLeft">std::int32_t&#160;</td><td class="memItemRight"><a class="el" href="#adbfa3a77fc96537c5dc1e3cef4e133f2">valor</a></td></tr>
+<tr class="memitem:a7380dadccde03ec4e3bdd88c8679049c" id="r_a7380dadccde03ec4e3bdd88c8679049c"><td class="memItemLeft">std::int32_t&#160;</td><td class="memItemRight"><a class="el" href="#a7380dadccde03ec4e3bdd88c8679049c">offsetDesvio</a></td></tr>
+<tr class="memitem:a424e811e2b604fb169f69f3890d6455d" id="r_a424e811e2b604fb169f69f3890d6455d"><td class="memItemLeft">std::int32_t&#160;</td><td class="memItemRight"><a class="el" href="#a424e811e2b604fb169f69f3890d6455d">low</a></td></tr>
+<tr class="memitem:a12b3f362b7e9b1490215e912c3c3c4fe" id="r_a12b3f362b7e9b1490215e912c3c3c4fe"><td class="memItemLeft">std::int32_t&#160;</td><td class="memItemRight"><a class="el" href="#a12b3f362b7e9b1490215e912c3c3c4fe">high</a></td></tr>
+<tr class="memitem:a1151d939248047ec3d917036fbbf6fbf" id="r_a1151d939248047ec3d917036fbbf6fbf"><td class="memItemLeft">std::vector&lt; <a class="el" href="structjvm_1_1_par_switch.html">ParSwitch</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a1151d939248047ec3d917036fbbf6fbf">pares</a></td></tr>
+<tr class="memitem:abcc9ce08804bdf492b66930de284457c" id="r_abcc9ce08804bdf492b66930de284457c"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>&#160;</td><td class="memItemRight"><a class="el" href="#abcc9ce08804bdf492b66930de284457c">bytesFixos</a> [2]</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Uma instrução decodificada. </p>
+<p>Só os campos relevantes para o formato do opcode são preenchidos (os demais ficam zerados). Os valores com sinal (bipush, sipush, desvios, iinc, switches) já estão convertidos para int32_t. </p>
+
+<p class="definition">Definição na linha <a class="el" href="desmontador_8hpp_source.html#l00048">48</a> do arquivo <a class="el" href="desmontador_8hpp_source.html">desmontador.hpp</a>.</p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Construtores e Destrutores</h2>
+<a id="a92439fb72b02efd4886f8fe4bf0de2eb" name="a92439fb72b02efd4886f8fe4bf0de2eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a92439fb72b02efd4886f8fe4bf0de2eb">&#9670;&#160;</a></span>InstrucaoDecodificada()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">jvm::InstrucaoDecodificada::InstrucaoDecodificada </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cria uma instrução zerada. </p>
+<p>Zera todos os campos numéricos. </p>
+
+<p class="definition">Definição na linha <a class="el" href="desmontador_8cpp_source.html#l00012">12</a> do arquivo <a class="el" href="desmontador_8cpp_source.html">desmontador.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="desmontador_8hpp_source.html#l00061">bytesFixos</a>, <a class="el" href="desmontador_8hpp_source.html#l00059">high</a>, <a class="el" href="desmontador_8hpp_source.html#l00053">indiceCp</a>, <a class="el" href="desmontador_8hpp_source.html#l00054">indiceLocal</a>, <a class="el" href="desmontador_8hpp_source.html#l00058">low</a>, <a class="el" href="desmontador_8hpp_source.html#l00057">offsetDesvio</a>, <a class="el" href="desmontador_8hpp_source.html#l00050">opcode</a>, <a class="el" href="desmontador_8hpp_source.html#l00052">opcodeModificado</a>, <a class="el" href="desmontador_8hpp_source.html#l00049">pc</a>, <a class="el" href="desmontador_8hpp_source.html#l00051">tamanho</a> e <a class="el" href="desmontador_8hpp_source.html#l00055">valor</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="desmontador_8cpp_source.html#l00140">jvm::decodificarInstrucao()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="structjvm_1_1_instrucao_decodificada_a92439fb72b02efd4886f8fe4bf0de2eb_icgraph.svg" width="100%" height="402"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Atributos</h2>
+<a id="a1683701495cb178a4623b288f859de70" name="a1683701495cb178a4623b288f859de70"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1683701495cb178a4623b288f859de70">&#9670;&#160;</a></span>pc</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> jvm::InstrucaoDecodificada::pc</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Posição do opcode no code[]. </p>
+
+<p class="definition">Definição na linha <a class="el" href="desmontador_8hpp_source.html#l00049">49</a> do arquivo <a class="el" href="desmontador_8hpp_source.html">desmontador.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="desmontador_8cpp_source.html#l00140">jvm::decodificarInstrucao()</a>, <a class="el" href="desmontador_8cpp_source.html#l00088">jvm::decodificarSwitch()</a>, <a class="el" href="exibidor_8cpp_source.html#l00447">jvm::exibirBytecode()</a>, <a class="el" href="desmontador_8cpp_source.html#l00265">jvm::formatarInstrucao()</a> e <a class="el" href="desmontador_8cpp_source.html#l00012">InstrucaoDecodificada()</a>.</p>
+
+</div>
+</div>
+<a id="a54a994089a135ec20ae742f8c8351bc1" name="a54a994089a135ec20ae742f8c8351bc1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a54a994089a135ec20ae742f8c8351bc1">&#9670;&#160;</a></span>opcode</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> jvm::InstrucaoDecodificada::opcode</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Byte do opcode (para wide: 0xC4). </p>
+
+<p class="definition">Definição na linha <a class="el" href="desmontador_8hpp_source.html#l00050">50</a> do arquivo <a class="el" href="desmontador_8hpp_source.html">desmontador.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="desmontador_8cpp_source.html#l00140">jvm::decodificarInstrucao()</a>, <a class="el" href="desmontador_8cpp_source.html#l00265">jvm::formatarInstrucao()</a> e <a class="el" href="desmontador_8cpp_source.html#l00012">InstrucaoDecodificada()</a>.</p>
+
+</div>
+</div>
+<a id="abf6f2eb1f0fc4823761bb150f7f65b94" name="abf6f2eb1f0fc4823761bb150f7f65b94"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf6f2eb1f0fc4823761bb150f7f65b94">&#9670;&#160;</a></span>tamanho</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> jvm::InstrucaoDecodificada::tamanho</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Tamanho total da instrução em bytes (opcode + operandos + padding). </p>
+
+<p class="definition">Definição na linha <a class="el" href="desmontador_8hpp_source.html#l00051">51</a> do arquivo <a class="el" href="desmontador_8hpp_source.html">desmontador.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="desmontador_8cpp_source.html#l00140">jvm::decodificarInstrucao()</a>, <a class="el" href="desmontador_8cpp_source.html#l00088">jvm::decodificarSwitch()</a>, <a class="el" href="desmontador_8cpp_source.html#l00227">jvm::desmontarCodigo()</a> e <a class="el" href="desmontador_8cpp_source.html#l00012">InstrucaoDecodificada()</a>.</p>
+
+</div>
+</div>
+<a id="a123e23a863c9ac2ab69d71b12968522f" name="a123e23a863c9ac2ab69d71b12968522f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a123e23a863c9ac2ab69d71b12968522f">&#9670;&#160;</a></span>opcodeModificado</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> jvm::InstrucaoDecodificada::opcodeModificado</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>wide: opcode que vem depois do prefixo. </p>
+
+<p class="definition">Definição na linha <a class="el" href="desmontador_8hpp_source.html#l00052">52</a> do arquivo <a class="el" href="desmontador_8hpp_source.html">desmontador.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="desmontador_8cpp_source.html#l00140">jvm::decodificarInstrucao()</a>, <a class="el" href="desmontador_8cpp_source.html#l00265">jvm::formatarInstrucao()</a> e <a class="el" href="desmontador_8cpp_source.html#l00012">InstrucaoDecodificada()</a>.</p>
+
+</div>
+</div>
+<a id="ac64e038bcb0c29ec0f6fc6b0858edf7c" name="ac64e038bcb0c29ec0f6fc6b0858edf7c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac64e038bcb0c29ec0f6fc6b0858edf7c">&#9670;&#160;</a></span>indiceCp</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::InstrucaoDecodificada::indiceCp</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Índice no constant pool (ldc*, get/put*, invoke*, new, ...). </p>
+
+<p class="definition">Definição na linha <a class="el" href="desmontador_8hpp_source.html#l00053">53</a> do arquivo <a class="el" href="desmontador_8hpp_source.html">desmontador.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="desmontador_8cpp_source.html#l00140">jvm::decodificarInstrucao()</a>, <a class="el" href="desmontador_8cpp_source.html#l00265">jvm::formatarInstrucao()</a> e <a class="el" href="desmontador_8cpp_source.html#l00012">InstrucaoDecodificada()</a>.</p>
+
+</div>
+</div>
+<a id="a08c45930d02835fe8397931468e4968e" name="a08c45930d02835fe8397931468e4968e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08c45930d02835fe8397931468e4968e">&#9670;&#160;</a></span>indiceLocal</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::InstrucaoDecodificada::indiceLocal</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Índice de variável local (loads/stores/ret/iinc, também com wide). </p>
+
+<p class="definition">Definição na linha <a class="el" href="desmontador_8hpp_source.html#l00054">54</a> do arquivo <a class="el" href="desmontador_8hpp_source.html">desmontador.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="desmontador_8cpp_source.html#l00140">jvm::decodificarInstrucao()</a>, <a class="el" href="desmontador_8cpp_source.html#l00265">jvm::formatarInstrucao()</a> e <a class="el" href="desmontador_8cpp_source.html#l00012">InstrucaoDecodificada()</a>.</p>
+
+</div>
+</div>
+<a id="adbfa3a77fc96537c5dc1e3cef4e133f2" name="adbfa3a77fc96537c5dc1e3cef4e133f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adbfa3a77fc96537c5dc1e3cef4e133f2">&#9670;&#160;</a></span>valor</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::int32_t jvm::InstrucaoDecodificada::valor</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>bipush/sipush: constante; iinc: incremento; newarray: atype; multianewarray: dimensões; invokeinterface: count. </p>
+
+<p class="definition">Definição na linha <a class="el" href="desmontador_8hpp_source.html#l00055">55</a> do arquivo <a class="el" href="desmontador_8hpp_source.html">desmontador.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="desmontador_8cpp_source.html#l00140">jvm::decodificarInstrucao()</a>, <a class="el" href="desmontador_8cpp_source.html#l00265">jvm::formatarInstrucao()</a> e <a class="el" href="desmontador_8cpp_source.html#l00012">InstrucaoDecodificada()</a>.</p>
+
+</div>
+</div>
+<a id="a7380dadccde03ec4e3bdd88c8679049c" name="a7380dadccde03ec4e3bdd88c8679049c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7380dadccde03ec4e3bdd88c8679049c">&#9670;&#160;</a></span>offsetDesvio</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::int32_t jvm::InstrucaoDecodificada::offsetDesvio</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Desvios: offset relativo; switches: offset do default. </p>
+
+<p class="definition">Definição na linha <a class="el" href="desmontador_8hpp_source.html#l00057">57</a> do arquivo <a class="el" href="desmontador_8hpp_source.html">desmontador.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="desmontador_8cpp_source.html#l00140">jvm::decodificarInstrucao()</a>, <a class="el" href="desmontador_8cpp_source.html#l00088">jvm::decodificarSwitch()</a>, <a class="el" href="desmontador_8cpp_source.html#l00265">jvm::formatarInstrucao()</a> e <a class="el" href="desmontador_8cpp_source.html#l00012">InstrucaoDecodificada()</a>.</p>
+
+</div>
+</div>
+<a id="a424e811e2b604fb169f69f3890d6455d" name="a424e811e2b604fb169f69f3890d6455d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a424e811e2b604fb169f69f3890d6455d">&#9670;&#160;</a></span>low</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::int32_t jvm::InstrucaoDecodificada::low</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>tableswitch: menor chave. </p>
+
+<p class="definition">Definição na linha <a class="el" href="desmontador_8hpp_source.html#l00058">58</a> do arquivo <a class="el" href="desmontador_8hpp_source.html">desmontador.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="desmontador_8cpp_source.html#l00088">jvm::decodificarSwitch()</a>, <a class="el" href="desmontador_8cpp_source.html#l00265">jvm::formatarInstrucao()</a> e <a class="el" href="desmontador_8cpp_source.html#l00012">InstrucaoDecodificada()</a>.</p>
+
+</div>
+</div>
+<a id="a12b3f362b7e9b1490215e912c3c3c4fe" name="a12b3f362b7e9b1490215e912c3c3c4fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a12b3f362b7e9b1490215e912c3c3c4fe">&#9670;&#160;</a></span>high</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::int32_t jvm::InstrucaoDecodificada::high</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>tableswitch: maior chave. </p>
+
+<p class="definition">Definição na linha <a class="el" href="desmontador_8hpp_source.html#l00059">59</a> do arquivo <a class="el" href="desmontador_8hpp_source.html">desmontador.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="desmontador_8cpp_source.html#l00088">jvm::decodificarSwitch()</a>, <a class="el" href="desmontador_8cpp_source.html#l00265">jvm::formatarInstrucao()</a> e <a class="el" href="desmontador_8cpp_source.html#l00012">InstrucaoDecodificada()</a>.</p>
+
+</div>
+</div>
+<a id="a1151d939248047ec3d917036fbbf6fbf" name="a1151d939248047ec3d917036fbbf6fbf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1151d939248047ec3d917036fbbf6fbf">&#9670;&#160;</a></span>pares</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="structjvm_1_1_par_switch.html">ParSwitch</a>&gt; jvm::InstrucaoDecodificada::pares</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>tableswitch/lookupswitch: casos, na ordem do arquivo. </p>
+
+<p class="definition">Definição na linha <a class="el" href="desmontador_8hpp_source.html#l00060">60</a> do arquivo <a class="el" href="desmontador_8hpp_source.html">desmontador.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="desmontador_8cpp_source.html#l00088">jvm::decodificarSwitch()</a> e <a class="el" href="desmontador_8cpp_source.html#l00265">jvm::formatarInstrucao()</a>.</p>
+
+</div>
+</div>
+<a id="abcc9ce08804bdf492b66930de284457c" name="abcc9ce08804bdf492b66930de284457c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abcc9ce08804bdf492b66930de284457c">&#9670;&#160;</a></span>bytesFixos</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> jvm::InstrucaoDecodificada::bytesFixos[2]</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>invokeinterface: 4º byte (deve ser 0); invokedynamic: 3º e 4º bytes (devem ser 0). </p>
+
+<p class="definition">Definição na linha <a class="el" href="desmontador_8hpp_source.html#l00061">61</a> do arquivo <a class="el" href="desmontador_8hpp_source.html">desmontador.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="desmontador_8cpp_source.html#l00140">jvm::decodificarInstrucao()</a>, <a class="el" href="desmontador_8cpp_source.html#l00265">jvm::formatarInstrucao()</a> e <a class="el" href="desmontador_8cpp_source.html#l00012">InstrucaoDecodificada()</a>.</p>
+
+</div>
+</div>
+<hr/>A documentação para essa estrutura foi gerada a partir dos seguintes arquivos:<ul>
+<li>include/<a class="el" href="desmontador_8hpp_source.html">desmontador.hpp</a></li>
+<li>src/<a class="el" href="desmontador_8cpp_source.html">desmontador.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacejvm.html">jvm</a></li><li class="navelem"><a href="structjvm_1_1_instrucao_decodificada.html">InstrucaoDecodificada</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

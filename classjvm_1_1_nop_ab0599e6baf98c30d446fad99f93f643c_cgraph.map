@@ -1,0 +1,9 @@
+<map id="jvm::Nop::Nop" name="jvm::Nop::Nop">
+<area shape="rect" id="Node000001" title="Cria a instrução nop." alt="" coords="5,31,112,57"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1" title="Cria a instrução." alt="" coords="160,31,326,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="112,41,147,43,142,45,112,47"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="374,5,553,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="326,32,361,30,356,31,327,37"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="386,56,541,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="327,51,373,59,368,59,327,56"/>
+</map>

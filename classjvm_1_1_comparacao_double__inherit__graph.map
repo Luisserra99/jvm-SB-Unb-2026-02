@@ -1,0 +1,9 @@
+<map id="jvm::ComparacaoDouble" name="jvm::ComparacaoDouble">
+<area shape="rect" id="Node000001" title="Base comum de dcmpl e dcmpg." alt="" coords="26,80,192,107"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_dcmpg.html" title="dcmpg (0x98): compara dois doubles; NaN dá 1." alt="" coords="5,155,98,181"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="92,118,63,156,59,152,87,120"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_dcmpl.html" title="dcmpl (0x97): compara dois doubles; NaN dá &#45;1." alt="" coords="122,155,210,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="129,117,159,154,154,154,127,121"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="57,5,161,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="110,45,111,80,106,79,108,50"/>
+</map>

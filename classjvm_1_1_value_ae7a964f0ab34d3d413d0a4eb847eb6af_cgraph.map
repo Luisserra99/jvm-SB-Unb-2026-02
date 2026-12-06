@@ -1,0 +1,5 @@
+<map id="jvm::Value::fromReturnAddress" name="jvm::Value::fromReturnAddress">
+<area shape="rect" id="Node000001" title="Cria um returnAddress (jsr, jsr_w)." alt="" coords="5,5,209,32"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_value.html#a24e953da150ccb5da466b6e2927349aa" title="Cria um valor TOP (vazio)." alt="" coords="257,5,379,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="209,16,244,19,238,19,209,21"/>
+</map>

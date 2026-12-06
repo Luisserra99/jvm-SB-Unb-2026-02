@@ -1,0 +1,35 @@
+<map id="jvm::Frame::popLong" name="jvm::Frame::popLong">
+<area shape="rect" id="Node000001" title="Desempilha um long." alt="" coords="194,385,338,412"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_l2d.html#aad041992624fd652093fc5b421bbbed7" title="Desempilha um long e empilha o double mais próximo." alt="" coords="11,5,140,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="260,370,253,305,234,218,219,172,199,126,174,84,144,46,131,35,129,30,148,42,179,81,204,124,224,170,239,217,258,304,266,370"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_l2f.html#aa4272f147c3083656fe806f28d97290b" title="Desempilha um long e empilha o float mais próximo." alt="" coords="12,56,139,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="258,369,248,313,228,240,212,201,194,163,171,128,144,97,131,86,129,81,147,93,175,125,198,161,217,199,233,238,253,312,264,370"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_l2i.html#a743dcc4154a877797cf0c55b8376b8c2" title="Desempilha um long e empilha seus 32 bits de baixo como int." alt="" coords="13,107,138,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="256,370,243,323,221,263,188,201,168,173,144,147,130,136,128,131,147,143,172,169,193,198,226,261,248,321,261,370"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_ladd.html#a6f2a333e33bcdeb3716a0c8f4d21c147" title="Executa ladd sobre a pilha de operandos do frame atual." alt="" coords="7,157,144,184"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="253,371,237,334,214,287,183,239,144,198,128,187,126,182,147,194,187,236,219,284,242,331,258,371"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_land.html#a79aea163239baead13c61d98ca7618c4" title="Executa land sobre a pilha de operandos do frame atual." alt="" coords="7,208,144,235"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="247,372,206,311,177,278,144,249,126,238,124,233,147,244,181,274,210,308,252,371"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_lcmp.html#a1943fa00ea98683f7e4ff0eecb6ac921" title="Desempilha dois longs e empilha o resultado da comparação (int)." alt="" coords="5,259,146,285"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="238,375,197,337,144,300,123,288,121,284,147,295,200,333,243,373"/>
+<area shape="rect" id="Node000008" href="$classjvm_1_1_ldiv.html#aa239280f753d677f87b15e9ad7a915d1" title="Executa ldiv sobre a pilha de operandos do frame atual." alt="" coords="9,309,142,336"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="217,380,145,350,117,339,115,334,147,346,222,377"/>
+<area shape="rect" id="Node000009" href="$classjvm_1_1_lmul.html#adc1cdba334f5d3684ae714a7dee4caed" title="Executa lmul sobre a pilha de operandos do frame atual." alt="" coords="7,360,144,387"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="176,388,145,385,143,380,180,386"/>
+<area shape="rect" id="Node000010" href="$classjvm_1_1_lneg.html#a1c6ff0ae9c6f2670252b874723e06d88" title="Executa lneg sobre a pilha de operandos do frame atual." alt="" coords="7,411,144,437"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="176,412,145,417,142,413,180,409"/>
+<area shape="rect" id="Node000011" href="$classjvm_1_1_lor.html#ad56f86a6f4144f8e50c509a424afdf4c" title="Executa lor sobre a pilha de operandos do frame atual." alt="" coords="12,461,139,488"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="217,421,147,452,118,463,114,459,145,447,221,417"/>
+<area shape="rect" id="Node000012" href="$classjvm_1_1_lrem.html#a211ce44561b665d07b90469a42a2ffc7" title="Executa lrem sobre a pilha de operandos do frame atual." alt="" coords="7,512,144,539"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="239,425,200,464,147,502,124,513,120,509,144,498,197,460,243,421"/>
+<area shape="rect" id="Node000013" href="$classjvm_1_1_lshl.html#a9c38cf255fe9a5767facfaf795901e44" title="Executa lshl sobre a pilha de operandos do frame atual." alt="" coords="9,563,142,589"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="248,428,210,490,181,523,147,553,127,564,123,560,144,548,177,520,206,486,251,424"/>
+<area shape="rect" id="Node000014" href="$classjvm_1_1_lshr.html#afb0e2cbebec0667e605d42bbff648ee3" title="Executa lshr sobre a pilha de operandos do frame atual." alt="" coords="9,613,142,640"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="257,424,242,466,219,513,187,561,147,603,129,615,125,611,144,599,183,558,214,510,237,464,254,428"/>
+<area shape="rect" id="Node000015" href="$classjvm_1_1_lsub.html#a66db7e1519a90eb8c36d0e4202890298" title="Executa lsub sobre a pilha de operandos do frame atual." alt="" coords="7,664,144,691"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="260,425,248,476,226,537,193,599,172,628,147,654,130,665,127,661,144,650,168,625,188,596,221,535,243,475,257,430"/>
+<area shape="rect" id="Node000016" href="$classjvm_1_1_lushr.html#a7de3e9247ee1d101be888fdae3df14ad" title="Executa lushr sobre a pilha de operandos do frame atual." alt="" coords="5,715,146,741"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="262,425,253,485,233,559,217,598,198,636,175,673,147,705,131,716,128,712,144,701,171,669,194,634,212,596,228,557,248,484,260,430"/>
+<area shape="rect" id="Node000017" href="$classjvm_1_1_lxor.html#a2ddb771c839aab0252ca0304af40cfa7" title="Executa lxor sobre a pilha de operandos do frame atual." alt="" coords="9,765,142,792"/>
+<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="264,425,258,493,239,581,224,627,204,673,179,717,148,755,131,767,129,762,144,751,174,714,199,671,219,625,234,579,253,493,262,430"/>
+</map>

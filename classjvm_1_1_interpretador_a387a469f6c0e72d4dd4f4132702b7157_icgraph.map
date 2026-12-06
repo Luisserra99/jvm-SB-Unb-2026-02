@@ -1,0 +1,9 @@
+<map id="jvm::Interpretador::carregarConstante" name="jvm::Interpretador::carregarConstante">
+<area shape="rect" id="Node000001" title="Empilha uma constante do pool (ldc, ldc_w, ldc2_w)." alt="" coords="202,48,338,91"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_ldc2_w.html#afcfab04c6e35f91ef124cae95ce6b463" title="Executa ldc2_w." alt="" coords="5,5,154,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="184,48,132,35,132,30,189,46"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_ldc.html#a8b41f9f3d206a2d0c5135c435dc3f403" title="Executa ldc." alt="" coords="15,56,144,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="184,70,145,72,144,67,189,69"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_ldc_w.html#ac16a3a0deed9166bf1efe8fb0995c8cf" title="Executa ldc_w." alt="" coords="9,107,150,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="189,91,133,109,132,104,184,92"/>
+</map>

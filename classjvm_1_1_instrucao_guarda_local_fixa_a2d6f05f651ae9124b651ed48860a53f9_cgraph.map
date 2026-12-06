@@ -1,0 +1,11 @@
+<map id="jvm::InstrucaoGuardaLocalFixa::InstrucaoGuardaLocalFixa" name="jvm::InstrucaoGuardaLocalFixa::InstrucaoGuardaLocalFixa">
+<area shape="rect" id="Node000001" title="Cria o store implícito." alt="" coords="5,23,212,65"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1" title="Cria a instrução." alt="" coords="260,31,426,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="212,41,247,44,241,44,212,47"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="474,5,653,32"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="212,22,259,16,362,11,461,14,456,15,362,17,260,21,213,27"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="486,68,641,95"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="212,60,260,67,369,75,474,81,468,81,369,80,259,72,212,66"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="426,32,461,30,456,31,427,37"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="426,55,474,66,468,66,425,61"/>
+</map>

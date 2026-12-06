@@ -1,0 +1,11 @@
+<map id="Gráfico de Hierarquia de Classes" name="Gráfico de Hierarquia de Classes">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,56,109,83"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="157,56,280,83"/>
+<area shape="poly" id="edge223_Node000000_Node000001" title=" " alt="" coords="124,67,159,69,154,70,125,72"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_class_format_error.html" title="Erro de formato do arquivo .class (arquivo truncado, corrompido ou inválido)." alt="" coords="328,5,481,32"/>
+<area shape="poly" id="edge224_Node000001_Node000002" title=" " alt="" coords="284,49,355,32,350,33,285,54"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_erro_arquivo.html" title="Erro de entrada e saída (arquivo inexistente, sem permissão, falha de leitura)." alt="" coords="346,56,464,83"/>
+<area shape="poly" id="edge225_Node000001_Node000003" title=" " alt="" coords="295,67,348,69,343,70,296,72"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_erro_execucao.html" title="Erro interno e fatal do interpretador (bytecode inconsistente, limite excedido, opcode não implementa..." alt="" coords="338,107,471,133"/>
+<area shape="poly" id="edge226_Node000001_Node000004" title=" " alt="" coords="285,85,355,106,350,106,284,90"/>
+</map>

@@ -1,0 +1,12 @@
+<map id="jvm::registrarAritmetica" name="jvm::registrarAritmetica">
+<area shape="rect" id="Node000001" title="Registra as instruções aritméticas e lógicas (0x60&#45;0x83)." alt="" coords="5,72,162,99"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="49,72,43,63,47,54,61,47,84,45,107,48,122,56,116,57,106,53,83,51,63,53,51,57,49,63,54,71"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975" title="Registra uma instrução no índice do seu opcode." alt="" coords="210,64,359,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="162,83,197,85,192,86,162,88"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="426,5,567,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="359,62,409,51,414,50,360,67"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="407,72,586,99"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="359,83,394,85,389,86,360,88"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="420,123,574,149"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="360,101,426,119,421,119,359,106"/>
+</map>

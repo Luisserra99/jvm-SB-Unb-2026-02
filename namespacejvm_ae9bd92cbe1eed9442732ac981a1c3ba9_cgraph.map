@@ -1,0 +1,10 @@
+<map id="jvm::utf16ParaUtf8" name="jvm::utf16ParaUtf8">
+<area shape="rect" id="Node000001" title="Converte unidades UTF&#45;16 para UTF&#45;8 padrão." alt="" coords="5,67,137,93"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="36,67,31,58,35,48,49,42,71,40,95,43,109,51,104,52,93,48,71,45,50,47,39,52,36,57,42,66"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#a30b4e204150d2c1bbd15bb4cbf1ff9da" title="Acrescenta a codificação UTF&#45;8 de um code point a uma string." alt="" coords="185,29,360,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="136,65,184,58,179,60,138,70"/>
+<area shape="rect" id="Node000003" href="$namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0" title="Formata um inteiro sem sinal em decimal." alt="" coords="233,104,312,131"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="137,89,220,106,215,108,137,95"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="238,28,232,21,236,11,250,5,272,3,296,5,311,14,305,14,295,10,272,8,251,10,240,15,237,20,243,30"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="238,103,232,95,236,86,250,79,272,77,296,80,311,89,305,88,295,85,272,83,251,85,240,89,237,95,243,105"/>
+</map>

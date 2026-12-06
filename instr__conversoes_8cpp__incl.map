@@ -1,0 +1,43 @@
+<map id="src/instr_conversoes.cpp" name="src/instr_conversoes.cpp">
+<area shape="rect" id="Node000001" title="Implementação das conversões (0x85&#45;0x93), das comparações (0x94&#45;0x98) e de registrarConversoes()." alt="" coords="582,5,749,32"/>
+<area shape="rect" id="Node000002" href="$instr__conversoes_8hpp.html" title="Instruções de conversão de tipos (0x85&#45;0x93) e de comparação (0x94&#45;0x98)." alt="" coords="457,80,602,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="640,34,568,75,565,70,644,31"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="458,453,518,480"/>
+<area shape="poly" id="edge22_Node000001_Node000003" title=" " alt="" coords="670,30,685,90,691,128,694,167,694,319,689,347,677,371,659,393,636,411,585,439,534,457,533,452,582,434,633,406,655,389,673,368,684,345,688,318,688,167,686,128,680,91,668,35"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="729,80,781,107"/>
+<area shape="poly" id="edge23_Node000001_Node000013" title=" " alt="" coords="681,30,730,70,725,70,681,35"/>
+<area shape="rect" id="Node000014" href="$numeros__java_8hpp.html" title="Conversão de bits e formatação de números no estilo do Java." alt="" coords="374,304,501,331"/>
+<area shape="poly" id="edge24_Node000001_Node000014" title=" " alt="" coords="661,30,617,108,534,214,461,295,458,291,529,211,613,105,657,34"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="540,105,573,162,587,201,592,241,592,319,585,357,567,392,543,422,518,446,515,441,539,418,562,389,580,355,587,318,587,242,581,202,568,165,538,110"/>
+<area shape="rect" id="Node000004" href="$instrucao_8hpp.html" title="Classe base das instruções e tabela de despacho por opcode." alt="" coords="247,155,346,181"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="487,109,353,152,350,147,491,106"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="24,453,88,480"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="244,179,192,194,129,219,98,235,69,255,44,278,23,305,11,330,9,352,21,404,39,440,34,442,16,406,3,353,6,329,18,303,40,275,66,251,95,231,127,214,190,189,249,176"/>
+<area shape="rect" id="Node000006" href="$frame_8hpp.html" title="Frame de execução e pilha de frames, guardados em arquivo." alt="" coords="218,229,297,256"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="291,180,274,217,269,214,288,184"/>
+<area shape="rect" id="Node000009" href="$tipos_8hpp.html" title="Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto." alt="" coords="224,379,299,405"/>
+<area shape="poly" id="edge21_Node000004_Node000009" title=" " alt="" coords="302,179,311,209,318,247,320,289,312,332,302,352,288,369,285,365,297,349,307,330,315,289,313,247,306,210,300,184"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="297,245,355,252,421,263,479,279,501,290,516,302,525,319,530,336,529,374,519,410,505,441,502,437,514,408,524,373,525,337,520,321,512,306,498,294,477,284,420,268,355,257,298,250"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="216,251,115,272,68,287,51,296,40,306,31,321,26,337,26,373,34,408,46,439,40,440,29,410,21,374,21,337,26,319,36,302,48,292,66,282,114,266,219,247"/>
+<area shape="rect" id="Node000007" href="$memoria__arquivo_8hpp.html" title="Memória da JVM guardada em arquivo binário do sistema operacional." alt="" coords="50,304,196,331"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="232,258,162,298,159,294,236,255"/>
+<area shape="rect" id="Node000012" href="$value_8hpp.html" title="Valor tipado da JVM (int, long, float, double, referência, returnAddress)." alt="" coords="220,304,298,331"/>
+<area shape="poly" id="edge17_Node000006_Node000012" title=" " alt="" coords="259,254,261,289,256,287,257,259"/>
+<area shape="poly" id="edge11_Node000007_Node000003" title=" " alt="" coords="173,329,241,349,312,376,335,389,356,403,446,447,441,447,354,408,332,394,310,381,239,354,173,334"/>
+<area shape="poly" id="edge9_Node000007_Node000005" title=" " alt="" coords="114,329,84,380,64,439,59,437,79,378,111,333"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="93,379,150,405"/>
+<area shape="poly" id="edge10_Node000007_Node000008" title=" " alt="" coords="124,329,125,364,120,362,121,334"/>
+<area shape="poly" id="edge12_Node000007_Node000009" title=" " alt="" coords="147,329,226,370,221,372,147,334"/>
+<area shape="poly" id="edge14_Node000009_Node000003" title=" " alt="" coords="299,403,446,451,441,451,299,408"/>
+<area shape="poly" id="edge13_Node000009_Node000005" title=" " alt="" coords="227,408,104,451,102,446,225,403"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="222,453,301,480"/>
+<area shape="poly" id="edge15_Node000009_Node000010" title=" " alt="" coords="263,404,264,439,259,436,260,408"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="352,453,406,480"/>
+<area shape="poly" id="edge16_Node000009_Node000011" title=" " alt="" coords="283,403,348,445,343,445,281,408"/>
+<area shape="poly" id="edge19_Node000012_Node000003" title=" " alt="" coords="280,329,356,376,459,444,454,444,354,381,279,334"/>
+<area shape="poly" id="edge18_Node000012_Node000005" title=" " alt="" coords="249,329,212,368,163,408,96,448,94,443,160,403,208,364,245,332"/>
+<area shape="poly" id="edge20_Node000012_Node000009" title=" " alt="" coords="261,329,263,364,258,362,258,333"/>
+<area shape="poly" id="edge25_Node000014_Node000003" title=" " alt="" coords="444,329,482,440,477,438,440,333"/>
+<area shape="poly" id="edge27_Node000014_Node000009" title=" " alt="" coords="409,330,308,375,306,370,404,332"/>
+<area shape="poly" id="edge26_Node000014_Node000011" title=" " alt="" coords="435,330,392,440,388,437,430,332"/>
+</map>

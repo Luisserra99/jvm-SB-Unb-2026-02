@@ -1,0 +1,16 @@
+<map id="jvm::AreaMetodos::obterCodigo" name="jvm::AreaMetodos::obterCodigo">
+<area shape="rect" id="Node000001" title="Implementa FonteCodigo: devolve o code[] de um método." alt="" coords="5,41,211,68"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_area_metodos.html#a4b144c01c89eaff93f36f154a6b5d2c7" title="Acesso a uma classe carregada." alt="" coords="470,16,643,43"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,46,456,33,453,37,211,52"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_area_metodos.html#aa409ffe68556ca75c0a3b5d615220470" title="Devolve o atributo Code de um método." alt="" coords="259,67,422,93"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="211,63,245,69,240,70,211,69"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="691,5,832,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="644,26,678,28,673,28,644,31"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="400,63,479,47,484,46,401,69"/>
+<area shape="rect" id="Node000005" href="$namespacejvm.html#afe15cbb493da20d9a3d7378f4da70632" title="Devolve o atributo Code decodificado de um método." alt="" coords="502,92,612,119"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="423,87,489,97,483,97,422,92"/>
+<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="522,90,516,83,520,74,534,67,557,65,581,68,595,77,590,76,580,73,557,71,535,73,524,77,521,83,527,93"/>
+<area shape="rect" id="Node000006" href="$namespacejvm.html#a9e35e252ebf8d4af52a969756e6501bb" title="Procura o primeiro atributo de um tipo numa lista." alt="" coords="694,96,829,123"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="612,104,681,108,676,108,612,109"/>
+<area shape="poly" id="edge7_Node000006_Node000006" title=" " alt="" coords="727,94,721,87,725,78,739,71,762,69,786,72,800,81,795,80,784,77,761,75,740,77,729,81,726,87,731,97"/>
+</map>

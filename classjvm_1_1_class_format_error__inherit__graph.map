@@ -1,0 +1,7 @@
+<map id="jvm::ClassFormatError" name="jvm::ClassFormatError">
+<area shape="rect" id="Node000001" title="Erro de formato do arquivo .class (arquivo truncado, corrompido ou inválido)." alt="" coords="5,155,159,181"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="20,80,144,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,121,85,155,79,153,80,124"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="30,5,134,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="83,45,85,80,79,79,81,50"/>
+</map>

@@ -1,0 +1,19 @@
+<map id="jvm::InstrucaoConstanteInt" name="jvm::InstrucaoConstanteInt">
+<area shape="rect" id="Node000001" title="Base das instruções iconst_&lt;i&gt;: empilha um int fixo." alt="" coords="158,157,337,184"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_iconst0.html" title="iconst_0 (0x03): empilha o int 0." alt="" coords="390,5,484,32"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="269,144,319,94,383,42,407,31,402,34,387,46,323,98,273,148"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_iconst1.html" title="iconst_1 (0x04): empilha o int 1." alt="" coords="390,56,484,83"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="284,147,384,92,410,82,405,85,386,97,287,152"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_iconst2.html" title="iconst_2 (0x05): empilha o int 2." alt="" coords="390,107,484,133"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="314,150,393,131,388,134,316,155"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_iconst3.html" title="iconst_3 (0x06): empilha o int 3." alt="" coords="390,157,484,184"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="352,168,393,170,388,171,353,173"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_iconst4.html" title="iconst_4 (0x07): empilha o int 4." alt="" coords="390,208,484,235"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="315,186,393,208,387,209,315,191"/>
+<area shape="rect" id="Node000008" href="$classjvm_1_1_iconst5.html" title="iconst_5 (0x08): empilha o int 5." alt="" coords="390,259,484,285"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="286,189,386,244,410,258,405,258,384,249,285,195"/>
+<area shape="rect" id="Node000009" href="$classjvm_1_1_iconst_m1.html" title="iconst_m1 (0x02): empilha o int &#45;1." alt="" coords="385,309,489,336"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="272,193,323,243,387,295,407,309,402,308,383,300,319,247,270,198"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="5,157,110,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,168,159,169,155,172,126,173"/>
+</map>

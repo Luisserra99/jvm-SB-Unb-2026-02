@@ -1,0 +1,13 @@
+<map id="jvm::Frame::loadLocal" name="jvm::Frame::loadLocal">
+<area shape="rect" id="Node000001" title="Lê uma variável local." alt="" coords="285,121,435,148"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1anonymous__namespace_02instr__locais_8cpp_03.html#a0a666f48262208a7e2eb90e19fec2f5c" title="Empilha local[indice], conferindo o tipo." alt="" coords="16,29,226,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="312,116,236,87,202,75,201,70,238,81,317,114"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_ret.html#ad87bbec2fec0af913686b5aa4a5b9ccc" title="Executa o ret." alt="" coords="56,96,186,123"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="267,126,187,119,186,114,272,124"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_wide.html#aecf612d0c3810fba20de9e80d63688ee" title="Executa a instrução modificada." alt="" coords="52,147,190,173"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="267,145,191,155,190,150,272,143"/>
+<area shape="rect" id="Node000005" href="$namespacejvm_1_1anonymous__namespace_02instr__locais_8cpp_03.html#a0469ce1a365b3164c726d26849d5b89e" title="Soma uma constante a uma local int (iinc e wide iinc)." alt="" coords="5,221,237,264"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="317,155,171,223,169,218,312,154"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="158,15,145,10,121,8,98,10,85,15,79,21,81,29,76,29,74,19,82,10,97,5,121,3,147,5,163,13"/>
+<area shape="poly" id="edge6_Node000005_Node000005" title=" " alt="" coords="158,206,145,202,121,200,98,202,85,207,79,213,81,222,76,220,74,211,82,202,97,197,121,195,147,197,163,206"/>
+</map>

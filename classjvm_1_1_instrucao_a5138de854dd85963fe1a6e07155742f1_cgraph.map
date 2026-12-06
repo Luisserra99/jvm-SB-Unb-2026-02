@@ -1,0 +1,7 @@
+<map id="jvm::Instrucao::Instrucao" name="jvm::Instrucao::Instrucao">
+<area shape="rect" id="Node000001" title="Cria a instrução." alt="" coords="5,31,172,57"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="220,5,399,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="172,32,207,30,202,31,173,37"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="232,56,386,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="172,51,219,58,214,59,172,56"/>
+</map>

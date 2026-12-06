@@ -1,0 +1,7 @@
+<map id="jvm::Getfield" name="jvm::Getfield">
+<area shape="rect" id="Node000001" title="getfield (0xB4): lê um campo de instância." alt="" coords="31,155,126,181"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao_campo.html" title="Base de getstatic, putstatic, getfield e putfield." alt="" coords="5,80,152,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="80,121,81,155,76,153,77,124"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="26,5,131,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="80,45,81,80,76,79,77,50"/>
+</map>

@@ -1,0 +1,27 @@
+<map id="jvm::ClassFile::nomeClasse" name="jvm::ClassFile::nomeClasse">
+<area shape="rect" id="Node000001" title="Nome interno desta classe (this_class resolvido), por exemplo &quot;java/lang/String&quot;." alt="" coords="5,92,192,119"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_constant_pool.html#a5a67c692e17f376ee6b43ace0aa3b05c" title="Nome de uma classe a partir de um CONSTANT_Class." alt="" coords="240,84,377,127"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="191,103,227,105,222,106,192,108"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_constant_pool.html#a2ed3cbc0310135bd80a249b9b33ae046" title="Entrada com índice válido e utilizável." alt="" coords="798,5,936,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="376,83,424,69,516,42,557,31,610,23,679,20,749,23,785,25,780,26,749,28,679,25,611,28,558,37,518,47,426,75,378,88"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_constant_pool.html#a3703d573d24c72b09769929d0d227773" title="Marcador de erro para um índice com tag diferente da esperada." alt="" coords="610,143,749,185"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="378,124,426,136,513,149,598,159,592,160,512,154,424,141,377,130"/>
+<area shape="rect" id="Node000008" href="$classjvm_1_1_constant_pool.html#a9be83746a9ea6b2c86fc7fe46e40a658" title="Texto de um Utf8, escapado, pronto para exibição." alt="" coords="425,84,562,127"/>
+<area shape="poly" id="edge12_Node000002_Node000008" title=" " alt="" coords="377,103,412,105,407,106,377,108"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="732,140,747,129,762,111,770,94,779,77,795,58,798,58,803,56,799,62,783,79,775,96,766,114,750,133,734,145"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_constant_pool.html#a321ed59766509782ed33e92eca4eb9f5" title="Mensagem que descreve por que um índice não é utilizável." alt="" coords="797,147,937,189"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="749,163,784,166,779,166,749,168"/>
+<area shape="rect" id="Node000006" href="$namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0" title="Formata um inteiro sem sinal em decimal." alt="" coords="985,155,1064,181"/>
+<area shape="poly" id="edge11_Node000004_Node000006" title=" " alt="" coords="737,183,797,199,867,207,936,199,979,188,984,187,938,204,867,212,796,204,736,188"/>
+<area shape="rect" id="Node000007" href="$namespacejvm.html#aa5f09ffe1a548a39b5472304f1d6638a" title="Nome curto de uma tag (sem o prefixo CONSTANT_ e o sufixo _info)." alt="" coords="799,96,934,123"/>
+<area shape="poly" id="edge8_Node000004_Node000007" title=" " alt="" coords="749,141,801,128,807,127,750,146"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="938,165,972,168,967,168,938,171"/>
+<area shape="poly" id="edge7_Node000006_Node000006" title=" " alt="" coords="997,153,992,146,996,136,1007,130,1025,128,1044,131,1055,140,1050,139,1042,136,1025,133,1008,135,1000,140,998,145,1002,156"/>
+<area shape="poly" id="edge10_Node000007_Node000006" title=" " alt="" coords="907,121,938,132,976,149,971,148,936,137,906,126"/>
+<area shape="poly" id="edge9_Node000007_Node000007" title=" " alt="" coords="839,94,835,87,838,78,849,72,867,69,886,72,897,81,892,80,884,77,867,75,851,77,842,81,840,87,844,97"/>
+<area shape="poly" id="edge13_Node000008_Node000003" title=" " alt="" coords="537,81,610,53,698,36,785,30,780,31,699,41,611,59,539,86"/>
+<area shape="poly" id="edge16_Node000008_Node000004" title=" " alt="" coords="563,124,598,138,593,137,562,130"/>
+<area shape="rect" id="Node000009" href="$namespacejvm.html#a003bc1defaef5c49f906f0660e181615" title="Escapa caracteres de controle de um texto UTF&#45;8 para exibição." alt="" coords="615,92,744,119"/>
+<area shape="poly" id="edge14_Node000008_Node000009" title=" " alt="" coords="562,103,602,105,597,106,563,108"/>
+<area shape="poly" id="edge15_Node000009_Node000009" title=" " alt="" coords="648,90,642,83,646,74,659,67,680,65,702,68,715,77,710,76,700,73,679,71,660,73,650,77,647,83,652,93"/>
+</map>

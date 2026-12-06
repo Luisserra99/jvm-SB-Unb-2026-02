@@ -1,0 +1,47 @@
+<map id="jvm::registrarTodasInstrucoes" name="jvm::registrarTodasInstrucoes">
+<area shape="rect" id="Node000001" title="Monta a tabela com todas as famílias de instruções." alt="" coords="5,328,199,355"/>
+<area shape="poly" id="edge31_Node000001_Node000001" title=" " alt="" coords="63,328,57,319,61,309,77,303,102,301,130,304,145,312,140,314,128,309,102,307,78,309,65,313,62,319,68,327"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#adff4eb8163b1e5c74af6473725a95485" title="Registra as instruções aritméticas e lógicas (0x60&#45;0x83)." alt="" coords="252,29,408,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,327,118,278,145,207,164,169,187,132,214,97,245,66,254,62,250,66,248,70,218,100,191,135,169,172,150,210,123,279,109,328"/>
+<area shape="rect" id="Node000007" href="$namespacejvm.html#a9be0ffbf248fc7f2256c5c88e3b3350d" title="Registra as instruções de arrays." alt="" coords="263,104,398,131"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="107,326,126,289,155,239,196,186,219,162,245,141,256,136,252,140,248,145,223,166,200,190,160,242,130,292,112,328"/>
+<area shape="rect" id="Node000008" href="$namespacejvm.html#a5ad735b255e98256ac985ec8961dbcd0" title="Registra nop, aconst_null, iconst_*, lconst_*, fconst_*, dconst_*, bipush, sipush,..." alt="" coords="248,179,412,205"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="113,326,167,273,204,242,245,215,260,210,257,213,248,220,208,246,171,276,118,329"/>
+<area shape="rect" id="Node000009" href="$namespacejvm.html#a8c724354fa2cc51b74ddc6fb8dddb335" title="Registra as conversões (0x85&#45;0x93) e lcmp/fcmpl/fcmpg/dcmpl/dcmpg." alt="" coords="247,253,414,280"/>
+<area shape="poly" id="edge13_Node000001_Node000009" title=" " alt="" coords="141,325,246,289,271,283,267,287,248,295,144,330"/>
+<area shape="rect" id="Node000010" href="$namespacejvm.html#a1c382c5b93da5eef2e0735b13fd6167b" title="Registra os desvios, switches, jsr/ret e goto_w/jsr_w." alt="" coords="258,328,403,355"/>
+<area shape="poly" id="edge16_Node000001_Node000010" title=" " alt="" coords="198,339,244,340,240,343,200,344"/>
+<area shape="rect" id="Node000011" href="$namespacejvm.html#ac869dad5ee9a5d520f219a103d2b7249" title="Registra a instrução athrow." alt="" coords="253,403,408,429"/>
+<area shape="poly" id="edge19_Node000001_Node000011" title=" " alt="" coords="145,353,275,396,270,399,145,358"/>
+<area shape="rect" id="Node000012" href="$namespacejvm.html#aadb368c539b0ac573eb55c54f15faa6b" title="Registra loads/stores de locais, iinc e wide." alt="" coords="263,477,398,504"/>
+<area shape="poly" id="edge22_Node000001_Node000012" title=" " alt="" coords="122,352,248,439,295,469,289,470,245,444,122,358"/>
+<area shape="rect" id="Node000013" href="$namespacejvm.html#a3a2498358d6840ca9d7546bf4a182378" title="Registra returns, get/put field/static, invokes e new." alt="" coords="259,552,402,579"/>
+<area shape="poly" id="edge25_Node000001_Node000013" title=" " alt="" coords="112,352,167,426,205,472,248,514,290,544,285,544,245,518,201,475,163,430,112,358"/>
+<area shape="rect" id="Node000014" href="$namespacejvm.html#a89e7ab7bfed6067a534d793cc8ffa901" title="Registra checkcast e instanceof." alt="" coords="266,627,395,653"/>
+<area shape="poly" id="edge28_Node000001_Node000014" title=" " alt="" coords="108,352,128,397,158,458,198,526,249,589,287,619,282,619,245,593,194,529,153,461,123,399,108,357"/>
+<area shape="poly" id="edge6_Node000002_Node000002" title=" " alt="" coords="295,29,289,21,293,11,307,5,330,3,355,5,369,13,364,15,353,10,330,8,309,10,297,15,294,20,300,29"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_tabela_instrucoes.html#a19825102e422315f08c3f75cb6046975" title="Registra uma instrução no índice do seu opcode." alt="" coords="462,320,611,363"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="396,54,416,66,441,92,463,122,497,187,519,251,532,306,527,304,514,253,492,189,458,125,437,96,412,70,397,59"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="679,261,819,304"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="611,318,666,305,661,307,613,323"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="659,328,839,355"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="611,339,646,341,641,342,612,344"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="672,379,826,405"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="612,357,678,374,673,375,612,362"/>
+<area shape="poly" id="edge8_Node000007_Node000003" title=" " alt="" coords="394,129,416,141,454,178,485,222,509,267,525,307,520,305,504,269,480,225,450,182,412,145,395,134"/>
+<area shape="poly" id="edge9_Node000007_Node000007" title=" " alt="" coords="295,104,289,95,293,86,307,79,330,77,355,80,369,88,364,90,353,85,330,83,309,85,297,89,294,95,300,103"/>
+<area shape="poly" id="edge11_Node000008_Node000003" title=" " alt="" coords="390,203,415,215,444,235,470,259,513,308,508,308,466,263,441,240,413,220,390,209"/>
+<area shape="poly" id="edge12_Node000008_Node000008" title=" " alt="" coords="295,178,289,170,293,160,307,154,330,152,355,155,369,163,364,164,353,160,330,157,309,159,297,164,294,169,300,178"/>
+<area shape="poly" id="edge14_Node000009_Node000003" title=" " alt="" coords="379,278,415,289,473,313,468,314,413,295,380,283"/>
+<area shape="poly" id="edge15_Node000009_Node000009" title=" " alt="" coords="295,253,289,245,293,235,307,229,330,227,355,229,369,237,364,239,353,234,330,232,309,234,297,239,294,244,300,253"/>
+<area shape="poly" id="edge17_Node000010_Node000003" title=" " alt="" coords="403,339,449,340,444,342,404,344"/>
+<area shape="poly" id="edge18_Node000010_Node000010" title=" " alt="" coords="295,327,289,319,293,310,307,303,330,301,355,304,369,312,364,313,353,309,330,307,309,309,297,313,294,319,300,328"/>
+<area shape="poly" id="edge20_Node000011_Node000003" title=" " alt="" coords="368,400,464,367,459,370,371,405"/>
+<area shape="poly" id="edge21_Node000011_Node000011" title=" " alt="" coords="295,402,289,394,293,384,307,378,330,376,355,379,369,387,364,388,353,384,330,381,309,383,297,388,294,393,300,402"/>
+<area shape="poly" id="edge23_Node000012_Node000003" title=" " alt="" coords="356,474,412,439,497,375,502,372,416,444,358,479"/>
+<area shape="poly" id="edge24_Node000012_Node000012" title=" " alt="" coords="295,476,289,469,293,459,307,453,330,451,355,453,369,462,364,462,353,458,330,456,309,458,297,463,294,468,300,477"/>
+<area shape="poly" id="edge26_Node000013_Node000003" title=" " alt="" coords="360,549,387,534,412,514,444,480,472,443,515,378,519,374,477,446,448,484,416,518,390,538,363,554"/>
+<area shape="poly" id="edge27_Node000013_Node000013" title=" " alt="" coords="295,551,289,543,293,534,307,527,330,525,355,528,369,537,364,537,353,533,330,531,309,533,297,537,294,543,300,552"/>
+<area shape="poly" id="edge29_Node000014_Node000003" title=" " alt="" coords="363,624,388,609,412,589,451,536,483,479,507,423,523,379,527,376,512,425,488,481,456,539,416,592,392,613,365,629"/>
+<area shape="poly" id="edge30_Node000014_Node000014" title=" " alt="" coords="295,625,289,618,293,608,307,602,330,600,355,603,369,612,364,611,353,608,330,605,309,607,297,612,294,617,300,627"/>
+</map>

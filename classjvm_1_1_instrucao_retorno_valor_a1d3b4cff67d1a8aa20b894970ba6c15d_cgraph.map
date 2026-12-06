@@ -1,0 +1,11 @@
+<map id="jvm::InstrucaoRetornoValor::InstrucaoRetornoValor" name="jvm::InstrucaoRetornoValor::InstrucaoRetornoValor">
+<area shape="rect" id="Node000001" title="Cria a instrução." alt="" coords="5,23,185,65"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1" title="Cria a instrução." alt="" coords="233,31,399,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="185,41,219,44,214,44,185,47"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="447,5,626,32"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="185,22,232,16,335,11,434,14,428,14,335,16,233,21,186,28"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="460,68,614,95"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="185,60,233,67,342,75,447,81,441,81,342,81,232,72,185,65"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="399,32,434,30,429,31,400,37"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="399,55,447,66,441,66,398,61"/>
+</map>

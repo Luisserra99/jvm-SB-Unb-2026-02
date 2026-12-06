@@ -1,0 +1,231 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência da Estrutura jvm::InnerClassEntry</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('structjvm_1_1_inner_class_entry.html','','structjvm_1_1_inner_class_entry-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência da Estrutura jvm::InnerClassEntry</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Uma linha do atributo InnerClasses (JVMS 4.7.6).  
+ <a href="#details">Mais...</a></p>
+
+<p><code>#include &lt;<a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Atributos Públicos</h2></td></tr>
+<tr class="memitem:aa72974e12de2e57c96b88240f6d49a5d" id="r_aa72974e12de2e57c96b88240f6d49a5d"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa72974e12de2e57c96b88240f6d49a5d">innerClassInfoIndex</a></td></tr>
+<tr class="memitem:a3170dd29b3f4d81c37c3c279a37a3f3e" id="r_a3170dd29b3f4d81c37c3c279a37a3f3e"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3170dd29b3f4d81c37c3c279a37a3f3e">outerClassInfoIndex</a></td></tr>
+<tr class="memitem:a992ee4419dfa7996fbfe57286b0383fe" id="r_a992ee4419dfa7996fbfe57286b0383fe"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#a992ee4419dfa7996fbfe57286b0383fe">innerNameIndex</a></td></tr>
+<tr class="memitem:ac08ff9cb01f7662edaae46aab1437ee9" id="r_ac08ff9cb01f7662edaae46aab1437ee9"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac08ff9cb01f7662edaae46aab1437ee9">innerClassAccessFlags</a></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Uma linha do atributo InnerClasses (JVMS 4.7.6). </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00096">96</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+</div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Atributos</h2>
+<a id="aa72974e12de2e57c96b88240f6d49a5d" name="aa72974e12de2e57c96b88240f6d49a5d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa72974e12de2e57c96b88240f6d49a5d">&#9670;&#160;</a></span>innerClassInfoIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::InnerClassEntry::innerClassInfoIndex</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>CONSTANT_Class da classe interna. </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00097">97</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a> e <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a>.</p>
+
+</div>
+</div>
+<a id="a3170dd29b3f4d81c37c3c279a37a3f3e" name="a3170dd29b3f4d81c37c3c279a37a3f3e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3170dd29b3f4d81c37c3c279a37a3f3e">&#9670;&#160;</a></span>outerClassInfoIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::InnerClassEntry::outerClassInfoIndex</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>CONSTANT_Class da classe externa; 0 se não é membro. </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00098">98</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a> e <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a>.</p>
+
+</div>
+</div>
+<a id="a992ee4419dfa7996fbfe57286b0383fe" name="a992ee4419dfa7996fbfe57286b0383fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a992ee4419dfa7996fbfe57286b0383fe">&#9670;&#160;</a></span>innerNameIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::InnerClassEntry::innerNameIndex</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Utf8 com o nome simples; 0 se anônima. </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00099">99</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a> e <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a>.</p>
+
+</div>
+</div>
+<a id="ac08ff9cb01f7662edaae46aab1437ee9" name="ac08ff9cb01f7662edaae46aab1437ee9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac08ff9cb01f7662edaae46aab1437ee9">&#9670;&#160;</a></span>innerClassAccessFlags</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::InnerClassEntry::innerClassAccessFlags</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Flags declaradas no código-fonte. </p>
+
+<p class="definition">Definição na linha <a class="el" href="atributos_8hpp_source.html#l00100">100</a> do arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="atributos_8cpp_source.html#l00246">jvm::decodificarAtributo()</a> e <a class="el" href="exibidor_8cpp_source.html#l00567">jvm::exibirAtributo()</a>.</p>
+
+</div>
+</div>
+<hr/>A documentação para essa estrutura foi gerada a partir do seguinte arquivo:<ul>
+<li>include/<a class="el" href="atributos_8hpp_source.html">atributos.hpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacejvm.html">jvm</a></li><li class="navelem"><a href="structjvm_1_1_inner_class_entry.html">InnerClassEntry</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

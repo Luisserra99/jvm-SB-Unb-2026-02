@@ -1,0 +1,7 @@
+<map id="Gráfico de Hierarquia de Classes" name="Gráfico de Hierarquia de Classes">
+<area shape="rect" id="Node000000" href="$classjvm_1_1_destino_texto.html" title="Destino de texto produzido unidade UTF&#45;16 por unidade." alt="" coords="5,47,133,73"/>
+<area shape="rect" id="Node000001" href="$classjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_destino_arquivo.html" title="Destino que escreve UTF&#45;8 num arquivo (stdout/stderr)." alt="" coords="181,5,374,48"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="147,45,183,41,178,43,149,50"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_destino_builder.html" title="Destino que acrescenta texto a um StringBuilder/StringBuffer da área de objetos." alt="" coords="182,72,373,115"/>
+<area shape="poly" id="edge2_Node000000_Node000002" title=" " alt="" coords="148,70,184,78,179,78,148,75"/>
+</map>

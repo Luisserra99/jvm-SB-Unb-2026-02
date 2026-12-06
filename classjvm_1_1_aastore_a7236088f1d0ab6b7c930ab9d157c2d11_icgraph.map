@@ -1,0 +1,5 @@
+<map id="jvm::Aastore::compativel" name="jvm::Aastore::compativel">
+<area shape="rect" id="Node000001" title="Diz se valor pode ser guardado no array ref." alt="" coords="207,5,373,32"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_aastore.html#a3878aaaa484a7915a4ae040fdce04b28" title="Grava a referência, conferindo a compatibilidade de tipos." alt="" coords="5,5,159,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="188,19,159,21,159,16,194,19"/>
+</map>

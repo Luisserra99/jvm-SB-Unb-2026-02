@@ -1,0 +1,7 @@
+<map id="jvm::assinaturaMetodoJava" name="jvm::assinaturaMetodoJava">
+<area shape="rect" id="Node000001" title="Monta a assinatura Java de um método a partir do nome e do descritor." alt="" coords="5,29,187,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="60,29,54,21,58,11,73,5,96,3,121,5,136,14,130,14,120,10,96,8,74,10,62,15,59,20,65,29"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#a47ad49bd82231eb31ea256c75e67dfed" title="Lê um tipo de campo (FieldType da JVMS 4.3.2) de um descritor." alt="" coords="235,29,377,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="187,40,222,43,216,43,187,45"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="270,28,264,21,268,11,283,5,306,3,331,5,346,14,340,14,329,10,306,8,284,10,272,15,269,20,275,30"/>
+</map>

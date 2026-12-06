@@ -1,0 +1,19 @@
+<map id="jvm::utf8ModificadoParaUtf8" name="jvm::utf8ModificadoParaUtf8">
+<area shape="rect" id="Node000001" title="Converte UTF&#45;8 modificado diretamente para UTF&#45;8 padrão." alt="" coords="5,67,193,93"/>
+<area shape="poly" id="edge11_Node000001_Node000001" title=" " alt="" coords="58,67,51,58,56,48,72,42,99,40,128,43,145,51,140,53,127,48,99,45,73,47,60,52,56,57,63,66"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#a94eaaf8b1d45e485585ab624f5f2e791" title="Decodifica UTF&#45;8 modificado para uma sequência de unidades UTF&#45;16." alt="" coords="241,29,442,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="189,64,238,58,233,60,191,69"/>
+<area shape="rect" id="Node000004" href="$namespacejvm.html#ae9bd92cbe1eed9442732ac981a1c3ba9" title="Converte unidades UTF&#45;16 para UTF&#45;8 padrão." alt="" coords="276,104,407,131"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="190,91,263,104,258,106,190,97"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="301,28,294,21,299,11,315,5,341,3,370,5,386,14,381,15,369,10,341,8,316,10,303,15,300,20,306,29"/>
+<area shape="rect" id="Node000003" href="$namespacejvm.html#a8159a56c9a213091f7ab0d53fc39666b" title="Indica se um byte é de continuação (10xxxxxx)." alt="" coords="509,29,646,56"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="442,40,496,42,491,43,443,45"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="538,28,531,21,536,11,552,5,578,3,606,5,623,15,617,14,605,10,578,8,553,10,539,15,536,20,543,30"/>
+<area shape="poly" id="edge10_Node000004_Node000004" title=" " alt="" coords="301,103,294,95,299,85,315,79,341,77,370,80,386,89,381,89,369,85,341,83,316,85,303,89,300,95,306,104"/>
+<area shape="rect" id="Node000005" href="$namespacejvm.html#a30b4e204150d2c1bbd15bb4cbf1ff9da" title="Acrescenta a codificação UTF&#45;8 de um code point a uma string." alt="" coords="490,104,665,131"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="407,115,477,117,472,118,407,120"/>
+<area shape="rect" id="Node000006" href="$namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0" title="Formata um inteiro sem sinal em decimal." alt="" coords="538,179,617,205"/>
+<area shape="poly" id="edge8_Node000004_Node000006" title=" " alt="" coords="387,129,526,175,520,175,386,134"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="538,103,531,95,536,85,552,79,578,77,606,80,623,89,617,89,605,85,578,83,553,85,539,89,536,95,543,104"/>
+<area shape="poly" id="edge9_Node000006_Node000006" title=" " alt="" coords="538,177,531,170,536,160,552,154,578,152,606,155,623,164,617,163,605,160,578,157,553,159,539,164,536,169,543,179"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="jvm::JsrW::JsrW" name="jvm::JsrW::JsrW">
+<area shape="rect" id="Node000001" title="Cria a instrução." alt="" coords="5,31,125,57"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1" title="Cria a instrução." alt="" coords="173,31,339,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,41,160,43,155,45,125,47"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="387,5,566,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="339,32,374,30,369,31,340,37"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="400,56,554,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="340,51,386,59,381,59,340,56"/>
+</map>

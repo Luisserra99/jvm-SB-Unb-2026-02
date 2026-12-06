@@ -1,0 +1,10 @@
+<map id="jvm::Frame::codeSize" name="jvm::Frame::codeSize">
+<area shape="rect" id="Node000001" title="Tamanho do code[] do método." alt="" coords="394,43,543,69"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#a6934777c715b981b25031f6e6b7bd117" title="Confere se ainda há bytes bytes de bytecode a partir do pc atual." alt="" coords="231,43,346,69"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="376,56,346,59,346,53,381,56"/>
+<area shape="poly" id="edge4_Node000002_Node000002" title=" " alt="" coords="318,27,308,24,288,21,270,23,260,28,257,33,262,43,257,41,252,34,256,24,268,18,288,16,310,19,323,28"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_lookupswitch.html#a52f57f73da6e6e596dc3daa84e51b6cb" title="Executa o lookupswitch." alt="" coords="25,5,163,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="212,46,164,40,164,34,218,44"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_tableswitch.html#a0c4857fcf440dec339fa1f7ff2c80102" title="Executa o tableswitch." alt="" coords="5,72,183,99"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="218,67,183,75,183,69,212,67"/>
+</map>

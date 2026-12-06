@@ -1,0 +1,18 @@
+<map id="jvm::ClassFile::nomeClasse" name="jvm::ClassFile::nomeClasse">
+<area shape="rect" id="Node000001" title="Nome interno desta classe (this_class resolvido), por exemplo &quot;java/lang/String&quot;." alt="" coords="706,67,892,93"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#a2998d3e81c9467c020967915217304a7" title="Exibe a seção &quot;FIELDS&quot; ou &quot;METHODS&quot;." alt="" coords="523,67,658,93"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="688,80,659,83,658,77,693,80"/>
+<area shape="poly" id="edge10_Node000002_Node000002" title=" " alt="" coords="621,51,611,48,590,45,571,47,560,52,558,57,563,67,558,65,552,58,556,48,569,42,590,40,613,43,626,52"/>
+<area shape="rect" id="Node000003" href="$namespacejvm.html#a250947038525749449d31f09c2a1f0f6" title="Exibe todas as estruturas de um arquivo .class." alt="" coords="328,67,475,93"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="505,80,475,83,475,77,510,80"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="432,51,423,48,402,45,382,47,371,52,369,57,374,67,369,65,364,58,367,48,380,42,402,40,424,43,438,52"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html#a1799708d860d63ab1fee5c6a308387c7" title="Executa o leitor&#45;exibidor." alt="" coords="135,29,253,56"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="311,65,254,56,254,51,316,64"/>
+<area shape="rect" id="Node000006" href="$fuzz__classfile_8cpp.html#a50b4b30ceb16c75af973b05486cd34d1" title="Ponto de entrada chamado pelo libFuzzer para cada entrada gerada." alt="" coords="108,104,280,131"/>
+<area shape="poly" id="edge8_Node000003_Node000006" title=" " alt="" coords="316,96,273,106,272,101,310,96"/>
+<area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="220,14,212,10,194,8,178,10,169,15,167,20,172,29,166,28,162,21,165,11,176,5,194,3,213,5,225,14"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title="Função principal." alt="" coords="11,29,60,56"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="118,45,61,45,60,40,121,41"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="61,15,53,10,35,8,19,10,10,15,8,20,13,28,8,30,3,21,6,11,17,5,35,3,55,5,66,13"/>
+<area shape="poly" id="edge9_Node000006_Node000006" title=" " alt="" coords="220,88,212,85,194,83,178,85,169,89,167,95,171,105,167,102,162,95,165,86,176,80,194,77,213,80,225,89"/>
+</map>

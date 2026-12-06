@@ -1,0 +1,275 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência do Arquivo include/instr_constantes.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('instr__constantes_8hpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência do Arquivo instr_constantes.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Família "constantes e pilha": nop, constantes, bipush/sipush, ldc* e operações de pilha.  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &lt;cstdint&gt;</code><br />
+<code>#include &quot;<a class="el" href="instrucao_8hpp_source.html">instrucao.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="value_8hpp_source.html">value.hpp</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependência de inclusões para instr_constantes.hpp:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="instr__constantes_8hpp__incl.svg" width="478" height="411"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div><div class="textblock"><div class="dynheader">
+Este grafo mostra quais arquivos estão direta ou indiretamente relacionados com esse arquivo:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="instr__constantes_8hpp__dep__incl.svg" width="199" height="112"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="instr__constantes_8hpp_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Componentes</h2></td></tr>
+<tr class="memitem:jvm_3A_3ANop" id="r_jvm_3A_3ANop"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_nop.html">jvm::Nop</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">nop (0x00): não faz nada.  <a href="classjvm_1_1_nop.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AAconstNull" id="r_jvm_3A_3AAconstNull"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_aconst_null.html">jvm::AconstNull</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">aconst_null (0x01): empilha a referência null.  <a href="classjvm_1_1_aconst_null.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AInstrucaoConstanteInt" id="r_jvm_3A_3AInstrucaoConstanteInt"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_instrucao_constante_int.html">jvm::InstrucaoConstanteInt</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base das instruções iconst_&lt;i&gt;: empilha um int fixo.  <a href="classjvm_1_1_instrucao_constante_int.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIconstM1" id="r_jvm_3A_3AIconstM1"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_iconst_m1.html">jvm::IconstM1</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">iconst_m1 (0x02): empilha o int -1.  <a href="classjvm_1_1_iconst_m1.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIconst0" id="r_jvm_3A_3AIconst0"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_iconst0.html">jvm::Iconst0</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">iconst_0 (0x03): empilha o int 0.  <a href="classjvm_1_1_iconst0.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIconst1" id="r_jvm_3A_3AIconst1"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_iconst1.html">jvm::Iconst1</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">iconst_1 (0x04): empilha o int 1.  <a href="classjvm_1_1_iconst1.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIconst2" id="r_jvm_3A_3AIconst2"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_iconst2.html">jvm::Iconst2</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">iconst_2 (0x05): empilha o int 2.  <a href="classjvm_1_1_iconst2.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIconst3" id="r_jvm_3A_3AIconst3"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_iconst3.html">jvm::Iconst3</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">iconst_3 (0x06): empilha o int 3.  <a href="classjvm_1_1_iconst3.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIconst4" id="r_jvm_3A_3AIconst4"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_iconst4.html">jvm::Iconst4</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">iconst_4 (0x07): empilha o int 4.  <a href="classjvm_1_1_iconst4.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AIconst5" id="r_jvm_3A_3AIconst5"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_iconst5.html">jvm::Iconst5</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">iconst_5 (0x08): empilha o int 5.  <a href="classjvm_1_1_iconst5.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AInstrucaoConstanteLong" id="r_jvm_3A_3AInstrucaoConstanteLong"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_instrucao_constante_long.html">jvm::InstrucaoConstanteLong</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base das instruções lconst_&lt;l&gt;: empilha um long fixo.  <a href="classjvm_1_1_instrucao_constante_long.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALconst0" id="r_jvm_3A_3ALconst0"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lconst0.html">jvm::Lconst0</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lconst_0 (0x09): empilha o long 0.  <a href="classjvm_1_1_lconst0.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALconst1" id="r_jvm_3A_3ALconst1"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lconst1.html">jvm::Lconst1</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lconst_1 (0x0A): empilha o long 1.  <a href="classjvm_1_1_lconst1.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AInstrucaoConstanteFloat" id="r_jvm_3A_3AInstrucaoConstanteFloat"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_instrucao_constante_float.html">jvm::InstrucaoConstanteFloat</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base das instruções fconst_&lt;f&gt;: empilha um float fixo.  <a href="classjvm_1_1_instrucao_constante_float.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFconst0" id="r_jvm_3A_3AFconst0"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_fconst0.html">jvm::Fconst0</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">fconst_0 (0x0B): empilha o float 0.0.  <a href="classjvm_1_1_fconst0.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFconst1" id="r_jvm_3A_3AFconst1"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_fconst1.html">jvm::Fconst1</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">fconst_1 (0x0C): empilha o float 1.0.  <a href="classjvm_1_1_fconst1.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFconst2" id="r_jvm_3A_3AFconst2"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_fconst2.html">jvm::Fconst2</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">fconst_2 (0x0D): empilha o float 2.0.  <a href="classjvm_1_1_fconst2.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AInstrucaoConstanteDouble" id="r_jvm_3A_3AInstrucaoConstanteDouble"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_instrucao_constante_double.html">jvm::InstrucaoConstanteDouble</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base das instruções dconst_&lt;d&gt;: empilha um double fixo.  <a href="classjvm_1_1_instrucao_constante_double.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADconst0" id="r_jvm_3A_3ADconst0"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dconst0.html">jvm::Dconst0</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dconst_0 (0x0E): empilha o double 0.0.  <a href="classjvm_1_1_dconst0.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADconst1" id="r_jvm_3A_3ADconst1"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dconst1.html">jvm::Dconst1</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dconst_1 (0x0F): empilha o double 1.0.  <a href="classjvm_1_1_dconst1.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ABipush" id="r_jvm_3A_3ABipush"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_bipush.html">jvm::Bipush</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">bipush (0x10): empilha um byte imediato estendido para int.  <a href="classjvm_1_1_bipush.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ASipush" id="r_jvm_3A_3ASipush"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_sipush.html">jvm::Sipush</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">sipush (0x11): empilha um short imediato estendido para int.  <a href="classjvm_1_1_sipush.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALdc" id="r_jvm_3A_3ALdc"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_ldc.html">jvm::Ldc</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ldc (0x12): empilha uma constante de categoria 1 do constant pool (índice <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75" title="Inteiro sem sinal de 1 byte (notação da JVMS).">u1</a>).  <a href="classjvm_1_1_ldc.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALdcW" id="r_jvm_3A_3ALdcW"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_ldc_w.html">jvm::LdcW</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ldc_w (0x13): como ldc, com índice largo (<a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09" title="Inteiro sem sinal de 2 bytes, lido em big-endian (notação da JVMS).">u2</a>).  <a href="classjvm_1_1_ldc_w.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALdc2W" id="r_jvm_3A_3ALdc2W"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_ldc2_w.html">jvm::Ldc2W</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ldc2_w (0x14): empilha um long ou double do constant pool (índice <a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09" title="Inteiro sem sinal de 2 bytes, lido em big-endian (notação da JVMS).">u2</a>).  <a href="classjvm_1_1_ldc2_w.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3APop" id="r_jvm_3A_3APop"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_pop.html">jvm::Pop</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">pop (0x57): descarta o valor de categoria 1 do topo.  <a href="classjvm_1_1_pop.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3APop2" id="r_jvm_3A_3APop2"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_pop2.html">jvm::Pop2</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">pop2 (0x58): remove um valor de categoria 2 ou dois de categoria 1.  <a href="classjvm_1_1_pop2.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADupX1" id="r_jvm_3A_3ADupX1"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dup_x1.html">jvm::DupX1</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dup_x1 (0x5A): duplica o topo de categoria 1 abaixo de outro valor de categoria 1.  <a href="classjvm_1_1_dup_x1.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADupX2" id="r_jvm_3A_3ADupX2"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dup_x2.html">jvm::DupX2</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dup_x2 (0x5B): duplica o topo de categoria 1 abaixo de dois slots válidos.  <a href="classjvm_1_1_dup_x2.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADup2X1" id="r_jvm_3A_3ADup2X1"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dup2_x1.html">jvm::Dup2X1</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dup2_x1 (0x5D): duplica os dois slots do topo abaixo de um valor de categoria 1.  <a href="classjvm_1_1_dup2_x1.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADup2X2" id="r_jvm_3A_3ADup2X2"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dup2_x2.html">jvm::Dup2X2</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dup2_x2 (0x5E): duplica os dois slots do topo abaixo de outros dois slots válidos.  <a href="classjvm_1_1_dup2_x2.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ASwap" id="r_jvm_3A_3ASwap"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_swap.html">jvm::Swap</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">swap (0x5F): troca os dois valores de categoria 1 do topo.  <a href="classjvm_1_1_swap.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADup" id="r_jvm_3A_3ADup"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dup.html">jvm::Dup</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dup (0x59): duplica o valor de categoria 1 do topo.  <a href="classjvm_1_1_dup.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADup2" id="r_jvm_3A_3ADup2"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dup2.html">jvm::Dup2</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dup2 (0x5C): duplica os dois slots do topo.  <a href="classjvm_1_1_dup2.html#details">Mais...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:jvm" id="r_jvm"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html">jvm</a></td></tr>
+<tr class="memdesc:namespacejvm"><td class="mdescLeft">&#160;</td><td class="mdescRight">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador). <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Família "constantes e pilha": nop, constantes, bipush/sipush, ldc* e operações de pilha. </p>
+<p>Opcodes desta família (JVMS SE 8, cap. 6):</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Opcode  </th><th class="markdownTableHeadNone">Mnemônico  </th><th class="markdownTableHeadNone">Classe  </th><th class="markdownTableHeadNone">Pilha  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x00  </td><td class="markdownTableBodyNone">nop  </td><td class="markdownTableBodyNone">Nop  </td><td class="markdownTableBodyNone">sem mudança  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x01  </td><td class="markdownTableBodyNone">aconst_null  </td><td class="markdownTableBodyNone">AconstNull  </td><td class="markdownTableBodyNone">... -&gt; ..., null  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x02-0x08  </td><td class="markdownTableBodyNone">iconst_m1..iconst_5  </td><td class="markdownTableBodyNone">IconstM1, Iconst0..Iconst5  </td><td class="markdownTableBodyNone">... -&gt; ..., int  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x09-0x0A  </td><td class="markdownTableBodyNone">lconst_0, lconst_1  </td><td class="markdownTableBodyNone">Lconst0, Lconst1  </td><td class="markdownTableBodyNone">... -&gt; ..., long  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x0B-0x0D  </td><td class="markdownTableBodyNone">fconst_0..fconst_2  </td><td class="markdownTableBodyNone">Fconst0, Fconst1, Fconst2  </td><td class="markdownTableBodyNone">... -&gt; ..., float  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x0E-0x0F  </td><td class="markdownTableBodyNone">dconst_0, dconst_1  </td><td class="markdownTableBodyNone">Dconst0, Dconst1  </td><td class="markdownTableBodyNone">... -&gt; ..., double  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x10  </td><td class="markdownTableBodyNone">bipush  </td><td class="markdownTableBodyNone">Bipush  </td><td class="markdownTableBodyNone">... -&gt; ..., int  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x11  </td><td class="markdownTableBodyNone">sipush  </td><td class="markdownTableBodyNone">Sipush  </td><td class="markdownTableBodyNone">... -&gt; ..., int  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x12  </td><td class="markdownTableBodyNone">ldc  </td><td class="markdownTableBodyNone">Ldc  </td><td class="markdownTableBodyNone">... -&gt; ..., value  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x13  </td><td class="markdownTableBodyNone">ldc_w  </td><td class="markdownTableBodyNone">LdcW  </td><td class="markdownTableBodyNone">... -&gt; ..., value  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x14  </td><td class="markdownTableBodyNone">ldc2_w  </td><td class="markdownTableBodyNone">Ldc2W  </td><td class="markdownTableBodyNone">... -&gt; ..., value (long/double)  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x57  </td><td class="markdownTableBodyNone">pop  </td><td class="markdownTableBodyNone">Pop  </td><td class="markdownTableBodyNone">..., value -&gt; ...  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x58  </td><td class="markdownTableBodyNone">pop2  </td><td class="markdownTableBodyNone">Pop2  </td><td class="markdownTableBodyNone">descarta dois slots  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x59  </td><td class="markdownTableBodyNone">dup  </td><td class="markdownTableBodyNone">Dup  </td><td class="markdownTableBodyNone">..., value -&gt; ..., value, value  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x5A-0x5B  </td><td class="markdownTableBodyNone">dup_x1, dup_x2  </td><td class="markdownTableBodyNone">DupX1, DupX2  </td><td class="markdownTableBodyNone">duplica e insere abaixo  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x5C  </td><td class="markdownTableBodyNone">dup2  </td><td class="markdownTableBodyNone">Dup2  </td><td class="markdownTableBodyNone">ver a classe  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x5D-0x5E  </td><td class="markdownTableBodyNone">dup2_x1, dup2_x2  </td><td class="markdownTableBodyNone">Dup2X1, Dup2X2  </td><td class="markdownTableBodyNone">duplica dois slots e insere abaixo  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x5F  </td><td class="markdownTableBodyNone">swap  </td><td class="markdownTableBodyNone">Swap  </td><td class="markdownTableBodyNone">troca dois valores de categoria 1  </td></tr>
+</table>
+<p>As constantes implícitas de cada tipo compartilham uma classe-base intermediária (InstrucaoConstanteInt, InstrucaoConstanteLong, InstrucaoConstanteFloat, InstrucaoConstanteDouble) que guarda o valor a empilhar; cada opcode continua sendo uma classe concreta própria. As operações de pilha respeitam as categorias dos valores. </p>
+
+<p class="definition">Definição no arquivo <a class="el" href="instr__constantes_8hpp_source.html">instr_constantes.hpp</a>.</p>
+</div></div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="instr__constantes_8hpp.html">instr_constantes.hpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

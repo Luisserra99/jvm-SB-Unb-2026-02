@@ -1,0 +1,5 @@
+<map id="jvm::AreaObjetos" name="jvm::AreaObjetos">
+<area shape="rect" id="Node000001" title="Área de objetos (a &quot;heap&quot; da JVM, em arquivo)." alt="" coords="16,104,139,131"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_arquivo_memoria.html" title="Uma região de memória da JVM guardada num arquivo binário." alt="" coords="5,5,150,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="80,46,80,104,75,103,75,49"/>
+</map>

@@ -1,0 +1,394 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência da Estrutura jvm::ClasseRuntime</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('structjvm_1_1_classe_runtime.html','','structjvm_1_1_classe_runtime-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência da Estrutura jvm::ClasseRuntime</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Uma classe carregada (entrada da área de métodos).  
+ <a href="#details">Mais...</a></p>
+
+<p><code>#include &lt;<a class="el" href="area__metodos_8hpp_source.html">area_metodos.hpp</a>&gt;</code></p>
+<div class="dynheader">
+Diagrama de colaboração para jvm::ClasseRuntime:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="structjvm_1_1_classe_runtime__coll__graph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legenda</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Membros Públicos</h2></td></tr>
+<tr class="memitem:a01c3da24a9ad358d2fef2a0c7e5a1a3d" id="r_a01c3da24a9ad358d2fef2a0c7e5a1a3d"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a01c3da24a9ad358d2fef2a0c7e5a1a3d">ClasseRuntime</a> ()</td></tr>
+<tr class="memdesc:a01c3da24a9ad358d2fef2a0c7e5a1a3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria uma entrada livre.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Atributos Públicos</h2></td></tr>
+<tr class="memitem:a61a8cadbe66c669ba2cf99ed16bee85f" id="r_a61a8cadbe66c669ba2cf99ed16bee85f"><td class="memItemLeft"><a class="el" href="namespacejvm.html#ab4943af831b908fce777e8f5d920f833">EstadoClasse</a>&#160;</td><td class="memItemRight"><a class="el" href="#a61a8cadbe66c669ba2cf99ed16bee85f">estado</a></td></tr>
+<tr class="memitem:a0b36d8b9d6803d8b850bd199f7fafb02" id="r_a0b36d8b9d6803d8b850bd199f7fafb02"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0b36d8b9d6803d8b850bd199f7fafb02">sintetica</a></td></tr>
+<tr class="memitem:aa974076d1fe7e000a13aca5feebbe913" id="r_aa974076d1fe7e000a13aca5feebbe913"><td class="memItemLeft">char&#160;</td><td class="memItemRight"><a class="el" href="#aa974076d1fe7e000a13aca5feebbe913">nome</a> [<a class="el" href="namespacejvm.html#ad327a5acad047b3f00e658acb90f3427">TAM_MAX_NOME_CLASSE</a>]</td></tr>
+<tr class="memitem:a5f5255a2f1f7b5786398ec8b9fbda709" id="r_a5f5255a2f1f7b5786398ec8b9fbda709"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5f5255a2f1f7b5786398ec8b9fbda709">superId</a></td></tr>
+<tr class="memitem:a5445307a5a9f72656267728717b9a12e" id="r_a5445307a5a9f72656267728717b9a12e"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5445307a5a9f72656267728717b9a12e">interfaces</a> [<a class="el" href="namespacejvm.html#a5cc40da37f3955d0e01df12a4380c0db">MAX_INTERFACES</a>]</td></tr>
+<tr class="memitem:af34147ad4d5fe59ce0acca6425e80976" id="r_af34147ad4d5fe59ce0acca6425e80976"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#af34147ad4d5fe59ce0acca6425e80976">numInterfaces</a></td></tr>
+<tr class="memitem:a122a75f3f1a316f2bf3452e12219dc86" id="r_a122a75f3f1a316f2bf3452e12219dc86"><td class="memItemLeft"><a class="el" href="structjvm_1_1_class_file.html">ClassFile</a>&#160;</td><td class="memItemRight"><a class="el" href="#a122a75f3f1a316f2bf3452e12219dc86">arquivo</a></td></tr>
+<tr class="memitem:aea50cabc6ee55dba887c9c91f414ead6" id="r_aea50cabc6ee55dba887c9c91f414ead6"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="#aea50cabc6ee55dba887c9c91f414ead6">estaticos</a></td></tr>
+<tr class="memitem:a511d254e22c547a110c1c6a0ee6cf0a1" id="r_a511d254e22c547a110c1c6a0ee6cf0a1"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#a511d254e22c547a110c1c6a0ee6cf0a1">slotsInstancia</a></td></tr>
+<tr class="memitem:afbe1a70f8e6f57d44f2332ae1bb539f3" id="r_afbe1a70f8e6f57d44f2332ae1bb539f3"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#afbe1a70f8e6f57d44f2332ae1bb539f3">slotsEstaticos</a></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Uma classe carregada (entrada da área de métodos). </p>
+
+<p class="definition">Definição na linha <a class="el" href="area__metodos_8hpp_source.html#l00049">49</a> do arquivo <a class="el" href="area__metodos_8hpp_source.html">area_metodos.hpp</a>.</p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Construtores e Destrutores</h2>
+<a id="a01c3da24a9ad358d2fef2a0c7e5a1a3d" name="a01c3da24a9ad358d2fef2a0c7e5a1a3d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a01c3da24a9ad358d2fef2a0c7e5a1a3d">&#9670;&#160;</a></span>ClasseRuntime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">jvm::ClasseRuntime::ClasseRuntime </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cria uma entrada livre. </p>
+<p>Zera todos os campos. </p>
+
+<p class="definition">Definição na linha <a class="el" href="area__metodos_8cpp_source.html#l00019">19</a> do arquivo <a class="el" href="area__metodos_8cpp_source.html">area_metodos.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="area__metodos_8hpp_source.html#l00056">arquivo</a>, <a class="el" href="area__metodos_8hpp_source.html#l00039">jvm::CLASSE_LIVRE</a>, <a class="el" href="area__metodos_8hpp_source.html#l00031">jvm::CLASSE_NENHUMA</a>, <a class="el" href="area__metodos_8hpp_source.html#l00050">estado</a>, <a class="el" href="area__metodos_8hpp_source.html#l00057">estaticos</a>, <a class="el" href="area__metodos_8hpp_source.html#l00054">interfaces</a>, <a class="el" href="area__metodos_8hpp_source.html#l00035">jvm::MAX_INTERFACES</a>, <a class="el" href="area__metodos_8hpp_source.html#l00052">nome</a>, <a class="el" href="area__metodos_8hpp_source.html#l00055">numInterfaces</a>, <a class="el" href="area__metodos_8hpp_source.html#l00051">sintetica</a>, <a class="el" href="area__metodos_8hpp_source.html#l00059">slotsEstaticos</a>, <a class="el" href="area__metodos_8hpp_source.html#l00058">slotsInstancia</a> e <a class="el" href="area__metodos_8hpp_source.html#l00053">superId</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="area__metodos_8cpp_source.html#l00106">jvm::AreaMetodos::iniciar()</a> e <a class="el" href="area__metodos_8cpp_source.html#l00132">jvm::AreaMetodos::novaEntrada()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="structjvm_1_1_classe_runtime_a01c3da24a9ad358d2fef2a0c7e5a1a3d_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Atributos</h2>
+<a id="a61a8cadbe66c669ba2cf99ed16bee85f" name="a61a8cadbe66c669ba2cf99ed16bee85f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a61a8cadbe66c669ba2cf99ed16bee85f">&#9670;&#160;</a></span>estado</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#ab4943af831b908fce777e8f5d920f833">EstadoClasse</a> jvm::ClasseRuntime::estado</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Estado da entrada. </p>
+
+<p class="definition">Definição na linha <a class="el" href="area__metodos_8hpp_source.html#l00050">50</a> do arquivo <a class="el" href="area__metodos_8hpp_source.html">area_metodos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="area__metodos_8cpp_source.html#l00161">jvm::AreaMetodos::carregar()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00019">ClasseRuntime()</a>, <a class="el" href="interpretador_8cpp_source.html#l00493">jvm::Interpretador::garantirInicializada()</a> e <a class="el" href="area__metodos_8cpp_source.html#l00132">jvm::AreaMetodos::novaEntrada()</a>.</p>
+
+</div>
+</div>
+<a id="a0b36d8b9d6803d8b850bd199f7fafb02" name="a0b36d8b9d6803d8b850bd199f7fafb02"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0b36d8b9d6803d8b850bd199f7fafb02">&#9670;&#160;</a></span>sintetica</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool jvm::ClasseRuntime::sintetica</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>true para classes da API simuladas (sem <a class="el" href="structjvm_1_1_class_file.html" title="Arquivo .class completo em memória (estrutura ClassFile da JVMS 4.1).">ClassFile</a>). </p>
+
+<p class="definition">Definição na linha <a class="el" href="area__metodos_8hpp_source.html#l00051">51</a> do arquivo <a class="el" href="area__metodos_8hpp_source.html">area_metodos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00448">jvm::Interpretador::aplicarConstantValues()</a>, <a class="el" href="nativos_8cpp_source.html#l00324">jvm::anonymous_namespace{nativos.cpp}::baseSintetica()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00419">jvm::AreaMetodos::buscarCampo()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00161">jvm::AreaMetodos::carregar()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00019">ClasseRuntime()</a>, <a class="el" href="interpretador_8cpp_source.html#l00874">jvm::Interpretador::criarObjeto()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00327">jvm::AreaMetodos::ehSubclasse()</a>, <a class="el" href="interpretador_8cpp_source.html#l00774">jvm::Interpretador::invocar()</a> e <a class="el" href="area__metodos_8cpp_source.html#l00375">jvm::metodoDeclarado()</a>.</p>
+
+</div>
+</div>
+<a id="aa974076d1fe7e000a13aca5feebbe913" name="aa974076d1fe7e000a13aca5feebbe913"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa974076d1fe7e000a13aca5feebbe913">&#9670;&#160;</a></span>nome</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">char jvm::ClasseRuntime::nome[<a class="el" href="namespacejvm.html#ad327a5acad047b3f00e658acb90f3427">TAM_MAX_NOME_CLASSE</a>]</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Nome interno, por exemplo "java/lang/String". </p>
+
+<p class="definition">Definição na linha <a class="el" href="area__metodos_8hpp_source.html#l00052">52</a> do arquivo <a class="el" href="area__metodos_8hpp_source.html">area_metodos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="nativos_8cpp_source.html#l00452">jvm::anonymous_namespace{nativos.cpp}::anexarObjeto()</a>, <a class="el" href="nativos_8cpp_source.html#l00416">jvm::anonymous_namespace{nativos.cpp}::anexarPadrao()</a>, <a class="el" href="nativos_8cpp_source.html#l00324">jvm::anonymous_namespace{nativos.cpp}::baseSintetica()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00019">ClasseRuntime()</a>, <a class="el" href="instr__tipos_8cpp_source.html#l00013">jvm::descritorReferencia()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00327">jvm::AreaMetodos::ehSubclasse()</a>, <a class="el" href="interpretador_8cpp_source.html#l00752">jvm::Interpretador::empilharMetodo()</a>, <a class="el" href="interpretador_8cpp_source.html#l00144">jvm::Interpretador::executar()</a>, <a class="el" href="interpretador_8cpp_source.html#l00493">jvm::Interpretador::garantirInicializada()</a>, <a class="el" href="interpretador_8cpp_source.html#l00397">jvm::Interpretador::imprimirExcecaoNaoTratada()</a>, <a class="el" href="instr__arrays_8cpp_source.html#l00189">jvm::Aastore::nomeClasseJava()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00280">jvm::AreaMetodos::preparar()</a>, <a class="el" href="interpretador_8cpp_source.html#l00257">jvm::Interpretador::rastrear()</a> e <a class="el" href="nativos_8cpp_source.html#l01223">jvm::anonymous_namespace{nativos.cpp}::tratarThrowable()</a>.</p>
+
+</div>
+</div>
+<a id="a5f5255a2f1f7b5786398ec8b9fbda709" name="a5f5255a2f1f7b5786398ec8b9fbda709"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f5255a2f1f7b5786398ec8b9fbda709">&#9670;&#160;</a></span>superId</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::ClasseRuntime::superId</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Id da superclasse (CLASSE_NENHUMA para Object). </p>
+
+<p class="definition">Definição na linha <a class="el" href="area__metodos_8hpp_source.html#l00053">53</a> do arquivo <a class="el" href="area__metodos_8hpp_source.html">area_metodos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="nativos_8cpp_source.html#l00324">jvm::anonymous_namespace{nativos.cpp}::baseSintetica()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00419">jvm::AreaMetodos::buscarCampo()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00391">jvm::AreaMetodos::buscarMetodo()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00161">jvm::AreaMetodos::carregar()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00019">ClasseRuntime()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00327">jvm::AreaMetodos::ehSubclasse()</a>, <a class="el" href="interpretador_8cpp_source.html#l00493">jvm::Interpretador::garantirInicializada()</a>, <a class="el" href="interpretador_8cpp_source.html#l00774">jvm::Interpretador::invocar()</a> e <a class="el" href="area__metodos_8cpp_source.html#l00280">jvm::AreaMetodos::preparar()</a>.</p>
+
+</div>
+</div>
+<a id="a5445307a5a9f72656267728717b9a12e" name="a5445307a5a9f72656267728717b9a12e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5445307a5a9f72656267728717b9a12e">&#9670;&#160;</a></span>interfaces</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::ClasseRuntime::interfaces[<a class="el" href="namespacejvm.html#a5cc40da37f3955d0e01df12a4380c0db">MAX_INTERFACES</a>]</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Ids das superinterfaces diretas. </p>
+
+<p class="definition">Definição na linha <a class="el" href="area__metodos_8hpp_source.html#l00054">54</a> do arquivo <a class="el" href="area__metodos_8hpp_source.html">area_metodos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="area__metodos_8cpp_source.html#l00419">jvm::AreaMetodos::buscarCampo()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00391">jvm::AreaMetodos::buscarMetodo()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00161">jvm::AreaMetodos::carregar()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00019">ClasseRuntime()</a> e <a class="el" href="area__metodos_8cpp_source.html#l00327">jvm::AreaMetodos::ehSubclasse()</a>.</p>
+
+</div>
+</div>
+<a id="af34147ad4d5fe59ce0acca6425e80976" name="af34147ad4d5fe59ce0acca6425e80976"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af34147ad4d5fe59ce0acca6425e80976">&#9670;&#160;</a></span>numInterfaces</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::ClasseRuntime::numInterfaces</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Quantidade de superinterfaces. </p>
+
+<p class="definition">Definição na linha <a class="el" href="area__metodos_8hpp_source.html#l00055">55</a> do arquivo <a class="el" href="area__metodos_8hpp_source.html">area_metodos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="area__metodos_8cpp_source.html#l00419">jvm::AreaMetodos::buscarCampo()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00391">jvm::AreaMetodos::buscarMetodo()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00161">jvm::AreaMetodos::carregar()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00019">ClasseRuntime()</a> e <a class="el" href="area__metodos_8cpp_source.html#l00327">jvm::AreaMetodos::ehSubclasse()</a>.</p>
+
+</div>
+</div>
+<a id="a122a75f3f1a316f2bf3452e12219dc86" name="a122a75f3f1a316f2bf3452e12219dc86"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a122a75f3f1a316f2bf3452e12219dc86">&#9670;&#160;</a></span>arquivo</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structjvm_1_1_class_file.html">ClassFile</a> jvm::ClasseRuntime::arquivo</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Conteúdo do .class (vazio se sintética). </p>
+
+<p class="definition">Definição na linha <a class="el" href="area__metodos_8hpp_source.html#l00056">56</a> do arquivo <a class="el" href="area__metodos_8hpp_source.html">area_metodos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00448">jvm::Interpretador::aplicarConstantValues()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00419">jvm::AreaMetodos::buscarCampo()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00391">jvm::AreaMetodos::buscarMetodo()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00161">jvm::AreaMetodos::carregar()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00019">ClasseRuntime()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00455">jvm::AreaMetodos::code()</a>, <a class="el" href="interpretador_8cpp_source.html#l00073">jvm::Interpretador::constantPool()</a>, <a class="el" href="interpretador_8cpp_source.html#l00874">jvm::Interpretador::criarObjeto()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00488">jvm::AreaMetodos::descritorMetodo()</a>, <a class="el" href="interpretador_8cpp_source.html#l00752">jvm::Interpretador::empilharMetodo()</a>, <a class="el" href="interpretador_8cpp_source.html#l00144">jvm::Interpretador::executar()</a>, <a class="el" href="interpretador_8cpp_source.html#l00493">jvm::Interpretador::garantirInicializada()</a>, <a class="el" href="interpretador_8cpp_source.html#l00774">jvm::Interpretador::invocar()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00375">jvm::metodoDeclarado()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00476">jvm::AreaMetodos::nomeMetodo()</a> e <a class="el" href="area__metodos_8cpp_source.html#l00280">jvm::AreaMetodos::preparar()</a>.</p>
+
+</div>
+</div>
+<a id="aea50cabc6ee55dba887c9c91f414ead6" name="aea50cabc6ee55dba887c9c91f414ead6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea50cabc6ee55dba887c9c91f414ead6">&#9670;&#160;</a></span>estaticos</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> jvm::ClasseRuntime::estaticos</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Bloco dos campos estáticos na área de objetos (0 = nenhum). </p>
+
+<p class="definition">Definição na linha <a class="el" href="area__metodos_8hpp_source.html#l00057">57</a> do arquivo <a class="el" href="area__metodos_8hpp_source.html">area_metodos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00689">jvm::Interpretador::acessarCampo()</a>, <a class="el" href="interpretador_8cpp_source.html#l00448">jvm::Interpretador::aplicarConstantValues()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00019">ClasseRuntime()</a> e <a class="el" href="area__metodos_8cpp_source.html#l00280">jvm::AreaMetodos::preparar()</a>.</p>
+
+</div>
+</div>
+<a id="a511d254e22c547a110c1c6a0ee6cf0a1" name="a511d254e22c547a110c1c6a0ee6cf0a1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a511d254e22c547a110c1c6a0ee6cf0a1">&#9670;&#160;</a></span>slotsInstancia</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::ClasseRuntime::slotsInstancia</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Slots dos campos de instância, contando os herdados. </p>
+
+<p class="definition">Definição na linha <a class="el" href="area__metodos_8hpp_source.html#l00058">58</a> do arquivo <a class="el" href="area__metodos_8hpp_source.html">area_metodos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="area__metodos_8cpp_source.html#l00419">jvm::AreaMetodos::buscarCampo()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00161">jvm::AreaMetodos::carregar()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00019">ClasseRuntime()</a>, <a class="el" href="interpretador_8cpp_source.html#l00327">jvm::Interpretador::criarExcecao()</a>, <a class="el" href="interpretador_8cpp_source.html#l00874">jvm::Interpretador::criarObjeto()</a>, <a class="el" href="interpretador_8cpp_source.html#l00532">jvm::Interpretador::criarString()</a>, <a class="el" href="nativos_8cpp_source.html#l00721">jvm::anonymous_namespace{nativos.cpp}::empacotar()</a>, <a class="el" href="interpretador_8cpp_source.html#l00144">jvm::Interpretador::executar()</a>, <a class="el" href="interpretador_8cpp_source.html#l00397">jvm::Interpretador::imprimirExcecaoNaoTratada()</a>, <a class="el" href="nativos_8cpp_source.html#l00262">jvm::anonymous_namespace{nativos.cpp}::novoBuilder()</a>, <a class="el" href="area__metodos_8cpp_source.html#l00280">jvm::AreaMetodos::preparar()</a> e <a class="el" href="nativos_8cpp_source.html#l00287">jvm::anonymous_namespace{nativos.cpp}::stringDeArray()</a>.</p>
+
+</div>
+</div>
+<a id="afbe1a70f8e6f57d44f2332ae1bb539f3" name="afbe1a70f8e6f57d44f2332ae1bb539f3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afbe1a70f8e6f57d44f2332ae1bb539f3">&#9670;&#160;</a></span>slotsEstaticos</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::ClasseRuntime::slotsEstaticos</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Slots dos campos estáticos declarados. </p>
+
+<p class="definition">Definição na linha <a class="el" href="area__metodos_8hpp_source.html#l00059">59</a> do arquivo <a class="el" href="area__metodos_8hpp_source.html">area_metodos.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="area__metodos_8cpp_source.html#l00019">ClasseRuntime()</a> e <a class="el" href="area__metodos_8cpp_source.html#l00280">jvm::AreaMetodos::preparar()</a>.</p>
+
+</div>
+</div>
+<hr/>A documentação para essa estrutura foi gerada a partir dos seguintes arquivos:<ul>
+<li>include/<a class="el" href="area__metodos_8hpp_source.html">area_metodos.hpp</a></li>
+<li>src/<a class="el" href="area__metodos_8cpp_source.html">area_metodos.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacejvm.html">jvm</a></li><li class="navelem"><a href="structjvm_1_1_classe_runtime.html">ClasseRuntime</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

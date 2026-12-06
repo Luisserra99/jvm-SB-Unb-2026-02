@@ -1,0 +1,5 @@
+<map id="include/instr_conversoes.hpp" name="include/instr_conversoes.hpp">
+<area shape="rect" id="Node000001" title="Instruções de conversão de tipos (0x85&#45;0x93) e de comparação (0x94&#45;0x98)." alt="" coords="5,5,196,32"/>
+<area shape="rect" id="Node000002" href="$instr__conversoes_8cpp.html" title="Implementação das conversões (0x85&#45;0x93), das comparações (0x94&#45;0x98) e de registrarConversoes()." alt="" coords="17,80,184,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="102,46,103,81,98,79,99,50"/>
+</map>

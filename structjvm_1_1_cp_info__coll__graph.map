@@ -1,0 +1,9 @@
+<map id="jvm::CpInfo" name="jvm::CpInfo">
+<area shape="rect" id="Node000001" title="Uma entrada do constant pool (cp_info), com os campos de todas as tags." alt="" coords="76,196,165,223"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,97,127,124"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="71,137,84,171,106,196,101,196,80,173,69,141"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="150,97,230,124"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="175,136,131,198,128,194,169,138"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="127,5,253,48"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="191,61,192,98,188,96,189,66"/>
+</map>

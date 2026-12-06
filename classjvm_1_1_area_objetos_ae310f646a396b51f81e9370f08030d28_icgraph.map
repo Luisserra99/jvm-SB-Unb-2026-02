@@ -1,0 +1,10 @@
+<map id="jvm::AreaObjetos::definirTipoBase" name="jvm::AreaObjetos::definirTipoBase">
+<area shape="rect" id="Node000001" title="Define o tipo&#45;base de um array de componentes que também são arrays." alt="" coords="410,59,575,101"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_multianewarray.html#afdded97e3e0456808987dc473f8d7d9b" title="Cria o array do nível nivel e os seus sub&#45;arrays." alt="" coords="208,29,346,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="392,67,347,63,347,57,397,67"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_anewarray.html#a27cf10f08b4457637fc8f39b6cca8f24" title="Cria o array." alt="" coords="192,96,362,123"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="397,93,363,100,362,95,392,94"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="308,14,297,10,277,8,258,10,246,15,242,21,243,30,238,28,237,19,243,10,257,5,277,3,299,5,313,14"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_multianewarray.html#acedfdd13cd945c94b8589985afb5e2d7" title="Cria o array e, recursivamente, os sub&#45;arrays das dimensões pedidas." alt="" coords="5,29,144,72"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="190,52,144,53,144,48,195,50"/>
+</map>

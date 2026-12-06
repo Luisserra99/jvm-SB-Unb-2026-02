@@ -1,0 +1,15 @@
+<map id="include/formatacao.hpp" name="include/formatacao.hpp">
+<area shape="rect" id="Node000001" title="Funções auxiliares de formatação: flags de acesso, versões, hexadecimal, escape de strings e tradução..." alt="" coords="377,5,533,32"/>
+<area shape="rect" id="Node000002" href="$atributos_8cpp.html" title="Implementação da leitura e decodificação dos atributos (JVMS 4.7)." alt="" coords="5,80,124,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="372,38,124,84,123,78,371,33"/>
+<area shape="rect" id="Node000003" href="$class__file_8cpp.html" title="Implementação do parser de ClassFile e da carga de arquivos." alt="" coords="148,80,272,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="401,37,254,82,252,77,395,37"/>
+<area shape="rect" id="Node000004" href="$constant__pool_8cpp.html" title="Implementação da leitura e da resolução do constant pool." alt="" coords="295,80,444,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="431,41,386,82,383,77,426,43"/>
+<area shape="rect" id="Node000005" href="$desmontador_8cpp.html" title="Implementação da decodificação e da formatação das instruções." alt="" coords="469,80,612,107"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="482,40,528,80,523,79,480,45"/>
+<area shape="rect" id="Node000006" href="$exibidor_8cpp.html" title="Implementação do exibidor de ClassFile (saída no estilo do jclasslib)." alt="" coords="636,80,749,107"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="511,34,654,79,648,79,511,40"/>
+<area shape="rect" id="Node000007" href="$formatacao_8cpp.html" title="Implementação das funções de formatação (flags, versões, escapes, descritores)." alt="" coords="774,80,907,107"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="538,33,776,79,771,80,537,38"/>
+</map>

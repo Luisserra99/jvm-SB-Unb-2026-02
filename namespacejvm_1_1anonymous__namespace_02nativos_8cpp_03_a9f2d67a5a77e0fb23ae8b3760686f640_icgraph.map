@@ -1,0 +1,37 @@
+<map id="jvm::anonymous_namespace{nativos::cpp}::instancia" name="jvm::anonymous_namespace{nativos::cpp}::instancia">
+<area shape="rect" id="Node000001" title="Diz se uma referência é de uma classe (ou subclasse) com o nome dado." alt="" coords="1010,325,1201,368"/>
+<area shape="poly" id="edge22_Node000001_Node000001" title=" " alt="" coords="1143,309,1130,306,1105,304,1083,306,1069,311,1063,317,1065,326,1060,323,1058,315,1066,306,1082,301,1105,299,1131,301,1148,310"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a4721ea05ba3e1907d24318dfa6e038b8" title="Envia String.valueOf(obj) a um destino." alt="" coords="770,280,962,323"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="991,326,962,322,962,317,997,326"/>
+<area shape="rect" id="Node000011" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a99f51c00aa808533da51bec6e7daa03b" title="Métodos de instância de java/lang/String." alt="" coords="770,371,962,413"/>
+<area shape="poly" id="edge23_Node000001_Node000011" title=" " alt="" coords="997,367,963,376,962,371,991,368"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="903,264,890,261,866,259,843,261,829,265,824,271,825,281,821,278,819,270,826,261,842,255,866,253,892,256,909,265"/>
+<area shape="rect" id="Node000003" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a7bb6c024ca7dfd2629b8d07e8e993523" title="Envia String.valueOf(v) a um destino, conforme o tipo do descritor." alt="" coords="531,251,722,293"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="752,297,723,295,723,290,757,297"/>
+<area shape="rect" id="Node000008" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#abc14168264412f90fba3e02f1f772ddd" title="Métodos de java/lang/Throwable e subclasses (inclusive exceções do usuário)." alt="" coords="17,343,216,385"/>
+<area shape="poly" id="edge21_Node000002_Node000008" title=" " alt="" coords="757,321,723,329,604,351,483,367,343,372,216,371,216,365,343,367,483,361,603,346,722,324,752,322"/>
+<area shape="rect" id="Node000009" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a3c2216a827289ea0b57017b56271897c" title="Métodos de java/lang/StringBuilder e java/lang/StringBuffer." alt="" coords="284,309,475,352"/>
+<area shape="poly" id="edge20_Node000002_Node000009" title=" " alt="" coords="753,309,476,328,475,322,758,307"/>
+<area shape="poly" id="edge4_Node000003_Node000002" title=" " alt="" coords="738,274,772,281,767,281,738,279"/>
+<area shape="poly" id="edge5_Node000003_Node000003" title=" " alt="" coords="664,235,651,232,627,229,604,231,590,236,585,242,586,251,582,249,580,241,587,232,603,226,627,224,652,226,669,235"/>
+<area shape="rect" id="Node000004" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#ad20a582e150c5179152b0d957aad23a4" title="Monta uma String nova com String.valueOf(v)." alt="" coords="284,128,475,171"/>
+<area shape="poly" id="edge6_Node000003_Node000004" title=" " alt="" coords="581,242,535,214,482,185,455,174,455,169,484,180,537,209,586,242"/>
+<area shape="poly" id="edge16_Node000003_Node000009" title=" " alt="" coords="522,297,473,311,472,306,517,298"/>
+<area shape="rect" id="Node000010" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a26ef3815f39115c6f54c6c0486be11ab" title="Métodos de java/io/PrintStream: print, println e flush." alt="" coords="276,219,483,261"/>
+<area shape="poly" id="edge18_Node000003_Node000010" title=" " alt="" coords="513,258,483,256,483,251,518,257"/>
+<area shape="poly" id="edge7_Node000004_Node000004" title=" " alt="" coords="418,113,404,109,379,107,356,109,342,113,336,119,338,128,333,127,331,118,339,109,355,103,379,101,406,104,423,112"/>
+<area shape="rect" id="Node000005" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a81a4528b7e88ccc86cae790287bbd46b" title="Métodos de instância das classes empacotadoras (Integer, Long, Double...)." alt="" coords="5,29,228,72"/>
+<area shape="poly" id="edge8_Node000004_Node000005" title=" " alt="" coords="316,123,227,86,195,75,193,70,229,82,321,120"/>
+<area shape="rect" id="Node000006" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#aafefdc84ec8ee6dfa4d4d4831dcddb88" title="Métodos estáticos das empacotadoras (valueOf, parseXxx, toString, Character.isXxx)." alt="" coords="5,120,228,179"/>
+<area shape="poly" id="edge10_Node000004_Node000006" title=" " alt="" coords="266,151,229,152,227,147,270,148"/>
+<area shape="rect" id="Node000007" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#ad37651208892ef696af3cab72ee17b7e" title="Métodos estáticos de java/lang/String (valueOf, copyValueOf)." alt="" coords="6,227,227,269"/>
+<area shape="poly" id="edge12_Node000004_Node000007" title=" " alt="" coords="292,178,277,185,169,228,167,224,275,180,296,175"/>
+<area shape="poly" id="edge14_Node000004_Node000008" title=" " alt="" coords="278,181,278,185,259,208,252,231,246,256,230,283,194,317,157,344,154,340,191,313,226,280,241,254,247,229,255,205,274,181,282,178"/>
+<area shape="poly" id="edge9_Node000005_Node000005" title=" " alt="" coords="158,15,143,10,116,8,92,10,76,15,70,21,72,29,67,29,65,19,73,10,91,5,117,3,144,5,163,13"/>
+<area shape="poly" id="edge11_Node000006_Node000006" title=" " alt="" coords="158,107,143,101,116,99,93,101,78,105,71,112,70,120,65,119,66,109,76,101,92,95,117,93,144,96,162,105"/>
+<area shape="poly" id="edge13_Node000007_Node000007" title=" " alt="" coords="158,212,143,208,116,205,92,207,76,212,70,218,72,226,67,226,65,217,73,208,91,202,117,200,144,202,163,210"/>
+<area shape="poly" id="edge15_Node000008_Node000008" title=" " alt="" coords="158,327,143,324,116,321,92,323,76,328,70,334,72,343,67,342,65,333,73,324,91,318,117,316,144,318,163,327"/>
+<area shape="poly" id="edge17_Node000009_Node000009" title=" " alt="" coords="418,294,404,290,379,288,356,290,342,295,336,301,338,310,333,307,331,299,339,290,355,285,379,283,406,285,423,294"/>
+<area shape="poly" id="edge19_Node000010_Node000010" title=" " alt="" coords="418,203,404,200,379,197,356,199,342,204,336,210,338,219,333,217,331,209,339,200,355,194,379,192,406,194,423,203"/>
+<area shape="poly" id="edge24_Node000011_Node000011" title=" " alt="" coords="903,355,890,352,866,349,843,351,829,356,824,362,825,372,821,368,819,361,826,352,842,346,866,344,892,346,909,355"/>
+</map>

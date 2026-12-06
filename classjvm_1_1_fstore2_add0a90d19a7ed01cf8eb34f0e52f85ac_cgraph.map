@@ -1,0 +1,13 @@
+<map id="jvm::Fstore2::Fstore2" name="jvm::Fstore2::Fstore2">
+<area shape="rect" id="Node000001" title="Cria a instrução fstore_2." alt="" coords="5,31,152,57"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao_guarda_local_fixa.html#a2d6f05f651ae9124b651ed48860a53f9" title="Cria o store implícito." alt="" coords="200,23,406,65"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="151,41,187,43,182,45,152,47"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1" title="Cria a instrução." alt="" coords="454,31,620,57"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="406,41,441,44,436,44,407,47"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="668,5,848,32"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="406,22,454,16,556,11,655,14,650,15,556,17,454,21,407,27"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="681,68,835,95"/>
+<area shape="poly" id="edge6_Node000002_Node000005" title=" " alt="" coords="406,60,454,67,564,75,668,81,663,81,564,80,454,72,406,66"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="621,32,650,31,656,30,621,37"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="620,55,668,66,663,66,620,61"/>
+</map>

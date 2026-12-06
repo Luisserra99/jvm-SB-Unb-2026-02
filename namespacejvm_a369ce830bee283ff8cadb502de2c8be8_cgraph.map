@@ -1,0 +1,28 @@
+<map id="jvm::lerTabelaVariaveis" name="jvm::lerTabelaVariaveis">
+<area shape="rect" id="Node000001" title="Lê uma LocalVariableTable ou LocalVariableTypeTable." alt="" coords="5,109,161,136"/>
+<area shape="poly" id="edge10_Node000001_Node000001" title=" " alt="" coords="48,109,42,101,47,91,60,85,83,83,107,85,121,93,116,95,106,90,83,88,62,90,50,95,48,100,53,108"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_leitor_bytes.html#a810f0fd80db75c6af3164adf0d4523d1" title="Valida uma contagem de elementos antes de alocar memória para eles." alt="" coords="412,68,567,111"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="161,114,397,95,395,99,162,119"/>
+<area shape="rect" id="Node000009" href="$classjvm_1_1_leitor_bytes.html#ac312f18989b849cec759243c758a047e" title="Lê um u2 em big&#45;endian." alt="" coords="209,135,364,161"/>
+<area shape="poly" id="edge11_Node000001_Node000009" title=" " alt="" coords="160,130,196,136,190,137,161,135"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_class_format_error.html#a6a16c32a9f4bc970b063d076fc1e6c0e" title="Cria o erro de formato." alt="" coords="624,131,778,173"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="564,109,615,126,610,126,564,114"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_leitor_bytes.html#aae58da62aac3b3eb0faa2cc5e51738ec" title="Posição atual em relação ao início do arquivo." alt="" coords="623,197,779,240"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="550,109,569,121,585,137,594,153,602,168,617,183,623,190,618,189,614,187,598,171,589,155,580,140,566,125,549,114"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_leitor_bytes.html#a25805310b49b23deb6ad7cbf65fb1c40" title="Bytes que ainda podem ser lidos." alt="" coords="615,5,787,32"/>
+<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="548,65,614,41,639,36,634,38,616,47,550,70"/>
+<area shape="rect" id="Node000008" href="$namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0" title="Formata um inteiro sem sinal em decimal." alt="" coords="661,80,741,107"/>
+<area shape="poly" id="edge8_Node000002_Node000008" title=" " alt="" coords="567,88,649,92,643,93,568,93"/>
+<area shape="rect" id="Node000004" href="$namespacejvm.html#a002e264b2c7c2fbdfc0c149a36a76780" title="Monta a mensagem completa de um erro de formato." alt="" coords="835,109,1037,136"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="777,140,816,138,822,137,778,145"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_class_format_error.html#ab108864d892c7f6edb04917baa6b0099" title="Devolve o offset onde o erro foi detectado." alt="" coords="859,160,1012,203"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="778,159,846,170,841,170,778,164"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="896,108,889,101,894,91,910,85,936,83,964,85,980,95,975,94,963,90,936,88,911,90,898,95,895,100,901,110"/>
+<area shape="poly" id="edge9_Node000008_Node000008" title=" " alt="" coords="665,79,659,71,663,62,678,55,701,53,726,56,741,65,736,64,725,61,701,59,679,61,667,65,664,71,670,80"/>
+<area shape="rect" id="Node000010" href="$classjvm_1_1_leitor_bytes.html#a3cd74d1f51bb42a2d1ce58b2a7daa85b" title="Garante que ainda existem pelo menos n bytes." alt="" coords="412,135,567,177"/>
+<area shape="poly" id="edge12_Node000009_Node000010" title=" " alt="" coords="364,148,399,152,394,153,364,154"/>
+<area shape="poly" id="edge13_Node000010_Node000003" title=" " alt="" coords="567,152,611,154,606,154,568,157"/>
+<area shape="poly" id="edge14_Node000010_Node000006" title=" " alt="" coords="564,175,615,193,610,192,564,181"/>
+<area shape="poly" id="edge15_Node000010_Node000007" title=" " alt="" coords="550,132,566,121,581,101,588,82,596,62,614,42,619,41,624,38,617,46,601,64,593,84,586,104,569,125,552,137"/>
+<area shape="poly" id="edge16_Node000010_Node000008" title=" " alt="" coords="563,131,644,110,649,109,565,137"/>
+</map>

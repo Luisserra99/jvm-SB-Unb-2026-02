@@ -1,0 +1,268 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência do Arquivo src/nativos.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('nativos_8cpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência do Arquivo nativos.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Implementação da biblioteca Java simulada (ver <a class="el" href="nativos_8hpp.html" title="Biblioteca Java simulada: String, StringBuilder/StringBuffer, PrintStream (print e println),...">nativos.hpp</a>).  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &quot;<a class="el" href="nativos_8hpp_source.html">nativos.hpp</a>&quot;</code><br />
+<code>#include &lt;cmath&gt;</code><br />
+<code>#include &lt;cstdlib&gt;</code><br />
+<code>#include &lt;cstring&gt;</code><br />
+<code>#include &lt;ctime&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
+<code>#include &quot;<a class="el" href="numeros__java_8hpp_source.html">numeros_java.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="instr__tipos_8hpp_source.html">instr_tipos.hpp</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependência de inclusões para nativos.cpp:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="nativos_8cpp__incl.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+</div>
+<p><a href="nativos_8cpp_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Componentes</h2></td></tr>
+<tr class="memitem:jvm_3A_3Aanonymous_5Fnamespace_7Bnativos_2Ecpp_7D_3A_3AChamada" id="r_jvm_3A_3Aanonymous_5Fnamespace_7Bnativos_2Ecpp_7D_3A_3AChamada"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_chamada.html">jvm::anonymous_namespace{nativos.cpp}::Chamada</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dados de uma chamada a método simulado.  <a href="structjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_chamada.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3Aanonymous_5Fnamespace_7Bnativos_2Ecpp_7D_3A_3ADestinoArquivo" id="r_jvm_3A_3Aanonymous_5Fnamespace_7Bnativos_2Ecpp_7D_3A_3ADestinoArquivo"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_destino_arquivo.html">jvm::anonymous_namespace{nativos.cpp}::DestinoArquivo</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destino que escreve UTF-8 num arquivo (stdout/stderr).  <a href="classjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_destino_arquivo.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3Aanonymous_5Fnamespace_7Bnativos_2Ecpp_7D_3A_3ADestinoBuilder" id="r_jvm_3A_3Aanonymous_5Fnamespace_7Bnativos_2Ecpp_7D_3A_3ADestinoBuilder"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_destino_builder.html">jvm::anonymous_namespace{nativos.cpp}::DestinoBuilder</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destino que acrescenta texto a um StringBuilder/StringBuffer da área de objetos.  <a href="classjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_destino_builder.html#details">Mais...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:jvm" id="r_jvm"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html">jvm</a></td></tr>
+<tr class="memdesc:namespacejvm"><td class="mdescLeft">&#160;</td><td class="mdescRight">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador). <br /></td></tr>
+<tr class="memitem:jvm_3A_3Aanonymous_5Fnamespace_7Bnativos_2Ecpp_7D" id="r_jvm_3A_3Aanonymous_5Fnamespace_7Bnativos_2Ecpp_7D"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html">jvm::anonymous_namespace{nativos.cpp}</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumerações</h2></td></tr>
+<tr class="memitem:a1fe0c454157969acb3dab880c6fbbec8" id="r_a1fe0c454157969acb3dab880c6fbbec8"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a1fe0c454157969acb3dab880c6fbbec8">jvm::anonymous_namespace{nativos.cpp}::Resultado</a> { <a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a1fe0c454157969acb3dab880c6fbbec8afcc19ca79874d0a7ac67b75c1060fc4e">jvm::anonymous_namespace{nativos.cpp}::NAO_SIMULADO</a>
+, <a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a1fe0c454157969acb3dab880c6fbbec8a087e3735b40cee4ba92b53e052fcca6c">jvm::anonymous_namespace{nativos.cpp}::FEITO</a>
+, <a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a1fe0c454157969acb3dab880c6fbbec8a0ea74938be929cf47358326d8de3528f">jvm::anonymous_namespace{nativos.cpp}::EXCECAO</a>
+ }</td></tr>
+<tr class="memdesc:a1fe0c454157969acb3dab880c6fbbec8"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a1fe0c454157969acb3dab880c6fbbec8" title="Resultado de uma tratadora de método simulado.">Resultado</a> de uma tratadora de método simulado.  <a href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a1fe0c454157969acb3dab880c6fbbec8">Mais...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:aff77d551ebb5be3a7350f5be4103a82b" id="r_aff77d551ebb5be3a7350f5be4103a82b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#aff77d551ebb5be3a7350f5be4103a82b">jvm::anonymous_namespace{nativos.cpp}::eh</a> (const <a class="el" href="structjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_chamada.html">Chamada</a> &amp;c, const char *nome, const char *desc)</td></tr>
+<tr class="memdesc:aff77d551ebb5be3a7350f5be4103a82b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compara o nome e o descritor de uma chamada.  <br /></td></tr>
+<tr class="memitem:a633bdd2ae906a02f76b88f3aa338293a" id="r_a633bdd2ae906a02f76b88f3aa338293a"><td class="memItemLeft">const <a class="el" href="classjvm_1_1_value.html">Value</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a633bdd2ae906a02f76b88f3aa338293a">jvm::anonymous_namespace{nativos.cpp}::arg</a> (const <a class="el" href="structjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_chamada.html">Chamada</a> &amp;c, std::size_t i)</td></tr>
+<tr class="memdesc:a633bdd2ae906a02f76b88f3aa338293a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Argumento i (sem contar o this) de uma chamada.  <br /></td></tr>
+<tr class="memitem:a9938720ee02b9f8216884c55a139d5a3" id="r_a9938720ee02b9f8216884c55a139d5a3"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a9938720ee02b9f8216884c55a139d5a3">jvm::anonymous_namespace{nativos.cpp}::eu</a> (const <a class="el" href="structjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_chamada.html">Chamada</a> &amp;c)</td></tr>
+<tr class="memdesc:a9938720ee02b9f8216884c55a139d5a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Objeto receptor (this) de uma chamada de instância.  <br /></td></tr>
+<tr class="memitem:a35eeced1e172b137d1b475187a47d4ef" id="r_a35eeced1e172b137d1b475187a47d4ef"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a35eeced1e172b137d1b475187a47d4ef">jvm::anonymous_namespace{nativos.cpp}::arrayString</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> s)</td></tr>
+<tr class="memdesc:a35eeced1e172b137d1b475187a47d4ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">char[] de uma String simulada.  <br /></td></tr>
+<tr class="memitem:a78c3e736d25e1c7317e1a3f75009a59e" id="r_a78c3e736d25e1c7317e1a3f75009a59e"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a78c3e736d25e1c7317e1a3f75009a59e">jvm::anonymous_namespace{nativos.cpp}::tamanhoString</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> s)</td></tr>
+<tr class="memdesc:a78c3e736d25e1c7317e1a3f75009a59e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tamanho de uma String simulada.  <br /></td></tr>
+<tr class="memitem:a31f87da41431507fd714e90ee525174a" id="r_a31f87da41431507fd714e90ee525174a"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a31f87da41431507fd714e90ee525174a">jvm::anonymous_namespace{nativos.cpp}::arrayBuilder</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> sb)</td></tr>
+<tr class="memdesc:a31f87da41431507fd714e90ee525174a"><td class="mdescLeft">&#160;</td><td class="mdescRight">char[] de um StringBuilder/StringBuffer.  <br /></td></tr>
+<tr class="memitem:a0f8e1b0f96c940f109313685ef121fcf" id="r_a0f8e1b0f96c940f109313685ef121fcf"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a0f8e1b0f96c940f109313685ef121fcf">jvm::anonymous_namespace{nativos.cpp}::tamanhoBuilder</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> sb)</td></tr>
+<tr class="memdesc:a0f8e1b0f96c940f109313685ef121fcf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tamanho de um StringBuilder/StringBuffer.  <br /></td></tr>
+<tr class="memitem:a953a8d9119724b4239f76b839c17e13d" id="r_a953a8d9119724b4239f76b839c17e13d"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a953a8d9119724b4239f76b839c17e13d">jvm::anonymous_namespace{nativos.cpp}::garantirCapacidade</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> sb, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> extra)</td></tr>
+<tr class="memdesc:a953a8d9119724b4239f76b839c17e13d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Garante capacidade para <code class="param">extra</code> unidades a mais num builder.  <br /></td></tr>
+<tr class="memitem:aade8f0bb982613147d8bbe24fd5c0999" id="r_aade8f0bb982613147d8bbe24fd5c0999"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#aade8f0bb982613147d8bbe24fd5c0999">jvm::anonymous_namespace{nativos.cpp}::novoBuilder</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm)</td></tr>
+<tr class="memdesc:aade8f0bb982613147d8bbe24fd5c0999"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria um StringBuilder vazio (objeto temporário usado para montar textos).  <br /></td></tr>
+<tr class="memitem:a474efca5a3dda0afaf11d6532ca670ad" id="r_a474efca5a3dda0afaf11d6532ca670ad"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a474efca5a3dda0afaf11d6532ca670ad">jvm::anonymous_namespace{nativos.cpp}::stringDeArray</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> arr, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> inicio, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> fim)</td></tr>
+<tr class="memdesc:a474efca5a3dda0afaf11d6532ca670ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria uma String com as unidades [inicio, fim) de um char[].  <br /></td></tr>
+<tr class="memitem:ae9c46591256473938f542b36b926cc54" id="r_ae9c46591256473938f542b36b926cc54"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#ae9c46591256473938f542b36b926cc54">jvm::anonymous_namespace{nativos.cpp}::stringDeBuilder</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> sb)</td></tr>
+<tr class="memdesc:ae9c46591256473938f542b36b926cc54"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converte o conteúdo de um builder em String.  <br /></td></tr>
+<tr class="memitem:aecfed27694e65c26f50849cb1cb8b8c0" id="r_aecfed27694e65c26f50849cb1cb8b8c0"><td class="memItemLeft">const char *&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#aecfed27694e65c26f50849cb1cb8b8c0">jvm::anonymous_namespace{nativos.cpp}::baseSintetica</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> c)</td></tr>
+<tr class="memdesc:aecfed27694e65c26f50849cb1cb8b8c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nome da classe sintética mais próxima de uma classe (ela mesma ou um ancestral).  <br /></td></tr>
+<tr class="memitem:a9f2d67a5a77e0fb23ae8b3760686f640" id="r_a9f2d67a5a77e0fb23ae8b3760686f640"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a9f2d67a5a77e0fb23ae8b3760686f640">jvm::anonymous_namespace{nativos.cpp}::instancia</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref, const char *nome)</td></tr>
+<tr class="memdesc:a9f2d67a5a77e0fb23ae8b3760686f640"><td class="mdescLeft">&#160;</td><td class="mdescRight">Diz se uma referência é de uma classe (ou subclasse) com o nome dado.  <br /></td></tr>
+<tr class="memitem:ab2410aa3e9cf9c088cf7bed88a4c91b7" id="r_ab2410aa3e9cf9c088cf7bed88a4c91b7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#ab2410aa3e9cf9c088cf7bed88a4c91b7">jvm::anonymous_namespace{nativos.cpp}::anexarArray</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="classjvm_1_1_destino_texto.html">DestinoTexto</a> &amp;d, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> arr, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> inicio, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> fim)</td></tr>
+<tr class="memdesc:ab2410aa3e9cf9c088cf7bed88a4c91b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Envia as unidades de um char[] (intervalo) a um destino.  <br /></td></tr>
+<tr class="memitem:a7f192d97ccb47c13a16a157e24c54bc5" id="r_a7f192d97ccb47c13a16a157e24c54bc5"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a7f192d97ccb47c13a16a157e24c54bc5">jvm::anonymous_namespace{nativos.cpp}::anexarString</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="classjvm_1_1_destino_texto.html">DestinoTexto</a> &amp;d, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> s)</td></tr>
+<tr class="memdesc:a7f192d97ccb47c13a16a157e24c54bc5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Envia o texto de uma String a um destino.  <br /></td></tr>
+<tr class="memitem:ac292f8f6ba80cb53a99a14463eeb5141" id="r_ac292f8f6ba80cb53a99a14463eeb5141"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#ac292f8f6ba80cb53a99a14463eeb5141">jvm::anonymous_namespace{nativos.cpp}::anexarHex</a> (<a class="el" href="classjvm_1_1_destino_texto.html">DestinoTexto</a> &amp;d, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> v)</td></tr>
+<tr class="memdesc:ac292f8f6ba80cb53a99a14463eeb5141"><td class="mdescLeft">&#160;</td><td class="mdescRight">Envia um número em hexadecimal minúsculo a um destino.  <br /></td></tr>
+<tr class="memitem:ab5d833b7a3095f4f51f45248936f041e" id="r_ab5d833b7a3095f4f51f45248936f041e"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#ab5d833b7a3095f4f51f45248936f041e">jvm::anonymous_namespace{nativos.cpp}::anexarNomeClasse</a> (<a class="el" href="classjvm_1_1_destino_texto.html">DestinoTexto</a> &amp;d, const char *nome)</td></tr>
+<tr class="memdesc:ab5d833b7a3095f4f51f45248936f041e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Envia um nome interno com '/' trocado por '.'.  <br /></td></tr>
+<tr class="memitem:a1ece5fc2439a98e19d3c6c2bf1878c82" id="r_a1ece5fc2439a98e19d3c6c2bf1878c82"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a1ece5fc2439a98e19d3c6c2bf1878c82">jvm::anonymous_namespace{nativos.cpp}::anexarPadrao</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="classjvm_1_1_destino_texto.html">DestinoTexto</a> &amp;d, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref)</td></tr>
+<tr class="memdesc:a1ece5fc2439a98e19d3c6c2bf1878c82"><td class="mdescLeft">&#160;</td><td class="mdescRight">Texto padrão de Object.toString(): "Classe@hash" (arrays: "[I@hash").  <br /></td></tr>
+<tr class="memitem:a7bb6c024ca7dfd2629b8d07e8e993523" id="r_a7bb6c024ca7dfd2629b8d07e8e993523"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a7bb6c024ca7dfd2629b8d07e8e993523">jvm::anonymous_namespace{nativos.cpp}::anexarValor</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="classjvm_1_1_destino_texto.html">DestinoTexto</a> &amp;d, const <a class="el" href="classjvm_1_1_value.html">Value</a> &amp;v, char tipo)</td></tr>
+<tr class="memdesc:a7bb6c024ca7dfd2629b8d07e8e993523"><td class="mdescLeft">&#160;</td><td class="mdescRight">Envia String.valueOf(v) a um destino, conforme o tipo do descritor.  <br /></td></tr>
+<tr class="memitem:a4721ea05ba3e1907d24318dfa6e038b8" id="r_a4721ea05ba3e1907d24318dfa6e038b8"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a4721ea05ba3e1907d24318dfa6e038b8">jvm::anonymous_namespace{nativos.cpp}::anexarObjeto</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="classjvm_1_1_destino_texto.html">DestinoTexto</a> &amp;d, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref)</td></tr>
+<tr class="memdesc:a4721ea05ba3e1907d24318dfa6e038b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Envia String.valueOf(obj) a um destino.  <br /></td></tr>
+<tr class="memitem:ad20a582e150c5179152b0d957aad23a4" id="r_ad20a582e150c5179152b0d957aad23a4"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#ad20a582e150c5179152b0d957aad23a4">jvm::anonymous_namespace{nativos.cpp}::stringDeValor</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, const <a class="el" href="classjvm_1_1_value.html">Value</a> &amp;v, char tipo)</td></tr>
+<tr class="memdesc:ad20a582e150c5179152b0d957aad23a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Monta uma String nova com String.valueOf(v).  <br /></td></tr>
+<tr class="memitem:aca8f29eae7a3a9f44bde687f59373cdc" id="r_aca8f29eae7a3a9f44bde687f59373cdc"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#aca8f29eae7a3a9f44bde687f59373cdc">jvm::anonymous_namespace{nativos.cpp}::stringsIguais</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> a, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> b, bool ignorarCaixa)</td></tr>
+<tr class="memdesc:aca8f29eae7a3a9f44bde687f59373cdc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compara duas Strings.  <br /></td></tr>
+<tr class="memitem:a0706e177426fcfa6cf2ea1c541ff095f" id="r_a0706e177426fcfa6cf2ea1c541ff095f"><td class="memItemLeft">std::int32_t&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a0706e177426fcfa6cf2ea1c541ff095f">jvm::anonymous_namespace{nativos.cpp}::indiceDe</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> s, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> alvo, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> inicio)</td></tr>
+<tr class="memdesc:a0706e177426fcfa6cf2ea1c541ff095f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Procura uma substring.  <br /></td></tr>
+<tr class="memitem:ace6a005d96342b1d3e7d5e64634deaaa" id="r_ace6a005d96342b1d3e7d5e64634deaaa"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#ace6a005d96342b1d3e7d5e64634deaaa">jvm::anonymous_namespace{nativos.cpp}::stringParaAscii</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> s, char *buf, std::size_t tam)</td></tr>
+<tr class="memdesc:ace6a005d96342b1d3e7d5e64634deaaa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copia o texto de uma String para um buffer ASCII (para conversões numéricas).  <br /></td></tr>
+<tr class="memitem:ab7941584bc51cfe420738e23bf08edd9" id="r_ab7941584bc51cfe420738e23bf08edd9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#ab7941584bc51cfe420738e23bf08edd9">jvm::anonymous_namespace{nativos.cpp}::erroNumero</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> s)</td></tr>
+<tr class="memdesc:ab7941584bc51cfe420738e23bf08edd9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lança NumberFormatException no formato do Java.  <br /></td></tr>
+<tr class="memitem:aa2481cede636543fb979ac4ee7d277e2" id="r_aa2481cede636543fb979ac4ee7d277e2"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#aa2481cede636543fb979ac4ee7d277e2">jvm::anonymous_namespace{nativos.cpp}::lerInteiro</a> (const char *t, long long minimo, long long maximo, long long &amp;r)</td></tr>
+<tr class="memdesc:aa2481cede636543fb979ac4ee7d277e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converte texto decimal em inteiro com faixa [minimo, maximo].  <br /></td></tr>
+<tr class="memitem:a79fee138217dca41c274554e1535fb8b" id="r_a79fee138217dca41c274554e1535fb8b"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a79fee138217dca41c274554e1535fb8b">jvm::anonymous_namespace{nativos.cpp}::empacotar</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, const char *classe, const <a class="el" href="classjvm_1_1_value.html">Value</a> &amp;v)</td></tr>
+<tr class="memdesc:a79fee138217dca41c274554e1535fb8b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria um objeto empacotador (Integer, Long...) com o valor dado.  <br /></td></tr>
+<tr class="memitem:a9cb3593193e1c04791f3e76d999abad2" id="r_a9cb3593193e1c04791f3e76d999abad2"><td class="memItemLeft"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a1fe0c454157969acb3dab880c6fbbec8">Resultado</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a9cb3593193e1c04791f3e76d999abad2">jvm::anonymous_namespace{nativos.cpp}::retornarString</a> (<a class="el" href="structjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_chamada.html">Chamada</a> &amp;c, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> s)</td></tr>
+<tr class="memdesc:a9cb3593193e1c04791f3e76d999abad2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Define o retorno como uma String (ou EXCECAO se a criação falhou).  <br /></td></tr>
+<tr class="memitem:a1e61d2dd48a506edd5acd3f0296ba6a2" id="r_a1e61d2dd48a506edd5acd3f0296ba6a2"><td class="memItemLeft"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a1fe0c454157969acb3dab880c6fbbec8">Resultado</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a1e61d2dd48a506edd5acd3f0296ba6a2">jvm::anonymous_namespace{nativos.cpp}::tratarObject</a> (<a class="el" href="structjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_chamada.html">Chamada</a> &amp;c)</td></tr>
+<tr class="memdesc:a1e61d2dd48a506edd5acd3f0296ba6a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Métodos de java/lang/Object (para qualquer receptor).  <br /></td></tr>
+<tr class="memitem:a26ef3815f39115c6f54c6c0486be11ab" id="r_a26ef3815f39115c6f54c6c0486be11ab"><td class="memItemLeft"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a1fe0c454157969acb3dab880c6fbbec8">Resultado</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a26ef3815f39115c6f54c6c0486be11ab">jvm::anonymous_namespace{nativos.cpp}::tratarPrintStream</a> (<a class="el" href="structjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_chamada.html">Chamada</a> &amp;c)</td></tr>
+<tr class="memdesc:a26ef3815f39115c6f54c6c0486be11ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Métodos de java/io/PrintStream: print, println e flush.  <br /></td></tr>
+<tr class="memitem:a99f51c00aa808533da51bec6e7daa03b" id="r_a99f51c00aa808533da51bec6e7daa03b"><td class="memItemLeft"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a1fe0c454157969acb3dab880c6fbbec8">Resultado</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a99f51c00aa808533da51bec6e7daa03b">jvm::anonymous_namespace{nativos.cpp}::tratarString</a> (<a class="el" href="structjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_chamada.html">Chamada</a> &amp;c)</td></tr>
+<tr class="memdesc:a99f51c00aa808533da51bec6e7daa03b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Métodos de instância de java/lang/String.  <br /></td></tr>
+<tr class="memitem:ad37651208892ef696af3cab72ee17b7e" id="r_ad37651208892ef696af3cab72ee17b7e"><td class="memItemLeft"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a1fe0c454157969acb3dab880c6fbbec8">Resultado</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#ad37651208892ef696af3cab72ee17b7e">jvm::anonymous_namespace{nativos.cpp}::tratarStringEstatico</a> (<a class="el" href="structjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_chamada.html">Chamada</a> &amp;c)</td></tr>
+<tr class="memdesc:ad37651208892ef696af3cab72ee17b7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Métodos estáticos de java/lang/String (valueOf, copyValueOf).  <br /></td></tr>
+<tr class="memitem:a3c2216a827289ea0b57017b56271897c" id="r_a3c2216a827289ea0b57017b56271897c"><td class="memItemLeft"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a1fe0c454157969acb3dab880c6fbbec8">Resultado</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a3c2216a827289ea0b57017b56271897c">jvm::anonymous_namespace{nativos.cpp}::tratarBuilder</a> (<a class="el" href="structjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_chamada.html">Chamada</a> &amp;c)</td></tr>
+<tr class="memdesc:a3c2216a827289ea0b57017b56271897c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Métodos de java/lang/StringBuilder e java/lang/StringBuffer.  <br /></td></tr>
+<tr class="memitem:abc14168264412f90fba3e02f1f772ddd" id="r_abc14168264412f90fba3e02f1f772ddd"><td class="memItemLeft"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a1fe0c454157969acb3dab880c6fbbec8">Resultado</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#abc14168264412f90fba3e02f1f772ddd">jvm::anonymous_namespace{nativos.cpp}::tratarThrowable</a> (<a class="el" href="structjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_chamada.html">Chamada</a> &amp;c)</td></tr>
+<tr class="memdesc:abc14168264412f90fba3e02f1f772ddd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Métodos de java/lang/Throwable e subclasses (inclusive exceções do usuário).  <br /></td></tr>
+<tr class="memitem:a81a4528b7e88ccc86cae790287bbd46b" id="r_a81a4528b7e88ccc86cae790287bbd46b"><td class="memItemLeft"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a1fe0c454157969acb3dab880c6fbbec8">Resultado</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a81a4528b7e88ccc86cae790287bbd46b">jvm::anonymous_namespace{nativos.cpp}::tratarEmpacotadora</a> (<a class="el" href="structjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_chamada.html">Chamada</a> &amp;c, const char *base)</td></tr>
+<tr class="memdesc:a81a4528b7e88ccc86cae790287bbd46b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Métodos de instância das classes empacotadoras (Integer, Long, Double...).  <br /></td></tr>
+<tr class="memitem:aafefdc84ec8ee6dfa4d4d4831dcddb88" id="r_aafefdc84ec8ee6dfa4d4d4831dcddb88"><td class="memItemLeft"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a1fe0c454157969acb3dab880c6fbbec8">Resultado</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#aafefdc84ec8ee6dfa4d4d4831dcddb88">jvm::anonymous_namespace{nativos.cpp}::tratarEmpacotadoraEstatico</a> (<a class="el" href="structjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_chamada.html">Chamada</a> &amp;c)</td></tr>
+<tr class="memdesc:aafefdc84ec8ee6dfa4d4d4831dcddb88"><td class="mdescLeft">&#160;</td><td class="mdescRight">Métodos estáticos das empacotadoras (valueOf, parseXxx, toString, Character.isXxx).  <br /></td></tr>
+<tr class="memitem:a142556ffc0b3c67674dcafd317440f63" id="r_a142556ffc0b3c67674dcafd317440f63"><td class="memItemLeft"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a1fe0c454157969acb3dab880c6fbbec8">Resultado</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a142556ffc0b3c67674dcafd317440f63">jvm::anonymous_namespace{nativos.cpp}::tratarMath</a> (<a class="el" href="structjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_chamada.html">Chamada</a> &amp;c)</td></tr>
+<tr class="memdesc:a142556ffc0b3c67674dcafd317440f63"><td class="mdescLeft">&#160;</td><td class="mdescRight">Métodos estáticos de java/lang/Math.  <br /></td></tr>
+<tr class="memitem:a9b79b394132ecf8014d4f057f825a3e5" id="r_a9b79b394132ecf8014d4f057f825a3e5"><td class="memItemLeft"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a1fe0c454157969acb3dab880c6fbbec8">Resultado</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a9b79b394132ecf8014d4f057f825a3e5">jvm::anonymous_namespace{nativos.cpp}::tratarSystem</a> (<a class="el" href="structjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_chamada.html">Chamada</a> &amp;c)</td></tr>
+<tr class="memdesc:a9b79b394132ecf8014d4f057f825a3e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Métodos estáticos de java/lang/System.  <br /></td></tr>
+<tr class="memitem:a872b9a2c93a54576161c68a7ee9437f7" id="r_a872b9a2c93a54576161c68a7ee9437f7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a872b9a2c93a54576161c68a7ee9437f7">jvm::proximoCodePointUtf8</a> (const char *s, std::size_t n, std::size_t &amp;pos, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> &amp;cp)</td></tr>
+<tr class="memdesc:a872b9a2c93a54576161c68a7ee9437f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Decodifica o próximo code point de um texto UTF-8.  <br /></td></tr>
+<tr class="memitem:af6e03ea759729f5049d57b7b22a39881" id="r_af6e03ea759729f5049d57b7b22a39881"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#af6e03ea759729f5049d57b7b22a39881">jvm::stringIgualUtf8</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref, const char *utf8, std::size_t n)</td></tr>
+<tr class="memdesc:af6e03ea759729f5049d57b7b22a39881"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compara uma String simulada com um texto UTF-8.  <br /></td></tr>
+<tr class="memitem:a2b390160e156bcaf466903fefd7f18c6" id="r_a2b390160e156bcaf466903fefd7f18c6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a2b390160e156bcaf466903fefd7f18c6">jvm::escreverString</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> ref, std::FILE *saida)</td></tr>
+<tr class="memdesc:a2b390160e156bcaf466903fefd7f18c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Escreve o conteúdo de uma String simulada num arquivo, em UTF-8.  <br /></td></tr>
+<tr class="memitem:a77c53dba6f7eec6b4cae0980d3db11cc" id="r_a77c53dba6f7eec6b4cae0980d3db11cc"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a77c53dba6f7eec6b4cae0980d3db11cc">jvm::executarNativo</a> (<a class="el" href="classjvm_1_1_interpretador.html">Interpretador</a> &amp;vm, <a class="el" href="classjvm_1_1_frame.html">Frame</a> &amp;f, const char *classe, const char *nome, const char *descritor, <a class="el" href="namespacejvm.html#ae67151fd471eabd734c5acc08cbf3175">TipoInvocacao</a> tipo)</td></tr>
+<tr class="memdesc:a77c53dba6f7eec6b4cae0980d3db11cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Executa um método da API simulada.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Implementação da biblioteca Java simulada (ver <a class="el" href="nativos_8hpp.html" title="Biblioteca Java simulada: String, StringBuilder/StringBuffer, PrintStream (print e println),...">nativos.hpp</a>). </p>
+<p>Cada classe simulada tem uma função tratadora (tratarString(), tratarBuilder(), tratarPrintStream()...). executarNativo() desempilha os argumentos, escolhe a tratadora pela classe do receptor (ou pela classe citada, nas estáticas) e empilha o retorno. Se o método não é simulado, os argumentos voltam para a pilha e executarNativo() devolve false. </p>
+
+<p class="definition">Definição no arquivo <a class="el" href="nativos_8cpp_source.html">nativos.cpp</a>.</p>
+</div></div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="nativos_8cpp.html">nativos.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

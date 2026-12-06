@@ -1,0 +1,11 @@
+<map id="jvm::anonymous_namespace{nativos::cpp}::stringParaAscii" name="jvm::anonymous_namespace{nativos::cpp}::stringParaAscii">
+<area shape="rect" id="Node000001" title="Copia o texto de uma String para um buffer ASCII (para conversões numéricas)." alt="" coords="515,59,711,101"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="651,43,638,40,613,37,590,39,576,44,571,50,572,60,568,57,566,49,573,40,589,34,613,32,639,34,656,43"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#ab7941584bc51cfe420738e23bf08edd9" title="Lança NumberFormatException no formato do Java." alt="" coords="276,29,467,72"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="497,66,467,65,468,60,502,66"/>
+<area shape="rect" id="Node000003" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#aafefdc84ec8ee6dfa4d4d4831dcddb88" title="Métodos estáticos das empacotadoras (valueOf, parseXxx, toString, Character.isXxx)." alt="" coords="5,51,228,109"/>
+<area shape="poly" id="edge6_Node000001_Node000003" title=" " alt="" coords="496,84,467,87,276,87,228,86,228,80,276,81,467,81,502,83"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="409,14,396,10,371,8,348,10,334,15,329,21,330,30,326,27,324,19,331,10,347,5,371,3,397,5,414,14"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="257,64,228,70,228,65,263,63"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="156,37,142,32,116,29,94,31,80,36,72,42,72,51,67,49,68,40,77,31,93,26,117,24,143,27,161,36"/>
+</map>

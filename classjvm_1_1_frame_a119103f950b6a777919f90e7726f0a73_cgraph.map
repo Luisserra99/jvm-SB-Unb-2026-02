@@ -1,0 +1,8 @@
+<map id="jvm::Frame::checkLocalIndex" name="jvm::Frame::checkLocalIndex">
+<area shape="rect" id="Node000001" title="Confere um índice de local." alt="" coords="5,29,199,56"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#a3d3796ef2c29830b48456ebe528d33a2" title="Lança ErroExecucao com uma mensagem e um número." alt="" coords="247,29,356,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="199,40,233,42,228,43,199,45"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="271,28,266,21,270,11,282,5,301,3,322,5,335,15,329,14,320,10,301,8,283,10,274,15,272,20,276,30"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="404,21,544,64"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="356,40,391,43,386,43,357,45"/>
+</map>

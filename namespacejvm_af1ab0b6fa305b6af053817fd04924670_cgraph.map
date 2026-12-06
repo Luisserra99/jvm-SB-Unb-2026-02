@@ -1,0 +1,7 @@
+<map id="jvm::escreverNotacaoJava" name="jvm::escreverNotacaoJava">
+<area shape="rect" id="Node000001" title="Escreve mantissa * 10^expoente10 no formato textual do Java." alt="" coords="5,29,183,56"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="63,28,57,21,61,11,74,5,94,3,116,5,129,14,123,14,114,10,94,8,75,10,65,15,63,20,68,29"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#aa091d5ad5f2efe73afdc7ddb1bbd69cc" title="Quantidade de dígitos decimais de um número." alt="" coords="231,29,319,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="183,40,218,43,213,43,183,45"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="244,28,238,21,242,11,255,5,275,3,297,5,309,15,304,14,295,10,275,8,256,10,246,15,244,20,249,30"/>
+</map>

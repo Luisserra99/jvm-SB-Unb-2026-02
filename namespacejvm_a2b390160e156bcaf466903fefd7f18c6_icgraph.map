@@ -1,0 +1,14 @@
+<map id="jvm::escreverString" name="jvm::escreverString">
+<area shape="rect" id="Node000001" title="Escreve o conteúdo de uma String simulada num arquivo, em UTF&#45;8." alt="" coords="711,29,846,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="813,14,802,10,779,8,756,10,744,15,741,20,747,30,742,28,736,21,741,11,755,5,779,3,804,5,819,15"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_interpretador.html#abee57e75cd31a59e5d81a308035629bf" title="Imprime a exceção não tratada no stderr, como a JVM real." alt="" coords="469,21,663,64"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="693,43,664,45,664,40,698,43"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_interpretador.html#a4eae5b699b64eef4b57ec57fe014ede1" title="Executa o método main de uma classe." alt="" coords="298,21,421,64"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="451,43,421,45,421,40,456,43"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html#ab7d7f5bad824d9f23b41c987aef2520e" title="Executa o interpretador." alt="" coords="105,29,250,56"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="279,43,250,45,250,40,285,43"/>
+<area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="201,14,193,10,178,8,163,10,155,14,153,20,157,30,152,28,148,21,151,11,161,5,178,3,195,5,206,14"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title="Função principal." alt="" coords="8,29,57,56"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="87,44,58,45,58,40,92,42"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="56,15,48,10,33,8,18,10,10,14,8,20,12,28,7,30,3,21,6,11,16,5,33,3,50,5,61,13"/>
+</map>

@@ -1,0 +1,191 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência do Arquivo src/instr_locais.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('instr__locais_8cpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência do Arquivo instr_locais.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Implementação das instruções de variáveis locais (loads, stores, iinc e wide) e de registrarLocais().  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &quot;<a class="el" href="instr__locais_8hpp_source.html">instr_locais.hpp</a>&quot;</code><br />
+<code>#include &lt;cstdint&gt;</code><br />
+<code>#include &lt;cstdio&gt;</code><br />
+<code>#include &quot;<a class="el" href="numeros__java_8hpp_source.html">numeros_java.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="tipos_8hpp_source.html">tipos.hpp</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependência de inclusões para instr_locais.cpp:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="instr__locais_8cpp__incl.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+</div>
+<p><a href="instr__locais_8cpp_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:jvm" id="r_jvm"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html">jvm</a></td></tr>
+<tr class="memdesc:namespacejvm"><td class="mdescLeft">&#160;</td><td class="mdescRight">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador). <br /></td></tr>
+<tr class="memitem:jvm_3A_3Aanonymous_5Fnamespace_7Binstr_5Flocais_2Ecpp_7D" id="r_jvm_3A_3Aanonymous_5Fnamespace_7Binstr_5Flocais_2Ecpp_7D"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__locais_8cpp_03.html">jvm::anonymous_namespace{instr_locais.cpp}</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:ac066c69db98dc8f8d02b3b6b789d63c3" id="r_ac066c69db98dc8f8d02b3b6b789d63c3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__locais_8cpp_03.html#ac066c69db98dc8f8d02b3b6b789d63c3">jvm::anonymous_namespace{instr_locais.cpp}::erroTipoLocal</a> (const char *operacao, std::size_t indice, <a class="el" href="classjvm_1_1_value.html#a36e75b75c8460b0ab2c101e6ed8484f9">Value::Type</a> esperado, <a class="el" href="classjvm_1_1_value.html#a36e75b75c8460b0ab2c101e6ed8484f9">Value::Type</a> obtido)</td></tr>
+<tr class="memdesc:ac066c69db98dc8f8d02b3b6b789d63c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lança <a class="el" href="classjvm_1_1_erro_execucao.html" title="Erro interno e fatal do interpretador (bytecode inconsistente, limite excedido, opcode não implementa...">ErroExecucao</a> de tipo errado numa local ou no topo da pilha.  <br /></td></tr>
+<tr class="memitem:a0a666f48262208a7e2eb90e19fec2f5c" id="r_a0a666f48262208a7e2eb90e19fec2f5c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__locais_8cpp_03.html#a0a666f48262208a7e2eb90e19fec2f5c">jvm::anonymous_namespace{instr_locais.cpp}::carregarLocal</a> (<a class="el" href="classjvm_1_1_frame.html">Frame</a> &amp;frame, std::size_t indice, <a class="el" href="classjvm_1_1_value.html#a36e75b75c8460b0ab2c101e6ed8484f9">Value::Type</a> tipo)</td></tr>
+<tr class="memdesc:a0a666f48262208a7e2eb90e19fec2f5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Empilha local[indice], conferindo o tipo.  <br /></td></tr>
+<tr class="memitem:a35404afd83b7891b734d60654dc1b4f9" id="r_a35404afd83b7891b734d60654dc1b4f9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__locais_8cpp_03.html#a35404afd83b7891b734d60654dc1b4f9">jvm::anonymous_namespace{instr_locais.cpp}::guardarLocal</a> (<a class="el" href="classjvm_1_1_frame.html">Frame</a> &amp;frame, std::size_t indice, <a class="el" href="classjvm_1_1_value.html#a36e75b75c8460b0ab2c101e6ed8484f9">Value::Type</a> tipo)</td></tr>
+<tr class="memdesc:a35404afd83b7891b734d60654dc1b4f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Desempilha um valor e grava em local[indice], conferindo o tipo.  <br /></td></tr>
+<tr class="memitem:a0469ce1a365b3164c726d26849d5b89e" id="r_a0469ce1a365b3164c726d26849d5b89e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__locais_8cpp_03.html#a0469ce1a365b3164c726d26849d5b89e">jvm::anonymous_namespace{instr_locais.cpp}::incrementarLocal</a> (<a class="el" href="classjvm_1_1_frame.html">Frame</a> &amp;frame, std::size_t indice, <a class="el" href="namespacejvm.html#ae8340f4bed6e2c451dc4dd8710f9b237">s4</a> constante)</td></tr>
+<tr class="memdesc:a0469ce1a365b3164c726d26849d5b89e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Soma uma constante a uma local int (iinc e wide iinc).  <br /></td></tr>
+<tr class="memitem:aadb368c539b0ac573eb55c54f15faa6b" id="r_aadb368c539b0ac573eb55c54f15faa6b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#aadb368c539b0ac573eb55c54f15faa6b">jvm::registrarLocais</a> (<a class="el" href="classjvm_1_1_tabela_instrucoes.html">TabelaInstrucoes</a> &amp;t)</td></tr>
+<tr class="memdesc:aadb368c539b0ac573eb55c54f15faa6b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registra loads/stores de locais, iinc e wide.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variáveis</h2></td></tr>
+<tr class="memitem:a238057d7fbf2f00fe8bb6fe618ee96d7" id="r_a238057d7fbf2f00fe8bb6fe618ee96d7"><td class="memItemLeft">const <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__locais_8cpp_03.html#a238057d7fbf2f00fe8bb6fe618ee96d7">jvm::anonymous_namespace{instr_locais.cpp}::OP_IINC</a> = 0x84u</td></tr>
+<tr class="memdesc:a238057d7fbf2f00fe8bb6fe618ee96d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opcode de iinc (pode vir depois de wide).  <br /></td></tr>
+<tr class="memitem:ae2f2f662a05628b876ec066f284ed49e" id="r_ae2f2f662a05628b876ec066f284ed49e"><td class="memItemLeft">const <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__locais_8cpp_03.html#ae2f2f662a05628b876ec066f284ed49e">jvm::anonymous_namespace{instr_locais.cpp}::OP_RET</a> = 0xA9u</td></tr>
+<tr class="memdesc:ae2f2f662a05628b876ec066f284ed49e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opcode de ret (pode vir depois de wide).  <br /></td></tr>
+<tr class="memitem:aa01f42eb52fb3418fd26261e1f325d1e" id="r_aa01f42eb52fb3418fd26261e1f325d1e"><td class="memItemLeft">const <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__locais_8cpp_03.html#aa01f42eb52fb3418fd26261e1f325d1e">jvm::anonymous_namespace{instr_locais.cpp}::OP_PRIMEIRO_LOAD</a> = 0x15u</td></tr>
+<tr class="memdesc:aa01f42eb52fb3418fd26261e1f325d1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Primeiro load com índice (iload).  <br /></td></tr>
+<tr class="memitem:a4f1008c2f56cc58cbe2371e3079b8686" id="r_a4f1008c2f56cc58cbe2371e3079b8686"><td class="memItemLeft">const <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__locais_8cpp_03.html#a4f1008c2f56cc58cbe2371e3079b8686">jvm::anonymous_namespace{instr_locais.cpp}::OP_ULTIMO_LOAD</a> = 0x19u</td></tr>
+<tr class="memdesc:a4f1008c2f56cc58cbe2371e3079b8686"><td class="mdescLeft">&#160;</td><td class="mdescRight">Último load com índice (aload).  <br /></td></tr>
+<tr class="memitem:afca69df538e9dfa5dbf1fd7399d37230" id="r_afca69df538e9dfa5dbf1fd7399d37230"><td class="memItemLeft">const <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__locais_8cpp_03.html#afca69df538e9dfa5dbf1fd7399d37230">jvm::anonymous_namespace{instr_locais.cpp}::OP_PRIMEIRO_STORE</a> = 0x36u</td></tr>
+<tr class="memdesc:afca69df538e9dfa5dbf1fd7399d37230"><td class="mdescLeft">&#160;</td><td class="mdescRight">Primeiro store com índice (istore).  <br /></td></tr>
+<tr class="memitem:acca5cfd2aefe662e822236c3bfd3068a" id="r_acca5cfd2aefe662e822236c3bfd3068a"><td class="memItemLeft">const <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__locais_8cpp_03.html#acca5cfd2aefe662e822236c3bfd3068a">jvm::anonymous_namespace{instr_locais.cpp}::OP_ULTIMO_STORE</a> = 0x3Au</td></tr>
+<tr class="memdesc:acca5cfd2aefe662e822236c3bfd3068a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Último store com índice (astore).  <br /></td></tr>
+<tr class="memitem:a22d3fd29f83d0c991ca0bc6dd7b8d181" id="r_a22d3fd29f83d0c991ca0bc6dd7b8d181"><td class="memItemLeft">const <a class="el" href="classjvm_1_1_value.html#a36e75b75c8460b0ab2c101e6ed8484f9">Value::Type</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm_1_1anonymous__namespace_02instr__locais_8cpp_03.html#a22d3fd29f83d0c991ca0bc6dd7b8d181">jvm::anonymous_namespace{instr_locais.cpp}::TIPOS_POR_OPCODE</a> [5]</td></tr>
+<tr class="memdesc:a22d3fd29f83d0c991ca0bc6dd7b8d181"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tipo de cada load/store com índice, na ordem dos opcodes (i, l, f, d, a).  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Implementação das instruções de variáveis locais (loads, stores, iinc e wide) e de registrarLocais(). </p>
+<p>Nenhuma instrução aloca memória: os valores passam por Value (cópia por valor) e são lidos e gravados no arquivo da pilha de frames pelo Frame. </p>
+
+<p class="definition">Definição no arquivo <a class="el" href="instr__locais_8cpp_source.html">instr_locais.cpp</a>.</p>
+</div></div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="instr__locais_8cpp.html">instr_locais.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

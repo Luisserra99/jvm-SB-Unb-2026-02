@@ -1,0 +1,5 @@
+<map id="include/instr_objetos.hpp" name="include/instr_objetos.hpp">
+<area shape="rect" id="Node000001" title="Instruções de objetos e métodos: returns, get/put field/static, invokes e new." alt="" coords="5,5,171,32"/>
+<area shape="rect" id="Node000002" href="$instr__objetos_8cpp.html" title="Implementação das instruções de objetos e métodos e de registrarObjetos()." alt="" coords="17,80,159,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="90,46,90,81,86,79,86,50"/>
+</map>

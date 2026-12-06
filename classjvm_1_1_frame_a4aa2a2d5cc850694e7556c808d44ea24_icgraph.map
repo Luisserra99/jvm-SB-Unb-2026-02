@@ -1,0 +1,19 @@
+<map id="jvm::Frame::readS2" name="jvm::Frame::readS2">
+<area shape="rect" id="Node000001" title="Lê 2 bytes big&#45;endian com sinal e avança o pc." alt="" coords="202,243,338,269"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_desvio_int_cmp.html#a318eecd3c4cf26bf2e6d657a00c5ee0c" title="Executa o desvio condicional." alt="" coords="8,5,151,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="256,228,240,192,218,148,188,102,152,62,139,51,137,46,155,58,192,99,222,145,245,190,261,229"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_desvio_int_zero.html#aa3fbd270c6b37d4c6add7c24cf748176" title="Executa o desvio condicional." alt="" coords="13,72,146,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="248,230,207,180,181,153,152,129,136,118,135,113,155,125,184,149,211,177,253,229"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_desvio_ref_cmp.html#a52db9d05589e56565075699cc3b528f0" title="Executa o desvio condicional." alt="" coords="5,139,154,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="229,236,152,196,131,185,129,179,155,191,234,234"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_desvio_ref_nulo.html#a79893402108fa45d9dede0f1fc715db7" title="Executa o desvio condicional." alt="" coords="10,205,149,248"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="184,244,150,240,149,235,189,242"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_goto.html#a614741488764566f456e009122f54e42" title="Executa o goto." alt="" coords="11,272,148,299"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="184,270,149,277,147,272,189,267"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_jsr.html#a5e26e659fdd7e0394ac0692f5a933011" title="Executa o jsr." alt="" coords="16,323,143,349"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="226,278,155,313,125,324,122,320,153,308,230,275"/>
+<area shape="rect" id="Node000008" href="$classjvm_1_1_sipush.html#a292c666a5f4b0db47de59d162800515e" title="Executa sipush." alt="" coords="5,373,154,400"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="249,279,208,324,155,364,131,375,129,370,152,359,204,320,245,283"/>
+<area shape="rect" id="Node000009" href="$classjvm_1_1_wide.html#aecf612d0c3810fba20de9e80d63688ee" title="Executa a instrução modificada." alt="" coords="10,424,149,451"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="257,282,217,349,189,384,155,414,134,426,132,421,152,410,185,380,213,346,253,285"/>
+</map>

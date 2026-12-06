@@ -1,0 +1,262 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: JVM em C++11: leitor-exibidor e interpretador</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">JVM em C++11: leitor-exibidor e interpretador </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><a class="anchor" id="md_docs_2mainpage"></a></p>
+<p>Projeto da disciplina <b>Software Básico (UnB)</b>: uma JVM para bytecode <b>Java 2 a 8</b>, escrita em <b>C++11</b> (GCC, <span class="tt">-std=c++11</span>, apenas a biblioteca padrão). O programa tem dois modos:</p>
+<ul>
+<li><b>Leitor-exibidor</b> (<span class="tt">-e</span>): lê um arquivo <span class="tt">.class</span>, monta em memória todas as estruturas da especificação (JVMS SE 8, capítulo 4) e as exibe no estilo do <em>jclasslib</em>, com os índices do constant pool acompanhados do valor que representam e o bytecode desmontado em mnemônicos.</li>
+<li><b>Interpretador</b> (<span class="tt">-i</span>): carrega a classe, executa o <span class="tt"><a class="el" href="main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title="Função principal.">main</a></span> e as classes que ele usa. A memória da JVM (pilha de frames, objetos, arrays e campos estáticos) <b>não fica numa heap em RAM</b>: fica em arquivos binários do sistema operacional, endereçados por offset (<a class="el" href="classjvm_1_1_arquivo_memoria.html" title="Uma região de memória da JVM guardada num arquivo binário.">jvm::ArquivoMemoria</a>). Cada opcode é uma classe derivada de <a class="el" href="classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata).">jvm::Instrucao</a>, despachada por uma tabela de 256 ponteiros (<a class="el" href="classjvm_1_1_tabela_instrucoes.html" title="Tabela de despacho: opcode -&gt; instrução.">jvm::TabelaInstrucoes</a>), sem <span class="tt">switch</span> gigante.</li>
+<li>Compilar: <span class="tt">make</span> (ou <span class="tt">g++ -std=c++11 -O2 -Iinclude src/*.cpp -o jvm.exe</span>); no Windows, <span class="tt">make windows</span> (MinGW-w64) ou o mesmo comando <span class="tt">g++</span> no MSYS2/MinGW.</li>
+<li>Exibir: <span class="tt">bin/jvm -e exemplos_leitor_bytecode/fatorial.class</span> ou <span class="tt">bin/jvm -cp exemplos_leitor_bytecode fatorial -o saida.txt</span>.</li>
+<li>Executar: <span class="tt">bin/jvm -i exemplos_leitor_bytecode/FibonacciRec.class</span> (opções <span class="tt">--trace</span>, <span class="tt">--estatisticas</span>, <span class="tt">--sem-cache</span>, <span class="tt">--dir-memoria DIR</span>, <span class="tt">--manter-arquivos</span>).</li>
+<li>Detalhes de compilação, ferramentas e testes: arquivo <span class="tt"><a class="el" href="_r_e_a_d_m_e_8md.html">README.md</a></span> na raiz do repositório.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
+Organização em módulos</h1>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Módulo  </th><th class="markdownTableHeadNone">Arquivos  </th><th class="markdownTableHeadNone">Responsabilidade  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Tipos e erros  </td><td class="markdownTableBodyNone"><a class="el" href="tipos_8hpp.html" title="Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto.">tipos.hpp</a>, <a class="el" href="tipos_8cpp.html" title="Implementação das exceções declaradas em tipos.hpp.">tipos.cpp</a>  </td><td class="markdownTableBodyNone"><span class="tt">u1</span>/<span class="tt">u2</span>/<span class="tt">u4</span>, <a class="el" href="classjvm_1_1_class_format_error.html" title="Erro de formato do arquivo .class (arquivo truncado, corrompido ou inválido).">jvm::ClassFormatError</a> (com offset) e <a class="el" href="classjvm_1_1_erro_arquivo.html" title="Erro de entrada e saída (arquivo inexistente, sem permissão, falha de leitura).">jvm::ErroArquivo</a>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Leitor de bytes  </td><td class="markdownTableBodyNone"><a class="el" href="leitor__bytes_8hpp.html" title="Leitor big-endian com checagem de limites sobre um buffer em memória.">leitor_bytes.hpp</a>, <a class="el" href="leitor__bytes_8cpp.html" title="Implementação do LeitorBytes (leitura big-endian com checagem de limites).">leitor_bytes.cpp</a>  </td><td class="markdownTableBodyNone"><a class="el" href="classjvm_1_1_leitor_bytes.html" title="Cursor de leitura sobre uma janela [dados, dados + tamanho) de um buffer.">jvm::LeitorBytes</a>: leitura big-endian, byte a byte, com checagem de limites  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">UTF-8 modificado  </td><td class="markdownTableBodyNone"><a class="el" href="utf8__modificado_8hpp.html" title="Decodificação do &quot;UTF-8 modificado&quot; da JVM (JVMS 4.4.7).">utf8_modificado.hpp</a>, <a class="el" href="utf8__modificado_8cpp.html" title="Implementação da decodificação do UTF-8 modificado (JVMS 4.4.7).">utf8_modificado.cpp</a>  </td><td class="markdownTableBodyNone">decodificação JVMS 4.4.7 (<span class="tt">C0 80</span>, surrogates de 6 bytes) para UTF-16 e UTF-8  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Números Java  </td><td class="markdownTableBodyNone"><a class="el" href="numeros__java_8hpp.html" title="Conversão de bits e formatação de números no estilo do Java.">numeros_java.hpp</a>, <a class="el" href="numeros__java_8cpp.html" title="Implementação da conversão de bits e da formatação Float/Double.toString().">numeros_java.cpp</a>  </td><td class="markdownTableBodyNone">bits para int/long/float/double e <span class="tt">Float/Double.toString()</span> do Java  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Formatação  </td><td class="markdownTableBodyNone"><a class="el" href="formatacao_8hpp.html" title="Funções auxiliares de formatação: flags de acesso, versões, hexadecimal, escape de strings e tradução...">formatacao.hpp</a>, <a class="el" href="formatacao_8cpp.html" title="Implementação das funções de formatação (flags, versões, escapes, descritores).">formatacao.cpp</a>  </td><td class="markdownTableBodyNone">flags de acesso, versões, hexadecimal, escape de strings, descritores  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Constant pool  </td><td class="markdownTableBodyNone"><a class="el" href="constant__pool_8hpp.html" title="Constant pool (JVMS 4.4): entradas, leitura e resolução tolerante de índices.">constant_pool.hpp</a>, <a class="el" href="constant__pool_8cpp.html" title="Implementação da leitura e da resolução do constant pool.">constant_pool.cpp</a>  </td><td class="markdownTableBodyNone"><a class="el" href="structjvm_1_1_cp_info.html" title="Uma entrada do constant pool (cp_info), com os campos de todas as tags.">jvm::CpInfo</a>, <a class="el" href="classjvm_1_1_constant_pool.html" title="Constant pool de um arquivo .class, indexado de 1 a constant_pool_count - 1.">jvm::ConstantPool</a> (leitura e resolução tolerante de índices)  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Atributos  </td><td class="markdownTableBodyNone"><a class="el" href="atributos_8hpp.html" title="Atributos do .class (JVMS 4.7): estruturas tipadas e leitura.">atributos.hpp</a>, <a class="el" href="atributos_8cpp.html" title="Implementação da leitura e decodificação dos atributos (JVMS 4.7).">atributos.cpp</a>  </td><td class="markdownTableBodyNone"><a class="el" href="structjvm_1_1_attribute_info.html" title="Um attribute_info com o conteúdo bruto e, se conhecido, decodificado.">jvm::AttributeInfo</a>, <a class="el" href="structjvm_1_1_code_attribute.html" title="Conteúdo decodificado de um atributo Code (JVMS 4.7.3).">jvm::CodeAttribute</a> e os 16 atributos tipados  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">ClassFile  </td><td class="markdownTableBodyNone"><a class="el" href="class__file_8hpp.html" title="Modelo em memória de um arquivo .class (JVMS 4.1) e funções de carga.">class_file.hpp</a>, <a class="el" href="class__file_8cpp.html" title="Implementação do parser de ClassFile e da carga de arquivos.">class_file.cpp</a>  </td><td class="markdownTableBodyNone"><a class="el" href="structjvm_1_1_class_file.html" title="Arquivo .class completo em memória (estrutura ClassFile da JVMS 4.1).">jvm::ClassFile</a>, <a class="el" href="namespacejvm.html#a1b46547f371c1d0c64bb9e6f9b685522" title="Lê e valida um arquivo .class a partir de um buffer em memória.">jvm::parseClassFile()</a>, <a class="el" href="namespacejvm.html#af31f97d9077eaf8fb528594ebd9913e2" title="Lê um arquivo .class do disco e o interpreta.">jvm::loadClassFile()</a>  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Opcodes  </td><td class="markdownTableBodyNone"><a class="el" href="opcodes_8hpp.html" title="Tabela única dos 256 opcodes da JVM: mnemônico e formato dos operandos.">opcodes.hpp</a>, <a class="el" href="opcodes_8cpp.html" title="Tabela dos 256 opcodes (copiada de INSTRUCOES_JVM.md, seção 4.3) e consultas.">opcodes.cpp</a>  </td><td class="markdownTableBodyNone">tabela única dos 256 opcodes (mnemônico + formato dos operandos)  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Desmontador  </td><td class="markdownTableBodyNone"><a class="el" href="desmontador_8hpp.html" title="Decodificação do bytecode (code[]) em instruções e formatação dos mnemônicos.">desmontador.hpp</a>, <a class="el" href="desmontador_8cpp.html" title="Implementação da decodificação e da formatação das instruções.">desmontador.cpp</a>  </td><td class="markdownTableBodyNone"><a class="el" href="namespacejvm.html#a1390f55c204a5500eaf313040e0d3949" title="Decodifica a instrução que começa em pc.">jvm::decodificarInstrucao()</a>, <a class="el" href="namespacejvm.html#a7c349053f6241aaf3b6c5dd9c6767b45" title="Desmonta um code[] inteiro.">jvm::desmontarCodigo()</a>, <a class="el" href="namespacejvm.html#acea32f5a14983f5ff4acc3192e6b9eeb" title="Formata uma instrução decodificada no estilo do jclasslib.">jvm::formatarInstrucao()</a>  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Exibidor  </td><td class="markdownTableBodyNone"><a class="el" href="exibidor_8hpp.html" title="Exibição de um ClassFile no estilo do jclasslib.">exibidor.hpp</a>, <a class="el" href="exibidor_8cpp.html" title="Implementação do exibidor de ClassFile (saída no estilo do jclasslib).">exibidor.cpp</a>  </td><td class="markdownTableBodyNone"><a class="el" href="namespacejvm.html#a250947038525749449d31f09c2a1f0f6" title="Exibe todas as estruturas de um arquivo .class.">jvm::displayClassFile()</a>: todas as seções, escrevendo num <span class="tt">std::ostream</span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Value  </td><td class="markdownTableBodyNone"><a class="el" href="value_8hpp.html" title="Valor tipado da JVM (int, long, float, double, referência, returnAddress).">value.hpp</a>, <a class="el" href="value_8cpp.html" title="Implementação de Value (baseada no protótipo de Henrique França).">value.cpp</a>  </td><td class="markdownTableBodyNone"><a class="el" href="classjvm_1_1_value.html" title="Valor tipado da JVM.">jvm::Value</a>: valor tipado da JVM (int, long, float, double, referência, returnAddress)  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Memória em arquivo  </td><td class="markdownTableBodyNone"><a class="el" href="memoria__arquivo_8hpp.html" title="Memória da JVM guardada em arquivo binário do sistema operacional.">memoria_arquivo.hpp</a>, <a class="el" href="memoria__arquivo_8cpp.html" title="Implementação de ArquivoMemoria (região de memória da JVM em arquivo).">memoria_arquivo.cpp</a>  </td><td class="markdownTableBodyNone"><a class="el" href="classjvm_1_1_arquivo_memoria.html" title="Uma região de memória da JVM guardada num arquivo binário.">jvm::ArquivoMemoria</a>: região num arquivo binário, alocador sequencial e cache de páginas fixo  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Frames  </td><td class="markdownTableBodyNone"><a class="el" href="frame_8hpp.html" title="Frame de execução e pilha de frames, guardados em arquivo.">frame.hpp</a>, <a class="el" href="frame_8cpp.html" title="Implementação de Frame e FrameStack sobre o arquivo da pilha de frames.">frame.cpp</a>  </td><td class="markdownTableBodyNone"><a class="el" href="classjvm_1_1_frame.html" title="Contexto de execução de uma chamada de método (visão do frame atual).">jvm::Frame</a> e <a class="el" href="classjvm_1_1_frame_stack.html" title="Pilha LIFO dos frames ativos, guardada num arquivo.">jvm::FrameStack</a>: locais, pilha de operandos e pc gravados no arquivo de frames  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Área de métodos  </td><td class="markdownTableBodyNone"><a class="el" href="area__metodos_8hpp.html" title="Área de métodos: classes carregadas, hierarquia, busca de métodos e de campos.">area_metodos.hpp</a>, <a class="el" href="area__metodos_8cpp.html" title="Implementação da área de métodos (tabela de classes carregadas).">area_metodos.cpp</a>  </td><td class="markdownTableBodyNone"><a class="el" href="classjvm_1_1_area_metodos.html" title="Área de métodos: tabela de classes carregadas.">jvm::AreaMetodos</a>: carga de classes, hierarquia, busca de métodos e campos, estáticos  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Área de objetos  </td><td class="markdownTableBodyNone"><a class="el" href="area__objetos_8hpp.html" title="Área de objetos: objetos, arrays e blocos de estáticos guardados em arquivo.">area_objetos.hpp</a>, <a class="el" href="area__objetos_8cpp.html" title="Implementação da área de objetos em arquivo.">area_objetos.cpp</a>  </td><td class="markdownTableBodyNone"><a class="el" href="classjvm_1_1_area_objetos.html" title="Área de objetos (a &quot;heap&quot; da JVM, em arquivo).">jvm::AreaObjetos</a>: objetos e arrays no arquivo de objetos (referência = offset)  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Instruções  </td><td class="markdownTableBodyNone"><a class="el" href="instrucao_8hpp.html" title="Classe base das instruções e tabela de despacho por opcode.">instrucao.hpp</a>, <a class="el" href="instrucao_8cpp.html" title="Implementação da classe base Instrucao e da tabela de despacho.">instrucao.cpp</a>  </td><td class="markdownTableBodyNone"><a class="el" href="classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata).">jvm::Instrucao</a> (base) e <a class="el" href="classjvm_1_1_tabela_instrucoes.html" title="Tabela de despacho: opcode -&gt; instrução.">jvm::TabelaInstrucoes</a> (256 entradas)  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Opcodes por família  </td><td class="markdownTableBodyNone">instr_constantes, instr_locais, instr_aritmetica, instr_conversoes, instr_desvios, instr_arrays, instr_objetos, instr_excecoes e instr_tipos  </td><td class="markdownTableBodyNone">uma classe por opcode (199 no total)  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Interpretador  </td><td class="markdownTableBodyNone"><a class="el" href="interpretador_8hpp.html" title="Interpretador: laço de execução, exceções Java e serviços usados pelas instruções.">interpretador.hpp</a>, <a class="el" href="interpretador_8cpp.html" title="Laço de execução, tratamento de exceções, invocação de métodos, campos e inicialização de classes.">interpretador.cpp</a>  </td><td class="markdownTableBodyNone"><a class="el" href="classjvm_1_1_interpretador.html" title="O interpretador da JVM.">jvm::Interpretador</a>: laço de execução, invocação, retorno, exceções, inicialização de classes  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">API simulada  </td><td class="markdownTableBodyNone"><a class="el" href="nativos_8hpp.html" title="Biblioteca Java simulada: String, StringBuilder/StringBuffer, PrintStream (print e println),...">nativos.hpp</a>, <a class="el" href="nativos_8cpp.html" title="Implementação da biblioteca Java simulada (ver nativos.hpp).">nativos.cpp</a>  </td><td class="markdownTableBodyNone"><span class="tt">System.out.print/println</span>, String, StringBuilder, Math, boxes, Throwable (sem a API Java real)  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">CLI  </td><td class="markdownTableBodyNone"><a class="el" href="main_8cpp.html" title="Ponto de entrada: linha de comando do leitor-exibidor (e, no futuro, do interpretador).">main.cpp</a>  </td><td class="markdownTableBodyNone">flags <span class="tt">-e</span>, <span class="tt">-i</span>, <span class="tt">-cp</span>, <span class="tt">-o</span>, <span class="tt">-h</span>, opções do interpretador e códigos de saída  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Fuzzer  </td><td class="markdownTableBodyNone"><a class="el" href="fuzz__classfile_8cpp.html" title="Alvo do libFuzzer: interpreta e exibe bytes arbitrários como se fossem um .class.">fuzz/fuzz_classfile.cpp</a>  </td><td class="markdownTableBodyNone">alvo do libFuzzer (<span class="tt">parseClassFile</span> + <span class="tt">displayClassFile</span>)  </td></tr>
+</table>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
+Diagrama de comunicação entre os módulos</h1>
+<p>As setas indicam "chama" ou "usa". A biblioteca (tudo menos <span class="tt"><a class="el" href="main_8cpp.html" title="Ponto de entrada: linha de comando do leitor-exibidor (e, no futuro, do interpretador).">main.cpp</a></span>) não escreve em <span class="tt">std::cout</span>: o exibidor recebe o <span class="tt">std::ostream</span> de quem chama.</p>
+<div class="dotgraph">
+<iframe scrolling="no" loading="lazy" frameborder="0" src="dot_inline_dotgraph_bf1341b3e0b2a0a0a23554ddce150cf0.svg" width="1318" height="479"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
+Diagrama de comunicação entre as funções principais</h1>
+<p>Caminho de uma execução de <span class="tt"><a class="el" href="namespacejvm.html" title="Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador).">jvm</a> -e Arquivo.class</span>. Cada função tem, na sua página, o grafo completo de chamadas e de chamadores gerado pelo Doxygen.</p>
+<div class="dotgraph">
+<iframe scrolling="no" loading="lazy" frameborder="0" src="dot_inline_dotgraph_b49b8364a547cf95c537f46054d57245.svg" width="1112" height="1176"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<p>Pontos importantes do fluxo:</p>
+<ol type="1">
+<li><b>Leitura</b> (<a class="el" href="namespacejvm.html#a1b46547f371c1d0c64bb9e6f9b685522" title="Lê e valida um arquivo .class a partir de um buffer em memória.">jvm::parseClassFile()</a>): o arquivo inteiro fica num <span class="tt">std::vector&lt;u1&gt;</span> e é lido por um <a class="el" href="classjvm_1_1_leitor_bytes.html" title="Cursor de leitura sobre uma janela [dados, dados + tamanho) de um buffer.">jvm::LeitorBytes</a>. Cada leitura confere os limites; um arquivo truncado gera <a class="el" href="classjvm_1_1_class_format_error.html" title="Erro de formato do arquivo .class (arquivo truncado, corrompido ou inválido).">jvm::ClassFormatError</a> com o offset. Toda contagem (<span class="tt">constant_pool_count</span>, <span class="tt">code_length</span>, <span class="tt">attributes_count</span>...) é validada contra os bytes restantes <b>antes</b> de alocar memória.</li>
+<li><b>Atributos</b> (<a class="el" href="namespacejvm.html#af1e0fd53d5aabbc85d97c0e5b686f40f" title="Lê attributes_count e a lista de atributos que vem em seguida.">jvm::lerAtributos()</a>): cada atributo é lido por um sub-leitor que só enxerga <span class="tt">attribute_length</span> bytes. Se o tamanho passa do fim do arquivo, a leitura falha. Se o conteúdo de um atributo conhecido não bate com o tamanho, ele é marcado como malformado e exibido em hexadecimal, sem abortar o resto.</li>
+<li><b>Exibição</b> (<a class="el" href="namespacejvm.html#a250947038525749449d31f09c2a1f0f6" title="Exibe todas as estruturas de um arquivo .class.">jvm::displayClassFile()</a>): todos os índices do pool passam por <a class="el" href="classjvm_1_1_constant_pool.html#a9b7c468ed030bcf09a127b1d8acd3712" title="Referência ao pool no formato do jclasslib: &quot;#N &lt;valor&gt;&quot;.">jvm::ConstantPool::referencia()</a>, que devolve <span class="tt">#N &lt;valor&gt;</span> e nunca falha (índice 0, fora do intervalo, slot de continuação de long/double ou tag errada viram marcadores).</li>
+<li><b>Bytecode</b> (<a class="el" href="namespacejvm.html#a7c349053f6241aaf3b6c5dd9c6767b45" title="Desmonta um code[] inteiro.">jvm::desmontarCodigo()</a>): a tabela de opcodes diz o formato dos operandos; no primeiro opcode inválido ou instrução truncada a desmontagem daquele método para com uma marcação de erro, em vez de continuar dessincronizada.</li>
+</ol>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
+Principais estruturas de dados</h1>
+<div class="dotgraph">
+<iframe scrolling="no" loading="lazy" frameborder="0" src="dot_inline_dotgraph_cb76280ed9b7a8699dd750bd55cb8c76.svg" width="4067" height="228"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<ul>
+<li><b><a class="el" href="structjvm_1_1_class_file.html" title="Arquivo .class completo em memória (estrutura ClassFile da JVMS 4.1).">jvm::ClassFile</a></b>: espelho da estrutura <span class="tt">ClassFile</span> da JVMS 4.1, com os mesmos nomes de campos. Também guarda o tamanho do arquivo, o caminho de origem, os avisos não fatais (versão fora de 46..52, bytes sobrando no fim) e funções de busca pensadas para o interpretador (<a class="el" href="structjvm_1_1_class_file.html#affaa30cefda5693f150aa1cc1649850f" title="Procura um método pelo nome e pelo descritor.">jvm::ClassFile::buscarMetodo()</a>, <a class="el" href="namespacejvm.html#afe15cbb493da20d9a3d7378f4da70632" title="Devolve o atributo Code decodificado de um método.">jvm::obterCode()</a>).</li>
+<li><b><a class="el" href="classjvm_1_1_constant_pool.html" title="Constant pool de um arquivo .class, indexado de 1 a constant_pool_count - 1.">jvm::ConstantPool</a></b> / <b><a class="el" href="structjvm_1_1_cp_info.html" title="Uma entrada do constant pool (cp_info), com os campos de todas as tags.">jvm::CpInfo</a></b>: vetor indexado de 1 a <span class="tt">constant_pool_count - 1</span>. <span class="tt">CpInfo</span> é uma estrutura "achatada" com os campos de todas as tags (os nomes são os da JVMS: <span class="tt">class_index</span>, <span class="tt">name_and_type_index</span>, <span class="tt">high_bytes</span>...). Entradas Long/Double ocupam dois índices; o segundo é marcado como continuação e aparece como "(large numeric continued)", como no jclasslib. As strings Utf8 guardam os bytes crus e o texto já convertido do UTF-8 modificado para UTF-8 padrão.</li>
+<li><b><a class="el" href="structjvm_1_1_member_info.html" title="Um field_info ou method_info (as duas estruturas têm o mesmo layout, JVMS 4.5/4.6).">jvm::MemberInfo</a></b> (<span class="tt">FieldInfo</span>/<span class="tt">MethodInfo</span>): flags, nome, descritor e atributos.</li>
+<li><b><a class="el" href="structjvm_1_1_attribute_info.html" title="Um attribute_info com o conteúdo bruto e, se conhecido, decodificado.">jvm::AttributeInfo</a></b>: nome, tamanho, bytes crus e, para os 16 atributos conhecidos (ConstantValue, Code, StackMapTable, Exceptions, InnerClasses, EnclosingMethod, Synthetic, Signature, SourceFile, SourceDebugExtension, LineNumberTable, LocalVariableTable, LocalVariableTypeTable, Deprecated, BootstrapMethods, MethodParameters), os campos decodificados. O Code fica num <a class="el" href="structjvm_1_1_code_attribute.html" title="Conteúdo decodificado de um atributo Code (JVMS 4.7.3).">jvm::CodeAttribute</a> separado (estrutura recursiva: ele contém uma lista de atributos) e só é decodificado dentro de <span class="tt">method_info</span>.</li>
+<li><b><a class="el" href="structjvm_1_1_stack_map_frame.html" title="Um frame da StackMapTable (JVMS 4.7.4).">jvm::StackMapFrame</a></b> / <b><a class="el" href="structjvm_1_1_verification_type_info.html" title="Um verification_type_info de um frame da StackMapTable.">jvm::VerificationTypeInfo</a></b>: frames da StackMapTable (same, same_locals_1_stack_item, chop, append, full e as versões estendidas).</li>
+<li><b><a class="el" href="structjvm_1_1_opcode_info.html" title="Informações fixas de um opcode.">jvm::OpcodeInfo</a></b> (tabela de 256 posições em <a class="el" href="opcodes_8cpp.html" title="Tabela dos 256 opcodes (copiada de INSTRUCOES_JVM.md, seção 4.3) e consultas.">opcodes.cpp</a>): mnemônico oficial e <a class="el" href="namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861" title="Formato dos operandos que seguem um opcode no code[].">jvm::OperandFormat</a> de cada opcode, inclusive os reservados e os inválidos.</li>
+<li><b><a class="el" href="structjvm_1_1_instrucao_decodificada.html" title="Uma instrução decodificada.">jvm::InstrucaoDecodificada</a></b>: uma instrução decodificada (pc, tamanho, operandos já convertidos com sinal, casos dos switches). Serve ao exibidor e ao futuro interpretador.</li>
+<li><b><a class="el" href="classjvm_1_1_leitor_bytes.html" title="Cursor de leitura sobre uma janela [dados, dados + tamanho) de um buffer.">jvm::LeitorBytes</a></b>: cursor sobre uma janela do buffer, com offset absoluto para as mensagens de erro.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
+Arquitetura do interpretador</h1>
+<div class="dotgraph">
+<iframe scrolling="no" loading="lazy" frameborder="0" src="dot_inline_dotgraph_59478e3cf9fc73d04e4b1b61bc064c7b.svg" width="1547" height="410"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
+Ciclo de execução</h2>
+<div class="dotgraph">
+<iframe scrolling="no" loading="lazy" frameborder="0" src="dot_inline_dotgraph_3beba29670f13a6aca174980867df8fd.svg" width="1466" height="592"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<ol type="1">
+<li><b>Laço</b> (<a class="el" href="classjvm_1_1_interpretador.html#a2830aefb5eb8c36983a0a7726ca9b605" title="Executa instruções até a pilha ter no máximo base frames.">jvm::Interpretador::executarLaco()</a>): lê o opcode no <span class="tt">pc</span> do frame atual, busca a instrução na <a class="el" href="classjvm_1_1_tabela_instrucoes.html" title="Tabela de despacho: opcode -&gt; instrução.">jvm::TabelaInstrucoes</a> e chama <a class="el" href="classjvm_1_1_instrucao.html#a69b516989643872b76ecf63ae04157e4" title="Executa a instrução sobre o frame atual.">jvm::Instrucao::executar()</a>. As chamadas de métodos Java <b>não</b> usam recursão em C++: <span class="tt">invoke*</span> apenas empilha um frame novo e o laço continua nele; <span class="tt">*return</span> desempilha e empurra o valor de retorno no chamador.</li>
+<li><b>Opcodes</b>: cada um é uma classe (por exemplo <a class="el" href="classjvm_1_1_iadd.html" title="iadd: Soma de int (opcode 0x60).">jvm::Iadd</a>, <a class="el" href="classjvm_1_1_invokevirtual.html" title="invokevirtual (0xB6): chama método de instância com despacho pela classe real do objeto.">jvm::Invokevirtual</a>, <a class="el" href="classjvm_1_1_tableswitch.html" title="tableswitch (0xAA): desvio por tabela de índices contíguos.">jvm::Tableswitch</a>), agrupada em nove famílias. Estão implementados 199 opcodes, incluindo as operações de pilha, <span class="tt">athrow</span>, <span class="tt">checkcast</span> e <span class="tt">instanceof</span>. Os demais (<span class="tt">monitorenter</span>, <span class="tt">monitorexit</span>, <span class="tt">invokedynamic</span> e os reservados) terminam a execução com a mensagem <span class="tt">opcode 0xNN (mnemônico) nao implementado por esta JVM</span>.</li>
+<li><b>Exceções Java</b>: uma instrução que falha chama <a class="el" href="classjvm_1_1_interpretador.html#a04945541b180860139129f55f1040fc4" title="Cria uma exceção da JVM e a marca como pendente.">jvm::Interpretador::lancarExcecao()</a>, que cria o objeto da exceção (<span class="tt">ArithmeticException</span>, <span class="tt">NullPointerException</span>, <span class="tt">ArrayIndexOutOfBoundsException</span>...). O laço procura um handler na <span class="tt">exception_table</span> de cada frame, desempilhando até achar; sem handler, imprime <span class="tt">Exception in thread "<a class="el" href="main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title="Função principal.">main</a>" ...</span> no stderr e termina com código 1, como a JVM real. <a class="el" href="classjvm_1_1_erro_execucao.html" title="Erro interno e fatal do interpretador (bytecode inconsistente, limite excedido, opcode não implementa...">jvm::ErroExecucao</a> fica reservado para erros internos (bytecode inválido, opcode fora do escopo).</li>
+<li><b>Inicialização de classes</b>: no primeiro <span class="tt">new</span>, <span class="tt">getstatic</span>, <span class="tt">putstatic</span> ou <span class="tt">invokestatic</span>, os atributos <span class="tt">ConstantValue</span> são aplicados, a superclasse é inicializada e o <span class="tt">&lt;clinit&gt;</span> executa em um laço limitado aos seus frames. A instrução solicitante só continua em caso de sucesso; se falhar, a classe é marcada como errônea e usos posteriores lançam <span class="tt">NoClassDefFoundError</span>.</li>
+<li><b>API Java simulada</b> (<a class="el" href="nativos_8cpp.html" title="Implementação da biblioteca Java simulada (ver nativos.hpp).">nativos.cpp</a>): só <span class="tt">java/lang/Object</span> existe como classe base real. <span class="tt">System.out/err.print/println</span>, String, StringBuilder/StringBuffer, as classes empacotadoras, Math, Character, System (<span class="tt">arraycopy</span>, <span class="tt">exit</span>, <span class="tt">currentTimeMillis</span>) e Throwable são simulados pela própria JVM, escrevendo nos mesmos objetos em arquivo.</li>
+</ol>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+Memória da JVM em arquivos (sem heap)</h1>
+<p>O interpretador não usa <span class="tt">new</span>/<span class="tt">malloc</span> para o estado de execução: a pilha de frames, os objetos, os arrays e os campos estáticos ficam em dois arquivos binários (<span class="tt">jvm_frames_XXXXXX.bin</span> e <span class="tt">jvm_objetos_XXXXXX.bin</span>), criados no diretório temporário (ou em <span class="tt">--dir-memoria</span>) e apagados no fim (salvo <span class="tt">--manter-arquivos</span>). As estruturas em RAM são todas de tamanho fixo e estáticas: a tabela de classes (<a class="el" href="structjvm_1_1_classe_runtime.html" title="Uma classe carregada (entrada da área de métodos).">jvm::ClasseRuntime</a>[256]), a tabela de instruções, a tabela de strings internadas e o cache de páginas.</p>
+<div class="dotgraph">
+<iframe scrolling="no" loading="lazy" frameborder="0" src="dot_inline_dotgraph_d8bc5eb6935924daba608703fd16d1b0.svg" width="1766" height="139"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<ul>
+<li><b>Slots de 8 bytes</b> (frames e campos de objetos): tag (<a class="el" href="classjvm_1_1_value.html#a36e75b75c8460b0ab2c101e6ed8484f9" title="Tipo do valor (o código numérico é gravado no byte de tag do slot).">jvm::Value::Type</a>), 3 bytes zero e 4 bytes de dados. Um long/double ocupa dois slots, o segundo marcado como continuação; isso permite conferir o tipo a cada leitura e detectar o uso de metade de um long/double.</li>
+<li><b>Referências</b> são offsets no arquivo de objetos (0 = <span class="tt">null</span>). Arrays de várias dimensões são arrays de referências para arrays.</li>
+<li><b>Registradores do frame atual</b> (<span class="tt">pc</span>, pc da instrução, <span class="tt">sp</span>) ficam no objeto <a class="el" href="classjvm_1_1_frame.html" title="Contexto de execução de uma chamada de método (visão do frame atual).">jvm::Frame</a> durante a execução do método e são gravados no cabeçalho quando outro frame é empilhado.</li>
+<li><b>Cache de páginas</b>: evita uma chamada ao sistema por acesso. Com <span class="tt">--sem-cache</span> toda leitura e escrita vai direto ao arquivo (<span class="tt">fseek</span> + <span class="tt">fread</span>/<span class="tt">fwrite</span>), mais lento mas útil para inspecionar o comportamento; <span class="tt">--estatisticas</span> mostra pico de uso e acessos ao disco.</li>
+<li>Não há coletor de lixo: os programas de teste cabem com folga no limite (512 MiB por padrão). A profundidade máxima da pilha (4096 frames) gera <span class="tt">StackOverflowError</span>.</li>
+</ul>
+<p>O protótipo de Frame, FrameStack e Value de <b>Henrique França</b> (<span class="tt">contribuicao_frame_jvm/</span>) foi a base de <a class="el" href="classjvm_1_1_frame.html" title="Contexto de execução de uma chamada de método (visão do frame atual).">jvm::Frame</a>, <a class="el" href="classjvm_1_1_frame_stack.html" title="Pilha LIFO dos frames ativos, guardada num arquivo.">jvm::FrameStack</a> e <a class="el" href="classjvm_1_1_value.html" title="Valor tipado da JVM.">jvm::Value</a>: a semântica de locais e operandos (long/double em dois slots, invalidação de metades, <span class="tt">max_stack</span> em slots) foi mantida, e o armazenamento passou para o arquivo de frames.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md9"></a>
+Robustez e verificação</h1>
+<ul>
+<li>Nenhuma leitura fora do buffer: todas passam pelo <a class="el" href="classjvm_1_1_leitor_bytes.html" title="Cursor de leitura sobre uma janela [dados, dados + tamanho) de um buffer.">jvm::LeitorBytes</a> ou conferem os limites explicitamente (desmontador). Não há shifts de valores com sinal nem overflow de inteiros com sinal (operandos <span class="tt">s2</span>/<span class="tt">s4</span> são montados em aritmética sem sinal e convertidos).</li>
+<li>Erros de formato fatais (magic inválido, arquivo truncado, tag desconhecida, <span class="tt">attribute_length</span> maior que o arquivo) geram <a class="el" href="classjvm_1_1_class_format_error.html" title="Erro de formato do arquivo .class (arquivo truncado, corrompido ou inválido).">jvm::ClassFormatError</a> com o offset; a CLI imprime a mensagem no stderr e termina com código 1.</li>
+<li>Testado com AddressSanitizer + UndefinedBehaviorSanitizer (<span class="tt">make asan</span>), libFuzzer (<span class="tt">make fuzz</span>) e cppcheck (<span class="tt">make cppcheck</span>), e comparado automaticamente com o <span class="tt">javap -v</span> em todos os exemplos (pool, mnemônicos, operandos e tabelas).</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
+Validação do interpretador</h1>
+<ul>
+<li>Os 14 exemplos com <span class="tt"><a class="el" href="main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title="Função principal.">main</a></span> de <span class="tt">exemplos_leitor_bytecode/</span> produzem saída idêntica, byte a byte, à do OpenJDK (<span class="tt">tests/reference/run/</span>); os 5 sem <span class="tt"><a class="el" href="main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title="Função principal.">main</a></span> e o <span class="tt">cafebabe.class</span> terminam com código 1 (<span class="tt">make teste-interpretador</span>).</li>
+<li>Programas extras em <span class="tt">tests/java/</span> cobrem exceções capturadas e não capturadas, herança e interfaces, strings, aritmética de long/float/double e um método com 300 locais, <span class="tt">goto_w</span>, <span class="tt">ldc_w</span> e <span class="tt">StackOverflowError</span>.</li>
+<li><span class="tt">tests/unit/test_frame.cpp</span> adapta os testes do protótipo de frames para a versão em arquivo, com e sem cache (<span class="tt">make teste-unitario</span>).</li>
+<li>Os mesmos testes passam com ASan/UBSan, com <span class="tt">--sem-cache</span> e no executável do Windows (<span class="tt">make windows</span>, MinGW-w64, ligação estática). </li>
+</ul>
+</div></div><!-- PageDoc -->
+<a href="doxygen_crawl.html"></a>
+</div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

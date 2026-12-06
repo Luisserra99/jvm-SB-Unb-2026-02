@@ -1,0 +1,17 @@
+<map id="include/memoria_arquivo.hpp" name="include/memoria_arquivo.hpp">
+<area shape="rect" id="Node000001" title="Memória da JVM guardada em arquivo binário do sistema operacional." alt="" coords="57,5,247,32"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,155,70,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="145,34,59,144,55,140,140,31"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="251,80,307,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="175,30,246,71,241,73,174,35"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="94,155,154,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="151,30,143,81,131,141,127,138,138,79,148,34"/>
+<area shape="rect" id="Node000005" href="$tipos_8hpp.html" title="Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto." alt="" coords="152,80,227,107"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="160,30,179,66,174,66,158,35"/>
+<area shape="poly" id="edge5_Node000005_Node000002" title=" " alt="" coords="164,110,79,150,77,145,162,105"/>
+<area shape="poly" id="edge6_Node000005_Node000004" title=" " alt="" coords="181,106,147,145,144,141,176,108"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="178,155,257,181"/>
+<area shape="poly" id="edge7_Node000005_Node000006" title=" " alt="" coords="196,105,210,141,205,139,193,109"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="280,155,334,181"/>
+<area shape="poly" id="edge8_Node000005_Node000007" title=" " alt="" coords="211,105,276,146,271,146,209,110"/>
+</map>

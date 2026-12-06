@@ -1,0 +1,1234 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência da Classe jvm::Value</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('classjvm_1_1_value.html','','classjvm_1_1_value-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência da Classe jvm::Value</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Valor tipado da JVM.  
+ <a href="#details">Mais...</a></p>
+
+<p><code>#include &lt;<a class="el" href="value_8hpp_source.html">value.hpp</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
+Tipos Públicos</h2></td></tr>
+<tr class="memitem:a36e75b75c8460b0ab2c101e6ed8484f9" id="r_a36e75b75c8460b0ab2c101e6ed8484f9"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9">Type</a> { <br />
+&#160;&#160;<a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9a84723a874b1a2419595d0e4fa31bfd23">TOP</a> = 0
+, <a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9a06e8448f49ce325941a34036409b5515">INT</a> = 1
+, <a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9aa25be27eaefd75e9115b9291dbc29cf4">LONG</a> = 2
+, <a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9a0ad1c43436059bdc9b31054617e0603d">FLOAT</a> = 3
+, <br />
+&#160;&#160;<a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9af6c998e96c548f2327d98011e9f40a47">DOUBLE</a> = 4
+, <a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9a2025a01015d1a75a8a19e64f51a4b548">REFERENCE</a> = 5
+, <a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9a65c897466092c6186237393c40247f16">RETURN_ADDRESS</a> = 6
+<br />
+ }</td></tr>
+<tr class="memdesc:a36e75b75c8460b0ab2c101e6ed8484f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tipo do valor (o código numérico é gravado no byte de tag do slot).  <a href="#a36e75b75c8460b0ab2c101e6ed8484f9">Mais...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Membros Públicos</h2></td></tr>
+<tr class="memitem:a24e953da150ccb5da466b6e2927349aa" id="r_a24e953da150ccb5da466b6e2927349aa"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a24e953da150ccb5da466b6e2927349aa">Value</a> ()</td></tr>
+<tr class="memdesc:a24e953da150ccb5da466b6e2927349aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria um valor TOP (vazio).  <br /></td></tr>
+<tr class="memitem:a30dccc27259b07a3725e7e9fefce385a" id="r_a30dccc27259b07a3725e7e9fefce385a"><td class="memItemLeft"><a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9">Type</a>&#160;</td><td class="memItemRight"><a class="el" href="#a30dccc27259b07a3725e7e9fefce385a">type</a> () const</td></tr>
+<tr class="memdesc:a30dccc27259b07a3725e7e9fefce385a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tipo do valor.  <br /></td></tr>
+<tr class="memitem:a163fbc70d533f48e48282834266cf2f3" id="r_a163fbc70d533f48e48282834266cf2f3"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#a163fbc70d533f48e48282834266cf2f3">slots</a> () const</td></tr>
+<tr class="memdesc:a163fbc70d533f48e48282834266cf2f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Quantidade de slots ocupados.  <br /></td></tr>
+<tr class="memitem:ac75b8900e38b17fcb770b685756fa429" id="r_ac75b8900e38b17fcb770b685756fa429"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac75b8900e38b17fcb770b685756fa429">isCategory2</a> () const</td></tr>
+<tr class="memdesc:ac75b8900e38b17fcb770b685756fa429"><td class="mdescLeft">&#160;</td><td class="mdescRight">Diz se o valor é de categoria 2 (long ou double).  <br /></td></tr>
+<tr class="memitem:a1d4319065901ba14f90abafdf82116ba" id="r_a1d4319065901ba14f90abafdf82116ba"><td class="memItemLeft">std::uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a1d4319065901ba14f90abafdf82116ba">bits</a> () const</td></tr>
+<tr class="memdesc:a1d4319065901ba14f90abafdf82116ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bits crus do valor.  <br /></td></tr>
+<tr class="memitem:a0ea6091d69559d1e82affdb350a58a1b" id="r_a0ea6091d69559d1e82affdb350a58a1b"><td class="memItemLeft">std::int32_t&#160;</td><td class="memItemRight"><a class="el" href="#a0ea6091d69559d1e82affdb350a58a1b">asInt</a> () const</td></tr>
+<tr class="memdesc:a0ea6091d69559d1e82affdb350a58a1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê o valor como int.  <br /></td></tr>
+<tr class="memitem:ac15884492bd025c58390de9af4deddf5" id="r_ac15884492bd025c58390de9af4deddf5"><td class="memItemLeft">std::int64_t&#160;</td><td class="memItemRight"><a class="el" href="#ac15884492bd025c58390de9af4deddf5">asLong</a> () const</td></tr>
+<tr class="memdesc:ac15884492bd025c58390de9af4deddf5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê o valor como long.  <br /></td></tr>
+<tr class="memitem:a0109aa535d7a31a043e26c1bf04c505a" id="r_a0109aa535d7a31a043e26c1bf04c505a"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a0109aa535d7a31a043e26c1bf04c505a">asFloat</a> () const</td></tr>
+<tr class="memdesc:a0109aa535d7a31a043e26c1bf04c505a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê o valor como float.  <br /></td></tr>
+<tr class="memitem:abd831b98773d844390701e5d844b17ac" id="r_abd831b98773d844390701e5d844b17ac"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#abd831b98773d844390701e5d844b17ac">asDouble</a> () const</td></tr>
+<tr class="memdesc:abd831b98773d844390701e5d844b17ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê o valor como double.  <br /></td></tr>
+<tr class="memitem:a1166e41161e9d36c5a52bb330deba36e" id="r_a1166e41161e9d36c5a52bb330deba36e"><td class="memItemLeft">std::uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a1166e41161e9d36c5a52bb330deba36e">asReference</a> () const</td></tr>
+<tr class="memdesc:a1166e41161e9d36c5a52bb330deba36e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê o valor como referência.  <br /></td></tr>
+<tr class="memitem:a5986d68ec444efa0776e86d07b6b4b07" id="r_a5986d68ec444efa0776e86d07b6b4b07"><td class="memItemLeft">std::uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a5986d68ec444efa0776e86d07b6b4b07">asReturnAddress</a> () const</td></tr>
+<tr class="memdesc:a5986d68ec444efa0776e86d07b6b4b07"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê o valor como returnAddress.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Membros públicos estáticos</h2></td></tr>
+<tr class="memitem:a23b86432e05d7ca0ccd9cc226634adfc" id="r_a23b86432e05d7ca0ccd9cc226634adfc"><td class="memItemLeft">static <a class="el" href="#a24e953da150ccb5da466b6e2927349aa">Value</a>&#160;</td><td class="memItemRight"><a class="el" href="#a23b86432e05d7ca0ccd9cc226634adfc">fromInt</a> (std::int32_t value)</td></tr>
+<tr class="memdesc:a23b86432e05d7ca0ccd9cc226634adfc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria um int.  <br /></td></tr>
+<tr class="memitem:a3e83282da49e7cb190f7f8ab785f3f63" id="r_a3e83282da49e7cb190f7f8ab785f3f63"><td class="memItemLeft">static <a class="el" href="#a24e953da150ccb5da466b6e2927349aa">Value</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3e83282da49e7cb190f7f8ab785f3f63">fromLong</a> (std::int64_t value)</td></tr>
+<tr class="memdesc:a3e83282da49e7cb190f7f8ab785f3f63"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria um long.  <br /></td></tr>
+<tr class="memitem:aa5ab1e372555b8c69864652b12f000f5" id="r_aa5ab1e372555b8c69864652b12f000f5"><td class="memItemLeft">static <a class="el" href="#a24e953da150ccb5da466b6e2927349aa">Value</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa5ab1e372555b8c69864652b12f000f5">fromFloat</a> (float value)</td></tr>
+<tr class="memdesc:aa5ab1e372555b8c69864652b12f000f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria um float.  <br /></td></tr>
+<tr class="memitem:ab16b61c5298c936209eff040e9166c66" id="r_ab16b61c5298c936209eff040e9166c66"><td class="memItemLeft">static <a class="el" href="#a24e953da150ccb5da466b6e2927349aa">Value</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab16b61c5298c936209eff040e9166c66">fromDouble</a> (double value)</td></tr>
+<tr class="memdesc:ab16b61c5298c936209eff040e9166c66"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria um double.  <br /></td></tr>
+<tr class="memitem:aac5895c811dc8f7c4c6e5be8685bde05" id="r_aac5895c811dc8f7c4c6e5be8685bde05"><td class="memItemLeft">static <a class="el" href="#a24e953da150ccb5da466b6e2927349aa">Value</a>&#160;</td><td class="memItemRight"><a class="el" href="#aac5895c811dc8f7c4c6e5be8685bde05">fromReference</a> (std::uint32_t id)</td></tr>
+<tr class="memdesc:aac5895c811dc8f7c4c6e5be8685bde05"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria uma referência.  <br /></td></tr>
+<tr class="memitem:ae7a964f0ab34d3d413d0a4eb847eb6af" id="r_ae7a964f0ab34d3d413d0a4eb847eb6af"><td class="memItemLeft">static <a class="el" href="#a24e953da150ccb5da466b6e2927349aa">Value</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae7a964f0ab34d3d413d0a4eb847eb6af">fromReturnAddress</a> (std::uint32_t pc)</td></tr>
+<tr class="memdesc:ae7a964f0ab34d3d413d0a4eb847eb6af"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria um returnAddress (jsr, jsr_w).  <br /></td></tr>
+<tr class="memitem:a730edc3e106b181978f64d17c711e884" id="r_a730edc3e106b181978f64d17c711e884"><td class="memItemLeft">static <a class="el" href="#a24e953da150ccb5da466b6e2927349aa">Value</a>&#160;</td><td class="memItemRight"><a class="el" href="#a730edc3e106b181978f64d17c711e884">fromBits</a> (<a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9">Type</a> type, std::uint64_t bits)</td></tr>
+<tr class="memdesc:a730edc3e106b181978f64d17c711e884"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reconstrói um valor a partir do tipo e dos bits crus.  <br /></td></tr>
+<tr class="memitem:aceade99c17039e45a0fdb3122fa303f1" id="r_aceade99c17039e45a0fdb3122fa303f1"><td class="memItemLeft">static const char *&#160;</td><td class="memItemRight"><a class="el" href="#aceade99c17039e45a0fdb3122fa303f1">typeName</a> (<a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9">Type</a> type)</td></tr>
+<tr class="memdesc:aceade99c17039e45a0fdb3122fa303f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nome do tipo, para mensagens de erro e rastreamento.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Membros privados</h2></td></tr>
+<tr class="memitem:aba5c03104e0fe27fe7a18a4960fbff1d" id="r_aba5c03104e0fe27fe7a18a4960fbff1d"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aba5c03104e0fe27fe7a18a4960fbff1d">Value</a> (<a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9">Type</a> type, std::uint64_t bits)</td></tr>
+<tr class="memdesc:aba5c03104e0fe27fe7a18a4960fbff1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria um valor com tipo e bits.  <br /></td></tr>
+<tr class="memitem:a74180c7a2f90e028aa2c00bc59af6b29" id="r_a74180c7a2f90e028aa2c00bc59af6b29"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a74180c7a2f90e028aa2c00bc59af6b29">tipoInvalido</a> (<a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9">Type</a> esperado) const</td></tr>
+<tr class="memdesc:a74180c7a2f90e028aa2c00bc59af6b29"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lança <a class="el" href="classjvm_1_1_erro_execucao.html" title="Erro interno e fatal do interpretador (bytecode inconsistente, limite excedido, opcode não implementa...">ErroExecucao</a> de tipo inesperado.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Atributos Privados</h2></td></tr>
+<tr class="memitem:a1eb715ce3da7be1e058be2de807ee677" id="r_a1eb715ce3da7be1e058be2de807ee677"><td class="memItemLeft"><a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9">Type</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1eb715ce3da7be1e058be2de807ee677">type_</a></td></tr>
+<tr class="memitem:a79b792c37fc0ba8d88333b460ab490bd" id="r_a79b792c37fc0ba8d88333b460ab490bd"><td class="memItemLeft">std::uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a79b792c37fc0ba8d88333b460ab490bd">bits_</a></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Valor tipado da JVM. </p>
+<p>Guarda o tipo e os bits do valor num inteiro de 64 bits. Os métodos asXxx() conferem o tipo e lançam <a class="el" href="classjvm_1_1_erro_execucao.html" title="Erro interno e fatal do interpretador (bytecode inconsistente, limite excedido, opcode não implementa...">ErroExecucao</a> se ele não bater: isso pega bytecode inconsistente (ou erros do interpretador) em vez de ler lixo. <a class="el" href="classjvm_1_1_value.html" title="Valor tipado da JVM.">Value</a> não aloca memória dinâmica: é copiado por valor. </p>
+
+<p class="definition">Definição na linha <a class="el" href="value_8hpp_source.html#l00042">42</a> do arquivo <a class="el" href="value_8hpp_source.html">value.hpp</a>.</p>
+</div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Documentação das enumerações</h2>
+<a id="a36e75b75c8460b0ab2c101e6ed8484f9" name="a36e75b75c8460b0ab2c101e6ed8484f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36e75b75c8460b0ab2c101e6ed8484f9">&#9670;&#160;</a></span>Type</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9">jvm::Value::Type</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Tipo do valor (o código numérico é gravado no byte de tag do slot). </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumeradores</th></tr><tr><td class="fieldname"><a id="a36e75b75c8460b0ab2c101e6ed8484f9a84723a874b1a2419595d0e4fa31bfd23" name="a36e75b75c8460b0ab2c101e6ed8484f9a84723a874b1a2419595d0e4fa31bfd23"></a>TOP&#160;</td><td class="fielddoc"><p>Sem valor: local não inicializada (não pode ser empilhado). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a36e75b75c8460b0ab2c101e6ed8484f9a06e8448f49ce325941a34036409b5515" name="a36e75b75c8460b0ab2c101e6ed8484f9a06e8448f49ce325941a34036409b5515"></a>INT&#160;</td><td class="fielddoc"><p>int (também boolean, byte, char, short). Categoria 1. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a36e75b75c8460b0ab2c101e6ed8484f9aa25be27eaefd75e9115b9291dbc29cf4" name="a36e75b75c8460b0ab2c101e6ed8484f9aa25be27eaefd75e9115b9291dbc29cf4"></a>LONG&#160;</td><td class="fielddoc"><p>long. Categoria 2. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a36e75b75c8460b0ab2c101e6ed8484f9a0ad1c43436059bdc9b31054617e0603d" name="a36e75b75c8460b0ab2c101e6ed8484f9a0ad1c43436059bdc9b31054617e0603d"></a>FLOAT&#160;</td><td class="fielddoc"><p>float. Categoria 1. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a36e75b75c8460b0ab2c101e6ed8484f9af6c998e96c548f2327d98011e9f40a47" name="a36e75b75c8460b0ab2c101e6ed8484f9af6c998e96c548f2327d98011e9f40a47"></a>DOUBLE&#160;</td><td class="fielddoc"><p>double. Categoria 2. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a36e75b75c8460b0ab2c101e6ed8484f9a2025a01015d1a75a8a19e64f51a4b548" name="a36e75b75c8460b0ab2c101e6ed8484f9a2025a01015d1a75a8a19e64f51a4b548"></a>REFERENCE&#160;</td><td class="fielddoc"><p>Referência (offset na área de objetos; 0 = null). Categoria 1. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a36e75b75c8460b0ab2c101e6ed8484f9a65c897466092c6186237393c40247f16" name="a36e75b75c8460b0ab2c101e6ed8484f9a65c897466092c6186237393c40247f16"></a>RETURN_ADDRESS&#160;</td><td class="fielddoc"><p>returnAddress de jsr/jsr_w. Categoria 1. </p>
+</td></tr>
+</table>
+
+<p class="definition">Definição na linha <a class="el" href="value_8hpp_source.html#l00045">45</a> do arquivo <a class="el" href="value_8hpp_source.html">value.hpp</a>.</p>
+
+</div>
+</div>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Construtores e Destrutores</h2>
+<a id="a24e953da150ccb5da466b6e2927349aa" name="a24e953da150ccb5da466b6e2927349aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24e953da150ccb5da466b6e2927349aa">&#9670;&#160;</a></span>Value() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">jvm::Value::Value </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cria um valor TOP (vazio). </p>
+<p>Usado para locais ainda não inicializadas. </p>
+
+<p class="definition">Definição na linha <a class="el" href="value_8cpp_source.html#l00012">12</a> do arquivo <a class="el" href="value_8cpp_source.html">value.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="value_8hpp_source.html#l00205">bits_</a>, <a class="el" href="value_8hpp_source.html#l00046">TOP</a> e <a class="el" href="value_8hpp_source.html#l00204">type_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00899">jvm::Interpretador::chamarMetodo()</a>, <a class="el" href="nativos_8cpp_source.html#l01693">jvm::executarNativo()</a>, <a class="el" href="value_8cpp_source.html#l00044">fromBits()</a>, <a class="el" href="value_8cpp_source.html#l00030">fromDouble()</a>, <a class="el" href="value_8cpp_source.html#l00024">fromFloat()</a>, <a class="el" href="value_8cpp_source.html#l00016">fromInt()</a>, <a class="el" href="value_8cpp_source.html#l00020">fromLong()</a>, <a class="el" href="value_8cpp_source.html#l00036">fromReference()</a>, <a class="el" href="value_8cpp_source.html#l00040">fromReturnAddress()</a> e <a class="el" href="interpretador_8cpp_source.html#l00859">jvm::Interpretador::retornar()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_a24e953da150ccb5da466b6e2927349aa_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="aba5c03104e0fe27fe7a18a4960fbff1d" name="aba5c03104e0fe27fe7a18a4960fbff1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba5c03104e0fe27fe7a18a4960fbff1d">&#9670;&#160;</a></span>Value() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">jvm::Value::Value </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9">Type</a></td>          <td class="paramname"><span class="paramname"><em>type</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::uint64_t</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Cria um valor com tipo e bits. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">type</td><td>tipo. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">bits</td><td>bits do valor.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Construtor interno usado pelas fábricas fromXxx(). </p>
+
+<p class="definition">Definição na linha <a class="el" href="value_8cpp_source.html#l00014">14</a> do arquivo <a class="el" href="value_8cpp_source.html">value.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="value_8cpp_source.html#l00063">bits()</a>, <a class="el" href="value_8hpp_source.html#l00205">bits_</a>, <a class="el" href="value_8cpp_source.html#l00051">type()</a> e <a class="el" href="value_8hpp_source.html#l00204">type_</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_aba5c03104e0fe27fe7a18a4960fbff1d_cgraph.svg" width="296" height="88"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentação das funções</h2>
+<a id="a23b86432e05d7ca0ccd9cc226634adfc" name="a23b86432e05d7ca0ccd9cc226634adfc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23b86432e05d7ca0ccd9cc226634adfc">&#9670;&#160;</a></span>fromInt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a24e953da150ccb5da466b6e2927349aa">Value</a> jvm::Value::fromInt </td>
+          <td>(</td>
+          <td class="paramtype">std::int32_t</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Cria um int. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">value</td><td>valor. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd><a class="el" href="classjvm_1_1_value.html" title="Valor tipado da JVM.">Value</a> do tipo INT.</dd></dl>
+<p>Guarda os 32 bits do valor. </p>
+
+<p class="definition">Definição na linha <a class="el" href="value_8cpp_source.html#l00016">16</a> do arquivo <a class="el" href="value_8cpp_source.html">value.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="value_8hpp_source.html#l00047">INT</a> e <a class="el" href="value_8cpp_source.html#l00012">Value()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00448">jvm::Interpretador::aplicarConstantValues()</a>, <a class="el" href="interpretador_8cpp_source.html#l00144">jvm::Interpretador::executar()</a>, <a class="el" href="instr__locais_8cpp_source.html#l00105">jvm::anonymous_namespace{instr_locais.cpp}::incrementarLocal()</a>, <a class="el" href="area__objetos_8cpp_source.html#l00182">jvm::AreaObjetos::lerCampo()</a>, <a class="el" href="area__objetos_8cpp_source.html#l00213">jvm::AreaObjetos::lerElemento()</a>, <a class="el" href="nativos_8cpp_source.html#l00262">jvm::anonymous_namespace{nativos.cpp}::novoBuilder()</a>, <a class="el" href="frame_8cpp_source.html#l00233">jvm::Frame::pushInt()</a>, <a class="el" href="nativos_8cpp_source.html#l01090">jvm::anonymous_namespace{nativos.cpp}::tratarBuilder()</a>, <a class="el" href="nativos_8cpp_source.html#l01283">jvm::anonymous_namespace{nativos.cpp}::tratarEmpacotadora()</a>, <a class="el" href="nativos_8cpp_source.html#l01369">jvm::anonymous_namespace{nativos.cpp}::tratarEmpacotadoraEstatico()</a>, <a class="el" href="nativos_8cpp_source.html#l01462">jvm::anonymous_namespace{nativos.cpp}::tratarMath()</a>, <a class="el" href="nativos_8cpp_source.html#l00755">jvm::anonymous_namespace{nativos.cpp}::tratarObject()</a>, <a class="el" href="nativos_8cpp_source.html#l00834">jvm::anonymous_namespace{nativos.cpp}::tratarString()</a>, <a class="el" href="nativos_8cpp_source.html#l01545">jvm::anonymous_namespace{nativos.cpp}::tratarSystem()</a> e <a class="el" href="nativos_8cpp_source.html#l00241">jvm::anonymous_namespace{nativos.cpp}::DestinoBuilder::unidade()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_a23b86432e05d7ca0ccd9cc226634adfc_cgraph.svg" width="312" height="38"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_a23b86432e05d7ca0ccd9cc226634adfc_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a3e83282da49e7cb190f7f8ab785f3f63" name="a3e83282da49e7cb190f7f8ab785f3f63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e83282da49e7cb190f7f8ab785f3f63">&#9670;&#160;</a></span>fromLong()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a24e953da150ccb5da466b6e2927349aa">Value</a> jvm::Value::fromLong </td>
+          <td>(</td>
+          <td class="paramtype">std::int64_t</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Cria um long. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">value</td><td>valor. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd><a class="el" href="classjvm_1_1_value.html" title="Valor tipado da JVM.">Value</a> do tipo LONG.</dd></dl>
+<p>Guarda os 64 bits do valor. </p>
+
+<p class="definition">Definição na linha <a class="el" href="value_8cpp_source.html#l00020">20</a> do arquivo <a class="el" href="value_8cpp_source.html">value.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="value_8hpp_source.html#l00048">LONG</a> e <a class="el" href="value_8cpp_source.html#l00012">Value()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00448">jvm::Interpretador::aplicarConstantValues()</a>, <a class="el" href="area__objetos_8cpp_source.html#l00182">jvm::AreaObjetos::lerCampo()</a>, <a class="el" href="frame_8cpp_source.html#l00234">jvm::Frame::pushLong()</a>, <a class="el" href="nativos_8cpp_source.html#l01283">jvm::anonymous_namespace{nativos.cpp}::tratarEmpacotadora()</a>, <a class="el" href="nativos_8cpp_source.html#l01369">jvm::anonymous_namespace{nativos.cpp}::tratarEmpacotadoraEstatico()</a>, <a class="el" href="nativos_8cpp_source.html#l01462">jvm::anonymous_namespace{nativos.cpp}::tratarMath()</a> e <a class="el" href="nativos_8cpp_source.html#l01545">jvm::anonymous_namespace{nativos.cpp}::tratarSystem()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_a3e83282da49e7cb190f7f8ab785f3f63_cgraph.svg" width="326" height="38"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_a3e83282da49e7cb190f7f8ab785f3f63_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="aa5ab1e372555b8c69864652b12f000f5" name="aa5ab1e372555b8c69864652b12f000f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa5ab1e372555b8c69864652b12f000f5">&#9670;&#160;</a></span>fromFloat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a24e953da150ccb5da466b6e2927349aa">Value</a> jvm::Value::fromFloat </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Cria um float. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">value</td><td>valor. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd><a class="el" href="classjvm_1_1_value.html" title="Valor tipado da JVM.">Value</a> do tipo FLOAT.</dd></dl>
+<p>Copia os bits IEEE 754 com memcpy (sem violar strict aliasing). </p>
+
+<p class="definition">Definição na linha <a class="el" href="value_8cpp_source.html#l00024">24</a> do arquivo <a class="el" href="value_8cpp_source.html">value.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="value_8hpp_source.html#l00049">FLOAT</a> e <a class="el" href="value_8cpp_source.html#l00012">Value()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00448">jvm::Interpretador::aplicarConstantValues()</a>, <a class="el" href="area__objetos_8cpp_source.html#l00182">jvm::AreaObjetos::lerCampo()</a>, <a class="el" href="frame_8cpp_source.html#l00235">jvm::Frame::pushFloat()</a>, <a class="el" href="nativos_8cpp_source.html#l01283">jvm::anonymous_namespace{nativos.cpp}::tratarEmpacotadora()</a>, <a class="el" href="nativos_8cpp_source.html#l01369">jvm::anonymous_namespace{nativos.cpp}::tratarEmpacotadoraEstatico()</a> e <a class="el" href="nativos_8cpp_source.html#l01462">jvm::anonymous_namespace{nativos.cpp}::tratarMath()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_aa5ab1e372555b8c69864652b12f000f5_cgraph.svg" width="327" height="38"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_aa5ab1e372555b8c69864652b12f000f5_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="ab16b61c5298c936209eff040e9166c66" name="ab16b61c5298c936209eff040e9166c66"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab16b61c5298c936209eff040e9166c66">&#9670;&#160;</a></span>fromDouble()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a24e953da150ccb5da466b6e2927349aa">Value</a> jvm::Value::fromDouble </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Cria um double. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">value</td><td>valor. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd><a class="el" href="classjvm_1_1_value.html" title="Valor tipado da JVM.">Value</a> do tipo DOUBLE.</dd></dl>
+<p>Copia os bits IEEE 754 com memcpy. </p>
+
+<p class="definition">Definição na linha <a class="el" href="value_8cpp_source.html#l00030">30</a> do arquivo <a class="el" href="value_8cpp_source.html">value.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="value_8hpp_source.html#l00050">DOUBLE</a> e <a class="el" href="value_8cpp_source.html#l00012">Value()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00448">jvm::Interpretador::aplicarConstantValues()</a>, <a class="el" href="area__objetos_8cpp_source.html#l00182">jvm::AreaObjetos::lerCampo()</a>, <a class="el" href="frame_8cpp_source.html#l00236">jvm::Frame::pushDouble()</a>, <a class="el" href="nativos_8cpp_source.html#l01283">jvm::anonymous_namespace{nativos.cpp}::tratarEmpacotadora()</a>, <a class="el" href="nativos_8cpp_source.html#l01369">jvm::anonymous_namespace{nativos.cpp}::tratarEmpacotadoraEstatico()</a> e <a class="el" href="nativos_8cpp_source.html#l01462">jvm::anonymous_namespace{nativos.cpp}::tratarMath()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_ab16b61c5298c936209eff040e9166c66_cgraph.svg" width="339" height="38"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_ab16b61c5298c936209eff040e9166c66_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="aac5895c811dc8f7c4c6e5be8685bde05" name="aac5895c811dc8f7c4c6e5be8685bde05"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aac5895c811dc8f7c4c6e5be8685bde05">&#9670;&#160;</a></span>fromReference()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a24e953da150ccb5da466b6e2927349aa">Value</a> jvm::Value::fromReference </td>
+          <td>(</td>
+          <td class="paramtype">std::uint32_t</td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Cria uma referência. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">id</td><td>offset do objeto na área de objetos (REFERENCIA_NULA = null). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd><a class="el" href="classjvm_1_1_value.html" title="Valor tipado da JVM.">Value</a> do tipo REFERENCE.</dd></dl>
+<p>Referências são offsets no arquivo da área de objetos. </p>
+
+<p class="definition">Definição na linha <a class="el" href="value_8cpp_source.html#l00036">36</a> do arquivo <a class="el" href="value_8cpp_source.html">value.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="value_8hpp_source.html#l00051">REFERENCE</a> e <a class="el" href="value_8cpp_source.html#l00012">Value()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="nativos_8cpp_source.html#l00452">jvm::anonymous_namespace{nativos.cpp}::anexarObjeto()</a>, <a class="el" href="interpretador_8cpp_source.html#l00448">jvm::Interpretador::aplicarConstantValues()</a>, <a class="el" href="interpretador_8cpp_source.html#l00327">jvm::Interpretador::criarExcecao()</a>, <a class="el" href="instr__arrays_8cpp_source.html#l00291">jvm::Multianewarray::criarNivel()</a>, <a class="el" href="interpretador_8cpp_source.html#l00532">jvm::Interpretador::criarString()</a>, <a class="el" href="interpretador_8cpp_source.html#l00144">jvm::Interpretador::executar()</a>, <a class="el" href="nativos_8cpp_source.html#l00202">jvm::anonymous_namespace{nativos.cpp}::garantirCapacidade()</a>, <a class="el" href="area__objetos_8cpp_source.html#l00182">jvm::AreaObjetos::lerCampo()</a>, <a class="el" href="area__objetos_8cpp_source.html#l00213">jvm::AreaObjetos::lerElemento()</a>, <a class="el" href="nativos_8cpp_source.html#l00262">jvm::anonymous_namespace{nativos.cpp}::novoBuilder()</a>, <a class="el" href="frame_8cpp_source.html#l00237">jvm::Frame::pushReference()</a>, <a class="el" href="nativos_8cpp_source.html#l00739">jvm::anonymous_namespace{nativos.cpp}::retornarString()</a>, <a class="el" href="nativos_8cpp_source.html#l00287">jvm::anonymous_namespace{nativos.cpp}::stringDeArray()</a>, <a class="el" href="nativos_8cpp_source.html#l01090">jvm::anonymous_namespace{nativos.cpp}::tratarBuilder()</a>, <a class="el" href="nativos_8cpp_source.html#l00834">jvm::anonymous_namespace{nativos.cpp}::tratarString()</a> e <a class="el" href="nativos_8cpp_source.html#l01223">jvm::anonymous_namespace{nativos.cpp}::tratarThrowable()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_aac5895c811dc8f7c4c6e5be8685bde05_cgraph.svg" width="358" height="38"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_aac5895c811dc8f7c4c6e5be8685bde05_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="ae7a964f0ab34d3d413d0a4eb847eb6af" name="ae7a964f0ab34d3d413d0a4eb847eb6af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7a964f0ab34d3d413d0a4eb847eb6af">&#9670;&#160;</a></span>fromReturnAddress()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a24e953da150ccb5da466b6e2927349aa">Value</a> jvm::Value::fromReturnAddress </td>
+          <td>(</td>
+          <td class="paramtype">std::uint32_t</td>          <td class="paramname"><span class="paramname"><em>pc</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Cria um returnAddress (jsr, jsr_w). </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">pc</td><td>endereço de retorno (pc dentro do code[] do método). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd><a class="el" href="classjvm_1_1_value.html" title="Valor tipado da JVM.">Value</a> do tipo RETURN_ADDRESS.</dd></dl>
+<p>Usado só por jsr/jsr_w (empilham) e ret (lê da local). </p>
+
+<p class="definition">Definição na linha <a class="el" href="value_8cpp_source.html#l00040">40</a> do arquivo <a class="el" href="value_8cpp_source.html">value.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="value_8hpp_source.html#l00052">RETURN_ADDRESS</a> e <a class="el" href="value_8cpp_source.html#l00012">Value()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="instr__desvios_8cpp_source.html#l00158">jvm::Jsr::executar()</a> e <a class="el" href="instr__desvios_8cpp_source.html#l00166">jvm::JsrW::executar()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_ae7a964f0ab34d3d413d0a4eb847eb6af_cgraph.svg" width="384" height="38"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_ae7a964f0ab34d3d413d0a4eb847eb6af_icgraph.svg" width="400" height="88"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a730edc3e106b181978f64d17c711e884" name="a730edc3e106b181978f64d17c711e884"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a730edc3e106b181978f64d17c711e884">&#9670;&#160;</a></span>fromBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a24e953da150ccb5da466b6e2927349aa">Value</a> jvm::Value::fromBits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9">Type</a></td>          <td class="paramname"><span class="paramname"><em>type</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::uint64_t</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reconstrói um valor a partir do tipo e dos bits crus. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">type</td><td>tipo. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">bits</td><td>64 bits do valor (para categoria 1 só os 32 de baixo importam). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>o <a class="el" href="classjvm_1_1_value.html" title="Valor tipado da JVM.">Value</a>.</dd></dl>
+<p>Usada ao ler slots dos arquivos de frames e de objetos. </p>
+
+<p class="definition">Definição na linha <a class="el" href="value_8cpp_source.html#l00044">44</a> do arquivo <a class="el" href="value_8cpp_source.html">value.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="value_8cpp_source.html#l00063">bits()</a>, <a class="el" href="value_8hpp_source.html#l00050">DOUBLE</a>, <a class="el" href="value_8hpp_source.html#l00048">LONG</a>, <a class="el" href="value_8cpp_source.html#l00051">type()</a> e <a class="el" href="value_8cpp_source.html#l00012">Value()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="area__objetos_8cpp_source.html#l00213">jvm::AreaObjetos::lerElemento()</a> e <a class="el" href="frame_8cpp_source.html#l00031">jvm::lerValorSlots()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_a730edc3e106b181978f64d17c711e884_cgraph.svg" width="320" height="139"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_a730edc3e106b181978f64d17c711e884_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a30dccc27259b07a3725e7e9fefce385a" name="a30dccc27259b07a3725e7e9fefce385a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a30dccc27259b07a3725e7e9fefce385a">&#9670;&#160;</a></span>type()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9">Value::Type</a> jvm::Value::type </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Tipo do valor. </p>
+<dl class="section return"><dt>Retorna</dt><dd>o <a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9" title="Tipo do valor (o código numérico é gravado no byte de tag do slot).">Type</a>.</dd></dl>
+<p>Apenas devolve o campo. </p>
+
+<p class="definition">Definição na linha <a class="el" href="value_8cpp_source.html#l00051">51</a> do arquivo <a class="el" href="value_8cpp_source.html">value.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="value_8hpp_source.html#l00204">type_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="nativos_8cpp_source.html#l00452">jvm::anonymous_namespace{nativos.cpp}::anexarObjeto()</a>, <a class="el" href="instr__locais_8cpp_source.html#l00070">jvm::anonymous_namespace{instr_locais.cpp}::carregarLocal()</a>, <a class="el" href="interpretador_8cpp_source.html#l00673">jvm::conferirTipoCampo()</a>, <a class="el" href="instr__objetos_8cpp_source.html#l00020">jvm::InstrucaoRetornoValor::executar()</a>, <a class="el" href="value_8cpp_source.html#l00044">fromBits()</a>, <a class="el" href="frame_8cpp_source.html#l00059">jvm::gravarValorSlots()</a>, <a class="el" href="instr__locais_8cpp_source.html#l00086">jvm::anonymous_namespace{instr_locais.cpp}::guardarLocal()</a>, <a class="el" href="interpretador_8cpp_source.html#l00397">jvm::Interpretador::imprimirExcecaoNaoTratada()</a>, <a class="el" href="instr__arrays_8cpp_source.html#l00098">jvm::InstrucaoStoreArray::prepararStore()</a>, <a class="el" href="frame_8cpp_source.html#l00171">jvm::Frame::push()</a>, <a class="el" href="frame_8cpp_source.html#l00279">jvm::Frame::storeLocal()</a>, <a class="el" href="nativos_8cpp_source.html#l01283">jvm::anonymous_namespace{nativos.cpp}::tratarEmpacotadora()</a>, <a class="el" href="value_8cpp_source.html#l00067">typeName()</a> e <a class="el" href="value_8cpp_source.html#l00014">Value()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_a30dccc27259b07a3725e7e9fefce385a_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a163fbc70d533f48e48282834266cf2f3" name="a163fbc70d533f48e48282834266cf2f3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a163fbc70d533f48e48282834266cf2f3">&#9670;&#160;</a></span>slots()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t jvm::Value::slots </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Quantidade de slots ocupados. </p>
+<dl class="section return"><dt>Retorna</dt><dd>2 para LONG/DOUBLE, 0 para TOP e 1 para os demais.</dd></dl>
+<p>Categoria computacional da JVMS 2.11.1. </p>
+
+<p class="definition">Definição na linha <a class="el" href="value_8cpp_source.html#l00055">55</a> do arquivo <a class="el" href="value_8cpp_source.html">value.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="value_8hpp_source.html#l00050">DOUBLE</a>, <a class="el" href="value_8hpp_source.html#l00048">LONG</a>, <a class="el" href="value_8hpp_source.html#l00046">TOP</a> e <a class="el" href="value_8hpp_source.html#l00204">type_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00752">jvm::Interpretador::empilharMetodo()</a>, <a class="el" href="area__objetos_8cpp_source.html#l00203">jvm::AreaObjetos::escreverCampo()</a>, <a class="el" href="nativos_8cpp_source.html#l01693">jvm::executarNativo()</a>, <a class="el" href="interpretador_8cpp_source.html#l00774">jvm::Interpretador::invocar()</a>, <a class="el" href="frame_8cpp_source.html#l00171">jvm::Frame::push()</a> e <a class="el" href="frame_8cpp_source.html#l00279">jvm::Frame::storeLocal()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_a163fbc70d533f48e48282834266cf2f3_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="ac75b8900e38b17fcb770b685756fa429" name="ac75b8900e38b17fcb770b685756fa429"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac75b8900e38b17fcb770b685756fa429">&#9670;&#160;</a></span>isCategory2()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool jvm::Value::isCategory2 </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Diz se o valor é de categoria 2 (long ou double). </p>
+<dl class="section return"><dt>Retorna</dt><dd>true para LONG e DOUBLE.</dd></dl>
+<p>Equivale a <a class="el" href="#a163fbc70d533f48e48282834266cf2f3" title="Quantidade de slots ocupados.">slots()</a> == 2. </p>
+
+<p class="definition">Definição na linha <a class="el" href="value_8cpp_source.html#l00059">59</a> do arquivo <a class="el" href="value_8cpp_source.html">value.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="value_8hpp_source.html#l00050">DOUBLE</a>, <a class="el" href="value_8hpp_source.html#l00048">LONG</a> e <a class="el" href="value_8hpp_source.html#l00204">type_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="frame_8cpp_source.html#l00059">jvm::gravarValorSlots()</a> e <a class="el" href="instr__constantes_8cpp_source.html#l00178">jvm::anonymous_namespace{instr_constantes.cpp}::tirarDoisSlots()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_ac75b8900e38b17fcb770b685756fa429_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a1d4319065901ba14f90abafdf82116ba" name="a1d4319065901ba14f90abafdf82116ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d4319065901ba14f90abafdf82116ba">&#9670;&#160;</a></span>bits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::uint64_t jvm::Value::bits </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Bits crus do valor. </p>
+<dl class="section return"><dt>Retorna</dt><dd>os 64 bits guardados.</dd></dl>
+<p>Usada ao gravar o valor em slots de arquivo. </p>
+
+<p class="definition">Definição na linha <a class="el" href="value_8cpp_source.html#l00063">63</a> do arquivo <a class="el" href="value_8cpp_source.html">value.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="value_8hpp_source.html#l00205">bits_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="area__objetos_8cpp_source.html#l00243">jvm::AreaObjetos::escreverElemento()</a>, <a class="el" href="value_8cpp_source.html#l00044">fromBits()</a>, <a class="el" href="frame_8cpp_source.html#l00059">jvm::gravarValorSlots()</a>, <a class="el" href="nativos_8cpp_source.html#l01283">jvm::anonymous_namespace{nativos.cpp}::tratarEmpacotadora()</a> e <a class="el" href="value_8cpp_source.html#l00014">Value()</a>.</p>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_a1d4319065901ba14f90abafdf82116ba_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a0ea6091d69559d1e82affdb350a58a1b" name="a0ea6091d69559d1e82affdb350a58a1b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ea6091d69559d1e82affdb350a58a1b">&#9670;&#160;</a></span>asInt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::int32_t jvm::Value::asInt </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lê o valor como int. </p>
+<dl class="section return"><dt>Retorna</dt><dd>o int.</dd></dl>
+<p>Confere o tipo. </p><dl class="exception"><dt>Exceções</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classjvm_1_1_erro_execucao.html" title="Erro interno e fatal do interpretador (bytecode inconsistente, limite excedido, opcode não implementa...">ErroExecucao</a></td><td>se o tipo não for INT. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="value_8cpp_source.html#l00085">85</a> do arquivo <a class="el" href="value_8cpp_source.html">value.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="value_8hpp_source.html#l00205">bits_</a>, <a class="el" href="value_8hpp_source.html#l00047">INT</a>, <a class="el" href="value_8cpp_source.html#l00080">tipoInvalido()</a> e <a class="el" href="value_8hpp_source.html#l00204">type_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="nativos_8cpp_source.html#l00521">jvm::anonymous_namespace{nativos.cpp}::anexarValor()</a>, <a class="el" href="area__objetos_8cpp_source.html#l00243">jvm::AreaObjetos::escreverElemento()</a>, <a class="el" href="instr__locais_8cpp_source.html#l00105">jvm::anonymous_namespace{instr_locais.cpp}::incrementarLocal()</a>, <a class="el" href="frame_8cpp_source.html#l00238">jvm::Frame::popInt()</a>, <a class="el" href="nativos_8cpp_source.html#l01090">jvm::anonymous_namespace{nativos.cpp}::tratarBuilder()</a>, <a class="el" href="nativos_8cpp_source.html#l01283">jvm::anonymous_namespace{nativos.cpp}::tratarEmpacotadora()</a>, <a class="el" href="nativos_8cpp_source.html#l01369">jvm::anonymous_namespace{nativos.cpp}::tratarEmpacotadoraEstatico()</a>, <a class="el" href="nativos_8cpp_source.html#l01462">jvm::anonymous_namespace{nativos.cpp}::tratarMath()</a>, <a class="el" href="nativos_8cpp_source.html#l00792">jvm::anonymous_namespace{nativos.cpp}::tratarPrintStream()</a>, <a class="el" href="nativos_8cpp_source.html#l00834">jvm::anonymous_namespace{nativos.cpp}::tratarString()</a> e <a class="el" href="nativos_8cpp_source.html#l01545">jvm::anonymous_namespace{nativos.cpp}::tratarSystem()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_a0ea6091d69559d1e82affdb350a58a1b_cgraph.svg" width="100%" height="378"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_a0ea6091d69559d1e82affdb350a58a1b_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="ac15884492bd025c58390de9af4deddf5" name="ac15884492bd025c58390de9af4deddf5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac15884492bd025c58390de9af4deddf5">&#9670;&#160;</a></span>asLong()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::int64_t jvm::Value::asLong </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lê o valor como long. </p>
+<dl class="section return"><dt>Retorna</dt><dd>o long.</dd></dl>
+<p>Confere o tipo. </p><dl class="exception"><dt>Exceções</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classjvm_1_1_erro_execucao.html" title="Erro interno e fatal do interpretador (bytecode inconsistente, limite excedido, opcode não implementa...">ErroExecucao</a></td><td>se o tipo não for LONG. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="value_8cpp_source.html#l00090">90</a> do arquivo <a class="el" href="value_8cpp_source.html">value.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="value_8hpp_source.html#l00205">bits_</a>, <a class="el" href="value_8hpp_source.html#l00048">LONG</a>, <a class="el" href="value_8cpp_source.html#l00080">tipoInvalido()</a> e <a class="el" href="value_8hpp_source.html#l00204">type_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="nativos_8cpp_source.html#l00521">jvm::anonymous_namespace{nativos.cpp}::anexarValor()</a>, <a class="el" href="area__objetos_8cpp_source.html#l00243">jvm::AreaObjetos::escreverElemento()</a>, <a class="el" href="frame_8cpp_source.html#l00239">jvm::Frame::popLong()</a>, <a class="el" href="nativos_8cpp_source.html#l01283">jvm::anonymous_namespace{nativos.cpp}::tratarEmpacotadora()</a> e <a class="el" href="nativos_8cpp_source.html#l01462">jvm::anonymous_namespace{nativos.cpp}::tratarMath()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_ac15884492bd025c58390de9af4deddf5_cgraph.svg" width="100%" height="378"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_ac15884492bd025c58390de9af4deddf5_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a0109aa535d7a31a043e26c1bf04c505a" name="a0109aa535d7a31a043e26c1bf04c505a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0109aa535d7a31a043e26c1bf04c505a">&#9670;&#160;</a></span>asFloat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float jvm::Value::asFloat </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lê o valor como float. </p>
+<dl class="section return"><dt>Retorna</dt><dd>o float.</dd></dl>
+<p>Confere o tipo e reconstrói o float com memcpy. </p><dl class="exception"><dt>Exceções</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classjvm_1_1_erro_execucao.html" title="Erro interno e fatal do interpretador (bytecode inconsistente, limite excedido, opcode não implementa...">ErroExecucao</a></td><td>se o tipo não for FLOAT. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="value_8cpp_source.html#l00095">95</a> do arquivo <a class="el" href="value_8cpp_source.html">value.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="value_8hpp_source.html#l00205">bits_</a>, <a class="el" href="value_8hpp_source.html#l00049">FLOAT</a>, <a class="el" href="value_8cpp_source.html#l00080">tipoInvalido()</a> e <a class="el" href="value_8hpp_source.html#l00204">type_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="nativos_8cpp_source.html#l00521">jvm::anonymous_namespace{nativos.cpp}::anexarValor()</a>, <a class="el" href="area__objetos_8cpp_source.html#l00243">jvm::AreaObjetos::escreverElemento()</a>, <a class="el" href="frame_8cpp_source.html#l00240">jvm::Frame::popFloat()</a>, <a class="el" href="nativos_8cpp_source.html#l01283">jvm::anonymous_namespace{nativos.cpp}::tratarEmpacotadora()</a> e <a class="el" href="nativos_8cpp_source.html#l01462">jvm::anonymous_namespace{nativos.cpp}::tratarMath()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_a0109aa535d7a31a043e26c1bf04c505a_cgraph.svg" width="100%" height="378"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_a0109aa535d7a31a043e26c1bf04c505a_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="abd831b98773d844390701e5d844b17ac" name="abd831b98773d844390701e5d844b17ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abd831b98773d844390701e5d844b17ac">&#9670;&#160;</a></span>asDouble()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double jvm::Value::asDouble </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lê o valor como double. </p>
+<dl class="section return"><dt>Retorna</dt><dd>o double.</dd></dl>
+<p>Confere o tipo e reconstrói o double com memcpy. </p><dl class="exception"><dt>Exceções</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classjvm_1_1_erro_execucao.html" title="Erro interno e fatal do interpretador (bytecode inconsistente, limite excedido, opcode não implementa...">ErroExecucao</a></td><td>se o tipo não for DOUBLE. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="value_8cpp_source.html#l00103">103</a> do arquivo <a class="el" href="value_8cpp_source.html">value.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="value_8hpp_source.html#l00205">bits_</a>, <a class="el" href="value_8hpp_source.html#l00050">DOUBLE</a>, <a class="el" href="value_8cpp_source.html#l00080">tipoInvalido()</a> e <a class="el" href="value_8hpp_source.html#l00204">type_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="nativos_8cpp_source.html#l00521">jvm::anonymous_namespace{nativos.cpp}::anexarValor()</a>, <a class="el" href="area__objetos_8cpp_source.html#l00243">jvm::AreaObjetos::escreverElemento()</a>, <a class="el" href="frame_8cpp_source.html#l00241">jvm::Frame::popDouble()</a>, <a class="el" href="nativos_8cpp_source.html#l01283">jvm::anonymous_namespace{nativos.cpp}::tratarEmpacotadora()</a> e <a class="el" href="nativos_8cpp_source.html#l01462">jvm::anonymous_namespace{nativos.cpp}::tratarMath()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_abd831b98773d844390701e5d844b17ac_cgraph.svg" width="100%" height="378"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_abd831b98773d844390701e5d844b17ac_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a1166e41161e9d36c5a52bb330deba36e" name="a1166e41161e9d36c5a52bb330deba36e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1166e41161e9d36c5a52bb330deba36e">&#9670;&#160;</a></span>asReference()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::uint32_t jvm::Value::asReference </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lê o valor como referência. </p>
+<dl class="section return"><dt>Retorna</dt><dd>o offset do objeto (REFERENCIA_NULA = null).</dd></dl>
+<p>Confere o tipo. </p><dl class="exception"><dt>Exceções</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classjvm_1_1_erro_execucao.html" title="Erro interno e fatal do interpretador (bytecode inconsistente, limite excedido, opcode não implementa...">ErroExecucao</a></td><td>se o tipo não for REFERENCE. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="value_8cpp_source.html#l00110">110</a> do arquivo <a class="el" href="value_8cpp_source.html">value.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="value_8hpp_source.html#l00205">bits_</a>, <a class="el" href="value_8hpp_source.html#l00051">REFERENCE</a>, <a class="el" href="value_8cpp_source.html#l00080">tipoInvalido()</a> e <a class="el" href="value_8hpp_source.html#l00204">type_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="nativos_8cpp_source.html#l00452">jvm::anonymous_namespace{nativos.cpp}::anexarObjeto()</a>, <a class="el" href="nativos_8cpp_source.html#l00521">jvm::anonymous_namespace{nativos.cpp}::anexarValor()</a>, <a class="el" href="nativos_8cpp_source.html#l00179">jvm::anonymous_namespace{nativos.cpp}::arrayBuilder()</a>, <a class="el" href="nativos_8cpp_source.html#l00155">jvm::anonymous_namespace{nativos.cpp}::arrayString()</a>, <a class="el" href="area__objetos_8cpp_source.html#l00243">jvm::AreaObjetos::escreverElemento()</a>, <a class="el" href="nativos_8cpp_source.html#l00073">jvm::anonymous_namespace{nativos.cpp}::eu()</a>, <a class="el" href="instr__arrays_8cpp_source.html#l00212">jvm::Aastore::executar()</a>, <a class="el" href="interpretador_8cpp_source.html#l00397">jvm::Interpretador::imprimirExcecaoNaoTratada()</a>, <a class="el" href="frame_8cpp_source.html#l00242">jvm::Frame::popReference()</a>, <a class="el" href="frame_8cpp_source.html#l00225">jvm::Frame::referenceBelow()</a>, <a class="el" href="nativos_8cpp_source.html#l01090">jvm::anonymous_namespace{nativos.cpp}::tratarBuilder()</a>, <a class="el" href="nativos_8cpp_source.html#l01283">jvm::anonymous_namespace{nativos.cpp}::tratarEmpacotadora()</a>, <a class="el" href="nativos_8cpp_source.html#l01369">jvm::anonymous_namespace{nativos.cpp}::tratarEmpacotadoraEstatico()</a>, <a class="el" href="nativos_8cpp_source.html#l00834">jvm::anonymous_namespace{nativos.cpp}::tratarString()</a>, <a class="el" href="nativos_8cpp_source.html#l01545">jvm::anonymous_namespace{nativos.cpp}::tratarSystem()</a> e <a class="el" href="nativos_8cpp_source.html#l01223">jvm::anonymous_namespace{nativos.cpp}::tratarThrowable()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_a1166e41161e9d36c5a52bb330deba36e_cgraph.svg" width="100%" height="378"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_a1166e41161e9d36c5a52bb330deba36e_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a5986d68ec444efa0776e86d07b6b4b07" name="a5986d68ec444efa0776e86d07b6b4b07"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5986d68ec444efa0776e86d07b6b4b07">&#9670;&#160;</a></span>asReturnAddress()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::uint32_t jvm::Value::asReturnAddress </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lê o valor como returnAddress. </p>
+<dl class="section return"><dt>Retorna</dt><dd>o pc de retorno.</dd></dl>
+<p>Confere o tipo. </p><dl class="exception"><dt>Exceções</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classjvm_1_1_erro_execucao.html" title="Erro interno e fatal do interpretador (bytecode inconsistente, limite excedido, opcode não implementa...">ErroExecucao</a></td><td>se o tipo não for RETURN_ADDRESS. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="value_8cpp_source.html#l00115">115</a> do arquivo <a class="el" href="value_8cpp_source.html">value.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="value_8hpp_source.html#l00205">bits_</a>, <a class="el" href="value_8hpp_source.html#l00052">RETURN_ADDRESS</a>, <a class="el" href="value_8cpp_source.html#l00080">tipoInvalido()</a> e <a class="el" href="value_8hpp_source.html#l00204">type_</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="instr__desvios_8cpp_source.html#l00174">jvm::Ret::executar()</a> e <a class="el" href="instr__locais_8cpp_source.html#l00210">jvm::Wide::executar()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_a5986d68ec444efa0776e86d07b6b4b07_cgraph.svg" width="100%" height="378"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_a5986d68ec444efa0776e86d07b6b4b07_icgraph.svg" width="388" height="88"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aceade99c17039e45a0fdb3122fa303f1" name="aceade99c17039e45a0fdb3122fa303f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aceade99c17039e45a0fdb3122fa303f1">&#9670;&#160;</a></span>typeName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const char * jvm::Value::typeName </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9">Type</a></td>          <td class="paramname"><span class="paramname"><em>type</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Nome do tipo, para mensagens de erro e rastreamento. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">type</td><td>tipo. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>por exemplo "int" ou "reference".</dd></dl>
+<p>Tabela fixa de nomes. </p>
+
+<p class="definition">Definição na linha <a class="el" href="value_8cpp_source.html#l00067">67</a> do arquivo <a class="el" href="value_8cpp_source.html">value.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="value_8hpp_source.html#l00050">DOUBLE</a>, <a class="el" href="value_8hpp_source.html#l00049">FLOAT</a>, <a class="el" href="value_8hpp_source.html#l00047">INT</a>, <a class="el" href="value_8hpp_source.html#l00048">LONG</a>, <a class="el" href="value_8hpp_source.html#l00051">REFERENCE</a>, <a class="el" href="value_8hpp_source.html#l00052">RETURN_ADDRESS</a>, <a class="el" href="value_8hpp_source.html#l00046">TOP</a> e <a class="el" href="value_8cpp_source.html#l00051">type()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="interpretador_8cpp_source.html#l00673">jvm::conferirTipoCampo()</a>, <a class="el" href="instr__locais_8cpp_source.html#l00052">jvm::anonymous_namespace{instr_locais.cpp}::erroTipoLocal()</a> e <a class="el" href="value_8cpp_source.html#l00080">tipoInvalido()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_aceade99c17039e45a0fdb3122fa303f1_cgraph.svg" width="324" height="38"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_aceade99c17039e45a0fdb3122fa303f1_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a74180c7a2f90e028aa2c00bc59af6b29" name="a74180c7a2f90e028aa2c00bc59af6b29"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a74180c7a2f90e028aa2c00bc59af6b29">&#9670;&#160;</a></span>tipoInvalido()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void jvm::Value::tipoInvalido </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9">Type</a></td>          <td class="paramname"><span class="paramname"><em>esperado</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Lança <a class="el" href="classjvm_1_1_erro_execucao.html" title="Erro interno e fatal do interpretador (bytecode inconsistente, limite excedido, opcode não implementa...">ErroExecucao</a> de tipo inesperado. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">esperado</td><td>tipo pedido pelo chamador.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Monta uma mensagem "valor de tipo X usado como Y". </p>
+
+<p class="definition">Definição na linha <a class="el" href="value_8cpp_source.html#l00080">80</a> do arquivo <a class="el" href="value_8cpp_source.html">value.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="tipos_8cpp_source.html#l00033">jvm::ErroExecucao::ErroExecucao()</a>, <a class="el" href="value_8hpp_source.html#l00204">type_</a> e <a class="el" href="value_8cpp_source.html#l00067">typeName()</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="value_8cpp_source.html#l00103">asDouble()</a>, <a class="el" href="value_8cpp_source.html#l00095">asFloat()</a>, <a class="el" href="value_8cpp_source.html#l00085">asInt()</a>, <a class="el" href="value_8cpp_source.html#l00090">asLong()</a>, <a class="el" href="value_8cpp_source.html#l00110">asReference()</a> e <a class="el" href="value_8cpp_source.html#l00115">asReturnAddress()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções utilizadas por essa função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_a74180c7a2f90e028aa2c00bc59af6b29_cgraph.svg" width="530" height="104"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Esse é o diagrama das funções que utilizam essa função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classjvm_1_1_value_a74180c7a2f90e028aa2c00bc59af6b29_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Atributos</h2>
+<a id="a1eb715ce3da7be1e058be2de807ee677" name="a1eb715ce3da7be1e058be2de807ee677"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1eb715ce3da7be1e058be2de807ee677">&#9670;&#160;</a></span>type_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a36e75b75c8460b0ab2c101e6ed8484f9">Type</a> jvm::Value::type_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Tipo do valor. </p>
+
+<p class="definition">Definição na linha <a class="el" href="value_8hpp_source.html#l00204">204</a> do arquivo <a class="el" href="value_8hpp_source.html">value.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="value_8cpp_source.html#l00103">asDouble()</a>, <a class="el" href="value_8cpp_source.html#l00095">asFloat()</a>, <a class="el" href="value_8cpp_source.html#l00085">asInt()</a>, <a class="el" href="value_8cpp_source.html#l00090">asLong()</a>, <a class="el" href="value_8cpp_source.html#l00110">asReference()</a>, <a class="el" href="value_8cpp_source.html#l00115">asReturnAddress()</a>, <a class="el" href="value_8cpp_source.html#l00059">isCategory2()</a>, <a class="el" href="value_8cpp_source.html#l00055">slots()</a>, <a class="el" href="value_8cpp_source.html#l00080">tipoInvalido()</a>, <a class="el" href="value_8cpp_source.html#l00051">type()</a>, <a class="el" href="value_8cpp_source.html#l00012">Value()</a> e <a class="el" href="value_8cpp_source.html#l00014">Value()</a>.</p>
+
+</div>
+</div>
+<a id="a79b792c37fc0ba8d88333b460ab490bd" name="a79b792c37fc0ba8d88333b460ab490bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a79b792c37fc0ba8d88333b460ab490bd">&#9670;&#160;</a></span>bits_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::uint64_t jvm::Value::bits_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Bits do valor (int e afins nos 32 de baixo). </p>
+
+<p class="definition">Definição na linha <a class="el" href="value_8hpp_source.html#l00205">205</a> do arquivo <a class="el" href="value_8hpp_source.html">value.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="value_8cpp_source.html#l00103">asDouble()</a>, <a class="el" href="value_8cpp_source.html#l00095">asFloat()</a>, <a class="el" href="value_8cpp_source.html#l00085">asInt()</a>, <a class="el" href="value_8cpp_source.html#l00090">asLong()</a>, <a class="el" href="value_8cpp_source.html#l00110">asReference()</a>, <a class="el" href="value_8cpp_source.html#l00115">asReturnAddress()</a>, <a class="el" href="value_8cpp_source.html#l00063">bits()</a>, <a class="el" href="value_8cpp_source.html#l00012">Value()</a> e <a class="el" href="value_8cpp_source.html#l00014">Value()</a>.</p>
+
+</div>
+</div>
+<hr/>A documentação para essa classe foi gerada a partir dos seguintes arquivos:<ul>
+<li>include/<a class="el" href="value_8hpp_source.html">value.hpp</a></li>
+<li>src/<a class="el" href="value_8cpp_source.html">value.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacejvm.html">jvm</a></li><li class="navelem"><a href="classjvm_1_1_value.html">Value</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

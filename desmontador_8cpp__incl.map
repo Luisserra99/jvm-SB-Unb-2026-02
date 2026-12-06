@@ -1,0 +1,39 @@
+<map id="src/desmontador.cpp" name="src/desmontador.cpp">
+<area shape="rect" id="Node000001" title="Implementação da decodificação e da formatação das instruções." alt="" coords="313,5,457,32"/>
+<area shape="rect" id="Node000002" href="$desmontador_8hpp.html" title="Decodificação do bytecode (code[]) em instruções e formatação dos mnemônicos." alt="" coords="324,80,446,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="386,30,387,65,383,63,384,35"/>
+<area shape="rect" id="Node000011" href="$formatacao_8hpp.html" title="Funções auxiliares de formatação: flags de acesso, versões, hexadecimal, escape de strings e tradução..." alt="" coords="619,229,730,256"/>
+<area shape="poly" id="edge19_Node000001_Node000011" title=" " alt="" coords="402,30,648,219,643,220,401,35"/>
+<area shape="rect" id="Node000012" href="$opcodes_8hpp.html" title="Tabela única dos 256 opcodes da JVM: mnemônico e formato dos operandos." alt="" coords="5,229,101,256"/>
+<area shape="poly" id="edge23_Node000001_Node000012" title=" " alt="" coords="347,34,242,81,180,115,121,157,93,186,70,217,66,215,89,183,118,153,177,111,240,76,350,31"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="134,379,194,405"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="357,109,327,129,294,157,252,209,218,267,192,322,175,366,171,362,187,320,213,264,247,206,290,153,324,125,361,106"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="540,379,593,405"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="446,95,519,105,601,128,642,145,681,167,716,194,745,228,754,253,751,276,738,298,717,319,663,353,608,378,607,373,661,348,714,315,734,295,746,275,749,253,740,231,712,198,678,171,640,150,600,133,518,110,447,100"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="535,304,592,331"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="404,105,467,154,502,189,531,228,547,259,558,290,553,288,542,261,527,231,497,192,463,158,403,110"/>
+<area shape="rect" id="Node000006" href="$constant__pool_8hpp.html" title="Constant pool (JVMS 4.4): entradas, leitura e resolução tolerante de índices." alt="" coords="321,155,449,181"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="386,105,387,140,383,138,384,110"/>
+<area shape="rect" id="Node000009" href="$tipos_8hpp.html" title="Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto." alt="" coords="253,304,328,331"/>
+<area shape="poly" id="edge18_Node000002_Node000009" title=" " alt="" coords="359,109,335,129,311,156,298,189,291,225,290,290,285,288,285,225,292,188,307,153,331,125,363,106"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="366,180,333,205,300,231,233,303,183,368,179,364,229,300,297,227,330,201,361,183"/>
+<area shape="poly" id="edge7_Node000006_Node000004" title=" " alt="" coords="402,179,456,228,493,277,526,329,551,367,546,365,521,332,489,280,452,231,401,184"/>
+<area shape="poly" id="edge8_Node000006_Node000005" title=" " alt="" coords="417,179,459,199,500,227,529,258,551,291,546,290,525,261,497,231,456,204,417,184"/>
+<area shape="rect" id="Node000007" href="$leitor__bytes_8hpp.html" title="Leitor big&#45;endian com checagem de limites sobre um buffer em memória." alt="" coords="328,229,442,256"/>
+<area shape="poly" id="edge9_Node000006_Node000007" title=" " alt="" coords="386,180,387,215,383,212,384,184"/>
+<area shape="poly" id="edge17_Node000006_Node000009" title=" " alt="" coords="368,180,342,204,319,231,305,260,297,291,293,288,300,258,315,228,338,200,363,183"/>
+<area shape="poly" id="edge11_Node000007_Node000005" title=" " alt="" coords="416,254,523,298,518,299,416,259"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="353,379,417,405"/>
+<area shape="poly" id="edge10_Node000007_Node000008" title=" " alt="" coords="387,255,387,364,383,362,383,258"/>
+<area shape="poly" id="edge12_Node000007_Node000009" title=" " alt="" coords="371,255,320,297,317,292,366,258"/>
+<area shape="poly" id="edge14_Node000009_Node000003" title=" " alt="" coords="271,331,200,373,198,368,266,332"/>
+<area shape="poly" id="edge16_Node000009_Node000004" title=" " alt="" coords="329,326,527,379,522,381,328,331"/>
+<area shape="poly" id="edge13_Node000009_Node000008" title=" " alt="" coords="308,329,359,369,354,369,306,334"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="250,379,328,405"/>
+<area shape="poly" id="edge15_Node000009_Node000010" title=" " alt="" coords="292,329,292,365,287,361,288,333"/>
+<area shape="poly" id="edge20_Node000011_Node000004" title=" " alt="" coords="668,255,586,368,583,364,663,258"/>
+<area shape="poly" id="edge21_Node000011_Node000005" title=" " alt="" coords="658,256,597,298,594,293,653,257"/>
+<area shape="poly" id="edge22_Node000011_Node000009" title=" " alt="" coords="616,256,344,309,343,304,621,253"/>
+<area shape="poly" id="edge24_Node000012_Node000003" title=" " alt="" coords="64,254,148,365,143,367,61,259"/>
+<area shape="poly" id="edge25_Node000012_Node000009" title=" " alt="" coords="95,254,240,298,236,302,94,259"/>
+</map>

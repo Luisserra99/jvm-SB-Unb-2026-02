@@ -1,0 +1,30 @@
+<map id="jvm::ArquivoMemoria::escreverU1" name="jvm::ArquivoMemoria::escreverU1">
+<area shape="rect" id="Node000001" title="Grava 1 byte." alt="" coords="765,139,910,181"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_area_objetos.html#ae310f646a396b51f81e9370f08030d28" title="Define o tipo&#45;base de um array de componentes que também são arrays." alt="" coords="545,80,710,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="748,136,706,126,706,121,753,136"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_area_objetos.html#ad19b7bdf94a9e0fd88d234a5b5dd3349" title="Escreve um elemento de array." alt="" coords="537,172,717,215"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="747,174,718,182,717,176,753,173"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_multianewarray.html#afdded97e3e0456808987dc473f8d7d9b" title="Cria o array do nível nivel e os seus sub&#45;arrays." alt="" coords="324,80,463,123"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="527,102,463,104,462,99,532,100"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_anewarray.html#a27cf10f08b4457637fc8f39b6cca8f24" title="Cria o array." alt="" coords="308,5,479,32"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="562,74,488,47,452,35,451,30,490,41,567,73"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="427,65,415,61,393,59,373,61,361,65,356,71,357,80,352,79,351,70,357,61,372,55,393,53,417,56,432,64"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_multianewarray.html#acedfdd13cd945c94b8589985afb5e2d7" title="Cria o array e, recursivamente, os sub&#45;arrays das dimensões pedidas." alt="" coords="108,80,247,123"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="306,103,248,104,246,99,311,100"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="560,166,488,137,458,126,458,121,490,132,566,165"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_aastore.html#a3878aaaa484a7915a4ae040fdce04b28" title="Grava a referência, conferindo a compatibilidade de tipos." alt="" coords="317,147,470,173"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="519,179,471,174,470,168,524,178"/>
+<area shape="rect" id="Node000008" href="$classjvm_1_1_instrucao_store_array.html#a30d22b14035c7b46fe9279ff443f29a3" title="Grava o valor do topo da pilha no array." alt="" coords="310,197,477,240"/>
+<area shape="poly" id="edge9_Node000006_Node000008" title=" " alt="" coords="519,205,478,212,476,207,524,204"/>
+<area shape="rect" id="Node000009" href="$classjvm_1_1_interpretador.html#a4eae5b699b64eef4b57ec57fe014ede1" title="Executa o método main de uma classe." alt="" coords="332,264,455,307"/>
+<area shape="poly" id="edge10_Node000006_Node000009" title=" " alt="" coords="565,220,490,254,456,267,454,262,488,250,560,222"/>
+<area shape="rect" id="Node000012" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a9b79b394132ecf8014d4f057f825a3e5" title="Métodos estáticos de java/lang/System." alt="" coords="298,355,489,397"/>
+<area shape="poly" id="edge15_Node000006_Node000012" title=" " alt="" coords="597,225,548,273,491,321,435,357,433,352,487,317,544,269,592,227"/>
+<area shape="rect" id="Node000010" href="$main_8cpp.html#ab7d7f5bad824d9f23b41c987aef2520e" title="Executa o interpretador." alt="" coords="105,272,250,299"/>
+<area shape="poly" id="edge11_Node000009_Node000010" title=" " alt="" coords="314,286,250,288,250,283,319,285"/>
+<area shape="poly" id="edge12_Node000010_Node000010" title=" " alt="" coords="200,257,193,253,178,251,163,253,155,257,153,263,157,272,152,271,148,263,151,254,161,248,178,245,195,248,206,257"/>
+<area shape="rect" id="Node000011" href="$main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title="Função principal." alt="" coords="8,272,57,299"/>
+<area shape="poly" id="edge13_Node000010_Node000011" title=" " alt="" coords="87,287,59,288,57,283,91,284"/>
+<area shape="poly" id="edge14_Node000011_Node000011" title=" " alt="" coords="56,258,48,253,33,251,18,253,10,257,8,263,12,271,7,272,3,263,6,254,16,248,33,245,50,248,61,256"/>
+<area shape="poly" id="edge16_Node000012_Node000012" title=" " alt="" coords="427,339,415,336,393,333,373,335,361,340,356,346,357,356,353,353,351,345,357,336,372,330,393,328,417,330,432,339"/>
+</map>

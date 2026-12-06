@@ -1,0 +1,10 @@
+<map id="jvm::DestinoTexto::ascii" name="jvm::DestinoTexto::ascii">
+<area shape="rect" id="Node000001" title="Envia um texto ASCII." alt="" coords="5,51,141,93"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0" title="Formata um inteiro sem sinal em decimal." alt="" coords="372,29,451,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="137,47,188,36,256,32,324,36,359,40,354,40,324,41,256,38,189,41,138,53"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_destino_texto.html#ade0ba4c8f88d5a2990ac323580f000b9" title="Recebe uma unidade UTF&#45;16." alt="" coords="189,51,324,93"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="141,78,176,81,171,81,141,83"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="385,28,380,21,383,11,394,5,412,3,431,5,442,15,436,14,429,10,412,8,396,10,387,15,385,20,389,30"/>
+<area shape="poly" id="edge4_Node000003_Node000001" title=" " alt="" coords="186,64,156,66,156,60,191,63"/>
+<area shape="poly" id="edge5_Node000003_Node000002" title=" " alt="" coords="324,56,354,53,359,53,325,62"/>
+</map>

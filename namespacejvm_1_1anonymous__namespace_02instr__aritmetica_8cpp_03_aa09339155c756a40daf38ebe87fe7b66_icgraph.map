@@ -1,0 +1,13 @@
+<map id="jvm::anonymous_namespace{instr_aritmetica::cpp}::bitsInt" name="jvm::anonymous_namespace{instr_aritmetica::cpp}::bitsInt">
+<area shape="rect" id="Node000001" title="Bits de um int32_t como uint32_t." alt="" coords="245,136,436,195"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="377,122,364,117,340,115,319,117,306,121,299,128,298,137,294,134,294,125,303,117,318,111,340,109,366,112,383,122"/>
+<area shape="rect" id="Node000002" href="$namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03.html#a774cf5506dd054d06c6f4255eaf2f739" title="Quantidade de deslocamento de int (5 bits baixos de value2)." alt="" coords="5,29,197,88"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="258,130,196,102,171,91,171,86,198,98,263,128"/>
+<area shape="rect" id="Node000003" href="$namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03.html#a12c492147eef3994320f0653cf6a56e8" title="Quantidade de deslocamento de long (6 bits baixos de value2, que é int)." alt="" coords="5,136,197,195"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="226,166,198,168,197,163,231,164"/>
+<area shape="rect" id="Node000004" href="$namespacejvm_1_1anonymous__namespace_02instr__aritmetica_8cpp_03.html#a4b0a059e6c92314ff13b1307b726ef55" title="Deslocamento aritmético à direita de 32 bits (&gt;&gt; do Java)." alt="" coords="5,243,197,301"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="261,201,170,244,168,240,256,202"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="138,16,125,11,101,8,80,10,66,15,60,21,59,29,54,29,55,19,64,10,79,5,101,3,126,5,143,14"/>
+<area shape="poly" id="edge5_Node000003_Node000003" title=" " alt="" coords="138,122,125,117,101,115,80,117,66,121,60,128,59,136,54,135,55,125,64,117,79,111,101,109,126,112,143,121"/>
+<area shape="poly" id="edge7_Node000004_Node000004" title=" " alt="" coords="138,229,125,224,101,221,80,223,66,228,60,234,59,243,54,241,55,232,64,223,79,218,101,216,126,219,143,228"/>
+</map>

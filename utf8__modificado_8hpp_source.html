@@ -1,0 +1,215 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Código-Fonte de include/utf8_modificado.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('utf8__modificado_8hpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">utf8_modificado.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="utf8__modificado_8hpp.html">Ir para a documentação desse arquivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment"> * @file utf8_modificado.hpp</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="comment"> * @brief Decodificação do &quot;UTF-8 modificado&quot; da JVM (JVMS 4.4.7).</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment"> * As strings do constant pool (CONSTANT_Utf8_info) usam uma variante do</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment"> * UTF-8: o caractere U+0000 vira os bytes `C0 80`, e caracteres fora do BMP</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment"> * são gravados como dois surrogates UTF-16 de 3 bytes cada (6 bytes no total).</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment"> * Este módulo converte esse formato para UTF-16 (útil para o futuro</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment"> * interpretador, que precisa de String.length()/charAt()) e para o UTF-8</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment"> * padrão (usado na exibição). Bytes inválidos nunca derrubam o programa:</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="comment"> * viram U+FFFD (caractere de substituição) e a função informa que houve erro.</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#ifndef JVM_UTF8_MODIFICADO_HPP</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#define JVM_UTF8_MODIFICADO_HPP</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &lt;cstddef&gt;</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="preprocessor">#include &quot;<a class="code" href="tipos_8hpp.html">tipos.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacejvm.html">jvm</a> {</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="comment"></span> </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="comment">/** @brief Unidade de código usada para caracteres inválidos (U+FFFD, &quot;replacement character&quot;). */</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="namespacejvm.html#ac4943f0746c23bdbc76c4666e6562d1f">   24</a></span><span class="keyword">const</span> <span class="keywordtype">char16_t</span> <a class="code hl_variable" href="namespacejvm.html#ac4943f0746c23bdbc76c4666e6562d1f">CARACTERE_SUBSTITUICAO</a> = 0xFFFD;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="comment"></span> </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="comment"> * @brief Decodifica UTF-8 modificado para uma sequência de unidades UTF-16.</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="comment"> * @param[in] bytes início dos bytes do CONSTANT_Utf8_info (pode ser nulo se n == 0).</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="comment"> * @param[in] n quantidade de bytes.</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="comment"> * @param[out] saida recebe as unidades UTF-16 (o conteúdo anterior é descartado).</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="comment"> * @return true se todos os bytes formavam sequências válidas; false se algum</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="comment"> *         byte precisou ser substituído por U+FFFD.</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="comment"> * @details Percorre os bytes e reconhece as três formas da JVMS:</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="comment"> *  - `0xxxxxxx` (1 byte, exceto o byte 0, proibido): unidade 0x01..0x7F;</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="comment"> *  - `110xxxxx 10xxxxxx` (2 bytes): unidade de 11 bits (inclui `C0 80` = U+0000);</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="comment"> *  - `1110xxxx 10xxxxxx 10xxxxxx` (3 bytes): unidade de 16 bits (inclui surrogates).</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="comment"> * Um byte inicial inválido (0x00, 0x80..0xBF, 0xF0..0xFF) ou uma sequência</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="comment"> * truncada/sem byte de continuação gera U+FFFD e consome apenas 1 byte, para</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="comment"> * ressincronizar no byte seguinte. Toda leitura confere o índice contra n.</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="keywordtype">bool</span> <a class="code hl_function" href="namespacejvm.html#a94eaaf8b1d45e485585ab624f5f2e791">decodificarUtf8Modificado</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>* bytes, std::size_t n, std::u16string&amp; saida);</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="comment"></span> </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="comment"> * @brief Converte unidades UTF-16 para UTF-8 padrão.</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="comment"> * @param[in] texto unidades UTF-16 (por exemplo, o resultado de decodificarUtf8Modificado()).</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="comment"> * @param[out] saida recebe os bytes UTF-8 (o conteúdo anterior é descartado).</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="comment"> * @return true se não havia surrogates isolados; false se algum foi trocado por U+FFFD.</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="comment"> * @details Um par surrogate alto (D800..DBFF) seguido de baixo (DC00..DFFF)</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="comment"> * vira um único code point de 4 bytes em UTF-8. Surrogates isolados viram</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="comment"> * U+FFFD. U+0000 é gravado como o byte 0 (o std::string comporta), e quem</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="comment"> * exibe deve escapá-lo (ver escaparTexto() em formatacao.hpp).</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span><span class="keywordtype">bool</span> <a class="code hl_function" href="namespacejvm.html#ae9bd92cbe1eed9442732ac981a1c3ba9">utf16ParaUtf8</a>(<span class="keyword">const</span> std::u16string&amp; <a class="code hl_function" href="namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0">texto</a>, std::string&amp; saida);</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="comment"></span> </div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="comment"> * @brief Converte UTF-8 modificado diretamente para UTF-8 padrão.</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span><span class="comment"> * @param[in] bytes início dos bytes do CONSTANT_Utf8_info (pode ser nulo se n == 0).</span></div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="comment"> * @param[in] n quantidade de bytes.</span></div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="comment"> * @param[out] saida recebe o texto em UTF-8 padrão.</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span><span class="comment"> * @return true se a entrada era totalmente válida.</span></div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span><span class="comment"> * @details Encadeia decodificarUtf8Modificado() e utf16ParaUtf8(); o</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><span class="comment"> * resultado é sempre UTF-8 bem formado, mesmo que a entrada seja inválida.</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="keywordtype">bool</span> <a class="code hl_function" href="namespacejvm.html#aac31adad45d60f9cf9a1fef5f9c31ddb">utf8ModificadoParaUtf8</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>* bytes, std::size_t n, std::string&amp; saida);</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span><span class="comment"></span> </div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span><span class="comment"> * @brief Acrescenta a codificação UTF-8 de um code point a uma string.</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="comment"> * @param[in] codePoint valor Unicode entre 0 e 0x10FFFF (outros valores viram U+FFFD).</span></div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span><span class="comment"> * @param[in,out] saida string que recebe 1 a 4 bytes no final.</span></div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span><span class="comment"> * @details Escolhe o tamanho da sequência pela faixa do code point</span></div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span><span class="comment"> * (até 0x7F, 0x7FF, 0xFFFF ou 0x10FFFF) e monta os bytes com máscaras sem sinal.</span></div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span><span class="keywordtype">void</span> <a class="code hl_function" href="namespacejvm.html#a30b4e204150d2c1bbd15bb4cbf1ff9da">anexarCodePointUtf8</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> codePoint, std::string&amp; saida);</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span> </div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>} <span class="comment">// namespace jvm</span></div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span> </div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="preprocessor">#endif </span><span class="comment">// JVM_UTF8_MODIFICADO_HPP</span></div>
+<div class="ttc" id="anamespacejvm_html"><div class="ttname"><a href="namespacejvm.html">jvm</a></div><div class="ttdoc">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador).</div><div class="ttdef"><b>Definição</b> <a href="area__metodos_8hpp_source.html#l00024">area_metodos.hpp:24</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a1584d41dce862d8ef66d7ecc1eceea75"><div class="ttname"><a href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">jvm::u1</a></div><div class="ttdeci">std::uint8_t u1</div><div class="ttdoc">Inteiro sem sinal de 1 byte (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00023">tipos.hpp:23</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a27646bacd8c73cca8e4ea89cf63e9bd0"><div class="ttname"><a href="namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0">jvm::texto</a></div><div class="ttdeci">std::string texto(unsigned long long valor)</div><div class="ttdoc">Formata um inteiro sem sinal em decimal.</div><div class="ttdef"><b>Definição</b> <a href="formatacao_8cpp_source.html#l00099">formatacao.cpp:99</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a30b4e204150d2c1bbd15bb4cbf1ff9da"><div class="ttname"><a href="namespacejvm.html#a30b4e204150d2c1bbd15bb4cbf1ff9da">jvm::anexarCodePointUtf8</a></div><div class="ttdeci">void anexarCodePointUtf8(u4 codePoint, std::string &amp;saida)</div><div class="ttdoc">Acrescenta a codificação UTF-8 de um code point a uma string.</div><div class="ttdef"><b>Definição</b> <a href="utf8__modificado_8cpp_source.html#l00056">utf8_modificado.cpp:56</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4b592dc1f70c0c57f983dfeb6f3160f5"><div class="ttname"><a href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">jvm::u4</a></div><div class="ttdeci">std::uint32_t u4</div><div class="ttdoc">Inteiro sem sinal de 4 bytes, lido em big-endian (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00027">tipos.hpp:27</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a94eaaf8b1d45e485585ab624f5f2e791"><div class="ttname"><a href="namespacejvm.html#a94eaaf8b1d45e485585ab624f5f2e791">jvm::decodificarUtf8Modificado</a></div><div class="ttdeci">bool decodificarUtf8Modificado(const u1 *bytes, std::size_t n, std::u16string &amp;saida)</div><div class="ttdoc">Decodifica UTF-8 modificado para uma sequência de unidades UTF-16.</div><div class="ttdef"><b>Definição</b> <a href="utf8__modificado_8cpp_source.html#l00019">utf8_modificado.cpp:19</a></div></div>
+<div class="ttc" id="anamespacejvm_html_aac31adad45d60f9cf9a1fef5f9c31ddb"><div class="ttname"><a href="namespacejvm.html#aac31adad45d60f9cf9a1fef5f9c31ddb">jvm::utf8ModificadoParaUtf8</a></div><div class="ttdeci">bool utf8ModificadoParaUtf8(const u1 *bytes, std::size_t n, std::string &amp;saida)</div><div class="ttdoc">Converte UTF-8 modificado diretamente para UTF-8 padrão.</div><div class="ttdef"><b>Definição</b> <a href="utf8__modificado_8cpp_source.html#l00104">utf8_modificado.cpp:104</a></div></div>
+<div class="ttc" id="anamespacejvm_html_ac4943f0746c23bdbc76c4666e6562d1f"><div class="ttname"><a href="namespacejvm.html#ac4943f0746c23bdbc76c4666e6562d1f">jvm::CARACTERE_SUBSTITUICAO</a></div><div class="ttdeci">const char16_t CARACTERE_SUBSTITUICAO</div><div class="ttdoc">Unidade de código usada para caracteres inválidos (U+FFFD, &quot;replacement character&quot;).</div><div class="ttdef"><b>Definição</b> <a href="#l00024">utf8_modificado.hpp:24</a></div></div>
+<div class="ttc" id="anamespacejvm_html_ae9bd92cbe1eed9442732ac981a1c3ba9"><div class="ttname"><a href="namespacejvm.html#ae9bd92cbe1eed9442732ac981a1c3ba9">jvm::utf16ParaUtf8</a></div><div class="ttdeci">bool utf16ParaUtf8(const std::u16string &amp;texto, std::string &amp;saida)</div><div class="ttdoc">Converte unidades UTF-16 para UTF-8 padrão.</div><div class="ttdef"><b>Definição</b> <a href="utf8__modificado_8cpp_source.html#l00077">utf8_modificado.cpp:77</a></div></div>
+<div class="ttc" id="atipos_8hpp_html"><div class="ttname"><a href="tipos_8hpp.html">tipos.hpp</a></div><div class="ttdoc">Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="utf8__modificado_8hpp.html">utf8_modificado.hpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

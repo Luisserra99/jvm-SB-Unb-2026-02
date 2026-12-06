@@ -1,0 +1,37 @@
+<map id="jvm::Interpretador::exigirNaoNulo" name="jvm::Interpretador::exigirNaoNulo">
+<area shape="rect" id="Node000001" title="Lança NullPointerException se ref for nula." alt="" coords="704,251,828,293"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_interpretador.html#ab5ba154d51b9d8841538f81b2a6012c0" title="getstatic, putstatic, getfield e putfield." alt="" coords="484,13,607,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="751,236,737,200,716,158,689,115,655,78,632,63,607,52,607,46,634,58,658,74,693,112,721,155,742,198,756,237"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_interpretador.html#a476755f25a1a627c5b7ffe091dd1f92d" title="Confere referência e índice de um acesso a array." alt="" coords="472,88,619,131"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="741,237,705,190,681,166,655,145,620,128,619,122,658,140,685,162,709,187,747,238"/>
+<area shape="rect" id="Node000009" href="$classjvm_1_1_arraylength.html#a31201ea2d26092a172ae6552f68b66cc" title="Empilha o comprimento do array." alt="" coords="458,155,632,181"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="726,240,694,218,655,196,625,185,624,179,657,191,696,213,732,241"/>
+<area shape="rect" id="Node000010" href="$classjvm_1_1_interpretador.html#a3fdeed1423d8560afb4e723193c6e6e2" title="invokevirtual, invokespecial, invokestatic e invokeinterface." alt="" coords="484,205,607,248"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="686,257,608,242,607,237,692,256"/>
+<area shape="rect" id="Node000013" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a3c2216a827289ea0b57017b56271897c" title="Métodos de java/lang/StringBuilder e java/lang/StringBuffer." alt="" coords="450,296,641,339"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="686,289,642,300,640,295,691,287"/>
+<area shape="rect" id="Node000014" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a81a4528b7e88ccc86cae790287bbd46b" title="Métodos de instância das classes empacotadoras (Integer, Long, Double...)." alt="" coords="434,387,656,429"/>
+<area shape="poly" id="edge14_Node000001_Node000014" title=" " alt="" coords="727,302,658,353,593,388,591,384,655,348,723,304"/>
+<area shape="rect" id="Node000015" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a99f51c00aa808533da51bec6e7daa03b" title="Métodos de instância de java/lang/String." alt="" coords="450,477,641,520"/>
+<area shape="poly" id="edge16_Node000001_Node000015" title=" " alt="" coords="751,306,714,375,688,411,658,443,631,463,602,479,600,474,629,459,655,439,684,408,709,372,747,309"/>
+<area shape="rect" id="Node000016" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a9b79b394132ecf8014d4f057f825a3e5" title="Métodos estáticos de java/lang/System." alt="" coords="450,568,641,611"/>
+<area shape="poly" id="edge18_Node000001_Node000016" title=" " alt="" coords="760,307,748,358,727,417,698,479,658,534,634,554,607,570,606,565,631,550,654,530,693,476,722,415,743,357,756,311"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao_campo.html#a092e5bd09d776ab3537b427d83d65f7d" title="Lê o índice do Fieldref e delega o acesso ao núcleo." alt="" coords="230,5,376,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="466,34,378,32,376,27,470,31"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_instrucao_load_array.html#ab77826bb754398a88409c958c5763f3d" title="Lê um elemento do array e o empilha." alt="" coords="221,72,384,115"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="454,105,386,101,384,96,459,102"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_instrucao_store_array.html#abb596e82cd6daba7c6b1fe144ce3ef39" title="Desempilha e confere os operandos de um xastore." alt="" coords="220,139,386,181"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="454,129,388,145,385,140,459,126"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_aastore.html#a3878aaaa484a7915a4ae040fdce04b28" title="Grava a referência, conferindo a compatibilidade de tipos." alt="" coords="12,117,165,144"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="202,148,167,144,165,139,206,145"/>
+<area shape="rect" id="Node000008" href="$classjvm_1_1_instrucao_store_array.html#a30d22b14035c7b46fe9279ff443f29a3" title="Grava o valor do topo da pilha no array." alt="" coords="5,168,172,211"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="202,175,174,180,171,176,206,172"/>
+<area shape="rect" id="Node000011" href="$classjvm_1_1_instrucao_invocacao.html#a9f3608ed482bf3efabcc92b1e2f0e0f7" title="Lê o índice do Methodref e delega a invocação ao núcleo." alt="" coords="221,205,385,248"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="466,228,386,229,385,224,471,225"/>
+<area shape="rect" id="Node000012" href="$classjvm_1_1_invokeinterface.html#a9027e92a04bb4fa0103ff2253f41dad3" title="Lê os três operandos e delega a invocação ao núcleo." alt="" coords="233,272,372,315"/>
+<area shape="poly" id="edge11_Node000010_Node000012" title=" " alt="" coords="466,249,374,277,372,272,471,246"/>
+<area shape="poly" id="edge13_Node000013_Node000013" title=" " alt="" coords="579,281,567,277,545,275,524,277,512,281,507,287,508,296,503,294,501,286,509,277,523,271,545,269,569,272,585,280"/>
+<area shape="poly" id="edge15_Node000014_Node000014" title=" " alt="" coords="579,371,567,368,545,365,524,367,512,372,507,378,508,387,503,385,501,377,509,368,523,362,545,360,569,362,585,371"/>
+<area shape="poly" id="edge17_Node000015_Node000015" title=" " alt="" coords="579,462,567,458,545,456,524,458,512,463,507,469,508,478,503,475,501,467,509,458,523,453,545,451,569,453,585,462"/>
+<area shape="poly" id="edge19_Node000016_Node000016" title=" " alt="" coords="579,552,567,549,545,547,524,549,512,553,507,559,508,569,504,566,501,558,509,549,523,543,545,541,569,544,585,553"/>
+</map>

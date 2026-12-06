@@ -1,0 +1,7 @@
+<map id="jvm::InstrucaoConstanteDouble::InstrucaoConstanteDouble" name="jvm::InstrucaoConstanteDouble::InstrucaoConstanteDouble">
+<area shape="rect" id="Node000001" title="Cria a instrução." alt="" coords="210,23,415,65"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_dconst0.html#a70bab6d79f9d93e19a1f8c3c3ae1c65c" title="Cria a instrução dconst_0." alt="" coords="5,5,162,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="192,31,162,30,162,25,197,30"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_dconst1.html#a12a2ceeea9b11e8fcb03916eaa7b623b" title="Cria a instrução dconst_1." alt="" coords="5,56,162,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="192,57,162,63,162,58,197,57"/>
+</map>

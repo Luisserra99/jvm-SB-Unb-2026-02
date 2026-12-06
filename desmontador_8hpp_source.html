@@ -1,0 +1,333 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Código-Fonte de include/desmontador.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('desmontador_8hpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">desmontador.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="desmontador_8hpp.html">Ir para a documentação desse arquivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment"> * @file desmontador.hpp</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="comment"> * @brief Decodificação do bytecode (code[]) em instruções e formatação dos mnemônicos.</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment"> * A decodificação é separada da formatação: decodificarInstrucao() produz</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment"> * uma estrutura InstrucaoDecodificada (útil também para o futuro interpretador e para</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment"> * testes), e formatarInstrucao() gera o texto no estilo do jclasslib, com os</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment"> * operandos que apontam para o constant pool já resolvidos.</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#ifndef JVM_DESMONTADOR_HPP</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#define JVM_DESMONTADOR_HPP</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#include &quot;<a class="code" href="constant__pool_8hpp.html">constant_pool.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &quot;<a class="code" href="tipos_8hpp.html">tipos.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span> </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacejvm.html">jvm</a> {</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment"></span> </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="comment"> * @brief Resultado da decodificação de uma instrução.</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00025" data-start="{" data-end="};">
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="namespacejvm.html#a138303acdea83259797f28f8df586164">   25</a></span><span class="keyword">enum</span> <a class="code hl_enumeration" href="namespacejvm.html#a138303acdea83259797f28f8df586164">StatusInstrucao</a> {</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="namespacejvm.html#a138303acdea83259797f28f8df586164aea45f499d0d6ed5fe0bc98705c52e714">   26</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#a138303acdea83259797f28f8df586164aea45f499d0d6ed5fe0bc98705c52e714">INSTRUCAO_OK</a>,               <span class="comment">/**&lt; Instrução decodificada. */</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="namespacejvm.html#a138303acdea83259797f28f8df586164aef0e0f0069cd2541095a597500eb378f">   27</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#a138303acdea83259797f28f8df586164aef0e0f0069cd2541095a597500eb378f">INSTRUCAO_OPCODE_INVALIDO</a>,  <span class="comment">/**&lt; Opcode não atribuído (0xCB a 0xFD): não dá para saber o tamanho. */</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="namespacejvm.html#a138303acdea83259797f28f8df586164ab0a95744bf3e3fcc4a9b1a3ecb5c35a1">   28</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#a138303acdea83259797f28f8df586164ab0a95744bf3e3fcc4a9b1a3ecb5c35a1">INSTRUCAO_TRUNCADA</a>,         <span class="comment">/**&lt; Os operandos passariam do fim do code[]. */</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="namespacejvm.html#a138303acdea83259797f28f8df586164aab162e77235d038ab6f205dd0b5b33ca">   29</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#a138303acdea83259797f28f8df586164aab162e77235d038ab6f205dd0b5b33ca">INSTRUCAO_SWITCH_INVALIDO</a>,  <span class="comment">/**&lt; tableswitch com low &gt; high ou lookupswitch com npairs &lt; 0. */</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="namespacejvm.html#a138303acdea83259797f28f8df586164a26b170d8ce4d60c2120eb6b23fe23a7d">   30</a></span>    <a class="code hl_enumvalue" href="namespacejvm.html#a138303acdea83259797f28f8df586164a26b170d8ce4d60c2120eb6b23fe23a7d">INSTRUCAO_WIDE_INVALIDO</a>     <span class="comment">/**&lt; wide seguido de opcode que não aceita wide. */</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>};</div>
+</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="comment"></span> </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="comment"> * @brief Um par (chave, offset) de tableswitch ou lookupswitch.</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00036" data-start="{" data-end="};">
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="structjvm_1_1_par_switch.html">   36</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structjvm_1_1_par_switch.html">ParSwitch</a> {</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="structjvm_1_1_par_switch.html#abbc352ca63245a2e1f752e68a3527cb0">   37</a></span>    std::int32_t <a class="code hl_variable" href="structjvm_1_1_par_switch.html#abbc352ca63245a2e1f752e68a3527cb0">chave</a>;   <span class="comment">/**&lt; Valor do case (tableswitch: low + i; lookupswitch: match). */</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="structjvm_1_1_par_switch.html#ad92364ee40510752655c91bcd23a9f64">   38</a></span>    std::int32_t <a class="code hl_variable" href="structjvm_1_1_par_switch.html#ad92364ee40510752655c91bcd23a9f64">offset</a>;  <span class="comment">/**&lt; Offset relativo ao pc do opcode do switch. */</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>};</div>
+</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="comment"></span> </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="comment"> * @brief Uma instrução decodificada.</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="comment"> * @details Só os campos relevantes para o formato do opcode são preenchidos</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="comment"> * (os demais ficam zerados). Os valores com sinal (bipush, sipush, desvios,</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="comment"> * iinc, switches) já estão convertidos para int32_t.</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00048" data-start="{" data-end="};">
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="structjvm_1_1_instrucao_decodificada.html">   48</a></span><span class="keyword">struct </span><a class="code hl_function" href="structjvm_1_1_instrucao_decodificada.html#a92439fb72b02efd4886f8fe4bf0de2eb">InstrucaoDecodificada</a> {</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="structjvm_1_1_instrucao_decodificada.html#a1683701495cb178a4623b288f859de70">   49</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_variable" href="structjvm_1_1_instrucao_decodificada.html#a1683701495cb178a4623b288f859de70">pc</a>;                        <span class="comment">/**&lt; Posição do opcode no code[]. */</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="structjvm_1_1_instrucao_decodificada.html#a54a994089a135ec20ae742f8c8351bc1">   50</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> <a class="code hl_variable" href="structjvm_1_1_instrucao_decodificada.html#a54a994089a135ec20ae742f8c8351bc1">opcode</a>;                    <span class="comment">/**&lt; Byte do opcode (para wide: 0xC4). */</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="structjvm_1_1_instrucao_decodificada.html#abf6f2eb1f0fc4823761bb150f7f65b94">   51</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_variable" href="structjvm_1_1_instrucao_decodificada.html#abf6f2eb1f0fc4823761bb150f7f65b94">tamanho</a>;                   <span class="comment">/**&lt; Tamanho total da instrução em bytes (opcode + operandos + padding). */</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="structjvm_1_1_instrucao_decodificada.html#a123e23a863c9ac2ab69d71b12968522f">   52</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> <a class="code hl_variable" href="structjvm_1_1_instrucao_decodificada.html#a123e23a863c9ac2ab69d71b12968522f">opcodeModificado</a>;          <span class="comment">/**&lt; wide: opcode que vem depois do prefixo. */</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="structjvm_1_1_instrucao_decodificada.html#ac64e038bcb0c29ec0f6fc6b0858edf7c">   53</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> <a class="code hl_variable" href="structjvm_1_1_instrucao_decodificada.html#ac64e038bcb0c29ec0f6fc6b0858edf7c">indiceCp</a>;                  <span class="comment">/**&lt; Índice no constant pool (ldc*, get/put*, invoke*, new, ...). */</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="structjvm_1_1_instrucao_decodificada.html#a08c45930d02835fe8397931468e4968e">   54</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> <a class="code hl_variable" href="structjvm_1_1_instrucao_decodificada.html#a08c45930d02835fe8397931468e4968e">indiceLocal</a>;               <span class="comment">/**&lt; Índice de variável local (loads/stores/ret/iinc, também com wide). */</span></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno"><a class="line" href="structjvm_1_1_instrucao_decodificada.html#adbfa3a77fc96537c5dc1e3cef4e133f2">   55</a></span>    std::int32_t <a class="code hl_variable" href="structjvm_1_1_instrucao_decodificada.html#adbfa3a77fc96537c5dc1e3cef4e133f2">valor</a>;           <span class="comment">/**&lt; bipush/sipush: constante; iinc: incremento; newarray: atype;</span></div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span><span class="comment">                                       multianewarray: dimensões; invokeinterface: count. */</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="structjvm_1_1_instrucao_decodificada.html#a7380dadccde03ec4e3bdd88c8679049c">   57</a></span>    std::int32_t <a class="code hl_variable" href="structjvm_1_1_instrucao_decodificada.html#a7380dadccde03ec4e3bdd88c8679049c">offsetDesvio</a>;    <span class="comment">/**&lt; Desvios: offset relativo; switches: offset do default. */</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="structjvm_1_1_instrucao_decodificada.html#a424e811e2b604fb169f69f3890d6455d">   58</a></span>    std::int32_t <a class="code hl_variable" href="structjvm_1_1_instrucao_decodificada.html#a424e811e2b604fb169f69f3890d6455d">low</a>;             <span class="comment">/**&lt; tableswitch: menor chave. */</span></div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="structjvm_1_1_instrucao_decodificada.html#a12b3f362b7e9b1490215e912c3c3c4fe">   59</a></span>    std::int32_t <a class="code hl_variable" href="structjvm_1_1_instrucao_decodificada.html#a12b3f362b7e9b1490215e912c3c3c4fe">high</a>;            <span class="comment">/**&lt; tableswitch: maior chave. */</span></div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="structjvm_1_1_instrucao_decodificada.html#a1151d939248047ec3d917036fbbf6fbf">   60</a></span>    std::vector&lt;ParSwitch&gt; <a class="code hl_variable" href="structjvm_1_1_instrucao_decodificada.html#a1151d939248047ec3d917036fbbf6fbf">pares</a>; <span class="comment">/**&lt; tableswitch/lookupswitch: casos, na ordem do arquivo. */</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="structjvm_1_1_instrucao_decodificada.html#abcc9ce08804bdf492b66930de284457c">   61</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> <a class="code hl_variable" href="structjvm_1_1_instrucao_decodificada.html#abcc9ce08804bdf492b66930de284457c">bytesFixos</a>[2];             <span class="comment">/**&lt; invokeinterface: 4º byte (deve ser 0); invokedynamic: 3º e 4º bytes (devem ser 0). */</span></div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span><span class="comment"></span> </div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span><span class="comment">     * @brief Cria uma instrução zerada.</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="comment">     * @details Zera todos os campos numéricos.</span></div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <a class="code hl_function" href="structjvm_1_1_instrucao_decodificada.html#a92439fb72b02efd4886f8fe4bf0de2eb">InstrucaoDecodificada</a>();</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>};</div>
+</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="comment"></span> </div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span><span class="comment"> * @brief Resultado da desmontagem de um code[] inteiro.</span></div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00073" data-start="{" data-end="};">
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno"><a class="line" href="structjvm_1_1_resultado_desmontagem.html">   73</a></span><span class="keyword">struct </span><a class="code hl_function" href="structjvm_1_1_resultado_desmontagem.html#ace533c93c1080bd5ba1a63562f817198">ResultadoDesmontagem</a> {</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno"><a class="line" href="structjvm_1_1_resultado_desmontagem.html#ae54746f1d2d451c4a9fb40487e810352">   74</a></span>    std::vector&lt;InstrucaoDecodificada&gt; <a class="code hl_variable" href="structjvm_1_1_resultado_desmontagem.html#ae54746f1d2d451c4a9fb40487e810352">instrucoes</a>; <span class="comment">/**&lt; Instruções decodificadas até o fim ou até o primeiro erro. */</span></div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno"><a class="line" href="structjvm_1_1_resultado_desmontagem.html#ab8555c450918bc450a3e20d90b745149">   75</a></span>    <a class="code hl_enumeration" href="namespacejvm.html#a138303acdea83259797f28f8df586164">StatusInstrucao</a> <a class="code hl_variable" href="structjvm_1_1_resultado_desmontagem.html#ab8555c450918bc450a3e20d90b745149">status</a>;            <span class="comment">/**&lt; INSTRUCAO_OK se o code[] foi decodificado até o fim. */</span></div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno"><a class="line" href="structjvm_1_1_resultado_desmontagem.html#aaf13373760408e0a643423e7fd12f940">   76</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_variable" href="structjvm_1_1_resultado_desmontagem.html#aaf13373760408e0a643423e7fd12f940">pcErro</a>;                         <span class="comment">/**&lt; pc da instrução que não pôde ser decodificada (se status != OK). */</span></div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><span class="comment"></span> </div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span><span class="comment">     * @brief Cria um resultado vazio e sem erro.</span></div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span><span class="comment">     * @details status = INSTRUCAO_OK e pcErro = 0.</span></div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    <a class="code hl_function" href="structjvm_1_1_resultado_desmontagem.html#ace533c93c1080bd5ba1a63562f817198">ResultadoDesmontagem</a>();</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>};</div>
+</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><span class="comment"></span> </div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span><span class="comment"> * @brief Decodifica a instrução que começa em pc.</span></div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span><span class="comment"> * @param[in] codigo início do code[] (pode ser nulo se tamanhoCodigo == 0).</span></div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span><span class="comment"> * @param[in] tamanhoCodigo code_length.</span></div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span><span class="comment"> * @param[in] pc posição do opcode.</span></div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span><span class="comment"> * @param[out] saida recebe a instrução decodificada (zerada antes).</span></div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span><span class="comment"> * @return INSTRUCAO_OK ou o motivo da falha.</span></div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span><span class="comment"> * @details Consulta o formato do opcode em infoOpcode() e lê os operandos</span></div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span><span class="comment"> * big-endian, sempre conferindo, antes de cada leitura, que os bytes cabem</span></div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span><span class="comment"> * em [pc, tamanhoCodigo). Casos especiais:</span></div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span><span class="comment"> *  - tableswitch/lookupswitch: 0 a 3 bytes de padding, de modo que o</span></div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span><span class="comment"> *    default comece num múltiplo de 4 contado a partir de code[0]; o tamanho</span></div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span><span class="comment"> *    da tabela é calculado em 64 bits e validado antes de alocar os pares;</span></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span><span class="comment"> *  - wide: 5 bytes de operando para iinc (u1 opcode, u2 índice, s2 constante)</span></div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span><span class="comment"> *    e 3 para os demais (u1 opcode, u2 índice);</span></div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span><span class="comment"> *  - invokeinterface (u2, count, 0) e invokedynamic (u2, 0, 0): 4 bytes;</span></div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span><span class="comment"> *  - breakpoint/impdep1/impdep2: decodificados como 1 byte (como o javap).</span></div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span><span class="comment"> * Nunca lê fora de [codigo, codigo + tamanhoCodigo).</span></div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span><a class="code hl_enumeration" href="namespacejvm.html#a138303acdea83259797f28f8df586164">StatusInstrucao</a> <a class="code hl_function" href="namespacejvm.html#a1390f55c204a5500eaf313040e0d3949">decodificarInstrucao</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>* codigo, std::size_t tamanhoCodigo, <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> pc,</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>                                     <a class="code hl_struct" href="structjvm_1_1_instrucao_decodificada.html">InstrucaoDecodificada</a>&amp; saida);</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span><span class="comment"></span> </div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span><span class="comment"> * @brief Desmonta um code[] inteiro.</span></div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span><span class="comment"> * @param[in] codigo bytes do atributo Code.</span></div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span><span class="comment"> * @return as instruções e, se houver, o pc do primeiro erro.</span></div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span><span class="comment"> * @details Começa em pc = 0 e repete decodificarInstrucao(), avançando o</span></div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span><span class="comment"> * tamanho de cada instrução, até o fim do code[]. No primeiro erro (opcode</span></div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span><span class="comment"> * inválido, instrução truncada...) para, porque não é possível saber onde a</span></div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span><span class="comment"> * próxima instrução começaria (continuar dessincronizaria a listagem).</span></div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span><a class="code hl_struct" href="structjvm_1_1_resultado_desmontagem.html">ResultadoDesmontagem</a> <a class="code hl_function" href="namespacejvm.html#a7c349053f6241aaf3b6c5dd9c6767b45">desmontarCodigo</a>(<span class="keyword">const</span> std::vector&lt;u1&gt;&amp; codigo);</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span><span class="comment"></span> </div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span><span class="comment"> * @brief Texto que descreve um StatusInstrucao.</span></div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span><span class="comment"> * @param[in] status status a descrever.</span></div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span><span class="comment"> * @return por exemplo &quot;opcode invalido&quot; ou &quot;instrucao truncada (passa do fim do code[])&quot;.</span></div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span><span class="comment"> * @details Usado na marcação de erro da listagem.</span></div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>std::string <a class="code hl_function" href="namespacejvm.html#adcc1efe2ec2a6fedf4770ef9f10bade2">descreverStatus</a>(<a class="code hl_enumeration" href="namespacejvm.html#a138303acdea83259797f28f8df586164">StatusInstrucao</a> status);</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span><span class="comment"></span> </div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span><span class="comment"> * @brief Formata uma instrução decodificada no estilo do jclasslib.</span></div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span><span class="comment"> * @param[in] ins instrução decodificada.</span></div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span><span class="comment"> * @param[in] cp constant pool, para resolver os operandos de índice.</span></div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span><span class="comment"> * @param[in] tamanhoCodigo code_length (para marcar destinos de desvio fora do code[]).</span></div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span><span class="comment"> * @return linhas de texto sem o pc: a primeira é a instrução (por exemplo</span></div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span><span class="comment"> *         &quot;invokevirtual #4 &lt;java/io/PrintStream.println : (I)V&gt;&quot;); switches</span></div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span><span class="comment"> *         têm uma linha a mais por caso e uma para o default.</span></div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span><span class="comment"> * @details Exemplos de saída: &quot;bipush -5&quot;, &quot;iload 4&quot;, &quot;iinc 2 by 1&quot;,</span></div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span><span class="comment"> * &quot;ifle 12 (+8)&quot;, &quot;goto 2 (-10)&quot;, &quot;newarray 10 (int)&quot;,</span></div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span><span class="comment"> * &quot;multianewarray #2 &lt;[[Ljava/lang/String;&gt; dim 2&quot;,</span></div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span><span class="comment"> * &quot;invokeinterface #7 &lt;Somar.somar : (II)I&gt; count 3&quot;, &quot;wide iinc 300 by 1000&quot;,</span></div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span><span class="comment"> * &quot;tableswitch 0 to 2&quot; seguido de &quot;0: 28 (+27)&quot; ... &quot;default: 34 (+33)&quot;.</span></div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span><span class="comment"> * Índices de pool com tag inesperada recebem o aviso de ConstantPool::referencia().</span></div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>std::vector&lt;std::string&gt; <a class="code hl_function" href="namespacejvm.html#acea32f5a14983f5ff4acc3192e6b9eeb">formatarInstrucao</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structjvm_1_1_instrucao_decodificada.html">InstrucaoDecodificada</a>&amp; ins, <span class="keyword">const</span> <a class="code hl_class" href="classjvm_1_1_constant_pool.html">ConstantPool</a>&amp; cp,</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>                                           std::size_t tamanhoCodigo);</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span><span class="comment"></span> </div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span><span class="comment"> * @brief Formata o destino de um desvio: absoluto e relativo.</span></div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span><span class="comment"> * @param[in] pc posição do opcode do desvio.</span></div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span><span class="comment"> * @param[in] offset offset relativo (com sinal).</span></div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span><span class="comment"> * @param[in] tamanhoCodigo code_length.</span></div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span><span class="comment"> * @return por exemplo &quot;12 (+8)&quot; ou &quot;2 (-10)&quot;; acrescenta &quot; [destino fora do code]&quot;</span></div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span><span class="comment"> *         se o alvo não estiver em [0, tamanhoCodigo).</span></div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span><span class="comment"> * @details O alvo é calculado em 64 bits (pc + offset), sem risco de overflow.</span></div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>std::string <a class="code hl_function" href="namespacejvm.html#a215c2bfcc5f44c1aacffcb78fb4ee299">formatarDestino</a>(<a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> pc, std::int32_t offset, std::size_t tamanhoCodigo);</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span> </div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>} <span class="comment">// namespace jvm</span></div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span> </div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span><span class="preprocessor">#endif </span><span class="comment">// JVM_DESMONTADOR_HPP</span></div>
+<div class="ttc" id="aclassjvm_1_1_constant_pool_html"><div class="ttname"><a href="classjvm_1_1_constant_pool.html">jvm::ConstantPool</a></div><div class="ttdoc">Constant pool de um arquivo .class, indexado de 1 a constant_pool_count - 1.</div><div class="ttdef"><b>Definição</b> <a href="constant__pool_8hpp_source.html#l00146">constant_pool.hpp:146</a></div></div>
+<div class="ttc" id="aconstant__pool_8hpp_html"><div class="ttname"><a href="constant__pool_8hpp.html">constant_pool.hpp</a></div><div class="ttdoc">Constant pool (JVMS 4.4): entradas, leitura e resolução tolerante de índices.</div></div>
+<div class="ttc" id="anamespacejvm_html"><div class="ttname"><a href="namespacejvm.html">jvm</a></div><div class="ttdoc">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador).</div><div class="ttdef"><b>Definição</b> <a href="area__metodos_8hpp_source.html#l00024">area_metodos.hpp:24</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a138303acdea83259797f28f8df586164"><div class="ttname"><a href="namespacejvm.html#a138303acdea83259797f28f8df586164">jvm::StatusInstrucao</a></div><div class="ttdeci">StatusInstrucao</div><div class="ttdoc">Resultado da decodificação de uma instrução.</div><div class="ttdef"><b>Definição</b> <a href="#l00025">desmontador.hpp:25</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a138303acdea83259797f28f8df586164a26b170d8ce4d60c2120eb6b23fe23a7d"><div class="ttname"><a href="namespacejvm.html#a138303acdea83259797f28f8df586164a26b170d8ce4d60c2120eb6b23fe23a7d">jvm::INSTRUCAO_WIDE_INVALIDO</a></div><div class="ttdeci">@ INSTRUCAO_WIDE_INVALIDO</div><div class="ttdef"><b>Definição</b> <a href="#l00030">desmontador.hpp:30</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a138303acdea83259797f28f8df586164aab162e77235d038ab6f205dd0b5b33ca"><div class="ttname"><a href="namespacejvm.html#a138303acdea83259797f28f8df586164aab162e77235d038ab6f205dd0b5b33ca">jvm::INSTRUCAO_SWITCH_INVALIDO</a></div><div class="ttdeci">@ INSTRUCAO_SWITCH_INVALIDO</div><div class="ttdef"><b>Definição</b> <a href="#l00029">desmontador.hpp:29</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a138303acdea83259797f28f8df586164ab0a95744bf3e3fcc4a9b1a3ecb5c35a1"><div class="ttname"><a href="namespacejvm.html#a138303acdea83259797f28f8df586164ab0a95744bf3e3fcc4a9b1a3ecb5c35a1">jvm::INSTRUCAO_TRUNCADA</a></div><div class="ttdeci">@ INSTRUCAO_TRUNCADA</div><div class="ttdef"><b>Definição</b> <a href="#l00028">desmontador.hpp:28</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a138303acdea83259797f28f8df586164aea45f499d0d6ed5fe0bc98705c52e714"><div class="ttname"><a href="namespacejvm.html#a138303acdea83259797f28f8df586164aea45f499d0d6ed5fe0bc98705c52e714">jvm::INSTRUCAO_OK</a></div><div class="ttdeci">@ INSTRUCAO_OK</div><div class="ttdef"><b>Definição</b> <a href="#l00026">desmontador.hpp:26</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a138303acdea83259797f28f8df586164aef0e0f0069cd2541095a597500eb378f"><div class="ttname"><a href="namespacejvm.html#a138303acdea83259797f28f8df586164aef0e0f0069cd2541095a597500eb378f">jvm::INSTRUCAO_OPCODE_INVALIDO</a></div><div class="ttdeci">@ INSTRUCAO_OPCODE_INVALIDO</div><div class="ttdef"><b>Definição</b> <a href="#l00027">desmontador.hpp:27</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a1390f55c204a5500eaf313040e0d3949"><div class="ttname"><a href="namespacejvm.html#a1390f55c204a5500eaf313040e0d3949">jvm::decodificarInstrucao</a></div><div class="ttdeci">StatusInstrucao decodificarInstrucao(const u1 *codigo, std::size_t tamanhoCodigo, u4 pc, InstrucaoDecodificada &amp;saida)</div><div class="ttdoc">Decodifica a instrução que começa em pc.</div><div class="ttdef"><b>Definição</b> <a href="desmontador_8cpp_source.html#l00140">desmontador.cpp:140</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a1584d41dce862d8ef66d7ecc1eceea75"><div class="ttname"><a href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">jvm::u1</a></div><div class="ttdeci">std::uint8_t u1</div><div class="ttdoc">Inteiro sem sinal de 1 byte (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00023">tipos.hpp:23</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a215c2bfcc5f44c1aacffcb78fb4ee299"><div class="ttname"><a href="namespacejvm.html#a215c2bfcc5f44c1aacffcb78fb4ee299">jvm::formatarDestino</a></div><div class="ttdeci">std::string formatarDestino(u4 pc, std::int32_t offset, std::size_t tamanhoCodigo)</div><div class="ttdoc">Formata o destino de um desvio: absoluto e relativo.</div><div class="ttdef"><b>Definição</b> <a href="desmontador_8cpp_source.html#l00256">desmontador.cpp:256</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4a38dbdc62adc5a8e838259831897d09"><div class="ttname"><a href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">jvm::u2</a></div><div class="ttdeci">std::uint16_t u2</div><div class="ttdoc">Inteiro sem sinal de 2 bytes, lido em big-endian (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00025">tipos.hpp:25</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4b592dc1f70c0c57f983dfeb6f3160f5"><div class="ttname"><a href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">jvm::u4</a></div><div class="ttdeci">std::uint32_t u4</div><div class="ttdoc">Inteiro sem sinal de 4 bytes, lido em big-endian (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00027">tipos.hpp:27</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a7c349053f6241aaf3b6c5dd9c6767b45"><div class="ttname"><a href="namespacejvm.html#a7c349053f6241aaf3b6c5dd9c6767b45">jvm::desmontarCodigo</a></div><div class="ttdeci">ResultadoDesmontagem desmontarCodigo(const std::vector&lt; u1 &gt; &amp;codigo)</div><div class="ttdoc">Desmonta um code[] inteiro.</div><div class="ttdef"><b>Definição</b> <a href="desmontador_8cpp_source.html#l00227">desmontador.cpp:227</a></div></div>
+<div class="ttc" id="anamespacejvm_html_acea32f5a14983f5ff4acc3192e6b9eeb"><div class="ttname"><a href="namespacejvm.html#acea32f5a14983f5ff4acc3192e6b9eeb">jvm::formatarInstrucao</a></div><div class="ttdeci">std::vector&lt; std::string &gt; formatarInstrucao(const InstrucaoDecodificada &amp;ins, const ConstantPool &amp;cp, std::size_t tamanhoCodigo)</div><div class="ttdoc">Formata uma instrução decodificada no estilo do jclasslib.</div><div class="ttdef"><b>Definição</b> <a href="desmontador_8cpp_source.html#l00265">desmontador.cpp:265</a></div></div>
+<div class="ttc" id="anamespacejvm_html_adcc1efe2ec2a6fedf4770ef9f10bade2"><div class="ttname"><a href="namespacejvm.html#adcc1efe2ec2a6fedf4770ef9f10bade2">jvm::descreverStatus</a></div><div class="ttdeci">std::string descreverStatus(StatusInstrucao status)</div><div class="ttdoc">Texto que descreve um StatusInstrucao.</div><div class="ttdef"><b>Definição</b> <a href="desmontador_8cpp_source.html#l00245">desmontador.cpp:245</a></div></div>
+<div class="ttc" id="astructjvm_1_1_instrucao_decodificada_html"><div class="ttname"><a href="structjvm_1_1_instrucao_decodificada.html">jvm::InstrucaoDecodificada</a></div><div class="ttdoc">Uma instrução decodificada.</div><div class="ttdef"><b>Definição</b> <a href="#l00048">desmontador.hpp:48</a></div></div>
+<div class="ttc" id="astructjvm_1_1_instrucao_decodificada_html_a08c45930d02835fe8397931468e4968e"><div class="ttname"><a href="structjvm_1_1_instrucao_decodificada.html#a08c45930d02835fe8397931468e4968e">jvm::InstrucaoDecodificada::indiceLocal</a></div><div class="ttdeci">u2 indiceLocal</div><div class="ttdef"><b>Definição</b> <a href="#l00054">desmontador.hpp:54</a></div></div>
+<div class="ttc" id="astructjvm_1_1_instrucao_decodificada_html_a1151d939248047ec3d917036fbbf6fbf"><div class="ttname"><a href="structjvm_1_1_instrucao_decodificada.html#a1151d939248047ec3d917036fbbf6fbf">jvm::InstrucaoDecodificada::pares</a></div><div class="ttdeci">std::vector&lt; ParSwitch &gt; pares</div><div class="ttdef"><b>Definição</b> <a href="#l00060">desmontador.hpp:60</a></div></div>
+<div class="ttc" id="astructjvm_1_1_instrucao_decodificada_html_a123e23a863c9ac2ab69d71b12968522f"><div class="ttname"><a href="structjvm_1_1_instrucao_decodificada.html#a123e23a863c9ac2ab69d71b12968522f">jvm::InstrucaoDecodificada::opcodeModificado</a></div><div class="ttdeci">u1 opcodeModificado</div><div class="ttdef"><b>Definição</b> <a href="#l00052">desmontador.hpp:52</a></div></div>
+<div class="ttc" id="astructjvm_1_1_instrucao_decodificada_html_a12b3f362b7e9b1490215e912c3c3c4fe"><div class="ttname"><a href="structjvm_1_1_instrucao_decodificada.html#a12b3f362b7e9b1490215e912c3c3c4fe">jvm::InstrucaoDecodificada::high</a></div><div class="ttdeci">std::int32_t high</div><div class="ttdef"><b>Definição</b> <a href="#l00059">desmontador.hpp:59</a></div></div>
+<div class="ttc" id="astructjvm_1_1_instrucao_decodificada_html_a1683701495cb178a4623b288f859de70"><div class="ttname"><a href="structjvm_1_1_instrucao_decodificada.html#a1683701495cb178a4623b288f859de70">jvm::InstrucaoDecodificada::pc</a></div><div class="ttdeci">u4 pc</div><div class="ttdef"><b>Definição</b> <a href="#l00049">desmontador.hpp:49</a></div></div>
+<div class="ttc" id="astructjvm_1_1_instrucao_decodificada_html_a424e811e2b604fb169f69f3890d6455d"><div class="ttname"><a href="structjvm_1_1_instrucao_decodificada.html#a424e811e2b604fb169f69f3890d6455d">jvm::InstrucaoDecodificada::low</a></div><div class="ttdeci">std::int32_t low</div><div class="ttdef"><b>Definição</b> <a href="#l00058">desmontador.hpp:58</a></div></div>
+<div class="ttc" id="astructjvm_1_1_instrucao_decodificada_html_a54a994089a135ec20ae742f8c8351bc1"><div class="ttname"><a href="structjvm_1_1_instrucao_decodificada.html#a54a994089a135ec20ae742f8c8351bc1">jvm::InstrucaoDecodificada::opcode</a></div><div class="ttdeci">u1 opcode</div><div class="ttdef"><b>Definição</b> <a href="#l00050">desmontador.hpp:50</a></div></div>
+<div class="ttc" id="astructjvm_1_1_instrucao_decodificada_html_a7380dadccde03ec4e3bdd88c8679049c"><div class="ttname"><a href="structjvm_1_1_instrucao_decodificada.html#a7380dadccde03ec4e3bdd88c8679049c">jvm::InstrucaoDecodificada::offsetDesvio</a></div><div class="ttdeci">std::int32_t offsetDesvio</div><div class="ttdef"><b>Definição</b> <a href="#l00057">desmontador.hpp:57</a></div></div>
+<div class="ttc" id="astructjvm_1_1_instrucao_decodificada_html_a92439fb72b02efd4886f8fe4bf0de2eb"><div class="ttname"><a href="structjvm_1_1_instrucao_decodificada.html#a92439fb72b02efd4886f8fe4bf0de2eb">jvm::InstrucaoDecodificada::InstrucaoDecodificada</a></div><div class="ttdeci">InstrucaoDecodificada()</div><div class="ttdoc">Cria uma instrução zerada.</div><div class="ttdef"><b>Definição</b> <a href="desmontador_8cpp_source.html#l00012">desmontador.cpp:12</a></div></div>
+<div class="ttc" id="astructjvm_1_1_instrucao_decodificada_html_abcc9ce08804bdf492b66930de284457c"><div class="ttname"><a href="structjvm_1_1_instrucao_decodificada.html#abcc9ce08804bdf492b66930de284457c">jvm::InstrucaoDecodificada::bytesFixos</a></div><div class="ttdeci">u1 bytesFixos[2]</div><div class="ttdef"><b>Definição</b> <a href="#l00061">desmontador.hpp:61</a></div></div>
+<div class="ttc" id="astructjvm_1_1_instrucao_decodificada_html_abf6f2eb1f0fc4823761bb150f7f65b94"><div class="ttname"><a href="structjvm_1_1_instrucao_decodificada.html#abf6f2eb1f0fc4823761bb150f7f65b94">jvm::InstrucaoDecodificada::tamanho</a></div><div class="ttdeci">u4 tamanho</div><div class="ttdef"><b>Definição</b> <a href="#l00051">desmontador.hpp:51</a></div></div>
+<div class="ttc" id="astructjvm_1_1_instrucao_decodificada_html_ac64e038bcb0c29ec0f6fc6b0858edf7c"><div class="ttname"><a href="structjvm_1_1_instrucao_decodificada.html#ac64e038bcb0c29ec0f6fc6b0858edf7c">jvm::InstrucaoDecodificada::indiceCp</a></div><div class="ttdeci">u2 indiceCp</div><div class="ttdef"><b>Definição</b> <a href="#l00053">desmontador.hpp:53</a></div></div>
+<div class="ttc" id="astructjvm_1_1_instrucao_decodificada_html_adbfa3a77fc96537c5dc1e3cef4e133f2"><div class="ttname"><a href="structjvm_1_1_instrucao_decodificada.html#adbfa3a77fc96537c5dc1e3cef4e133f2">jvm::InstrucaoDecodificada::valor</a></div><div class="ttdeci">std::int32_t valor</div><div class="ttdef"><b>Definição</b> <a href="#l00055">desmontador.hpp:55</a></div></div>
+<div class="ttc" id="astructjvm_1_1_par_switch_html"><div class="ttname"><a href="structjvm_1_1_par_switch.html">jvm::ParSwitch</a></div><div class="ttdoc">Um par (chave, offset) de tableswitch ou lookupswitch.</div><div class="ttdef"><b>Definição</b> <a href="#l00036">desmontador.hpp:36</a></div></div>
+<div class="ttc" id="astructjvm_1_1_par_switch_html_abbc352ca63245a2e1f752e68a3527cb0"><div class="ttname"><a href="structjvm_1_1_par_switch.html#abbc352ca63245a2e1f752e68a3527cb0">jvm::ParSwitch::chave</a></div><div class="ttdeci">std::int32_t chave</div><div class="ttdef"><b>Definição</b> <a href="#l00037">desmontador.hpp:37</a></div></div>
+<div class="ttc" id="astructjvm_1_1_par_switch_html_ad92364ee40510752655c91bcd23a9f64"><div class="ttname"><a href="structjvm_1_1_par_switch.html#ad92364ee40510752655c91bcd23a9f64">jvm::ParSwitch::offset</a></div><div class="ttdeci">std::int32_t offset</div><div class="ttdef"><b>Definição</b> <a href="#l00038">desmontador.hpp:38</a></div></div>
+<div class="ttc" id="astructjvm_1_1_resultado_desmontagem_html"><div class="ttname"><a href="structjvm_1_1_resultado_desmontagem.html">jvm::ResultadoDesmontagem</a></div><div class="ttdoc">Resultado da desmontagem de um code[] inteiro.</div><div class="ttdef"><b>Definição</b> <a href="#l00073">desmontador.hpp:73</a></div></div>
+<div class="ttc" id="astructjvm_1_1_resultado_desmontagem_html_aaf13373760408e0a643423e7fd12f940"><div class="ttname"><a href="structjvm_1_1_resultado_desmontagem.html#aaf13373760408e0a643423e7fd12f940">jvm::ResultadoDesmontagem::pcErro</a></div><div class="ttdeci">u4 pcErro</div><div class="ttdef"><b>Definição</b> <a href="#l00076">desmontador.hpp:76</a></div></div>
+<div class="ttc" id="astructjvm_1_1_resultado_desmontagem_html_ab8555c450918bc450a3e20d90b745149"><div class="ttname"><a href="structjvm_1_1_resultado_desmontagem.html#ab8555c450918bc450a3e20d90b745149">jvm::ResultadoDesmontagem::status</a></div><div class="ttdeci">StatusInstrucao status</div><div class="ttdef"><b>Definição</b> <a href="#l00075">desmontador.hpp:75</a></div></div>
+<div class="ttc" id="astructjvm_1_1_resultado_desmontagem_html_ace533c93c1080bd5ba1a63562f817198"><div class="ttname"><a href="structjvm_1_1_resultado_desmontagem.html#ace533c93c1080bd5ba1a63562f817198">jvm::ResultadoDesmontagem::ResultadoDesmontagem</a></div><div class="ttdeci">ResultadoDesmontagem()</div><div class="ttdoc">Cria um resultado vazio e sem erro.</div><div class="ttdef"><b>Definição</b> <a href="desmontador_8cpp_source.html#l00027">desmontador.cpp:27</a></div></div>
+<div class="ttc" id="astructjvm_1_1_resultado_desmontagem_html_ae54746f1d2d451c4a9fb40487e810352"><div class="ttname"><a href="structjvm_1_1_resultado_desmontagem.html#ae54746f1d2d451c4a9fb40487e810352">jvm::ResultadoDesmontagem::instrucoes</a></div><div class="ttdeci">std::vector&lt; InstrucaoDecodificada &gt; instrucoes</div><div class="ttdef"><b>Definição</b> <a href="#l00074">desmontador.hpp:74</a></div></div>
+<div class="ttc" id="atipos_8hpp_html"><div class="ttname"><a href="tipos_8hpp.html">tipos.hpp</a></div><div class="ttdoc">Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="desmontador_8hpp.html">desmontador.hpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

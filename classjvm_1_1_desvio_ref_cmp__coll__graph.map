@@ -1,0 +1,5 @@
+<map id="jvm::DesvioRefCmp" name="jvm::DesvioRefCmp">
+<area shape="rect" id="Node000001" title="Base dos desvios que comparam duas referências (if_acmpeq, if_acmpne)." alt="" coords="5,80,146,107"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="23,5,128,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="77,46,78,80,73,79,74,50"/>
+</map>

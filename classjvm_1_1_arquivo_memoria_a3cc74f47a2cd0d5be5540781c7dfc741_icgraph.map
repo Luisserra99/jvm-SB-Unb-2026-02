@@ -1,0 +1,20 @@
+<map id="jvm::ArquivoMemoria::fechar" name="jvm::ArquivoMemoria::fechar">
+<area shape="rect" id="Node000001" title="Grava o cache, fecha e opcionalmente apaga o arquivo." alt="" coords="833,93,977,136"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_arquivo_memoria.html#ac32f6013e2c7296ac5bcdfb92fecf921" title="Cria o arquivo e prepara a região." alt="" coords="640,5,785,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="840,86,760,51,761,46,845,86"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_interpretador.html#a4eae5b699b64eef4b57ec57fe014ede1" title="Executa o método main de uma classe." alt="" coords="298,35,421,77"/>
+<area shape="poly" id="edge8_Node000001_Node000004" title=" " alt="" coords="815,107,422,65,422,60,820,104"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_arquivo_memoria.html#ae05bd55773fb5be1c93dc9a9f29c1f1d" title="Fecha o arquivo, se aberto (sem apagar)." alt="" coords="640,123,785,165"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="820,128,785,136,784,130,815,128"/>
+<area shape="rect" id="Node000008" href="$classjvm_1_1_interpretador.html#ab83ed65aaf958b5e6ae313fed6d17a9f" title="Fecha (e apaga, salvo –manter&#45;arquivos) os arquivos de memória." alt="" coords="651,189,774,232"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="852,143,786,180,762,191,761,186,784,175,847,144"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_interpretador.html#ab70b621ed1ff1b2c4d28490b895fee15" title="Cria os nomes dos arquivos de memória e abre as regiões." alt="" coords="469,5,592,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="622,27,593,29,592,24,627,26"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="451,41,422,48,421,43,456,39"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#ab7d7f5bad824d9f23b41c987aef2520e" title="Executa o interpretador." alt="" coords="105,43,250,69"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="280,57,251,59,249,53,285,55"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="200,28,193,24,178,21,163,23,155,28,153,34,157,42,152,42,148,34,151,24,161,18,178,16,195,19,206,27"/>
+<area shape="rect" id="Node000006" href="$main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title="Função principal." alt="" coords="8,43,57,69"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="87,58,59,58,57,54,91,54"/>
+<area shape="poly" id="edge7_Node000006_Node000006" title=" " alt="" coords="56,28,48,24,33,21,18,23,10,28,8,34,12,42,7,43,3,34,6,24,16,18,33,16,50,19,61,26"/>
+</map>

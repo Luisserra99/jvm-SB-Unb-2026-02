@@ -1,0 +1,5 @@
+<map id="jvm::JsrW" name="jvm::JsrW">
+<area shape="rect" id="Node000001" title="jsr_w (0xC9): como jsr, com offset de 32 bits." alt="" coords="17,80,98,107"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="5,5,110,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="59,46,60,80,55,79,56,50"/>
+</map>

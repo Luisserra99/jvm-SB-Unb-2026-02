@@ -1,0 +1,13 @@
+<map id="jvm::Ifgt::Ifgt" name="jvm::Ifgt::Ifgt">
+<area shape="rect" id="Node000001" title="Cria a instrução." alt="" coords="5,31,102,57"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_desvio_int_zero.html#a19fa21d757244aedf057e7a48953842c" title="Cria a instrução." alt="" coords="150,23,282,65"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="102,41,136,43,131,45,103,47"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1" title="Cria a instrução." alt="" coords="330,31,496,57"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="282,41,317,44,312,44,283,47"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="544,5,724,32"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="282,24,330,16,432,10,532,13,526,13,432,15,330,21,283,29"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="557,68,711,95"/>
+<area shape="poly" id="edge6_Node000002_Node000005" title=" " alt="" coords="283,58,330,67,440,76,544,82,539,82,439,82,330,72,282,63"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="497,32,531,30,526,31,497,37"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="496,55,544,66,539,66,496,61"/>
+</map>

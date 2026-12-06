@@ -1,0 +1,45 @@
+<map id="jvm::InstrucaoGuardaLocalFixa" name="jvm::InstrucaoGuardaLocalFixa">
+<area shape="rect" id="Node000001" title="Base dos stores com índice fixo no opcode (xstore_0 a xstore_3)." alt="" coords="158,487,360,513"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_astore0.html" title="astore_0 (0x4B): desempilha um valor do tipo referência e grava na local 0." alt="" coords="408,5,504,32"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="260,471,270,390,294,278,313,216,337,155,368,96,406,42,423,30,420,35,410,46,373,99,342,157,318,218,299,279,275,391,265,472"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_astore1.html" title="astore_1 (0x4C): desempilha um valor do tipo referência e grava na local 1." alt="" coords="408,56,504,83"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="261,471,274,398,299,299,318,245,342,191,371,140,406,93,423,81,420,85,410,96,376,143,347,194,323,247,304,301,279,399,266,472"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_astore2.html" title="astore_2 (0x4D): desempilha um valor do tipo referência e grava na local 2." alt="" coords="408,107,504,133"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="263,470,278,406,305,320,347,228,374,184,406,143,424,132,420,136,410,147,379,187,352,230,310,322,283,407,268,472"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_astore3.html" title="astore_3 (0x4E): desempilha um valor do tipo referência e grava na local 3." alt="" coords="408,157,504,184"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="265,471,283,415,312,342,353,265,378,228,406,194,424,182,421,187,410,198,382,231,357,267,317,344,288,416,270,472"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_dstore0.html" title="dstore_0 (0x47): desempilha um valor do tipo double e grava na local 0." alt="" coords="408,208,504,235"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="268,471,288,424,318,364,358,302,406,245,425,233,422,237,410,249,362,305,323,367,293,426,273,473"/>
+<area shape="rect" id="Node000008" href="$classjvm_1_1_dstore1.html" title="dstore_1 (0x48): desempilha um valor do tipo double e grava na local 1." alt="" coords="408,259,504,285"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="272,472,325,388,363,339,406,295,426,284,423,288,410,299,367,343,330,391,277,474"/>
+<area shape="rect" id="Node000009" href="$classjvm_1_1_dstore2.html" title="dstore_2 (0x49): desempilha um valor do tipo double e grava na local 2." alt="" coords="408,309,504,336"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="279,473,333,412,369,377,406,346,428,335,424,339,410,350,372,381,337,415,283,476"/>
+<area shape="rect" id="Node000010" href="$classjvm_1_1_dstore3.html" title="dstore_3 (0x4A): desempilha um valor do tipo double e grava na local 3." alt="" coords="408,360,504,387"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="289,475,407,396,430,385,426,389,409,401,293,479"/>
+<area shape="rect" id="Node000011" href="$classjvm_1_1_fstore0.html" title="fstore_0 (0x43): desempilha um valor do tipo float e grava na local 0." alt="" coords="409,411,503,437"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="308,478,421,436,417,440,311,483"/>
+<area shape="rect" id="Node000012" href="$classjvm_1_1_fstore1.html" title="fstore_1 (0x44): desempilha um valor do tipo float e grava na local 1." alt="" coords="409,461,503,488"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="374,483,411,479,407,482,377,487"/>
+<area shape="rect" id="Node000013" href="$classjvm_1_1_fstore2.html" title="fstore_2 (0x45): desempilha um valor do tipo float e grava na local 2." alt="" coords="409,512,503,539"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="374,512,411,518,406,520,376,517"/>
+<area shape="rect" id="Node000014" href="$classjvm_1_1_fstore3.html" title="fstore_3 (0x46): desempilha um valor do tipo float e grava na local 3." alt="" coords="409,563,503,589"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="309,517,422,561,417,563,310,522"/>
+<area shape="rect" id="Node000015" href="$classjvm_1_1_istore0.html" title="istore_0 (0x3B): desempilha um valor do tipo int e grava na local 0." alt="" coords="411,613,501,640"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="291,520,409,599,430,612,425,613,407,604,291,525"/>
+<area shape="rect" id="Node000016" href="$classjvm_1_1_istore1.html" title="istore_1 (0x3C): desempilha um valor do tipo int e grava na local 1." alt="" coords="411,664,501,691"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="281,523,337,585,372,619,410,650,428,663,423,664,406,654,369,623,333,588,281,528"/>
+<area shape="rect" id="Node000017" href="$classjvm_1_1_istore2.html" title="istore_2 (0x3D): desempilha um valor do tipo int e grava na local 2." alt="" coords="411,715,501,741"/>
+<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="275,524,330,609,367,657,410,701,427,714,422,714,406,705,363,661,325,612,274,530"/>
+<area shape="rect" id="Node000018" href="$classjvm_1_1_istore3.html" title="istore_3 (0x3E): desempilha um valor do tipo int e grava na local 3." alt="" coords="411,765,501,792"/>
+<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="271,525,293,574,323,633,362,695,410,751,426,765,421,765,406,755,358,698,318,636,288,576,270,531"/>
+<area shape="rect" id="Node000019" href="$classjvm_1_1_lstore0.html" title="lstore_0 (0x3F): desempilha um valor do tipo long e grava na local 0." alt="" coords="410,816,503,843"/>
+<area shape="poly" id="edge18_Node000001_Node000019" title=" " alt="" coords="268,526,288,584,317,656,357,733,382,769,410,802,425,816,420,815,406,806,378,772,353,735,312,658,283,585,267,531"/>
+<area shape="rect" id="Node000020" href="$classjvm_1_1_lstore1.html" title="lstore_1 (0x40): desempilha um valor do tipo long e grava na local 1." alt="" coords="410,867,503,893"/>
+<area shape="poly" id="edge19_Node000001_Node000020" title=" " alt="" coords="266,526,283,593,310,678,352,770,379,813,410,853,425,866,419,866,406,857,374,816,347,772,305,680,278,594,265,531"/>
+<area shape="rect" id="Node000021" href="$classjvm_1_1_lstore2.html" title="lstore_2 (0x41): desempilha um valor do tipo long e grava na local 2." alt="" coords="410,917,503,944"/>
+<area shape="poly" id="edge20_Node000001_Node000021" title=" " alt="" coords="264,526,279,601,304,699,323,753,347,806,376,857,410,904,424,917,419,916,406,907,371,860,342,809,318,755,299,701,274,602,263,531"/>
+<area shape="rect" id="Node000022" href="$classjvm_1_1_lstore3.html" title="lstore_3 (0x42): desempilha um valor do tipo long e grava na local 3." alt="" coords="410,968,503,995"/>
+<area shape="poly" id="edge21_Node000001_Node000022" title=" " alt="" coords="263,526,275,609,299,721,318,782,342,843,373,901,410,954,424,968,419,967,406,958,368,904,337,845,313,784,294,722,270,610,261,531"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="5,487,110,513"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,498,159,498,155,502,127,502"/>
+</map>

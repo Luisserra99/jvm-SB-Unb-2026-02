@@ -1,0 +1,5 @@
+<map id="jvm::FrameStack::iniciar" name="jvm::FrameStack::iniciar">
+<area shape="rect" id="Node000001" title="Associa a pilha a uma região de memória." alt="" coords="5,5,169,32"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_frame.html#a0d0d65260378532de13ce8715ddbfcf4" title="Cria um frame vazio (não associado a nenhum bloco)." alt="" coords="217,5,349,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="169,16,204,19,198,19,169,21"/>
+</map>

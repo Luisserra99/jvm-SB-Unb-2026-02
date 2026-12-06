@@ -1,0 +1,7 @@
+<map id="jvm::releIgual" name="jvm::releIgual">
+<area shape="rect" id="Node000001" title="Verifica se mantissa * 10^expoente10, relido, reproduz o valor original." alt="" coords="5,29,105,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="31,29,27,21,30,11,39,5,55,3,72,5,82,14,77,14,70,10,55,8,41,10,34,14,32,20,36,29"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0" title="Formata um inteiro sem sinal em decimal." alt="" coords="153,29,232,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="105,40,140,42,135,43,105,45"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="168,28,164,21,167,11,177,5,192,3,209,5,219,15,214,14,207,10,192,8,178,10,171,14,169,20,173,30"/>
+</map>

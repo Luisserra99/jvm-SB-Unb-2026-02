@@ -1,0 +1,183 @@
+<map id="include/tipos.hpp" name="include/tipos.hpp">
+<area shape="rect" id="Node000001" title="Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto." alt="" coords="2575,5,2694,32"/>
+<area shape="rect" id="Node000002" href="$area__metodos_8hpp.html" title="Área de métodos: classes carregadas, hierarquia, busca de métodos e de campos." alt="" coords="654,379,828,405"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="2557,21,2164,29,1608,40,1101,58,929,69,875,76,847,82,818,98,797,115,784,136,780,167,780,244,776,283,768,322,748,380,744,377,763,320,771,283,774,244,774,166,779,135,793,111,815,94,845,78,874,70,928,64,1100,52,1608,34,2163,23,2562,20"/>
+<area shape="rect" id="Node000004" href="$instr__objetos_8hpp.html" title="Instruções de objetos e métodos: returns, get/put field/static, invokes e new." alt="" coords="1829,528,1994,555"/>
+<area shape="poly" id="edge50_Node000001_Node000004" title=" " alt="" coords="2594,38,2557,62,2522,91,2495,126,2488,145,2485,167,2485,244,2486,317,2480,377,2473,404,2459,430,2440,456,2412,482,2362,491,2252,505,1995,534,1994,529,2252,500,2361,486,2409,478,2436,452,2455,427,2468,402,2475,376,2480,317,2480,244,2480,166,2483,144,2491,123,2518,87,2554,58,2589,40"/>
+<area shape="rect" id="Node000006" href="$nativos_8hpp.html" title="Biblioteca Java simulada: String, StringBuilder/StringBuffer, PrintStream (print e println),..." alt="" coords="1632,528,1765,555"/>
+<area shape="poly" id="edge96_Node000001_Node000006" title=" " alt="" coords="2568,36,2519,58,2473,85,2454,102,2440,121,2430,142,2426,167,2426,244,2432,315,2438,374,2437,402,2429,428,2415,455,2391,482,2377,490,2354,497,2289,508,2110,521,1817,531,1766,536,1765,530,1817,525,2109,516,2289,502,2353,492,2375,485,2387,478,2410,452,2425,426,2431,401,2433,375,2426,316,2421,244,2421,166,2425,141,2435,118,2450,98,2470,81,2516,53,2563,38"/>
+<area shape="rect" id="Node000016" href="$atributos_8hpp.html" title="Atributos do .class (JVMS 4.7): estruturas tipadas e leitura." alt="" coords="2621,229,2762,256"/>
+<area shape="poly" id="edge18_Node000001_Node000016" title=" " alt="" coords="2643,45,2691,230,2686,228,2640,50"/>
+<area shape="rect" id="Node000017" href="$class__file_8hpp.html" title="Modelo em memória de um arquivo .class (JVMS 4.1) e funções de carga." alt="" coords="2520,304,2666,331"/>
+<area shape="poly" id="edge29_Node000001_Node000017" title=" " alt="" coords="2619,44,2591,96,2577,125,2568,155,2560,205,2568,255,2576,281,2588,305,2583,302,2572,283,2562,257,2555,205,2562,154,2572,123,2586,93,2614,47"/>
+<area shape="rect" id="Node000023" href="$constant__pool_8hpp.html" title="Constant pool (JVMS 4.4): entradas, leitura e resolução tolerante de índices." alt="" coords="2882,155,3054,181"/>
+<area shape="poly" id="edge30_Node000001_Node000023" title=" " alt="" coords="2710,33,2775,52,2842,78,2906,116,2955,155,2950,153,2903,120,2840,82,2774,57,2709,38"/>
+<area shape="rect" id="Node000024" href="$desmontador_8hpp.html" title="Decodificação do bytecode (code[]) em instruções e formatação dos mnemônicos." alt="" coords="3182,229,3348,256"/>
+<area shape="poly" id="edge40_Node000001_Node000024" title=" " alt="" coords="2710,21,2775,27,2851,37,2931,54,3009,78,3084,113,3154,155,3253,229,3247,228,3151,159,3081,117,3007,82,2930,59,2850,42,2775,32,2710,26"/>
+<area shape="rect" id="Node000028" href="$formatacao_8hpp.html" title="Funções auxiliares de formatação: flags de acesso, versões, hexadecimal, escape de strings e tradução..." alt="" coords="3380,229,3536,256"/>
+<area shape="poly" id="edge41_Node000001_Node000028" title=" " alt="" coords="2710,23,2871,41,2964,56,3056,77,3169,113,3278,155,3436,229,3431,228,3276,160,3167,118,3055,83,2963,62,2870,46,2710,28"/>
+<area shape="rect" id="Node000030" href="$instr__arrays_8hpp.html" title="Instruções de arrays: xaload, xastore, newarray, anewarray, arraylength e multianewarray." alt="" coords="773,453,933,480"/>
+<area shape="poly" id="edge48_Node000001_Node000030" title=" " alt="" coords="2557,23,2152,40,1586,69,1312,88,1083,112,993,125,925,139,882,153,871,160,868,167,868,319,864,395,857,454,853,451,858,395,862,319,862,166,867,157,879,149,923,134,992,120,1082,106,1312,83,1585,63,2152,34,2562,22"/>
+<area shape="rect" id="Node000031" href="$instr__tipos_8hpp.html" title=" " alt="" coords="5,453,157,480"/>
+<area shape="poly" id="edge51_Node000001_Node000031" title=" " alt="" coords="2557,21,2001,29,1602,37,1180,50,777,68,437,94,303,109,202,127,137,147,121,157,116,167,116,319,113,358,105,396,88,454,83,452,100,395,107,357,110,319,110,166,117,153,135,142,200,122,303,104,436,88,777,63,1180,45,1602,32,2001,24,2562,20"/>
+<area shape="rect" id="Node000033" href="$instrucao_8hpp.html" title="Classe base das instruções e tabela de despacho por opcode." alt="" coords="1602,379,1746,405"/>
+<area shape="poly" id="edge56_Node000001_Node000033" title=" " alt="" coords="2557,34,2468,58,2372,87,2330,105,2296,125,2274,145,2268,156,2266,167,2266,244,2262,264,2250,282,2231,298,2206,312,2142,336,2065,355,1980,369,1894,379,1747,390,1746,385,1894,374,1979,364,2064,350,2141,331,2204,307,2228,294,2246,278,2257,262,2261,244,2261,166,2263,154,2270,142,2293,120,2328,100,2370,82,2467,53,2562,33"/>
+<area shape="rect" id="Node000041" href="$instr__locais_8cpp.html" title="Implementação das instruções de variáveis locais (loads, stores, iinc e wide) e de registrarLocais()." alt="" coords="4370,528,4504,555"/>
+<area shape="poly" id="edge123_Node000001_Node000041" title=" " alt="" coords="2709,19,3145,32,3758,60,4055,79,4305,103,4403,117,4477,131,4525,147,4539,156,4544,166,4544,244,4541,288,4532,332,4504,415,4472,484,4446,530,4443,525,4468,482,4500,413,4527,331,4535,288,4538,244,4538,167,4535,160,4523,152,4476,137,4402,122,4304,108,4054,85,3758,65,3145,38,2710,24"/>
+<area shape="rect" id="Node000042" href="$leitor__bytes_8hpp.html" title="Leitor big&#45;endian com checagem de limites sobre um buffer em memória." alt="" coords="2671,80,2830,107"/>
+<area shape="poly" id="edge73_Node000001_Node000042" title=" " alt="" coords="2668,38,2733,80,2727,79,2667,43"/>
+<area shape="rect" id="Node000044" href="$memoria__arquivo_8hpp.html" title="Memória da JVM guardada em arquivo binário do sistema operacional." alt="" coords="1063,229,1254,256"/>
+<area shape="poly" id="edge78_Node000001_Node000044" title=" " alt="" coords="2556,28,2366,53,2133,83,1613,164,1228,231,1227,226,1612,159,2133,77,2365,47,2562,27"/>
+<area shape="rect" id="Node000050" href="$numeros__java_8hpp.html" title="Conversão de bits e formatação de números no estilo do Java." alt="" coords="4130,229,4302,256"/>
+<area shape="poly" id="edge97_Node000001_Node000050" title=" " alt="" coords="2709,24,2931,46,3204,77,3477,116,3746,158,4147,229,4142,229,3745,164,3477,122,3203,83,2931,51,2709,29"/>
+<area shape="rect" id="Node000052" href="$opcodes_8hpp.html" title="Tabela única dos 256 opcodes da JVM: mnemônico e formato dos operandos." alt="" coords="3018,229,3158,256"/>
+<area shape="poly" id="edge104_Node000001_Node000052" title=" " alt="" coords="2709,18,2794,27,2892,48,2941,65,2988,88,3031,117,3068,153,3080,172,3087,192,3090,231,3086,228,3081,194,3075,174,3064,156,3027,121,2985,93,2939,70,2890,53,2793,32,2710,23"/>
+<area shape="rect" id="Node000053" href="$utf8__modificado_8hpp.html" title="Decodificação do &quot;UTF&#45;8 modificado&quot; da JVM (JVMS 4.4.7)." alt="" coords="3736,229,3919,256"/>
+<area shape="poly" id="edge109_Node000001_Node000053" title=" " alt="" coords="2710,24,2895,45,3115,77,3309,115,3499,157,3782,229,3777,229,3498,162,3308,120,3114,83,2894,50,2710,30"/>
+<area shape="rect" id="Node000055" href="$value_8hpp.html" title="Valor tipado da JVM (int, long, float, double, referência, returnAddress)." alt="" coords="1648,229,1770,256"/>
+<area shape="poly" id="edge113_Node000001_Node000055" title=" " alt="" coords="2556,29,2413,51,2246,83,2098,120,1955,162,1745,231,1744,226,1954,157,2097,115,2244,77,2413,46,2562,28"/>
+<area shape="rect" id="Node000057" href="$tipos_8cpp.html" title="Implementação das exceções declaradas em tipos.hpp." alt="" coords="4578,80,4674,107"/>
+<area shape="poly" id="edge124_Node000001_Node000057" title=" " alt="" coords="2709,18,3613,35,4159,52,4387,64,4560,77,4580,82,4575,82,4559,83,4387,69,4159,58,3612,40,2710,24"/>
+<area shape="rect" id="Node000003" href="$interpretador_8hpp.html" title="Interpretador: laço de execução, exceções Java e serviços usados pelas instruções." alt="" coords="1058,453,1221,480"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="826,406,1072,452,1067,453,826,411"/>
+<area shape="rect" id="Node000010" href="$instr__arrays_8cpp.html" title="Implementação das instruções de arrays e de registrarArrays()." alt="" coords="729,528,865,555"/>
+<area shape="poly" id="edge16_Node000002_Node000010" title=" " alt="" coords="746,418,763,479,791,529,786,527,759,481,743,422"/>
+<area shape="rect" id="Node000013" href="$instr__tipos_8cpp.html" title="Verificação de tipos de referência para checkcast, instanceof e aastore." alt="" coords="577,528,705,555"/>
+<area shape="poly" id="edge17_Node000002_Node000013" title=" " alt="" coords="726,417,651,530,648,525,722,420"/>
+<area shape="rect" id="Node000015" href="$area__metodos_8cpp.html" title="Implementação da área de métodos (tabela de classes carregadas)." alt="" coords="498,453,648,480"/>
+<area shape="poly" id="edge15_Node000002_Node000015" title=" " alt="" coords="700,411,603,455,602,450,695,413"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1237,478,1508,503,1777,525,1831,533,1826,533,1777,531,1508,509,1236,483"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="1236,478,1620,525,1634,530,1629,530,1619,531,1236,483"/>
+<area shape="rect" id="Node000007" href="$interpretador_8cpp.html" title="Laço de execução, tratamento de exceções, invocação de métodos, campos e inicialização de classes." alt="" coords="1510,603,1650,629"/>
+<area shape="poly" id="edge13_Node000003_Node000007" title=" " alt="" coords="1106,488,1086,506,1071,522,1065,538,1071,553,1092,564,1132,574,1250,590,1388,602,1512,612,1506,611,1388,607,1249,595,1131,579,1090,569,1067,556,1060,538,1067,519,1083,502,1101,490"/>
+<area shape="rect" id="Node000009" href="$instr__aritmetica_8cpp.html" title="Implementação das instruções aritméticas e lógicas (opcodes 0x60 a 0x83)." alt="" coords="1081,528,1238,555"/>
+<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="1149,493,1158,529,1154,526,1146,497"/>
+<area shape="poly" id="edge9_Node000003_Node000010" title=" " alt="" coords="1067,483,857,530,857,525,1062,484"/>
+<area shape="rect" id="Node000011" href="$instr__constantes_8cpp.html" title="Implementação da família &quot;constantes e pilha&quot; e de registrarConstantes()." alt="" coords="1443,528,1607,555"/>
+<area shape="poly" id="edge10_Node000003_Node000011" title=" " alt="" coords="1222,481,1460,527,1455,527,1222,486"/>
+<area shape="rect" id="Node000012" href="$instr__excecoes_8cpp.html" title="Instrução de lançamento explícito de exceção." alt="" coords="1263,528,1419,555"/>
+<area shape="poly" id="edge11_Node000003_Node000012" title=" " alt="" coords="1189,483,1308,528,1303,527,1189,488"/>
+<area shape="poly" id="edge12_Node000003_Node000013" title=" " alt="" coords="1045,481,717,531,706,532,705,527,717,525,1040,482"/>
+<area shape="rect" id="Node000014" href="$main_8cpp.html" title="Ponto de entrada: linha de comando do leitor&#45;exibidor (e, no futuro, do interpretador)." alt="" coords="2518,528,2614,555"/>
+<area shape="poly" id="edge14_Node000003_Node000014" title=" " alt="" coords="1237,478,1528,495,1907,513,2520,538,2515,538,1906,518,1527,501,1237,483"/>
+<area shape="rect" id="Node000005" href="$instr__objetos_8cpp.html" title="Implementação das instruções de objetos e métodos e de registrarObjetos()." alt="" coords="1840,603,1983,629"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1914,569,1914,604,1910,600,1910,572"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="1668,562,1601,605,1600,599,1662,564"/>
+<area shape="rect" id="Node000008" href="$nativos_8cpp.html" title="Implementação da biblioteca Java simulada (ver nativos.hpp)." alt="" coords="1674,603,1784,629"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="1711,567,1726,604,1721,601,1708,572"/>
+<area shape="poly" id="edge19_Node000016_Node000017" title=" " alt="" coords="2665,264,2611,306,2609,301,2660,266"/>
+<area shape="rect" id="Node000022" href="$atributos_8cpp.html" title="Implementação da leitura e decodificação dos atributos (JVMS 4.7)." alt="" coords="3495,304,3614,331"/>
+<area shape="poly" id="edge28_Node000016_Node000022" title=" " alt="" coords="2778,249,3497,311,3492,311,2778,254"/>
+<area shape="poly" id="edge21_Node000017_Node000002" title=" " alt="" coords="2504,325,828,390,828,385,2504,319"/>
+<area shape="poly" id="edge27_Node000017_Node000014" title=" " alt="" coords="2592,344,2570,529,2566,526,2588,348"/>
+<area shape="rect" id="Node000018" href="$fuzz__classfile_8cpp.html" title="Alvo do libFuzzer: interpreta e exibe bytes arbitrários como se fossem um .class." alt="" coords="2603,453,2759,480"/>
+<area shape="poly" id="edge20_Node000017_Node000018" title=" " alt="" coords="2608,342,2645,404,2675,454,2670,452,2640,407,2606,346"/>
+<area shape="rect" id="Node000019" href="$exibidor_8hpp.html" title="Exibição de um ClassFile no estilo do jclasslib." alt="" coords="2654,379,2790,405"/>
+<area shape="poly" id="edge22_Node000017_Node000019" title=" " alt="" coords="2629,336,2702,379,2697,378,2628,341"/>
+<area shape="rect" id="Node000021" href="$class__file_8cpp.html" title="Implementação do parser de ClassFile e da carga de arquivos." alt="" coords="2814,379,2937,405"/>
+<area shape="poly" id="edge26_Node000017_Node000021" title=" " alt="" coords="2657,332,2829,378,2823,378,2657,338"/>
+<area shape="poly" id="edge25_Node000019_Node000014" title=" " alt="" coords="2750,413,2764,429,2775,446,2779,464,2772,482,2747,500,2707,515,2615,535,2615,530,2705,509,2745,495,2768,478,2773,464,2770,448,2760,432,2748,418"/>
+<area shape="poly" id="edge23_Node000019_Node000018" title=" " alt="" coords="2710,417,2690,455,2687,451,2705,420"/>
+<area shape="rect" id="Node000020" href="$exibidor_8cpp.html" title="Implementação do exibidor de ClassFile (saída no estilo do jclasslib)." alt="" coords="3214,453,3327,480"/>
+<area shape="poly" id="edge24_Node000019_Node000020" title=" " alt="" coords="2806,403,3216,458,3210,458,2806,408"/>
+<area shape="poly" id="edge36_Node000023_Node000003" title=" " alt="" coords="2942,190,2926,211,2914,230,2908,250,2906,266,2908,304,2906,318,2907,330,2917,344,2929,353,2941,362,2951,378,2956,393,2951,407,2921,420,2860,429,2666,443,2402,451,2102,455,1532,455,1233,456,1222,457,1221,452,1233,451,1532,450,2102,450,2402,446,2666,438,2860,424,2919,414,2947,403,2951,393,2947,380,2937,365,2925,357,2913,348,2903,332,2901,318,2902,304,2901,266,2902,249,2909,228,2922,207,2938,193"/>
+<area shape="poly" id="edge31_Node000023_Node000016" title=" " alt="" coords="2908,185,2741,231,2740,226,2903,186"/>
+<area shape="poly" id="edge32_Node000023_Node000017" title=" " alt="" coords="2928,187,2833,232,2775,258,2636,306,2635,301,2773,254,2831,227,2922,189"/>
+<area shape="poly" id="edge38_Node000023_Node000020" title=" " alt="" coords="2951,193,2933,225,2918,260,2912,296,2915,313,2923,329,2937,340,2966,355,3050,389,3233,453,3227,452,3049,394,2964,360,2935,345,2919,332,2910,315,2907,296,2913,258,2928,222,2946,195"/>
+<area shape="poly" id="edge33_Node000023_Node000024" title=" " alt="" coords="3035,183,3216,229,3210,229,3034,188"/>
+<area shape="rect" id="Node000026" href="$constant__pool_8cpp.html" title="Implementação da leitura e da resolução do constant pool." alt="" coords="3794,304,3944,331"/>
+<area shape="poly" id="edge37_Node000023_Node000026" title=" " alt="" coords="3070,172,3291,191,3421,206,3550,227,3707,264,3833,304,3828,303,3705,269,3548,232,3420,211,3290,196,3070,178"/>
+<area shape="rect" id="Node000027" href="$opcodes_8cpp.html" title="Tabela dos 256 opcodes (copiada de INSTRUCOES_JVM.md, seção 4.3) e consultas." alt="" coords="2933,304,3050,331"/>
+<area shape="poly" id="edge39_Node000023_Node000027" title=" " alt="" coords="2974,195,2992,305,2987,302,2971,199"/>
+<area shape="poly" id="edge35_Node000024_Node000020" title=" " alt="" coords="3300,263,3320,281,3334,303,3340,325,3340,347,3327,390,3305,427,3283,455,3280,451,3301,424,3322,388,3335,346,3335,325,3329,305,3316,284,3298,268"/>
+<area shape="rect" id="Node000025" href="$desmontador_8cpp.html" title="Implementação da decodificação e da formatação das instruções." alt="" coords="3176,304,3319,331"/>
+<area shape="poly" id="edge34_Node000024_Node000025" title=" " alt="" coords="3260,270,3252,306,3249,302,3256,273"/>
+<area shape="poly" id="edge46_Node000028_Node000020" title=" " alt="" coords="3445,268,3402,335,3344,407,3288,456,3286,451,3340,403,3398,332,3441,271"/>
+<area shape="poly" id="edge43_Node000028_Node000021" title=" " alt="" coords="3436,265,3390,303,3333,333,3281,351,3227,364,3118,383,3018,392,2938,394,2937,389,3018,386,3118,377,3226,359,3279,345,3331,328,3387,298,3431,267"/>
+<area shape="poly" id="edge42_Node000028_Node000022" title=" " alt="" coords="3488,263,3540,304,3535,303,3486,268"/>
+<area shape="poly" id="edge45_Node000028_Node000025" title=" " alt="" coords="3410,261,3285,306,3284,301,3405,262"/>
+<area shape="poly" id="edge44_Node000028_Node000026" title=" " alt="" coords="3545,257,3800,303,3794,303,3545,262"/>
+<area shape="rect" id="Node000029" href="$formatacao_8cpp.html" title="Implementação das funções de formatação (flags, versões, escapes, descritores)." alt="" coords="3637,304,3770,331"/>
+<area shape="poly" id="edge47_Node000028_Node000029" title=" " alt="" coords="3516,258,3663,304,3658,303,3515,263"/>
+<area shape="poly" id="edge49_Node000030_Node000010" title=" " alt="" coords="836,491,808,530,805,525,832,494"/>
+<area shape="poly" id="edge55_Node000031_Node000008" title=" " alt="" coords="122,484,216,521,272,538,330,552,530,583,700,597,851,599,993,593,1135,586,1287,581,1460,584,1663,600,1676,604,1671,604,1662,605,1460,590,1287,587,1135,591,993,599,852,604,700,602,529,588,328,557,271,544,214,526,122,489"/>
+<area shape="poly" id="edge52_Node000031_Node000010" title=" " alt="" coords="171,477,176,477,328,492,447,500,565,509,717,525,731,529,726,529,717,531,565,515,446,506,328,497,175,483,172,482"/>
+<area shape="poly" id="edge53_Node000031_Node000013" title=" " alt="" coords="172,477,577,529,575,534,172,482"/>
+<area shape="rect" id="Node000032" href="$instrucao_8cpp.html" title="Implementação da classe base Instrucao e da tabela de despacho." alt="" coords="342,528,463,555"/>
+<area shape="poly" id="edge54_Node000031_Node000032" title=" " alt="" coords="152,481,348,525,344,529,152,487"/>
+<area shape="poly" id="edge69_Node000033_Node000003" title=" " alt="" coords="1584,406,1222,457,1221,452,1589,405"/>
+<area shape="poly" id="edge68_Node000033_Node000004" title=" " alt="" coords="1705,412,1802,478,1889,528,1884,527,1800,482,1703,417"/>
+<area shape="poly" id="edge70_Node000033_Node000012" title=" " alt="" coords="1635,411,1370,530,1369,525,1630,412"/>
+<area shape="poly" id="edge71_Node000033_Node000013" title=" " alt="" coords="1584,398,1299,421,1152,437,1047,456,1019,469,990,483,873,505,706,532,705,527,872,500,988,477,1016,464,1046,451,1152,432,1298,416,1589,398"/>
+<area shape="poly" id="edge59_Node000033_Node000030" title=" " alt="" coords="1584,400,1304,424,952,456,934,458,933,453,951,451,1304,419,1589,399"/>
+<area shape="poly" id="edge72_Node000033_Node000032" title=" " alt="" coords="1584,399,1244,426,1082,441,990,456,968,469,946,482,870,496,737,511,464,537,463,532,737,506,869,491,944,478,966,464,988,451,1081,436,1244,421,1589,398"/>
+<area shape="rect" id="Node000034" href="$instr__aritmetica_8hpp.html" title="Instruções aritméticas e lógicas da JVM (opcodes 0x60 a 0x83)." alt="" coords="1246,453,1426,480"/>
+<area shape="poly" id="edge57_Node000033_Node000034" title=" " alt="" coords="1603,409,1395,455,1395,450,1598,410"/>
+<area shape="rect" id="Node000035" href="$instr__constantes_8hpp.html" title="Família &quot;constantes e pilha&quot;: nop, constantes, bipush/sipush, ldc* e operações de pilha." alt="" coords="1551,453,1739,480"/>
+<area shape="poly" id="edge60_Node000033_Node000035" title=" " alt="" coords="1666,418,1652,455,1648,451,1661,422"/>
+<area shape="rect" id="Node000036" href="$instr__conversoes_8hpp.html" title="Instruções de conversão de tipos (0x85&#45;0x93) e de comparação (0x94&#45;0x98)." alt="" coords="1812,453,2003,480"/>
+<area shape="poly" id="edge62_Node000033_Node000036" title=" " alt="" coords="1729,408,1869,453,1864,453,1729,413"/>
+<area shape="rect" id="Node000038" href="$instr__desvios_8hpp.html" title="Instruções de desvio e controle: if*, if_icmp*, if_acmp*, goto, jsr, ret, tableswitch,..." alt="" coords="2028,453,2196,480"/>
+<area shape="poly" id="edge64_Node000033_Node000038" title=" " alt="" coords="1762,405,2037,453,2032,453,1762,410"/>
+<area shape="rect" id="Node000040" href="$instr__locais_8hpp.html" title="Instruções de variáveis locais: loads, stores, iinc e wide." alt="" coords="2220,453,2377,480"/>
+<area shape="poly" id="edge66_Node000033_Node000040" title=" " alt="" coords="1762,400,2208,451,2222,455,2217,455,2207,456,1762,405"/>
+<area shape="poly" id="edge58_Node000034_Node000009" title=" " alt="" coords="1294,486,1191,530,1190,525,1288,487"/>
+<area shape="poly" id="edge61_Node000035_Node000011" title=" " alt="" coords="1614,487,1547,530,1545,525,1609,489"/>
+<area shape="rect" id="Node000037" href="$instr__conversoes_8cpp.html" title="Implementação das conversões (0x85&#45;0x93), das comparações (0x94&#45;0x98) e de registrarConversoes()." alt="" coords="3628,528,3795,555"/>
+<area shape="poly" id="edge63_Node000036_Node000037" title=" " alt="" coords="2018,477,2500,505,2966,523,3361,533,3630,539,3625,539,3361,538,2966,528,2500,511,2018,483"/>
+<area shape="rect" id="Node000039" href="$instr__desvios_8cpp.html" title="Implementação das instruções de desvio e controle (if*, if_icmp*, if_acmp*, goto, jsr,..." alt="" coords="2039,528,2184,555"/>
+<area shape="poly" id="edge65_Node000038_Node000039" title=" " alt="" coords="2114,494,2114,529,2110,526,2110,498"/>
+<area shape="poly" id="edge67_Node000040_Node000041" title=" " alt="" coords="2392,469,2592,477,3651,513,4372,538,4367,538,3651,519,2592,483,2392,475"/>
+<area shape="poly" id="edge74_Node000042_Node000016" title=" " alt="" coords="2733,118,2713,156,2701,196,2695,231,2691,227,2696,194,2708,154,2729,121"/>
+<area shape="poly" id="edge76_Node000042_Node000021" title=" " alt="" coords="2713,113,2669,143,2629,176,2614,195,2605,215,2604,234,2611,254,2644,278,2709,312,2850,379,2844,378,2707,317,2641,283,2607,258,2599,235,2600,213,2609,192,2625,173,2666,138,2708,115"/>
+<area shape="poly" id="edge75_Node000042_Node000023" title=" " alt="" coords="2803,109,2932,154,2927,154,2802,115"/>
+<area shape="rect" id="Node000043" href="$leitor__bytes_8cpp.html" title="Implementação do LeitorBytes (leitura big&#45;endian com checagem de limites)." alt="" coords="2723,155,2858,181"/>
+<area shape="poly" id="edge77_Node000042_Node000043" title=" " alt="" coords="2766,118,2786,155,2781,153,2764,123"/>
+<area shape="poly" id="edge94_Node000044_Node000003" title=" " alt="" coords="1158,270,1143,454,1139,451,1154,273"/>
+<area shape="rect" id="Node000045" href="$area__objetos_8hpp.html" title="Área de objetos: objetos, arrays e blocos de estáticos guardados em arquivo." alt="" coords="465,379,630,405"/>
+<area shape="poly" id="edge79_Node000044_Node000045" title=" " alt="" coords="1089,262,601,381,600,375,1093,259"/>
+<area shape="rect" id="Node000047" href="$frame_8hpp.html" title="Frame de execução e pilha de frames, guardados em arquivo." alt="" coords="1247,304,1371,331"/>
+<area shape="poly" id="edge85_Node000044_Node000047" title=" " alt="" coords="1198,260,1285,303,1280,303,1198,266"/>
+<area shape="rect" id="Node000049" href="$memoria__arquivo_8cpp.html" title="Implementação de ArquivoMemoria (região de memória da JVM em arquivo)." alt="" coords="953,304,1121,331"/>
+<area shape="poly" id="edge95_Node000044_Node000049" title=" " alt="" coords="1127,263,1059,306,1057,301,1122,265"/>
+<area shape="poly" id="edge80_Node000045_Node000003" title=" " alt="" coords="646,403,1060,455,1055,457,646,408"/>
+<area shape="poly" id="edge83_Node000045_Node000010" title=" " alt="" coords="518,413,501,431,488,447,483,463,488,478,516,487,577,500,731,529,726,529,576,505,514,492,484,482,478,463,483,445,497,428,513,416"/>
+<area shape="poly" id="edge84_Node000045_Node000013" title=" " alt="" coords="498,411,471,427,450,443,439,460,440,469,444,478,471,504,505,521,541,532,579,539,574,539,540,537,503,526,468,508,440,482,435,470,434,459,446,439,468,423,493,413"/>
+<area shape="poly" id="edge81_Node000045_Node000015" title=" " alt="" coords="558,418,571,454,566,452,556,422"/>
+<area shape="rect" id="Node000046" href="$area__objetos_8cpp.html" title="Implementação da área de objetos em arquivo." alt="" coords="231,453,374,480"/>
+<area shape="poly" id="edge82_Node000045_Node000046" title=" " alt="" coords="488,411,346,455,345,450,493,409"/>
+<area shape="poly" id="edge86_Node000047_Node000002" title=" " alt="" coords="1229,331,1228,333,829,383,828,378,1227,328,1234,330"/>
+<area shape="poly" id="edge90_Node000047_Node000003" title=" " alt="" coords="1342,338,1360,353,1374,370,1380,388,1374,407,1350,424,1313,438,1222,457,1221,452,1311,433,1347,419,1370,404,1375,388,1369,372,1357,357,1341,343"/>
+<area shape="poly" id="edge91_Node000047_Node000006" title=" " alt="" coords="1340,338,1541,478,1601,505,1659,528,1654,527,1599,510,1538,482,1338,343"/>
+<area shape="poly" id="edge93_Node000047_Node000009" title=" " alt="" coords="1231,327,453,381,381,389,321,393,294,399,270,410,246,428,222,455,217,467,221,478,252,484,329,491,572,507,1083,535,1078,538,572,513,329,497,251,489,218,482,211,467,217,452,242,424,267,405,293,394,320,388,380,384,453,376,1232,321"/>
+<area shape="poly" id="edge89_Node000047_Node000033" title=" " alt="" coords="1387,331,1613,378,1608,378,1387,337"/>
+<area shape="poly" id="edge88_Node000047_Node000038" title=" " alt="" coords="1386,324,1558,344,1759,376,1930,414,2069,453,2064,453,1929,419,1758,381,1557,350,1386,329"/>
+<area shape="poly" id="edge87_Node000047_Node000045" title=" " alt="" coords="1229,331,1228,333,1064,350,935,358,807,367,643,381,631,383,630,377,642,376,807,361,935,353,1063,344,1227,328,1234,330"/>
+<area shape="rect" id="Node000048" href="$frame_8cpp.html" title="Implementação de Frame e FrameStack sobre o arquivo da pilha de frames." alt="" coords="1258,379,1360,405"/>
+<area shape="poly" id="edge92_Node000047_Node000048" title=" " alt="" coords="1311,344,1311,380,1307,377,1307,349"/>
+<area shape="poly" id="edge102_Node000050_Node000008" title=" " alt="" coords="4318,248,4384,266,4415,281,4443,302,4502,363,4526,395,4543,427,4553,459,4553,492,4542,525,4517,557,4478,567,4388,574,4084,587,3662,595,3181,599,1829,605,1785,610,1784,604,1829,600,3181,594,3662,589,4084,581,4388,569,4477,561,4514,552,4537,522,4548,491,4548,460,4538,429,4521,397,4498,366,4439,306,4412,286,4382,271,4317,253"/>
+<area shape="poly" id="edge99_Node000050_Node000020" title=" " alt="" coords="4203,268,4177,304,4141,333,4072,361,3977,385,3866,406,3744,423,3506,450,3327,464,3327,459,3506,444,3744,418,3865,400,3976,380,4070,356,4138,328,4173,300,4198,270"/>
+<area shape="poly" id="edge98_Node000050_Node000026" title=" " alt="" coords="4143,259,3930,306,3929,301,4138,260"/>
+<area shape="poly" id="edge100_Node000050_Node000037" title=" " alt="" coords="4210,269,4198,303,4176,332,4129,373,4077,409,4021,440,3965,466,3858,505,3771,530,3770,525,3857,500,3963,461,4019,435,4074,404,4126,369,4172,329,4193,300,4206,272"/>
+<area shape="poly" id="edge101_Node000050_Node000041" title=" " alt="" coords="4317,249,4371,267,4396,283,4416,302,4434,330,4446,361,4452,394,4454,427,4450,486,4442,529,4438,525,4445,486,4449,427,4446,395,4440,363,4429,333,4412,306,4392,287,4369,272,4317,254"/>
+<area shape="rect" id="Node000051" href="$numeros__java_8cpp.html" title="Implementação da conversão de bits e da formatação Float/Double.toString()." alt="" coords="4253,304,4402,331"/>
+<area shape="poly" id="edge103_Node000050_Node000051" title=" " alt="" coords="4248,262,4311,304,4305,303,4247,267"/>
+<area shape="poly" id="edge107_Node000052_Node000007" title=" " alt="" coords="3090,270,3090,391,3090,468,3087,504,3079,532,3065,553,3046,568,3023,578,2997,583,2935,583,2786,563,2706,555,2627,557,2480,572,2356,580,2145,585,1933,587,1809,593,1663,605,1651,607,1650,601,1662,600,1809,588,1933,582,2145,579,2356,575,2480,567,2626,552,2706,550,2786,557,2935,578,2996,578,3022,573,3043,564,3061,550,3074,529,3082,503,3085,468,3085,391,3086,273"/>
+<area shape="poly" id="edge106_Node000052_Node000020" title=" " alt="" coords="3109,266,3263,454,3258,452,3107,271"/>
+<area shape="poly" id="edge105_Node000052_Node000025" title=" " alt="" coords="3130,260,3222,304,3217,303,3129,265"/>
+<area shape="poly" id="edge108_Node000052_Node000027" title=" " alt="" coords="3062,264,3009,306,3007,301,3057,266"/>
+<area shape="poly" id="edge110_Node000053_Node000022" title=" " alt="" coords="3768,260,3603,306,3602,301,3763,261"/>
+<area shape="poly" id="edge111_Node000053_Node000026" title=" " alt="" coords="3844,267,3864,305,3860,302,3841,272"/>
+<area shape="rect" id="Node000054" href="$utf8__modificado_8cpp.html" title="Implementação da decodificação do UTF&#45;8 modificado (JVMS 4.4.7)." alt="" coords="3968,304,4128,331"/>
+<area shape="poly" id="edge112_Node000053_Node000054" title=" " alt="" coords="3881,259,4012,304,4006,303,3880,264"/>
+<area shape="poly" id="edge121_Node000055_Node000003" title=" " alt="" coords="1678,263,1558,333,1478,374,1394,408,1298,436,1209,455,1208,450,1297,430,1392,403,1476,370,1556,328,1673,265"/>
+<area shape="poly" id="edge120_Node000055_Node000004" title=" " alt="" coords="1785,253,1938,282,2121,325,2210,352,2288,382,2350,415,2374,433,2391,452,2397,467,2391,482,2344,492,2240,505,1995,534,1994,528,2240,500,2343,486,2387,478,2392,467,2387,455,2370,437,2347,420,2286,387,2208,357,2120,330,1937,287,1785,259"/>
+<area shape="poly" id="edge116_Node000055_Node000030" title=" " alt="" coords="1629,245,1585,253,1534,263,1482,281,1436,306,1423,318,1415,330,1406,356,1397,383,1387,396,1373,408,1334,424,1284,436,1161,447,1036,451,940,456,934,457,933,452,939,451,1036,445,1161,442,1283,430,1333,419,1370,403,1383,392,1392,381,1401,355,1410,328,1419,314,1433,302,1480,276,1532,258,1584,248,1635,244"/>
+<area shape="poly" id="edge117_Node000055_Node000035" title=" " alt="" coords="1729,266,1749,296,1765,332,1771,370,1768,389,1761,407,1747,423,1731,437,1694,455,1692,450,1728,432,1744,420,1756,404,1763,387,1765,370,1760,334,1744,299,1727,271"/>
+<area shape="poly" id="edge118_Node000055_Node000038" title=" " alt="" coords="1746,261,2092,453,2086,453,1745,266"/>
+<area shape="poly" id="edge119_Node000055_Node000040" title=" " alt="" coords="1757,259,2268,453,2262,453,1756,264"/>
+<area shape="poly" id="edge114_Node000055_Node000045" title=" " alt="" coords="1630,251,1451,273,1235,307,1184,320,1134,333,996,354,889,363,781,369,643,381,631,383,630,377,642,376,780,364,888,357,996,348,1132,328,1183,315,1234,301,1450,268,1635,250"/>
+<area shape="poly" id="edge115_Node000055_Node000047" title=" " alt="" coords="1630,258,1372,307,1371,302,1635,257"/>
+<area shape="rect" id="Node000056" href="$value_8cpp.html" title="Implementação de Value (baseada no protótipo de Henrique França)." alt="" coords="1446,304,1545,331"/>
+<area shape="poly" id="edge122_Node000055_Node000056" title=" " alt="" coords="1660,261,1534,306,1532,301,1655,262"/>
+</map>

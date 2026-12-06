@@ -1,0 +1,15 @@
+<map id="include/numeros_java.hpp" name="include/numeros_java.hpp">
+<area shape="rect" id="Node000001" title="Conversão de bits e formatação de números no estilo do Java." alt="" coords="23,5,195,32"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,155,66,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,33,51,142,46,140,100,32"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="90,155,144,181"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="112,31,118,140,113,139,107,34"/>
+<area shape="rect" id="Node000004" href="$tipos_8hpp.html" title="Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto." alt="" coords="146,80,221,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="122,30,163,69,157,70,121,35"/>
+<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="159,110,76,150,74,145,157,105"/>
+<area shape="poly" id="edge7_Node000004_Node000003" title=" " alt="" coords="174,106,140,145,137,141,169,108"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="167,155,232,181"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="188,105,196,140,191,138,185,109"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="256,155,335,181"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="204,105,266,146,261,146,202,110"/>
+</map>

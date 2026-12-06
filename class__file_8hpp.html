@@ -1,0 +1,198 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência do Arquivo include/class_file.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class__file_8hpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência do Arquivo class_file.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Modelo em memória de um arquivo .class (JVMS 4.1) e funções de carga.  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &lt;cstddef&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
+<code>#include &quot;<a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="tipos_8hpp_source.html">tipos.hpp</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependência de inclusões para class_file.hpp:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class__file_8hpp__incl.svg" width="660" height="411"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div><div class="textblock"><div class="dynheader">
+Este grafo mostra quais arquivos estão direta ou indiretamente relacionados com esse arquivo:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class__file_8hpp__dep__incl.svg" width="100%" height="552"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+</div>
+<p><a href="class__file_8hpp_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Componentes</h2></td></tr>
+<tr class="memitem:jvm_3A_3AMemberInfo" id="r_jvm_3A_3AMemberInfo"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structjvm_1_1_member_info.html">jvm::MemberInfo</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Um field_info ou method_info (as duas estruturas têm o mesmo layout, JVMS 4.5/4.6).  <a href="structjvm_1_1_member_info.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AClassFile" id="r_jvm_3A_3AClassFile"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structjvm_1_1_class_file.html">jvm::ClassFile</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Arquivo .class completo em memória (estrutura <a class="el" href="structjvm_1_1_class_file.html" title="Arquivo .class completo em memória (estrutura ClassFile da JVMS 4.1).">ClassFile</a> da JVMS 4.1).  <a href="structjvm_1_1_class_file.html#details">Mais...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:jvm" id="r_jvm"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html">jvm</a></td></tr>
+<tr class="memdesc:namespacejvm"><td class="mdescLeft">&#160;</td><td class="mdescRight">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador). <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+Definições de Tipos</h2></td></tr>
+<tr class="memitem:a3f7679fdaa93f71fe78b7e59953e8c23" id="r_a3f7679fdaa93f71fe78b7e59953e8c23"><td class="memItemLeft">typedef <a class="el" href="structjvm_1_1_member_info.html">MemberInfo</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a3f7679fdaa93f71fe78b7e59953e8c23">jvm::FieldInfo</a></td></tr>
+<tr class="memdesc:a3f7679fdaa93f71fe78b7e59953e8c23"><td class="mdescLeft">&#160;</td><td class="mdescRight">field_info (JVMS 4.5).  <br /></td></tr>
+<tr class="memitem:acbf4c87acae409119b48aa79d437907d" id="r_acbf4c87acae409119b48aa79d437907d"><td class="memItemLeft">typedef <a class="el" href="structjvm_1_1_member_info.html">MemberInfo</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#acbf4c87acae409119b48aa79d437907d">jvm::MethodInfo</a></td></tr>
+<tr class="memdesc:acbf4c87acae409119b48aa79d437907d"><td class="mdescLeft">&#160;</td><td class="mdescRight">method_info (JVMS 4.6).  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:afe15cbb493da20d9a3d7378f4da70632" id="r_afe15cbb493da20d9a3d7378f4da70632"><td class="memItemLeft">const <a class="el" href="structjvm_1_1_code_attribute.html">CodeAttribute</a> *&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#afe15cbb493da20d9a3d7378f4da70632">jvm::obterCode</a> (const <a class="el" href="namespacejvm.html#acbf4c87acae409119b48aa79d437907d">MethodInfo</a> &amp;metodo)</td></tr>
+<tr class="memdesc:afe15cbb493da20d9a3d7378f4da70632"><td class="mdescLeft">&#160;</td><td class="mdescRight">Devolve o atributo Code decodificado de um método.  <br /></td></tr>
+<tr class="memitem:a1b46547f371c1d0c64bb9e6f9b685522" id="r_a1b46547f371c1d0c64bb9e6f9b685522"><td class="memItemLeft"><a class="el" href="structjvm_1_1_class_file.html">ClassFile</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a1b46547f371c1d0c64bb9e6f9b685522">jvm::parseClassFile</a> (const <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> *dados, std::size_t tamanho)</td></tr>
+<tr class="memdesc:a1b46547f371c1d0c64bb9e6f9b685522"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê e valida um arquivo .class a partir de um buffer em memória.  <br /></td></tr>
+<tr class="memitem:af31f97d9077eaf8fb528594ebd9913e2" id="r_af31f97d9077eaf8fb528594ebd9913e2"><td class="memItemLeft"><a class="el" href="structjvm_1_1_class_file.html">ClassFile</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#af31f97d9077eaf8fb528594ebd9913e2">jvm::loadClassFile</a> (const std::string &amp;caminho)</td></tr>
+<tr class="memdesc:af31f97d9077eaf8fb528594ebd9913e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê um arquivo .class do disco e o interpreta.  <br /></td></tr>
+<tr class="memitem:a78c750f2482eb56e2ca869b70e91f2b5" id="r_a78c750f2482eb56e2ca869b70e91f2b5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a78c750f2482eb56e2ca869b70e91f2b5">jvm::lerArquivoBinario</a> (const std::string &amp;caminho, std::vector&lt; <a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> &gt; &amp;dados)</td></tr>
+<tr class="memdesc:a78c750f2482eb56e2ca869b70e91f2b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê um arquivo binário inteiro para a memória.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variáveis</h2></td></tr>
+<tr class="memitem:a114710c9a1c27736abb978cb75daa706" id="r_a114710c9a1c27736abb978cb75daa706"><td class="memItemLeft">const <a class="el" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a114710c9a1c27736abb978cb75daa706">jvm::MAGIC_CLASSFILE</a> = 0xCAFEBABEu</td></tr>
+<tr class="memdesc:a114710c9a1c27736abb978cb75daa706"><td class="mdescLeft">&#160;</td><td class="mdescRight">Valor obrigatório dos 4 primeiros bytes de um .class.  <br /></td></tr>
+<tr class="memitem:ad54b187e89ec4c26a61c99f930b7c431" id="r_ad54b187e89ec4c26a61c99f930b7c431"><td class="memItemLeft">const std::size_t&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#ad54b187e89ec4c26a61c99f930b7c431">jvm::TAMANHO_MAXIMO_ARQUIVO</a> = 64u * 1024u * 1024u</td></tr>
+<tr class="memdesc:ad54b187e89ec4c26a61c99f930b7c431"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tamanho máximo aceito por <a class="el" href="namespacejvm.html#af31f97d9077eaf8fb528594ebd9913e2" title="Lê um arquivo .class do disco e o interpreta.">loadClassFile()</a> (proteção contra arquivos absurdos).  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Modelo em memória de um arquivo .class (JVMS 4.1) e funções de carga. </p>
+<p>Este é o ponto de entrada da biblioteca: parseClassFile() lê um buffer (usado pelo fuzzer e por quem já tem os bytes) e loadClassFile() lê um arquivo do disco. O mesmo modelo ClassFile é usado pelo exibidor e será usado pelo interpretador. </p>
+
+<p class="definition">Definição no arquivo <a class="el" href="class__file_8hpp_source.html">class_file.hpp</a>.</p>
+</div></div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="class__file_8hpp.html">class_file.hpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

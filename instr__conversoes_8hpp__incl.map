@@ -1,0 +1,33 @@
+<map id="include/instr_conversoes.hpp" name="include/instr_conversoes.hpp">
+<area shape="rect" id="Node000001" title="Instruções de conversão de tipos (0x85&#45;0x93) e de comparação (0x94&#45;0x98)." alt="" coords="5,5,196,32"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="121,379,181,405"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,35,74,91,64,128,60,167,60,244,67,280,83,314,105,343,128,368,123,368,101,346,79,316,62,282,55,244,55,167,59,127,69,89,95,30"/>
+<area shape="rect" id="Node000003" href="$instrucao_8hpp.html" title="Classe base das instruções e tabela de despacho por opcode." alt="" coords="140,80,240,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="116,30,165,69,160,71,116,35"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="386,379,450,405"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="239,101,301,116,373,140,446,177,480,200,510,227,533,252,547,277,551,303,540,332,525,350,507,364,465,383,464,378,504,360,522,346,536,329,546,302,542,279,528,255,507,231,477,205,443,182,371,145,300,121,240,106"/>
+<area shape="rect" id="Node000005" href="$frame_8hpp.html" title="Frame de execução e pilha de frames, guardados em arquivo." alt="" coords="214,155,294,181"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="201,105,235,142,230,143,201,110"/>
+<area shape="rect" id="Node000008" href="$tipos_8hpp.html" title="Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto." alt="" coords="247,304,322,331"/>
+<area shape="poly" id="edge20_Node000003_Node000008" title=" " alt="" coords="189,104,187,135,186,173,191,215,205,255,223,276,246,296,241,296,219,280,201,257,186,217,181,174,182,135,187,109"/>
+<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="243,180,205,231,188,265,175,301,158,365,154,362,169,299,183,263,201,228,239,184"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="293,168,336,173,383,183,432,201,477,227,503,250,521,274,527,301,517,332,495,358,465,377,463,372,491,354,513,329,522,301,516,277,499,254,474,231,430,205,382,188,335,178,295,173"/>
+<area shape="rect" id="Node000006" href="$memoria__arquivo_8hpp.html" title="Memória da JVM guardada em arquivo binário do sistema operacional." alt="" coords="317,229,462,256"/>
+<area shape="poly" id="edge7_Node000005_Node000006" title=" " alt="" coords="278,179,355,221,350,222,277,185"/>
+<area shape="rect" id="Node000011" href="$value_8hpp.html" title="Valor tipado da JVM (int, long, float, double, referência, returnAddress)." alt="" coords="215,229,292,256"/>
+<area shape="poly" id="edge16_Node000005_Node000011" title=" " alt="" coords="255,180,256,215,251,213,253,184"/>
+<area shape="poly" id="edge10_Node000006_Node000002" title=" " alt="" coords="340,258,290,278,237,306,200,336,171,369,168,364,197,333,234,302,288,273,345,256"/>
+<area shape="poly" id="edge8_Node000006_Node000004" title=" " alt="" coords="394,255,415,364,410,362,390,258"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="447,304,503,331"/>
+<area shape="poly" id="edge9_Node000006_Node000007" title=" " alt="" coords="405,254,452,294,446,294,404,259"/>
+<area shape="poly" id="edge11_Node000006_Node000008" title=" " alt="" coords="374,255,317,297,314,293,369,258"/>
+<area shape="poly" id="edge13_Node000008_Node000002" title=" " alt="" coords="264,331,189,373,186,369,259,332"/>
+<area shape="poly" id="edge12_Node000008_Node000004" title=" " alt="" coords="308,329,384,371,379,371,307,334"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="283,379,361,405"/>
+<area shape="poly" id="edge14_Node000008_Node000009" title=" " alt="" coords="292,329,311,366,306,364,290,334"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="206,379,259,405"/>
+<area shape="poly" id="edge15_Node000008_Node000010" title=" " alt="" coords="278,330,252,368,249,364,273,332"/>
+<area shape="poly" id="edge18_Node000011_Node000002" title=" " alt="" coords="240,255,216,279,193,306,176,336,162,366,158,362,171,333,189,302,212,276,236,258"/>
+<area shape="poly" id="edge17_Node000011_Node000004" title=" " alt="" coords="273,254,336,302,400,367,394,367,332,306,272,259"/>
+<area shape="poly" id="edge19_Node000011_Node000008" title=" " alt="" coords="260,254,276,290,271,289,258,259"/>
+</map>

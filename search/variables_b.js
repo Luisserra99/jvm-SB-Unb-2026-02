@@ -1,0 +1,24 @@
+var searchData=
+[
+  ['objetos_5f_0',['objetos_',['../classjvm_1_1_area_metodos.html#a3a192974b55dc5a601302601d8b80f60',1,'jvm::AreaMetodos::objetos_'],['../classjvm_1_1_interpretador.html#a4b385f246ede532c99b1c6459d5b5d17',1,'jvm::Interpretador::objetos_']]],
+  ['offset_1',['offset',['../structjvm_1_1_attribute_info.html#a41297f087fde4147cb13b9b2d75b12e8',1,'jvm::AttributeInfo::offset'],['../structjvm_1_1_member_info.html#a33ea6a1fc88a545af989268d7d7034a5',1,'jvm::MemberInfo::offset'],['../structjvm_1_1_cp_info.html#a3838964f29ee77d3451c140047405273',1,'jvm::CpInfo::offset'],['../structjvm_1_1_par_switch.html#ad92364ee40510752655c91bcd23a9f64',1,'jvm::ParSwitch::offset']]],
+  ['offset_5f_2',['offset_',['../classjvm_1_1_class_format_error.html#ace0279813bf5b65a900a094b94902001',1,'jvm::ClassFormatError']]],
+  ['offsetcode_3',['offsetCode',['../structjvm_1_1_code_attribute.html#a2da34c31bacd7a82ab9b99ee77a63d4b',1,'jvm::CodeAttribute']]],
+  ['offsetdelta_4',['offsetDelta',['../structjvm_1_1_stack_map_frame.html#aafd0d4f0d04850886546fd4cffffc97e',1,'jvm::StackMapFrame']]],
+  ['offsetdesvio_5',['offsetDesvio',['../structjvm_1_1_instrucao_decodificada.html#a7380dadccde03ec4e3bdd88c8679049c',1,'jvm::InstrucaoDecodificada']]],
+  ['op_5fiinc_6',['OP_IINC',['../namespacejvm_1_1anonymous__namespace_02instr__locais_8cpp_03.html#a238057d7fbf2f00fe8bb6fe618ee96d7',1,'jvm::anonymous_namespace{instr_locais.cpp}']]],
+  ['op_5fprimeiro_5fload_7',['OP_PRIMEIRO_LOAD',['../namespacejvm_1_1anonymous__namespace_02instr__locais_8cpp_03.html#aa01f42eb52fb3418fd26261e1f325d1e',1,'jvm::anonymous_namespace{instr_locais.cpp}']]],
+  ['op_5fprimeiro_5fstore_8',['OP_PRIMEIRO_STORE',['../namespacejvm_1_1anonymous__namespace_02instr__locais_8cpp_03.html#afca69df538e9dfa5dbf1fd7399d37230',1,'jvm::anonymous_namespace{instr_locais.cpp}']]],
+  ['op_5fret_9',['OP_RET',['../namespacejvm_1_1anonymous__namespace_02instr__locais_8cpp_03.html#ae2f2f662a05628b876ec066f284ed49e',1,'jvm::anonymous_namespace{instr_locais.cpp}']]],
+  ['op_5fultimo_5fload_10',['OP_ULTIMO_LOAD',['../namespacejvm_1_1anonymous__namespace_02instr__locais_8cpp_03.html#a4f1008c2f56cc58cbe2371e3079b8686',1,'jvm::anonymous_namespace{instr_locais.cpp}']]],
+  ['op_5fultimo_5fstore_11',['OP_ULTIMO_STORE',['../namespacejvm_1_1anonymous__namespace_02instr__locais_8cpp_03.html#acca5cfd2aefe662e822236c3bfd3068a',1,'jvm::anonymous_namespace{instr_locais.cpp}']]],
+  ['opcode_12',['opcode',['../structjvm_1_1_instrucao_decodificada.html#a54a994089a135ec20ae742f8c8351bc1',1,'jvm::InstrucaoDecodificada']]],
+  ['opcode_5f_13',['opcode_',['../classjvm_1_1_instrucao.html#a0b839a0607dc796a80a69454f1fd4276',1,'jvm::Instrucao']]],
+  ['opcode_5fiinc_14',['OPCODE_IINC',['../namespacejvm.html#a44f00ea1b2760b2debdd8c77c305f1cd',1,'jvm']]],
+  ['opcode_5fwide_15',['OPCODE_WIDE',['../namespacejvm.html#acd5d5372d21ebbb6c43e05a7ab3ecc28',1,'jvm']]],
+  ['opcodemodificado_16',['opcodeModificado',['../structjvm_1_1_instrucao_decodificada.html#a123e23a863c9ac2ab69d71b12968522f',1,'jvm::InstrucaoDecodificada']]],
+  ['operandbytes_17',['operandBytes',['../structjvm_1_1_opcode_info.html#a52b5fe25c0dff4cb2acc879dd15b275f',1,'jvm::OpcodeInfo']]],
+  ['origem_18',['origem',['../structjvm_1_1_class_file.html#afed7fae6c40833440fccca61d2416eb7',1,'jvm::ClassFile']]],
+  ['out_5f_19',['out_',['../classjvm_1_1_interpretador.html#a0eeec63ee196fa399887cfb693435430',1,'jvm::Interpretador']]],
+  ['outerclassinfoindex_20',['outerClassInfoIndex',['../structjvm_1_1_inner_class_entry.html#a3170dd29b3f4d81c37c3c279a37a3f3e',1,'jvm::InnerClassEntry']]]
+];

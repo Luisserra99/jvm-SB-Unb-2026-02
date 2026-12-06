@@ -1,0 +1,17 @@
+<map id="jvm::Interpretador::nomeClasseCp" name="jvm::Interpretador::nomeClasseCp">
+<area shape="rect" id="Node000001" title="Nome (texto exato) de um CONSTANT_Class do pool do frame." alt="" coords="5,124,129,167"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_interpretador.html#ab4db5b322f790a16d07283e89ef31593" title="Constant pool da classe do método de um frame." alt="" coords="184,40,307,83"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,121,187,87,183,91,115,126"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="583,48,724,91"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="129,138,311,121,535,92,571,88,566,89,536,97,312,127,130,143"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_constant_pool.html#a2ed3cbc0310135bd80a249b9b33ae046" title="Entrada com índice válido e utilizável." alt="" coords="380,183,517,225"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="129,152,366,189,363,193,129,157"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_constant_pool.html#adbb9c0e092ba6059fd1508205d192e4a" title="Texto (UTF&#45;8 padrão, sem escapes) de um CONSTANT_Utf8." alt="" coords="177,208,314,251"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="115,165,188,200,183,202,114,170"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_area_metodos.html#a4b144c01c89eaff93f36f154a6b5d2c7" title="Acesso a uma classe carregada." alt="" coords="362,5,535,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="306,46,369,35,364,37,308,51"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_frame.html#ad81d1f5a4fbbad2f9537e38275b77ea1" title="Id da classe do método em execução." alt="" coords="380,56,517,83"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="307,61,367,65,362,67,308,66"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="506,30,571,48,566,49,506,35"/>
+<area shape="poly" id="edge8_Node000007_Node000006" title=" " alt="" coords="314,218,362,215,367,214,315,223"/>
+</map>

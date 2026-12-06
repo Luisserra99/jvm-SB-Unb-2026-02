@@ -1,0 +1,7 @@
+<map id="jvm::InstrucaoDecodificada" name="jvm::InstrucaoDecodificada">
+<area shape="rect" id="Node000001" title="Uma instrução decodificada." alt="" coords="13,203,194,229"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,104,202,131"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,145,106,203,101,202,101,148"/>
+<area shape="rect" id="Node000003" href="$structjvm_1_1_par_switch.html" title="Um par (chave, offset) de tableswitch ou lookupswitch." alt="" coords="48,5,159,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="105,45,106,104,101,103,102,50"/>
+</map>

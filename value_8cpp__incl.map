@@ -1,0 +1,20 @@
+<map id="src/value.cpp" name="src/value.cpp">
+<area shape="rect" id="Node000001" title="Implementação de Value (baseada no protótipo de Henrique França)." alt="" coords="242,5,341,32"/>
+<area shape="rect" id="Node000002" href="$value_8hpp.html" title="Valor tipado da JVM (int, long, float, double, referência, returnAddress)." alt="" coords="153,80,230,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="272,34,223,73,220,68,276,31"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="281,229,334,256"/>
+<area shape="poly" id="edge10_Node000001_Node000007" title=" " alt="" coords="295,31,308,215,303,214,290,34"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="329,80,390,107"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="304,30,340,69,335,69,303,35"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="193,229,257,256"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="196,105,221,215,216,214,192,109"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,229,66,256"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="166,109,136,130,103,157,75,187,53,218,49,215,71,184,99,153,133,126,170,106"/>
+<area shape="rect" id="Node000005" href="$tipos_8hpp.html" title="Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto." alt="" coords="113,155,187,181"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="186,105,167,143,163,140,182,109"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="164,179,204,219,199,219,162,184"/>
+<area shape="poly" id="edge6_Node000005_Node000004" title=" " alt="" coords="133,183,70,223,67,218,128,181"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="90,229,168,256"/>
+<area shape="poly" id="edge7_Node000005_Node000006" title=" " alt="" coords="149,180,139,216,135,213,144,184"/>
+<area shape="poly" id="edge8_Node000005_Node000007" title=" " alt="" coords="178,179,269,222,264,223,177,184"/>
+</map>

@@ -1,0 +1,8 @@
+<map id="jvm::AreaObjetos::lerElemento" name="jvm::AreaObjetos::lerElemento">
+<area shape="rect" id="Node000001" title="Lê um elemento de array convertido para Value." alt="" coords="245,59,444,85"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao_load_array.html#ab77826bb754398a88409c958c5763f3d" title="Lê um elemento do array e o empilha." alt="" coords="19,5,183,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="251,56,183,45,183,39,256,54"/>
+<area shape="rect" id="Node000003" href="$namespacejvm_1_1anonymous__namespace_02nativos_8cpp_03.html#a9b79b394132ecf8014d4f057f825a3e5" title="Métodos estáticos de java/lang/System." alt="" coords="5,96,197,139"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="252,89,198,102,197,97,257,88"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="139,81,126,77,101,75,78,77,64,81,58,87,60,96,55,95,53,86,61,77,77,71,101,69,127,72,144,80"/>
+</map>

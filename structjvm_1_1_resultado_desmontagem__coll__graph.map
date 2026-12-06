@@ -1,0 +1,11 @@
+<map id="jvm::ResultadoDesmontagem" name="jvm::ResultadoDesmontagem">
+<area shape="rect" id="Node000001" title="Resultado da desmontagem de um code[] inteiro." alt="" coords="6,416,201,443"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="14,301,193,344"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,358,106,416,101,415,101,361"/>
+<area shape="rect" id="Node000003" href="$structjvm_1_1_instrucao_decodificada.html" title="Uma instrução decodificada." alt="" coords="13,203,194,229"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="105,242,106,301,101,300,102,247"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,104,202,131"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="104,144,106,203,101,202,103,149"/>
+<area shape="rect" id="Node000005" href="$structjvm_1_1_par_switch.html" title="Um par (chave, offset) de tableswitch ou lookupswitch." alt="" coords="48,5,159,32"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="104,45,106,104,101,103,103,50"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="jvm::Frame" name="jvm::Frame">
+<area shape="rect" id="Node000001" title="Contexto de execução de uma chamada de método (visão do frame atual)." alt="" coords="34,104,121,131"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_arquivo_memoria.html" title="Uma região de memória da JVM guardada num arquivo binário." alt="" coords="5,5,150,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="80,46,80,104,75,103,75,49"/>
+</map>

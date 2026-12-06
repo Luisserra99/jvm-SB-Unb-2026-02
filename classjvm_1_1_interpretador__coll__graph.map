@@ -1,0 +1,104 @@
+<map id="jvm::Interpretador" name="jvm::Interpretador">
+<area shape="rect" id="Node000001" title="O interpretador da JVM." alt="" coords="3522,585,3645,612"/>
+<area shape="rect" id="Node000002" href="$structjvm_1_1_interpretador_1_1_entrada_intern.html" title="Uma entrada da tabela de strings internadas." alt="" coords="3245,359,3368,401"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="3384,373,3444,382,3473,393,3500,409,3520,428,3537,451,3562,501,3576,549,3583,587,3578,584,3571,550,3557,502,3533,453,3516,431,3496,413,3471,397,3442,387,3384,379"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_tabela_instrucoes.html" title="Tabela de despacho: opcode &#45;&gt; instrução." alt="" coords="3232,425,3381,452"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="3396,436,3449,446,3475,456,3500,468,3529,495,3552,527,3580,586,3575,583,3548,530,3525,498,3496,473,3473,460,3448,451,3396,441"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="2972,400,3077,427"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="3092,417,3234,432,3229,432,3092,422"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_arquivo_memoria.html" title="Uma região de memória da JVM guardada num arquivo binário." alt="" coords="2712,564,2856,591"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="2838,556,2880,544,2917,536,2954,532,3074,527,3168,531,3381,556,3440,561,3499,571,3544,585,3538,585,3497,576,3439,567,3381,561,3168,536,3074,532,2955,537,2917,541,2881,549,2839,561"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_frame_stack.html" title="Pilha LIFO dos frames ativos, guardada num arquivo." alt="" coords="3246,643,3367,669"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="2872,565,2945,561,3031,562,3121,572,3209,593,3254,615,3291,643,3285,641,3251,620,3207,599,3120,577,3031,568,2946,566,2872,570"/>
+<area shape="rect" id="Node000008" href="$classjvm_1_1_frame.html" title="Contexto de execução de uma chamada de método (visão do frame atual)." alt="" coords="2981,655,3068,681"/>
+<area shape="poly" id="edge9_Node000008_Node000005" title=" " alt="" coords="2821,596,2881,627,2933,644,2983,659,2978,659,2931,649,2879,632,2820,602"/>
+<area shape="rect" id="Node000042" href="$classjvm_1_1_area_objetos.html" title="Área de objetos (a &quot;heap&quot; da JVM, em arquivo)." alt="" coords="2963,599,3086,625"/>
+<area shape="poly" id="edge54_Node000042_Node000005" title=" " alt="" coords="2872,589,2881,591,2966,605,2960,605,2880,596,2872,595"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="3382,639,3497,616,3522,613,3527,612,3499,621,3382,645"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_fonte_codigo.html" title="Interface para obter o bytecode de um método a partir de (classe, método)." alt="" coords="2962,731,3087,757"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="3101,729,3154,717,3207,701,3246,685,3278,671,3283,669,3248,690,3209,707,3155,722,3102,734"/>
+<area shape="rect" id="Node000009" href="$classjvm_1_1_area_metodos.html" title="Área de métodos: tabela de classes carregadas." alt="" coords="3243,727,3370,753"/>
+<area shape="poly" id="edge11_Node000009_Node000007" title=" " alt="" coords="3102,751,3119,752,3163,754,3207,752,3240,751,3245,751,3208,757,3163,759,3119,757,3102,756"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="3084,669,3119,671,3163,672,3207,671,3243,669,3248,668,3208,676,3163,678,3119,676,3084,675"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="3369,719,3432,696,3497,664,3536,637,3566,613,3571,611,3539,641,3499,669,3434,701,3370,724"/>
+<area shape="rect" id="Node000010" href="$structjvm_1_1_classe_runtime.html" title="Uma classe carregada (entrada da área de métodos)." alt="" coords="2954,789,3095,816"/>
+<area shape="poly" id="edge12_Node000009_Node000010" title=" " alt="" coords="3110,798,3158,793,3207,783,3246,768,3278,755,3284,753,3248,773,3208,788,3159,798,3110,803"/>
+<area shape="rect" id="Node000011" href="$structjvm_1_1_class_file.html" title="Arquivo .class completo em memória (estrutura ClassFile da JVMS 4.1)." alt="" coords="2732,671,2837,697"/>
+<area shape="poly" id="edge13_Node000010_Node000011" title=" " alt="" coords="2826,702,2956,767,2997,789,2992,788,2953,772,2825,707"/>
+<area shape="rect" id="Node000012" href="$classjvm_1_1_constant_pool.html" title="Constant pool de um arquivo .class, indexado de 1 a constant_pool_count &#45; 1." alt="" coords="2281,732,2411,759"/>
+<area shape="poly" id="edge14_Node000011_Node000012" title=" " alt="" coords="2425,740,2512,735,2606,724,2673,711,2732,698,2737,698,2674,716,2606,729,2513,740,2426,746"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="1735,731,1910,757"/>
+<area shape="poly" id="edge15_Node000012_Node000013" title=" " alt="" coords="1925,742,2284,745,2278,745,1926,747"/>
+<area shape="rect" id="Node000014" href="$structjvm_1_1_cp_info.html" title="Uma entrada do constant pool (cp_info), com os campos de todas as tags." alt="" coords="1401,731,1490,757"/>
+<area shape="poly" id="edge16_Node000013_Node000014" title=" " alt="" coords="1506,741,1737,744,1732,744,1506,747"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="1039,519,1161,545"/>
+<area shape="poly" id="edge17_Node000014_Node000015" title=" " alt="" coords="1119,556,1164,614,1193,644,1226,670,1270,694,1317,712,1403,737,1398,737,1315,717,1268,698,1223,674,1190,648,1160,617,1117,561"/>
+<area shape="rect" id="Node000022" href="$structjvm_1_1_attribute_info.html" title="Um attribute_info com o conteúdo bruto e, se conhecido, decodificado." alt="" coords="1385,311,1506,337"/>
+<area shape="poly" id="edge26_Node000022_Node000015" title=" " alt="" coords="1176,520,1268,504,1308,494,1335,482,1348,466,1358,447,1433,339,1437,336,1363,449,1353,469,1338,486,1310,499,1269,510,1177,526"/>
+<area shape="rect" id="Node000024" href="$structjvm_1_1_code_attribute.html" title="Conteúdo decodificado de um atributo Code (JVMS 4.7.3)." alt="" coords="2127,457,2257,484"/>
+<area shape="poly" id="edge29_Node000024_Node000015" title=" " alt="" coords="1176,529,1497,525,1704,517,1913,504,2026,492,2129,480,2124,481,2027,497,1914,509,1704,522,1497,530,1176,535"/>
+<area shape="rect" id="Node000016" title=" " alt="" coords="1060,748,1140,775"/>
+<area shape="poly" id="edge50_Node000011_Node000016" title=" " alt="" coords="1155,747,1224,733,1292,723,1360,716,1565,703,1774,693,2177,682,2514,680,2734,683,2728,683,2514,685,2177,688,1774,698,1566,708,1361,721,1293,728,1225,739,1156,752"/>
+<area shape="poly" id="edge18_Node000014_Node000016" title=" " alt="" coords="1155,761,1241,761,1336,757,1403,752,1398,752,1337,763,1241,766,1156,766"/>
+<area shape="poly" id="edge25_Node000022_Node000016" title=" " alt="" coords="1123,734,1168,691,1223,646,1256,628,1285,620,1310,609,1335,585,1345,567,1350,551,1351,520,1350,487,1358,447,1374,414,1394,383,1430,339,1434,336,1398,386,1379,417,1363,449,1355,487,1356,520,1355,552,1350,570,1339,588,1313,613,1286,625,1258,633,1226,650,1171,695,1126,739"/>
+<area shape="rect" id="Node000041" title=" " alt="" coords="1938,793,2103,820"/>
+<area shape="poly" id="edge52_Node000041_Node000016" title=" " alt="" coords="1155,767,1251,780,1361,791,1521,799,1680,804,1940,808,1935,808,1680,809,1521,805,1360,796,1251,785,1155,772"/>
+<area shape="rect" id="Node000043" href="$structjvm_1_1_configuracao_jvm.html" title="Opções de execução (vindas da linha de comando)." alt="" coords="1555,855,1707,881"/>
+<area shape="poly" id="edge57_Node000043_Node000016" title=" " alt="" coords="1122,784,1166,830,1194,851,1226,867,1269,880,1315,889,1407,894,1493,890,1562,882,1568,882,1493,895,1407,900,1314,894,1268,885,1224,872,1192,855,1163,834,1120,789"/>
+<area shape="rect" id="Node000017" title=" " alt="" coords="670,740,795,783"/>
+<area shape="poly" id="edge19_Node000016_Node000017" title=" " alt="" coords="811,759,1063,761,1057,762,811,764"/>
+<area shape="rect" id="Node000018" title=" " alt="" coords="312,67,434,93"/>
+<area shape="poly" id="edge20_Node000011_Node000018" title=" " alt="" coords="447,61,579,38,655,30,731,27,2522,27,2560,31,2590,42,2614,59,2633,83,2662,142,2691,215,2708,271,2713,321,2710,366,2703,410,2696,453,2693,497,2698,546,2714,602,2725,622,2739,640,2768,671,2763,670,2735,643,2721,624,2710,604,2692,547,2687,497,2691,452,2698,409,2705,366,2708,321,2703,272,2685,217,2657,145,2628,86,2610,63,2587,46,2558,36,2522,32,731,32,656,35,580,43,450,66"/>
+<area shape="poly" id="edge33_Node000022_Node000018" title=" " alt="" coords="448,76,668,75,946,79,1081,84,1198,93,1287,105,1318,113,1338,122,1362,142,1382,166,1414,220,1434,272,1444,312,1439,309,1429,273,1409,222,1378,169,1358,146,1335,126,1316,118,1286,110,1197,98,1080,90,946,84,668,81,450,81"/>
+<area shape="rect" id="Node000038" href="$structjvm_1_1_bootstrap_method_entry.html" title="Um método de bootstrap do atributo BootstrapMethods (JVMS 4.7.23)." alt="" coords="642,121,822,148"/>
+<area shape="poly" id="edge46_Node000038_Node000018" title=" " alt="" coords="417,97,454,110,492,120,568,130,644,135,639,138,568,136,490,125,453,115,419,102"/>
+<area shape="rect" id="Node000019" title=" " alt="" coords="2435,240,2606,283"/>
+<area shape="poly" id="edge21_Node000011_Node000019" title=" " alt="" coords="2621,262,2659,276,2690,300,2703,326,2709,361,2709,448,2706,537,2708,574,2714,602,2739,640,2768,671,2763,670,2735,643,2710,604,2703,574,2701,537,2704,448,2704,361,2698,327,2686,303,2656,280,2621,268"/>
+<area shape="rect" id="Node000020" href="$structjvm_1_1_member_info.html" title="Um field_info ou method_info (as duas estruturas têm o mesmo layout, JVMS 4.5/4.6)." alt="" coords="2132,252,2252,279"/>
+<area shape="poly" id="edge22_Node000019_Node000020" title=" " alt="" coords="2267,262,2437,262,2432,263,2268,267"/>
+<area shape="rect" id="Node000021" title=" " alt="" coords="1736,300,1909,343"/>
+<area shape="poly" id="edge49_Node000011_Node000021" title=" " alt="" coords="1924,318,2095,322,2295,335,2392,346,2481,362,2554,382,2607,407,2633,428,2651,450,2663,473,2671,496,2686,545,2697,572,2714,601,2744,639,2772,671,2767,669,2740,642,2710,604,2692,575,2681,547,2666,498,2658,475,2646,453,2630,432,2605,412,2552,387,2480,367,2392,352,2294,340,2094,328,1925,324"/>
+<area shape="poly" id="edge23_Node000020_Node000021" title=" " alt="" coords="1924,301,1937,299,2135,273,2129,274,1938,304,1925,306"/>
+<area shape="poly" id="edge32_Node000024_Node000021" title=" " alt="" coords="1893,346,1938,360,1985,368,2022,370,2060,375,2104,391,2128,405,2149,422,2182,457,2177,456,2146,426,2125,409,2102,396,2058,380,2022,376,1984,374,1937,365,1893,351"/>
+<area shape="poly" id="edge24_Node000021_Node000022" title=" " alt="" coords="1521,321,1738,321,1733,323,1522,326"/>
+<area shape="rect" id="Node000023" title=" " alt="" coords="2450,421,2591,464"/>
+<area shape="poly" id="edge27_Node000022_Node000023" title=" " alt="" coords="2431,439,2411,440,2277,438,2174,439,2070,437,1937,425,1814,407,1692,384,1501,341,1501,335,1693,379,1815,402,1938,420,2070,431,2174,433,2277,432,2411,435,2437,438"/>
+<area shape="poly" id="edge28_Node000023_Node000024" title=" " alt="" coords="2273,467,2410,459,2452,456,2447,456,2411,464,2273,472"/>
+<area shape="rect" id="Node000025" title=" " alt="" coords="1731,452,1914,495"/>
+<area shape="poly" id="edge30_Node000024_Node000025" title=" " alt="" coords="1929,470,2103,469,2129,471,2124,472,2103,475,1929,476"/>
+<area shape="rect" id="Node000026" href="$structjvm_1_1_exception_table_entry.html" title="Uma linha da exception_table do atributo Code (JVMS 4.7.3)." alt="" coords="1361,460,1531,487"/>
+<area shape="poly" id="edge31_Node000025_Node000026" title=" " alt="" coords="1546,471,1734,473,1729,474,1547,476"/>
+<area shape="rect" id="Node000027" title=" " alt="" coords="1006,184,1194,227"/>
+<area shape="poly" id="edge34_Node000022_Node000027" title=" " alt="" coords="1209,217,1274,231,1338,252,1389,279,1430,310,1425,310,1386,284,1336,257,1272,236,1209,222"/>
+<area shape="rect" id="Node000028" href="$structjvm_1_1_inner_class_entry.html" title="Uma linha do atributo InnerClasses (JVMS 4.7.6)." alt="" coords="660,192,804,219"/>
+<area shape="poly" id="edge35_Node000027_Node000028" title=" " alt="" coords="819,203,1008,204,1003,206,821,208"/>
+<area shape="rect" id="Node000029" title=" " alt="" coords="1003,251,1197,293"/>
+<area shape="poly" id="edge36_Node000022_Node000029" title=" " alt="" coords="1212,280,1337,297,1390,310,1384,310,1336,303,1213,286"/>
+<area shape="rect" id="Node000030" href="$structjvm_1_1_line_number_entry.html" title="Uma linha da LineNumberTable (JVMS 4.7.12)." alt="" coords="656,259,808,285"/>
+<area shape="poly" id="edge37_Node000029_Node000030" title=" " alt="" coords="823,269,1005,271,1000,273,824,275"/>
+<area shape="rect" id="Node000031" title=" " alt="" coords="999,384,1201,427"/>
+<area shape="poly" id="edge38_Node000022_Node000031" title=" " alt="" coords="1215,386,1336,360,1413,337,1408,339,1337,365,1217,391"/>
+<area shape="rect" id="Node000032" href="$structjvm_1_1_local_variable_entry.html" title="Uma linha da LocalVariableTable ou da LocalVariableTypeTable (JVMS 4.7.13/4.7.14)." alt="" coords="653,392,811,419"/>
+<area shape="poly" id="edge39_Node000031_Node000032" title=" " alt="" coords="826,403,1001,404,996,406,828,408"/>
+<area shape="rect" id="Node000033" title=" " alt="" coords="1008,317,1192,360"/>
+<area shape="poly" id="edge40_Node000022_Node000033" title=" " alt="" coords="1207,332,1387,326,1382,327,1208,337"/>
+<area shape="rect" id="Node000034" href="$structjvm_1_1_stack_map_frame.html" title="Um frame da StackMapTable (JVMS 4.7.4)." alt="" coords="659,325,805,352"/>
+<area shape="poly" id="edge41_Node000033_Node000034" title=" " alt="" coords="820,336,1010,338,1005,340,821,341"/>
+<area shape="rect" id="Node000035" title=" " alt="" coords="279,317,467,360"/>
+<area shape="poly" id="edge42_Node000034_Node000035" title=" " alt="" coords="482,336,661,337,656,340,483,341"/>
+<area shape="rect" id="Node000036" href="$structjvm_1_1_verification_type_info.html" title="Um verification_type_info de um frame da StackMapTable." alt="" coords="5,325,170,352"/>
+<area shape="poly" id="edge43_Node000035_Node000036" title=" " alt="" coords="184,336,280,337,276,340,186,341"/>
+<area shape="rect" id="Node000037" title=" " alt="" coords="1010,117,1190,160"/>
+<area shape="poly" id="edge44_Node000022_Node000037" title=" " alt="" coords="1205,146,1273,163,1307,176,1338,192,1372,220,1401,252,1440,311,1434,310,1397,255,1369,223,1335,197,1305,181,1272,168,1206,151"/>
+<area shape="poly" id="edge45_Node000037_Node000038" title=" " alt="" coords="837,133,1012,137,1007,139,839,138"/>
+<area shape="rect" id="Node000039" title=" " alt="" coords="1016,451,1184,493"/>
+<area shape="poly" id="edge47_Node000022_Node000039" title=" " alt="" coords="1198,457,1267,440,1335,414,1364,396,1391,375,1430,339,1435,336,1394,379,1367,400,1338,418,1269,445,1199,462"/>
+<area shape="rect" id="Node000040" href="$structjvm_1_1_method_parameter_entry.html" title="Um parâmetro do atributo MethodParameters (JVMS 4.7.24)." alt="" coords="640,459,824,485"/>
+<area shape="poly" id="edge48_Node000039_Node000040" title=" " alt="" coords="839,469,1019,471,1014,473,840,475"/>
+<area shape="poly" id="edge51_Node000011_Node000041" title=" " alt="" coords="2119,806,2257,804,2410,792,2466,783,2508,772,2605,745,2647,737,2687,725,2754,699,2759,697,2689,731,2648,742,2607,751,2510,777,2467,788,2411,797,2258,810,2119,812"/>
+<area shape="poly" id="edge55_Node000001_Node000042" title=" " alt="" coords="3101,595,3118,593,3230,587,3341,586,3524,595,3519,595,3341,591,3230,592,3119,599,3101,601"/>
+<area shape="poly" id="edge53_Node000009_Node000042" title=" " alt="" coords="3101,619,3164,631,3209,647,3223,663,3234,680,3288,727,3283,725,3230,683,3219,666,3206,652,3163,636,3101,625"/>
+<area shape="poly" id="edge56_Node000001_Node000043" title=" " alt="" coords="1723,863,2019,859,3308,859,3334,856,3359,850,3406,828,3448,795,3485,755,3517,713,3542,673,3574,614,3579,611,3547,675,3521,716,3489,759,3452,799,3409,832,3361,855,3335,862,3308,864,2019,864,1723,868"/>
+<area shape="rect" id="Node000044" href="$classjvm_1_1_value.html" title="Valor tipado da JVM." alt="" coords="3265,899,3348,925"/>
+<area shape="poly" id="edge58_Node000001_Node000044" title=" " alt="" coords="3363,923,3396,927,3432,926,3466,918,3496,902,3513,881,3527,849,3552,764,3569,675,3579,614,3583,611,3574,676,3557,765,3532,851,3517,884,3500,906,3468,923,3432,931,3396,932,3363,928"/>
+</map>

@@ -1,0 +1,13 @@
+<map id="jvm::Anewarray::Anewarray" name="jvm::Anewarray::Anewarray">
+<area shape="rect" id="Node000001" title="Cria a instrução." alt="" coords="5,31,188,57"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao_cria_array_referencia.html#a973dadfd6a8db08f9c20a056d7cb09e5" title="Cria a instrução." alt="" coords="236,23,458,65"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="188,41,223,44,217,44,189,47"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1" title="Cria a instrução." alt="" coords="506,31,672,57"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="458,41,493,44,488,44,459,47"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="720,5,900,32"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="458,21,506,16,608,12,707,14,702,15,608,17,506,21,459,27"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="733,68,887,95"/>
+<area shape="poly" id="edge6_Node000002_Node000005" title=" " alt="" coords="458,61,506,67,616,74,720,81,715,81,616,80,506,72,458,66"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="673,32,702,31,708,30,673,37"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="672,55,720,66,715,66,672,61"/>
+</map>

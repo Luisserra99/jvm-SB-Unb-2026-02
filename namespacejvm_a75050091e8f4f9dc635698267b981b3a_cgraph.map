@@ -1,0 +1,7 @@
+<map id="jvm::tagsDoReferenceKind" name="jvm::tagsDoReferenceKind">
+<area shape="rect" id="Node000001" title="Tags aceitas no reference_index de um MethodHandle, conforme o reference_kind." alt="" coords="5,29,184,56"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="63,28,58,21,62,11,74,5,95,3,116,5,129,14,124,14,114,10,94,8,76,10,66,15,64,20,69,29"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#aadce278e0611fc97cd01a87a2d00e4b4" title="Máscara de bit de uma tag, para montar conjuntos de tags aceitas." alt="" coords="232,29,317,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="184,40,219,43,213,43,184,45"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="243,28,238,21,242,11,254,5,274,3,296,5,309,15,303,14,294,10,274,8,256,10,246,15,243,20,248,30"/>
+</map>

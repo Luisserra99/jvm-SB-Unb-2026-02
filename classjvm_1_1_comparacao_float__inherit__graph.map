@@ -1,0 +1,9 @@
+<map id="jvm::ComparacaoFloat" name="jvm::ComparacaoFloat">
+<area shape="rect" id="Node000001" title="Base comum de fcmpl e fcmpg." alt="" coords="30,80,183,107"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_fcmpg.html" title="fcmpg (0x96): compara dois floats; NaN dá 1." alt="" coords="5,155,96,181"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="90,118,62,156,58,152,85,120"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_fcmpl.html" title="fcmpl (0x95): compara dois floats; NaN dá &#45;1." alt="" coords="119,155,206,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="127,117,156,154,150,154,124,121"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html" title="Uma instrução da JVM (classe base abstrata)." alt="" coords="54,5,159,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,45,109,80,104,79,105,50"/>
+</map>

@@ -1,0 +1,6 @@
+<map id="jvm::CpInfo::valorDouble" name="jvm::CpInfo::valorDouble">
+<area shape="rect" id="Node000001" title="Valor de um CONSTANT_Double." alt="" coords="5,29,172,56"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#aaa575299a02eff77e33e4b9f4c813e1e" title="Junta high_bytes e low_bytes num double IEEE 754 (Double.longBitsToDouble)." alt="" coords="220,29,348,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="172,40,207,43,201,43,172,45"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="250,28,245,21,249,11,262,5,284,3,307,5,321,14,316,14,306,10,284,8,263,10,252,15,250,20,255,30"/>
+</map>

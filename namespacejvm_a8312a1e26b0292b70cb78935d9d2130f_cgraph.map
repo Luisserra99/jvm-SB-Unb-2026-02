@@ -1,0 +1,7 @@
+<map id="jvm::formatarLong" name="jvm::formatarLong">
+<area shape="rect" id="Node000001" title="Formata um int64_t em decimal." alt="" coords="5,29,132,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="42,29,38,21,41,11,51,5,69,3,87,5,98,14,92,14,85,10,68,8,53,10,45,14,43,20,47,29"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#a27646bacd8c73cca8e4ea89cf63e9bd0" title="Formata um inteiro sem sinal em decimal." alt="" coords="180,29,259,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="132,40,167,42,161,43,132,45"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="193,28,188,21,192,11,202,5,219,3,238,5,249,15,243,14,236,10,219,8,204,10,196,14,194,20,198,30"/>
+</map>

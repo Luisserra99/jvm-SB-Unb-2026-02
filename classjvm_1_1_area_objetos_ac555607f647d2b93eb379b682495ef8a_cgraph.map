@@ -1,0 +1,43 @@
+<map id="jvm::AreaObjetos::lerChar" name="jvm::AreaObjetos::lerChar">
+<area shape="rect" id="Node000001" title="Lê um char de um char[] (atalho usado pelas strings simuladas)." alt="" coords="5,195,178,221"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_area_objetos.html#acfca8ba919a98f1b9ba01cf424d9362f" title="Confere que ref é um array e devolve tipo e comprimento." alt="" coords="226,169,422,196"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="177,196,213,194,208,196,179,201"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="1917,144,2058,187"/>
+<area shape="poly" id="edge21_Node000001_Node000004" title=" " alt="" coords="109,192,178,143,286,80,351,51,420,26,491,9,563,3,1606,3,1683,4,1743,12,1801,30,1871,62,1919,94,1959,133,1954,132,1916,98,1868,66,1799,35,1742,17,1683,10,1606,8,563,8,492,14,421,31,353,55,289,85,181,148,112,196"/>
+<area shape="rect" id="Node000015" href="$classjvm_1_1_arquivo_memoria.html#ace5553f5f4dd539965920c6dc5fe9b95" title="Lê 2 bytes big&#45;endian." alt="" coords="717,287,862,329"/>
+<area shape="poly" id="edge22_Node000001_Node000015" title=" " alt="" coords="178,218,703,293,701,298,178,223"/>
+<area shape="rect" id="Node000016" href="$classjvm_1_1_area_objetos.html#a766641d08d2a6699374fdfb57c5d5115" title="Tamanho de um elemento, em bytes." alt="" coords="1112,363,1292,405"/>
+<area shape="poly" id="edge24_Node000001_Node000016" title=" " alt="" coords="113,219,184,264,292,321,356,347,424,369,493,384,563,389,791,389,1099,387,1094,387,791,395,563,395,492,389,422,374,354,352,290,325,182,269,112,224"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_area_objetos.html#a694c713ba37cbbaa9bc3196a2006c84b" title="Lê e confere o cabeçalho de um bloco." alt="" coords="470,144,659,171"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="422,170,457,168,452,170,423,175"/>
+<area shape="poly" id="edge18_Node000002_Node000004" title=" " alt="" coords="353,166,428,135,534,98,658,66,724,57,788,53,1606,53,1682,55,1741,62,1798,76,1870,100,1907,115,1942,136,1937,135,1904,120,1868,105,1797,82,1740,67,1681,60,1606,59,788,59,724,62,659,72,535,103,429,140,355,171"/>
+<area shape="rect" id="Node000014" href="$namespacejvm.html#ac439590cc32f75951f887fb673eb4ce8" title="Lê um u4 big&#45;endian de um buffer." alt="" coords="522,219,607,245"/>
+<area shape="poly" id="edge19_Node000002_Node000014" title=" " alt="" coords="392,194,510,220,504,221,392,199"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="638,141,799,117,895,108,990,104,1606,104,1739,108,1870,129,1906,140,1900,139,1869,135,1738,114,1606,109,991,109,895,113,800,122,639,146"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_arquivo_memoria.html#a91186ae6be896e10ef68e0beb48e81ba" title="Copia bytes da região para a memória." alt="" coords="1119,211,1285,237"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="660,153,848,157,957,165,1065,180,1152,205,1147,205,1063,185,956,171,847,162,660,158"/>
+<area shape="rect" id="Node000011" href="$classjvm_1_1_area_objetos.html#a1927342f0f1f3e1eb1dbf0f7d63cc0b0" title="Diz se ref aponta para um bloco válido." alt="" coords="707,203,872,229"/>
+<area shape="poly" id="edge14_Node000003_Node000011" title=" " alt="" coords="619,169,724,198,718,199,619,174"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_arquivo_memoria.html#ad2c4b677464fabc23b7f4a2f36d40937" title="Garante que a página pagina está numa moldura e devolve a moldura." alt="" coords="1340,152,1485,195"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="1260,207,1323,195,1328,194,1261,213"/>
+<area shape="rect" id="Node000009" href="$classjvm_1_1_arquivo_memoria.html#a50933aa55a5f6d4213eaff210f61e9d0" title="Leitura direta do arquivo (sem cache)." alt="" coords="1533,211,1677,253"/>
+<area shape="poly" id="edge13_Node000005_Node000009" title=" " alt="" coords="1286,223,1520,230,1515,230,1286,228"/>
+<area shape="rect" id="Node000010" href="$classjvm_1_1_arquivo_memoria.html#a462351489b545a9893f968ff474aa5c1" title="Confere que [offset, offset+n) está dentro da região em uso." alt="" coords="1725,267,1869,309"/>
+<area shape="poly" id="edge11_Node000005_Node000010" title=" " alt="" coords="1286,233,1533,263,1713,281,1707,281,1532,268,1286,238"/>
+<area shape="rect" id="Node000007" href="$classjvm_1_1_arquivo_memoria.html#a7289330d34e7a53d884a068ae7cdf861" title="Grava uma moldura suja no arquivo." alt="" coords="1533,144,1677,187"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="1485,168,1520,169,1515,169,1485,173"/>
+<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="1485,193,1521,206,1516,205,1484,198"/>
+<area shape="rect" id="Node000008" href="$classjvm_1_1_arquivo_memoria.html#a1f193ddd4d489fe5a65aca86b7490a6f" title="Escrita direta no arquivo (sem cache)." alt="" coords="1725,144,1869,187"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="1677,163,1712,165,1707,166,1678,168"/>
+<area shape="poly" id="edge8_Node000008_Node000004" title=" " alt="" coords="1870,163,1904,165,1899,166,1870,168"/>
+<area shape="poly" id="edge10_Node000009_Node000004" title=" " alt="" coords="1677,223,1769,213,1869,196,1899,191,1905,191,1870,201,1770,218,1678,229"/>
+<area shape="poly" id="edge12_Node000010_Node000004" title=" " alt="" coords="1833,264,1868,242,1940,196,1945,194,1871,246,1835,269"/>
+<area shape="rect" id="Node000012" href="$classjvm_1_1_arquivo_memoria.html#a2d3b7dd26c4a3c1f2c33a5065cdedcd4" title="Lê 1 byte." alt="" coords="920,195,1064,237"/>
+<area shape="poly" id="edge15_Node000011_Node000012" title=" " alt="" coords="872,213,907,216,902,216,872,219"/>
+<area shape="rect" id="Node000013" href="$classjvm_1_1_arquivo_memoria.html#a5b4fdef9f98553dc6c196a3b2466b8ef" title="Bytes em uso (topo do alocador)." alt="" coords="920,261,1064,304"/>
+<area shape="poly" id="edge17_Node000011_Node000013" title=" " alt="" coords="833,227,913,256,908,256,832,233"/>
+<area shape="poly" id="edge16_Node000012_Node000005" title=" " alt="" coords="1064,216,1106,220,1101,220,1065,221"/>
+<area shape="poly" id="edge20_Node000014_Node000014" title=" " alt="" coords="526,217,520,210,525,200,540,194,565,192,591,195,607,203,602,203,590,200,565,197,541,199,528,204,525,209,532,219"/>
+<area shape="poly" id="edge23_Node000015_Node000005" title=" " alt="" coords="862,320,908,325,959,327,1012,324,1063,313,1095,301,1125,283,1173,249,1178,247,1128,288,1097,305,1065,319,1013,329,959,333,908,330,862,325"/>
+<area shape="poly" id="edge25_Node000016_Node000004" title=" " alt="" coords="1293,395,1414,404,1486,405,1562,401,1641,392,1720,376,1796,352,1868,319,1901,294,1929,263,1952,230,1968,202,1973,199,1956,233,1933,266,1905,298,1871,324,1798,357,1721,381,1642,397,1563,406,1486,410,1413,409,1292,400"/>
+</map>

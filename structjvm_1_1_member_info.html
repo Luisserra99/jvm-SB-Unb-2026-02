@@ -1,0 +1,287 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência da Estrutura jvm::MemberInfo</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('structjvm_1_1_member_info.html','','structjvm_1_1_member_info-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência da Estrutura jvm::MemberInfo</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Um field_info ou method_info (as duas estruturas têm o mesmo layout, JVMS 4.5/4.6).  
+ <a href="#details">Mais...</a></p>
+
+<p><code>#include &lt;<a class="el" href="class__file_8hpp_source.html">class_file.hpp</a>&gt;</code></p>
+<div class="dynheader">
+Diagrama de colaboração para jvm::MemberInfo:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="structjvm_1_1_member_info__coll__graph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legenda</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Membros Públicos</h2></td></tr>
+<tr class="memitem:a77141fb51482251a65c77930033ae358" id="r_a77141fb51482251a65c77930033ae358"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a77141fb51482251a65c77930033ae358">MemberInfo</a> ()</td></tr>
+<tr class="memdesc:a77141fb51482251a65c77930033ae358"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria um membro vazio.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Atributos Públicos</h2></td></tr>
+<tr class="memitem:ace88c85a79a0ca0b068a12dc4cbf5924" id="r_ace88c85a79a0ca0b068a12dc4cbf5924"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#ace88c85a79a0ca0b068a12dc4cbf5924">accessFlags</a></td></tr>
+<tr class="memitem:aafcc5c07a26d2099e9eebfae773d8fbf" id="r_aafcc5c07a26d2099e9eebfae773d8fbf"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#aafcc5c07a26d2099e9eebfae773d8fbf">nameIndex</a></td></tr>
+<tr class="memitem:a773d19fdb1e0ae3c3709b3c7e9c6b0f8" id="r_a773d19fdb1e0ae3c3709b3c7e9c6b0f8"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a>&#160;</td><td class="memItemRight"><a class="el" href="#a773d19fdb1e0ae3c3709b3c7e9c6b0f8">descriptorIndex</a></td></tr>
+<tr class="memitem:a97501072eb0fd220154763d52c574815" id="r_a97501072eb0fd220154763d52c574815"><td class="memItemLeft">std::vector&lt; <a class="el" href="structjvm_1_1_attribute_info.html">AttributeInfo</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a97501072eb0fd220154763d52c574815">attributes</a></td></tr>
+<tr class="memitem:a33ea6a1fc88a545af989268d7d7034a5" id="r_a33ea6a1fc88a545af989268d7d7034a5"><td class="memItemLeft">std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#a33ea6a1fc88a545af989268d7d7034a5">offset</a></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Um field_info ou method_info (as duas estruturas têm o mesmo layout, JVMS 4.5/4.6). </p>
+
+<p class="definition">Definição na linha <a class="el" href="class__file_8hpp_source.html#l00032">32</a> do arquivo <a class="el" href="class__file_8hpp_source.html">class_file.hpp</a>.</p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Construtores e Destrutores</h2>
+<a id="a77141fb51482251a65c77930033ae358" name="a77141fb51482251a65c77930033ae358"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a77141fb51482251a65c77930033ae358">&#9670;&#160;</a></span>MemberInfo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">jvm::MemberInfo::MemberInfo </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cria um membro vazio. </p>
+<p>Zera flags, índices e offset. </p>
+
+<p class="definition">Definição na linha <a class="el" href="class__file_8cpp_source.html#l00015">15</a> do arquivo <a class="el" href="class__file_8cpp_source.html">class_file.cpp</a>.</p>
+
+<p class="reference">Referencias <a class="el" href="class__file_8hpp_source.html#l00033">accessFlags</a>, <a class="el" href="class__file_8hpp_source.html#l00035">descriptorIndex</a>, <a class="el" href="class__file_8hpp_source.html#l00034">nameIndex</a> e <a class="el" href="class__file_8hpp_source.html#l00037">offset</a>.</p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Atributos</h2>
+<a id="ace88c85a79a0ca0b068a12dc4cbf5924" name="ace88c85a79a0ca0b068a12dc4cbf5924"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace88c85a79a0ca0b068a12dc4cbf5924">&#9670;&#160;</a></span>accessFlags</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::MemberInfo::accessFlags</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Flags de acesso (ver <a class="el" href="namespacejvm.html#a9939eb3387f26d4b06fc1de3306ca74a" title="Onde um conjunto de access_flags aparece (cada lugar tem a sua tabela na JVMS).">ContextoFlags</a>). </p>
+
+<p class="definition">Definição na linha <a class="el" href="class__file_8hpp_source.html#l00033">33</a> do arquivo <a class="el" href="class__file_8hpp_source.html">class_file.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="exibidor_8cpp_source.html#l00781">jvm::exibirMembros()</a>, <a class="el" href="class__file_8cpp_source.html#l00090">jvm::lerMembros()</a> e <a class="el" href="class__file_8cpp_source.html#l00015">MemberInfo()</a>.</p>
+
+</div>
+</div>
+<a id="aafcc5c07a26d2099e9eebfae773d8fbf" name="aafcc5c07a26d2099e9eebfae773d8fbf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aafcc5c07a26d2099e9eebfae773d8fbf">&#9670;&#160;</a></span>nameIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::MemberInfo::nameIndex</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Índice do Utf8 com o nome. </p>
+
+<p class="definition">Definição na linha <a class="el" href="class__file_8hpp_source.html#l00034">34</a> do arquivo <a class="el" href="class__file_8hpp_source.html">class_file.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="exibidor_8cpp_source.html#l00781">jvm::exibirMembros()</a>, <a class="el" href="class__file_8cpp_source.html#l00090">jvm::lerMembros()</a> e <a class="el" href="class__file_8cpp_source.html#l00015">MemberInfo()</a>.</p>
+
+</div>
+</div>
+<a id="a773d19fdb1e0ae3c3709b3c7e9c6b0f8" name="a773d19fdb1e0ae3c3709b3c7e9c6b0f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a773d19fdb1e0ae3c3709b3c7e9c6b0f8">&#9670;&#160;</a></span>descriptorIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> jvm::MemberInfo::descriptorIndex</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Índice do Utf8 com o descritor. </p>
+
+<p class="definition">Definição na linha <a class="el" href="class__file_8hpp_source.html#l00035">35</a> do arquivo <a class="el" href="class__file_8hpp_source.html">class_file.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="exibidor_8cpp_source.html#l00781">jvm::exibirMembros()</a>, <a class="el" href="class__file_8cpp_source.html#l00090">jvm::lerMembros()</a> e <a class="el" href="class__file_8cpp_source.html#l00015">MemberInfo()</a>.</p>
+
+</div>
+</div>
+<a id="a97501072eb0fd220154763d52c574815" name="a97501072eb0fd220154763d52c574815"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a97501072eb0fd220154763d52c574815">&#9670;&#160;</a></span>attributes</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="structjvm_1_1_attribute_info.html">AttributeInfo</a>&gt; jvm::MemberInfo::attributes</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Atributos do campo ou método. </p>
+
+<p class="definition">Definição na linha <a class="el" href="class__file_8hpp_source.html#l00036">36</a> do arquivo <a class="el" href="class__file_8hpp_source.html">class_file.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="exibidor_8cpp_source.html#l00781">jvm::exibirMembros()</a>, <a class="el" href="class__file_8cpp_source.html#l00090">jvm::lerMembros()</a> e <a class="el" href="class__file_8cpp_source.html#l00074">jvm::obterCode()</a>.</p>
+
+</div>
+</div>
+<a id="a33ea6a1fc88a545af989268d7d7034a5" name="a33ea6a1fc88a545af989268d7d7034a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33ea6a1fc88a545af989268d7d7034a5">&#9670;&#160;</a></span>offset</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t jvm::MemberInfo::offset</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Offset absoluto do início da estrutura no arquivo. </p>
+
+<p class="definition">Definição na linha <a class="el" href="class__file_8hpp_source.html#l00037">37</a> do arquivo <a class="el" href="class__file_8hpp_source.html">class_file.hpp</a>.</p>
+
+<p class="reference">Referenciado(a) por <a class="el" href="class__file_8cpp_source.html#l00090">jvm::lerMembros()</a> e <a class="el" href="class__file_8cpp_source.html#l00015">MemberInfo()</a>.</p>
+
+</div>
+</div>
+<hr/>A documentação para essa estrutura foi gerada a partir dos seguintes arquivos:<ul>
+<li>include/<a class="el" href="class__file_8hpp_source.html">class_file.hpp</a></li>
+<li>src/<a class="el" href="class__file_8cpp_source.html">class_file.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacejvm.html">jvm</a></li><li class="navelem"><a href="structjvm_1_1_member_info.html">MemberInfo</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

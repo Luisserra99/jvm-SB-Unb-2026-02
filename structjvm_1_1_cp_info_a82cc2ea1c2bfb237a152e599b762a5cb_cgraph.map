@@ -1,0 +1,6 @@
+<map id="jvm::CpInfo::valorLong" name="jvm::CpInfo::valorLong">
+<area shape="rect" id="Node000001" title="Valor de um CONSTANT_Long." alt="" coords="5,29,159,56"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#ae54373e79329034af327a68553dfe1bd" title="Junta high_bytes e low_bytes num int64_t (CONSTANT_Long_info)." alt="" coords="207,29,321,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="159,40,194,43,189,43,159,45"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="233,28,227,21,231,11,244,5,264,3,286,5,299,14,293,14,284,10,264,8,245,10,235,15,232,20,237,30"/>
+</map>

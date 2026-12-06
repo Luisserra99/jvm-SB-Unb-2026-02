@@ -1,0 +1,7 @@
+<map id="jvm::Value::fromReturnAddress" name="jvm::Value::fromReturnAddress">
+<area shape="rect" id="Node000001" title="Cria um returnAddress (jsr, jsr_w)." alt="" coords="192,31,395,57"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_jsr.html#a5e26e659fdd7e0394ac0692f5a933011" title="Executa o jsr." alt="" coords="11,5,138,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="174,31,138,29,138,23,179,30"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_jsr_w.html#acf6bcaa31d22c95a236eacc13b97e851" title="Executa o jsr_w." alt="" coords="5,56,144,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="174,58,144,64,144,59,179,57"/>
+</map>

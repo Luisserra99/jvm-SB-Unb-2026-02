@@ -1,0 +1,7 @@
+<map id="jvm::alinharDireita" name="jvm::alinharDireita">
+<area shape="rect" id="Node000001" title="Alinha um texto à direita numa largura." alt="" coords="5,29,132,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="40,29,36,21,39,11,50,5,69,3,88,5,100,14,94,14,86,10,68,8,52,10,43,15,41,20,46,29"/>
+<area shape="rect" id="Node000002" href="$namespacejvm.html#ac0f0c337d259551cb1af1a81318d90cf" title="Gera uma string de espaços." alt="" coords="180,29,279,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="132,40,167,42,161,43,132,45"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="201,28,197,21,200,11,211,5,229,3,249,5,260,15,255,14,247,10,229,8,213,10,204,15,202,20,206,30"/>
+</map>

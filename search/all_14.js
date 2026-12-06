@@ -1,0 +1,20 @@
+var searchData=
+[
+  ['u1_0',['u1',['../namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75',1,'jvm']]],
+  ['u1_5fcp_1',['U1_CP',['../namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861aa2800ddc2a0dae2750d1e0f5ecb20286',1,'jvm']]],
+  ['u1_5flocal_2',['U1_LOCAL',['../namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861ab6657cc903dcef126312c6562d819a2f',1,'jvm']]],
+  ['u2_3',['u2',['../namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09',1,'jvm']]],
+  ['u2_5fcp_4',['U2_CP',['../namespacejvm.html#af0d40bc7fd505faf65c16cb20a813861a404e2a2397fc75757b964f7b7d175a91',1,'jvm']]],
+  ['u4_5',['u4',['../namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5',1,'jvm']]],
+  ['unidade_6',['unidade',['../classjvm_1_1_destino_texto.html#ade0ba4c8f88d5a2990ac323580f000b9',1,'jvm::DestinoTexto::unidade()'],['../classjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_destino_arquivo.html#abad928d20511babbc54144c690a027fe',1,'jvm::anonymous_namespace{nativos.cpp}::DestinoArquivo::unidade()'],['../classjvm_1_1anonymous__namespace_02nativos_8cpp_03_1_1_destino_builder.html#abad18db5cbca9cddf72ece922fcf7f95',1,'jvm::anonymous_namespace{nativos.cpp}::DestinoBuilder::unidade()']]],
+  ['usado_7',['usado',['../classjvm_1_1_arquivo_memoria.html#a5b4fdef9f98553dc6c196a3b2466b8ef',1,'jvm::ArquivoMemoria']]],
+  ['usado_5f_8',['usado_',['../classjvm_1_1_arquivo_memoria.html#a324a0b7778f7ccde74b7be5acb441e0b',1,'jvm::ArquivoMemoria']]],
+  ['usarcache_9',['usarCache',['../structjvm_1_1_configuracao_jvm.html#a5a38a2ee3aabfc12b63bd29760da2b0a',1,'jvm::ConfiguracaoJvm']]],
+  ['utf16parautf8_10',['utf16ParaUtf8',['../namespacejvm.html#ae9bd92cbe1eed9442732ac981a1c3ba9',1,'jvm']]],
+  ['utf8_5fmodificado_2ecpp_11',['utf8_modificado.cpp',['../utf8__modificado_8cpp.html',1,'']]],
+  ['utf8_5fmodificado_2ehpp_12',['utf8_modificado.hpp',['../utf8__modificado_8hpp.html',1,'']]],
+  ['utf8bytes_13',['utf8Bytes',['../structjvm_1_1_cp_info.html#acd3d591f1d03e37ec4fb0384dfd562e0',1,'jvm::CpInfo']]],
+  ['utf8modificadoparautf8_14',['utf8ModificadoParaUtf8',['../namespacejvm.html#aac31adad45d60f9cf9a1fef5f9c31ddb',1,'jvm']]],
+  ['utf8texto_15',['utf8Texto',['../structjvm_1_1_cp_info.html#ae4a2970eedd141dfc13297f9aec9cbe9',1,'jvm::CpInfo']]],
+  ['utf8valido_16',['utf8Valido',['../structjvm_1_1_cp_info.html#a6aa8da4b9ddc4dcaa046329a9a63901c',1,'jvm::CpInfo']]]
+];

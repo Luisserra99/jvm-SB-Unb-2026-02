@@ -1,0 +1,14 @@
+<map id="jvm::anonymous_namespace{nativos::cpp}::eu" name="jvm::anonymous_namespace{nativos::cpp}::eu">
+<area shape="rect" id="Node000001" title="Objeto receptor (this) de uma chamada de instância." alt="" coords="5,35,197,77"/>
+<area shape="poly" id="edge6_Node000001_Node000001" title=" " alt="" coords="58,34,56,25,64,16,79,10,101,8,125,10,141,19,136,19,124,16,101,13,80,15,67,20,62,26,63,35"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_value.html#a1166e41161e9d36c5a52bb330deba36e" title="Lê o valor como referência." alt="" coords="245,43,409,69"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="197,53,231,56,226,56,197,59"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_value.html#a74180c7a2f90e028aa2c00bc59af6b29" title="Lança ErroExecucao de tipo inesperado." alt="" coords="457,43,613,69"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="409,53,444,56,438,56,410,59"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_erro_execucao.html#a4db2c8962bdfebd51a28ffa5325d9116" title="Cria o erro." alt="" coords="666,5,807,48"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="614,42,649,39,654,39,614,47"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_value.html#aceade99c17039e45a0fdb3122fa303f1" title="Nome do tipo, para mensagens de erro e rastreamento." alt="" coords="661,72,812,99"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="614,65,649,72,643,72,614,70"/>
+<area shape="rect" id="Node000006" href="$classjvm_1_1_value.html#a30dccc27259b07a3725e7e9fefce385a" title="Tipo do valor." alt="" coords="860,72,975,99"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="812,83,847,85,841,85,812,88"/>
+</map>

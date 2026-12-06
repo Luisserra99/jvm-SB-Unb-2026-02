@@ -1,0 +1,348 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Código-Fonte de include/class_file.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class__file_8hpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">class_file.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="class__file_8hpp.html">Ir para a documentação desse arquivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment"> * @file class_file.hpp</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="comment"> * @brief Modelo em memória de um arquivo .class (JVMS 4.1) e funções de carga.</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment"> * Este é o ponto de entrada da biblioteca: parseClassFile() lê um buffer</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment"> * (usado pelo fuzzer e por quem já tem os bytes) e loadClassFile() lê um</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment"> * arquivo do disco. O mesmo modelo ClassFile é usado pelo exibidor e será</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment"> * usado pelo interpretador.</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#ifndef JVM_CLASS_FILE_HPP</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#define JVM_CLASS_FILE_HPP</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;cstddef&gt;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#include &quot;<a class="code" href="atributos_8hpp.html">atributos.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &quot;<a class="code" href="constant__pool_8hpp.html">constant_pool.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="preprocessor">#include &quot;<a class="code" href="tipos_8hpp.html">tipos.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacejvm.html">jvm</a> {</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="comment"></span> </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="comment">/** @brief Valor obrigatório dos 4 primeiros bytes de um .class. */</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="namespacejvm.html#a114710c9a1c27736abb978cb75daa706">   24</a></span><span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_variable" href="namespacejvm.html#a114710c9a1c27736abb978cb75daa706">MAGIC_CLASSFILE</a> = 0xCAFEBABEu;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="comment"></span> </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="comment">/** @brief Tamanho máximo aceito por loadClassFile() (proteção contra arquivos absurdos). */</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="namespacejvm.html#ad54b187e89ec4c26a61c99f930b7c431">   27</a></span><span class="keyword">const</span> std::size_t <a class="code hl_variable" href="namespacejvm.html#ad54b187e89ec4c26a61c99f930b7c431">TAMANHO_MAXIMO_ARQUIVO</a> = 64u * 1024u * 1024u;</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="comment"></span> </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="comment"> * @brief Um field_info ou method_info (as duas estruturas têm o mesmo layout, JVMS 4.5/4.6).</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00032" data-start="{" data-end="};">
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="structjvm_1_1_member_info.html">   32</a></span><span class="keyword">struct </span><a class="code hl_function" href="structjvm_1_1_member_info.html#a77141fb51482251a65c77930033ae358">MemberInfo</a> {</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="structjvm_1_1_member_info.html#ace88c85a79a0ca0b068a12dc4cbf5924">   33</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> <a class="code hl_variable" href="structjvm_1_1_member_info.html#ace88c85a79a0ca0b068a12dc4cbf5924">accessFlags</a>;                       <span class="comment">/**&lt; Flags de acesso (ver ContextoFlags). */</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="structjvm_1_1_member_info.html#aafcc5c07a26d2099e9eebfae773d8fbf">   34</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> <a class="code hl_variable" href="structjvm_1_1_member_info.html#aafcc5c07a26d2099e9eebfae773d8fbf">nameIndex</a>;                         <span class="comment">/**&lt; Índice do Utf8 com o nome. */</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="structjvm_1_1_member_info.html#a773d19fdb1e0ae3c3709b3c7e9c6b0f8">   35</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> <a class="code hl_variable" href="structjvm_1_1_member_info.html#a773d19fdb1e0ae3c3709b3c7e9c6b0f8">descriptorIndex</a>;                   <span class="comment">/**&lt; Índice do Utf8 com o descritor. */</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="structjvm_1_1_member_info.html#a97501072eb0fd220154763d52c574815">   36</a></span>    std::vector&lt;AttributeInfo&gt; <a class="code hl_variable" href="structjvm_1_1_member_info.html#a97501072eb0fd220154763d52c574815">attributes</a>; <span class="comment">/**&lt; Atributos do campo ou método. */</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="structjvm_1_1_member_info.html#a33ea6a1fc88a545af989268d7d7034a5">   37</a></span>    std::size_t <a class="code hl_variable" href="structjvm_1_1_member_info.html#a33ea6a1fc88a545af989268d7d7034a5">offset</a>;                   <span class="comment">/**&lt; Offset absoluto do início da estrutura no arquivo. */</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="comment"></span> </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="comment">     * @brief Cria um membro vazio.</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="comment">     * @details Zera flags, índices e offset.</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <a class="code hl_function" href="structjvm_1_1_member_info.html#a77141fb51482251a65c77930033ae358">MemberInfo</a>();</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>};</div>
+</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="comment"></span> </div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="comment">/** @brief field_info (JVMS 4.5). */</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="namespacejvm.html#a3f7679fdaa93f71fe78b7e59953e8c23">   47</a></span><span class="keyword">typedef</span> <a class="code hl_struct" href="structjvm_1_1_member_info.html">MemberInfo</a> <a class="code hl_typedef" href="namespacejvm.html#a3f7679fdaa93f71fe78b7e59953e8c23">FieldInfo</a>;<span class="comment"></span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="comment">/** @brief method_info (JVMS 4.6). */</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="namespacejvm.html#acbf4c87acae409119b48aa79d437907d">   49</a></span><span class="keyword">typedef</span> <a class="code hl_struct" href="structjvm_1_1_member_info.html">MemberInfo</a> <a class="code hl_typedef" href="namespacejvm.html#acbf4c87acae409119b48aa79d437907d">MethodInfo</a>;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="comment"></span> </div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="comment"> * @brief Arquivo .class completo em memória (estrutura ClassFile da JVMS 4.1).</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span><span class="comment"> * @details Os campos têm os mesmos nomes da especificação. Além deles, a</span></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="comment"> * estrutura guarda o tamanho do arquivo, o caminho de origem (quando lido do</span></div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span><span class="comment"> * disco), os avisos não fatais encontrados na leitura (versão fora do escopo,</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="comment"> * bytes sobrando no fim) e o número de bytes extras após o último atributo.</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span><span class="comment"> */</span></div>
+<div class="foldopen" id="foldopen00059" data-start="{" data-end="};">
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="structjvm_1_1_class_file.html">   59</a></span><span class="keyword">struct </span><a class="code hl_function" href="structjvm_1_1_class_file.html#a1c63752d1e5a41071f5fce4cc739604c">ClassFile</a> {</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="structjvm_1_1_class_file.html#a50f679f09200d4b3c92c1f4546be756a">   60</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">u4</a> <a class="code hl_variable" href="structjvm_1_1_class_file.html#a50f679f09200d4b3c92c1f4546be756a">magic</a>;                              <span class="comment">/**&lt; Deve ser 0xCAFEBABE. */</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="structjvm_1_1_class_file.html#adadeac89225a4266a9b240f9f05c1189">   61</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> <a class="code hl_variable" href="structjvm_1_1_class_file.html#adadeac89225a4266a9b240f9f05c1189">minorVersion</a>;                       <span class="comment">/**&lt; minor_version. */</span></div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno"><a class="line" href="structjvm_1_1_class_file.html#a107e94140b903f220372306c926bd858">   62</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> <a class="code hl_variable" href="structjvm_1_1_class_file.html#a107e94140b903f220372306c926bd858">majorVersion</a>;                       <span class="comment">/**&lt; major_version (46 = Java 1.2 ... 52 = Java 8). */</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno"><a class="line" href="structjvm_1_1_class_file.html#a2a34891c15ed79d9c5e500a0becd8481">   63</a></span>    <a class="code hl_class" href="classjvm_1_1_constant_pool.html">ConstantPool</a> <a class="code hl_variable" href="structjvm_1_1_class_file.html#a2a34891c15ed79d9c5e500a0becd8481">constantPool</a>;             <span class="comment">/**&lt; constant_pool (inclui constant_pool_count). */</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="structjvm_1_1_class_file.html#ab0d54d1e0835e04da2bf1e17ffd332fb">   64</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> <a class="code hl_variable" href="structjvm_1_1_class_file.html#ab0d54d1e0835e04da2bf1e17ffd332fb">accessFlags</a>;                        <span class="comment">/**&lt; Flags da classe (ver FLAGS_CLASSE). */</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno"><a class="line" href="structjvm_1_1_class_file.html#af2d752821497a3c93520484281a30649">   65</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> <a class="code hl_variable" href="structjvm_1_1_class_file.html#af2d752821497a3c93520484281a30649">thisClass</a>;                          <span class="comment">/**&lt; Índice da CONSTANT_Class desta classe. */</span></div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="structjvm_1_1_class_file.html#a26231b90de0af5812b735e191f2d622c">   66</a></span>    <a class="code hl_typedef" href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">u2</a> <a class="code hl_variable" href="structjvm_1_1_class_file.html#a26231b90de0af5812b735e191f2d622c">superClass</a>;                         <span class="comment">/**&lt; Índice da CONSTANT_Class da superclasse; 0 só em java/lang/Object. */</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno"><a class="line" href="structjvm_1_1_class_file.html#a6df52d2075d114af30244232faff258f">   67</a></span>    std::vector&lt;u2&gt; <a class="code hl_variable" href="structjvm_1_1_class_file.html#a6df52d2075d114af30244232faff258f">interfaces</a>;            <span class="comment">/**&lt; Índices de CONSTANT_Class das superinterfaces diretas. */</span></div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno"><a class="line" href="structjvm_1_1_class_file.html#a400a0c27e56f0a688cb488006ca92ffa">   68</a></span>    std::vector&lt;FieldInfo&gt; <a class="code hl_variable" href="structjvm_1_1_class_file.html#a400a0c27e56f0a688cb488006ca92ffa">fields</a>;         <span class="comment">/**&lt; Campos declarados. */</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno"><a class="line" href="structjvm_1_1_class_file.html#a10a40a87e62749378767a21104510a39">   69</a></span>    std::vector&lt;MethodInfo&gt; <a class="code hl_variable" href="structjvm_1_1_class_file.html#a10a40a87e62749378767a21104510a39">methods</a>;       <span class="comment">/**&lt; Métodos declarados. */</span></div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno"><a class="line" href="structjvm_1_1_class_file.html#a7f674b37fe06b5c30eda4ea8d4f5513e">   70</a></span>    std::vector&lt;AttributeInfo&gt; <a class="code hl_variable" href="structjvm_1_1_class_file.html#a7f674b37fe06b5c30eda4ea8d4f5513e">attributes</a>; <span class="comment">/**&lt; Atributos da classe (SourceFile, InnerClasses...). */</span></div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno"><a class="line" href="structjvm_1_1_class_file.html#a93b65468b7631d9515a4f2cc157d2646">   72</a></span>    std::size_t <a class="code hl_variable" href="structjvm_1_1_class_file.html#a93b65468b7631d9515a4f2cc157d2646">tamanhoArquivo</a>;            <span class="comment">/**&lt; Tamanho total do buffer lido, em bytes. */</span></div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno"><a class="line" href="structjvm_1_1_class_file.html#a626c13dbc9b6f88bfed377d1b3260ff1">   73</a></span>    std::size_t <a class="code hl_variable" href="structjvm_1_1_class_file.html#a626c13dbc9b6f88bfed377d1b3260ff1">bytesExtras</a>;               <span class="comment">/**&lt; Bytes sobrando depois do último atributo (deveria ser 0). */</span></div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno"><a class="line" href="structjvm_1_1_class_file.html#afed7fae6c40833440fccca61d2416eb7">   74</a></span>    std::string <a class="code hl_variable" href="structjvm_1_1_class_file.html#afed7fae6c40833440fccca61d2416eb7">origem</a>;                    <span class="comment">/**&lt; Caminho do arquivo (vazio se veio de um buffer). */</span></div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno"><a class="line" href="structjvm_1_1_class_file.html#a1f71dfc5934aa38b1a25e0f7c1bfeaf7">   75</a></span>    std::vector&lt;std::string&gt; <a class="code hl_variable" href="structjvm_1_1_class_file.html#a1f71dfc5934aa38b1a25e0f7c1bfeaf7">avisos</a>;       <span class="comment">/**&lt; Problemas não fatais encontrados na leitura. */</span></div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span><span class="comment"></span> </div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="comment">     * @brief Cria um ClassFile vazio.</span></div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span><span class="comment">     * @details Zera todos os campos numéricos.</span></div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    <a class="code hl_function" href="structjvm_1_1_class_file.html#a1c63752d1e5a41071f5fce4cc739604c">ClassFile</a>();</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span><span class="comment"></span> </div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><span class="comment">     * @brief Nome interno desta classe (this_class resolvido), por exemplo &quot;java/lang/String&quot;.</span></div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="comment">     * @return o nome, ou um marcador de índice inválido.</span></div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span><span class="comment">     * @details Usa ConstantPool::resolverClasse(), que já escapa caracteres de controle.</span></div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    std::string <a class="code hl_function" href="structjvm_1_1_class_file.html#a8ff6c740d2776525da10e6d34336da22">nomeClasse</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span><span class="comment"></span> </div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span><span class="comment">     * @brief Nome interno da superclasse (super_class resolvido).</span></div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span><span class="comment">     * @return o nome, ou string vazia se super_class == 0.</span></div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span><span class="comment">     * @details Usa ConstantPool::resolverClasse().</span></div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    std::string <a class="code hl_function" href="structjvm_1_1_class_file.html#a91bc8cfcba4f6b5ba8296f69fa36190a">nomeSuperclasse</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span><span class="comment"></span> </div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span><span class="comment">     * @brief Procura um método pelo nome e pelo descritor.</span></div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span><span class="comment">     * @param[in] nome nome do método (por exemplo &quot;main&quot;).</span></div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span><span class="comment">     * @param[in] descritor descritor (por exemplo &quot;([Ljava/lang/String;)V&quot;).</span></div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span><span class="comment">     * @return ponteiro para o method_info, ou nullptr se não existir.</span></div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span><span class="comment">     * @details Busca linear comparando os textos Utf8 exatos (sem escapes).</span></div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span><span class="comment">     * Pensada para o interpretador (achar main, `&lt;clinit&gt;`, métodos invocados).</span></div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>    <span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#acbf4c87acae409119b48aa79d437907d">MethodInfo</a>* <a class="code hl_function" href="structjvm_1_1_class_file.html#affaa30cefda5693f150aa1cc1649850f">buscarMetodo</a>(<span class="keyword">const</span> std::string&amp; nome, <span class="keyword">const</span> std::string&amp; descritor) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span><span class="comment"></span> </div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span><span class="comment">     * @brief Procura um campo pelo nome e pelo descritor.</span></div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span><span class="comment">     * @param[in] nome nome do campo.</span></div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span><span class="comment">     * @param[in] descritor descritor do campo (por exemplo &quot;I&quot;).</span></div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span><span class="comment">     * @return ponteiro para o field_info, ou nullptr se não existir.</span></div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span><span class="comment">     * @details Busca linear comparando os textos Utf8 exatos.</span></div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span><span class="comment">     */</span></div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    <span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a3f7679fdaa93f71fe78b7e59953e8c23">FieldInfo</a>* <a class="code hl_function" href="structjvm_1_1_class_file.html#a6b70626a3669744b2529c3c9c7ad9f23">buscarCampo</a>(<span class="keyword">const</span> std::string&amp; nome, <span class="keyword">const</span> std::string&amp; descritor) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>};</div>
+</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span><span class="comment"></span> </div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span><span class="comment"> * @brief Devolve o atributo Code decodificado de um método.</span></div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span><span class="comment"> * @param[in] metodo method_info.</span></div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span><span class="comment"> * @return ponteiro para o CodeAttribute, ou nullptr se o método não tem Code</span></div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span><span class="comment"> *         (abstrato/nativo) ou se o Code está malformado.</span></div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span><span class="comment"> * @details Usa buscarAtributo() com ATRIBUTO_CODE.</span></div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span><span class="keyword">const</span> <a class="code hl_struct" href="structjvm_1_1_code_attribute.html">CodeAttribute</a>* <a class="code hl_function" href="namespacejvm.html#afe15cbb493da20d9a3d7378f4da70632">obterCode</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#acbf4c87acae409119b48aa79d437907d">MethodInfo</a>&amp; metodo);</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span><span class="comment"></span> </div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span><span class="comment"> * @brief Lê e valida um arquivo .class a partir de um buffer em memória.</span></div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span><span class="comment"> * @param[in] dados início do buffer (pode ser nulo se tamanho == 0).</span></div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span><span class="comment"> * @param[in] tamanho tamanho do buffer em bytes.</span></div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span><span class="comment"> * @return o ClassFile montado (independente do buffer, que pode ser liberado depois).</span></div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span><span class="comment"> * @details Algoritmo (JVMS 4.1, na ordem do arquivo):</span></div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span><span class="comment"> *  1. magic (u4), que precisa ser 0xCAFEBABE; senão o resto não é lido;</span></div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span><span class="comment"> *  2. minor_version e major_version; fora de 46..52 gera aviso, sem abortar;</span></div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span><span class="comment"> *  3. constant pool (ConstantPool::ler());</span></div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span><span class="comment"> *  4. access_flags, this_class, super_class;</span></div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span><span class="comment"> *  5. interfaces_count e os índices (contagem validada antes de alocar);</span></div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span><span class="comment"> *  6. fields_count e cada field_info (lerMembro());</span></div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span><span class="comment"> *  7. methods_count e cada method_info (lerMembro());</span></div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span><span class="comment"> *  8. attributes da classe (lerAtributos());</span></div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span><span class="comment"> *  9. bytes sobrando no fim viram aviso.</span></div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span><span class="comment"> * Toda leitura confere os limites do buffer; nenhuma contagem provoca</span></div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span><span class="comment"> * alocação maior do que os bytes restantes permitem.</span></div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span><span class="comment"> * @exception ClassFormatError se o arquivo estiver truncado ou for inválido.</span></div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span><a class="code hl_struct" href="structjvm_1_1_class_file.html">ClassFile</a> <a class="code hl_function" href="namespacejvm.html#a1b46547f371c1d0c64bb9e6f9b685522">parseClassFile</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a>* dados, std::size_t tamanho);</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span><span class="comment"></span> </div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span><span class="comment"> * @brief Lê um arquivo .class do disco e o interpreta.</span></div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span><span class="comment"> * @param[in] caminho caminho do arquivo (aceita &#39;/&#39; e &#39;\\&#39; no Windows).</span></div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span><span class="comment"> * @return o ClassFile montado, com o campo origem preenchido.</span></div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span><span class="comment"> * @details Lê o arquivo inteiro em modo binário para um std::vector</span></div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span><span class="comment"> * (lerArquivoBinario()) e chama parseClassFile().</span></div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span><span class="comment"> * @exception ErroArquivo se o arquivo não puder ser aberto ou lido.</span></div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span><span class="comment"> * @exception ClassFormatError se o conteúdo não for um .class válido.</span></div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span><a class="code hl_struct" href="structjvm_1_1_class_file.html">ClassFile</a> <a class="code hl_function" href="namespacejvm.html#af31f97d9077eaf8fb528594ebd9913e2">loadClassFile</a>(<span class="keyword">const</span> std::string&amp; caminho);</div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span><span class="comment"></span> </div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span><span class="comment"> * @brief Lê um arquivo binário inteiro para a memória.</span></div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span><span class="comment"> * @param[in] caminho caminho do arquivo.</span></div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span><span class="comment"> * @param[out] dados recebe todos os bytes do arquivo.</span></div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span><span class="comment"> * @details Abre com std::ios::binary (sem conversão de fim de linha no</span></div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span><span class="comment"> * Windows) e lê em blocos de 64 KiB até o fim, recusando arquivos maiores</span></div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span><span class="comment"> * que TAMANHO_MAXIMO_ARQUIVO.</span></div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span><span class="comment"> * @exception ErroArquivo se não for possível abrir ou ler o arquivo.</span></div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span><span class="keywordtype">void</span> <a class="code hl_function" href="namespacejvm.html#a78c750f2482eb56e2ca869b70e91f2b5">lerArquivoBinario</a>(<span class="keyword">const</span> std::string&amp; caminho, std::vector&lt;u1&gt;&amp; dados);</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span> </div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>} <span class="comment">// namespace jvm</span></div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span> </div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span><span class="preprocessor">#endif </span><span class="comment">// JVM_CLASS_FILE_HPP</span></div>
+<div class="ttc" id="aatributos_8hpp_html"><div class="ttname"><a href="atributos_8hpp.html">atributos.hpp</a></div><div class="ttdoc">Atributos do .class (JVMS 4.7): estruturas tipadas e leitura.</div></div>
+<div class="ttc" id="aclassjvm_1_1_constant_pool_html"><div class="ttname"><a href="classjvm_1_1_constant_pool.html">jvm::ConstantPool</a></div><div class="ttdoc">Constant pool de um arquivo .class, indexado de 1 a constant_pool_count - 1.</div><div class="ttdef"><b>Definição</b> <a href="constant__pool_8hpp_source.html#l00146">constant_pool.hpp:146</a></div></div>
+<div class="ttc" id="aconstant__pool_8hpp_html"><div class="ttname"><a href="constant__pool_8hpp.html">constant_pool.hpp</a></div><div class="ttdoc">Constant pool (JVMS 4.4): entradas, leitura e resolução tolerante de índices.</div></div>
+<div class="ttc" id="anamespacejvm_html"><div class="ttname"><a href="namespacejvm.html">jvm</a></div><div class="ttdoc">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador).</div><div class="ttdef"><b>Definição</b> <a href="area__metodos_8hpp_source.html#l00024">area_metodos.hpp:24</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a114710c9a1c27736abb978cb75daa706"><div class="ttname"><a href="namespacejvm.html#a114710c9a1c27736abb978cb75daa706">jvm::MAGIC_CLASSFILE</a></div><div class="ttdeci">const u4 MAGIC_CLASSFILE</div><div class="ttdoc">Valor obrigatório dos 4 primeiros bytes de um .class.</div><div class="ttdef"><b>Definição</b> <a href="#l00024">class_file.hpp:24</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a1584d41dce862d8ef66d7ecc1eceea75"><div class="ttname"><a href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">jvm::u1</a></div><div class="ttdeci">std::uint8_t u1</div><div class="ttdoc">Inteiro sem sinal de 1 byte (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00023">tipos.hpp:23</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a1b46547f371c1d0c64bb9e6f9b685522"><div class="ttname"><a href="namespacejvm.html#a1b46547f371c1d0c64bb9e6f9b685522">jvm::parseClassFile</a></div><div class="ttdeci">ClassFile parseClassFile(const u1 *dados, std::size_t tamanho)</div><div class="ttdoc">Lê e valida um arquivo .class a partir de um buffer em memória.</div><div class="ttdef"><b>Definição</b> <a href="class__file_8cpp_source.html#l00107">class_file.cpp:107</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a3f7679fdaa93f71fe78b7e59953e8c23"><div class="ttname"><a href="namespacejvm.html#a3f7679fdaa93f71fe78b7e59953e8c23">jvm::FieldInfo</a></div><div class="ttdeci">MemberInfo FieldInfo</div><div class="ttdoc">field_info (JVMS 4.5).</div><div class="ttdef"><b>Definição</b> <a href="#l00047">class_file.hpp:47</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4a38dbdc62adc5a8e838259831897d09"><div class="ttname"><a href="namespacejvm.html#a4a38dbdc62adc5a8e838259831897d09">jvm::u2</a></div><div class="ttdeci">std::uint16_t u2</div><div class="ttdoc">Inteiro sem sinal de 2 bytes, lido em big-endian (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00025">tipos.hpp:25</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a4b592dc1f70c0c57f983dfeb6f3160f5"><div class="ttname"><a href="namespacejvm.html#a4b592dc1f70c0c57f983dfeb6f3160f5">jvm::u4</a></div><div class="ttdeci">std::uint32_t u4</div><div class="ttdoc">Inteiro sem sinal de 4 bytes, lido em big-endian (notação da JVMS).</div><div class="ttdef"><b>Definição</b> <a href="tipos_8hpp_source.html#l00027">tipos.hpp:27</a></div></div>
+<div class="ttc" id="anamespacejvm_html_a78c750f2482eb56e2ca869b70e91f2b5"><div class="ttname"><a href="namespacejvm.html#a78c750f2482eb56e2ca869b70e91f2b5">jvm::lerArquivoBinario</a></div><div class="ttdeci">void lerArquivoBinario(const std::string &amp;caminho, std::vector&lt; u1 &gt; &amp;dados)</div><div class="ttdoc">Lê um arquivo binário inteiro para a memória.</div><div class="ttdef"><b>Definição</b> <a href="class__file_8cpp_source.html#l00152">class_file.cpp:152</a></div></div>
+<div class="ttc" id="anamespacejvm_html_acbf4c87acae409119b48aa79d437907d"><div class="ttname"><a href="namespacejvm.html#acbf4c87acae409119b48aa79d437907d">jvm::MethodInfo</a></div><div class="ttdeci">MemberInfo MethodInfo</div><div class="ttdoc">method_info (JVMS 4.6).</div><div class="ttdef"><b>Definição</b> <a href="#l00049">class_file.hpp:49</a></div></div>
+<div class="ttc" id="anamespacejvm_html_ad54b187e89ec4c26a61c99f930b7c431"><div class="ttname"><a href="namespacejvm.html#ad54b187e89ec4c26a61c99f930b7c431">jvm::TAMANHO_MAXIMO_ARQUIVO</a></div><div class="ttdeci">const std::size_t TAMANHO_MAXIMO_ARQUIVO</div><div class="ttdoc">Tamanho máximo aceito por loadClassFile() (proteção contra arquivos absurdos).</div><div class="ttdef"><b>Definição</b> <a href="#l00027">class_file.hpp:27</a></div></div>
+<div class="ttc" id="anamespacejvm_html_af31f97d9077eaf8fb528594ebd9913e2"><div class="ttname"><a href="namespacejvm.html#af31f97d9077eaf8fb528594ebd9913e2">jvm::loadClassFile</a></div><div class="ttdeci">ClassFile loadClassFile(const std::string &amp;caminho)</div><div class="ttdoc">Lê um arquivo .class do disco e o interpreta.</div><div class="ttdef"><b>Definição</b> <a href="class__file_8cpp_source.html#l00179">class_file.cpp:179</a></div></div>
+<div class="ttc" id="anamespacejvm_html_afe15cbb493da20d9a3d7378f4da70632"><div class="ttname"><a href="namespacejvm.html#afe15cbb493da20d9a3d7378f4da70632">jvm::obterCode</a></div><div class="ttdeci">const CodeAttribute * obterCode(const MethodInfo &amp;metodo)</div><div class="ttdoc">Devolve o atributo Code decodificado de um método.</div><div class="ttdef"><b>Definição</b> <a href="class__file_8cpp_source.html#l00074">class_file.cpp:74</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html"><div class="ttname"><a href="structjvm_1_1_class_file.html">jvm::ClassFile</a></div><div class="ttdoc">Arquivo .class completo em memória (estrutura ClassFile da JVMS 4.1).</div><div class="ttdef"><b>Definição</b> <a href="#l00059">class_file.hpp:59</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a107e94140b903f220372306c926bd858"><div class="ttname"><a href="structjvm_1_1_class_file.html#a107e94140b903f220372306c926bd858">jvm::ClassFile::majorVersion</a></div><div class="ttdeci">u2 majorVersion</div><div class="ttdef"><b>Definição</b> <a href="#l00062">class_file.hpp:62</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a10a40a87e62749378767a21104510a39"><div class="ttname"><a href="structjvm_1_1_class_file.html#a10a40a87e62749378767a21104510a39">jvm::ClassFile::methods</a></div><div class="ttdeci">std::vector&lt; MethodInfo &gt; methods</div><div class="ttdef"><b>Definição</b> <a href="#l00069">class_file.hpp:69</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a1c63752d1e5a41071f5fce4cc739604c"><div class="ttname"><a href="structjvm_1_1_class_file.html#a1c63752d1e5a41071f5fce4cc739604c">jvm::ClassFile::ClassFile</a></div><div class="ttdeci">ClassFile()</div><div class="ttdoc">Cria um ClassFile vazio.</div><div class="ttdef"><b>Definição</b> <a href="class__file_8cpp_source.html#l00017">class_file.cpp:17</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a1f71dfc5934aa38b1a25e0f7c1bfeaf7"><div class="ttname"><a href="structjvm_1_1_class_file.html#a1f71dfc5934aa38b1a25e0f7c1bfeaf7">jvm::ClassFile::avisos</a></div><div class="ttdeci">std::vector&lt; std::string &gt; avisos</div><div class="ttdef"><b>Definição</b> <a href="#l00075">class_file.hpp:75</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a26231b90de0af5812b735e191f2d622c"><div class="ttname"><a href="structjvm_1_1_class_file.html#a26231b90de0af5812b735e191f2d622c">jvm::ClassFile::superClass</a></div><div class="ttdeci">u2 superClass</div><div class="ttdef"><b>Definição</b> <a href="#l00066">class_file.hpp:66</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a2a34891c15ed79d9c5e500a0becd8481"><div class="ttname"><a href="structjvm_1_1_class_file.html#a2a34891c15ed79d9c5e500a0becd8481">jvm::ClassFile::constantPool</a></div><div class="ttdeci">ConstantPool constantPool</div><div class="ttdef"><b>Definição</b> <a href="#l00063">class_file.hpp:63</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a400a0c27e56f0a688cb488006ca92ffa"><div class="ttname"><a href="structjvm_1_1_class_file.html#a400a0c27e56f0a688cb488006ca92ffa">jvm::ClassFile::fields</a></div><div class="ttdeci">std::vector&lt; FieldInfo &gt; fields</div><div class="ttdef"><b>Definição</b> <a href="#l00068">class_file.hpp:68</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a50f679f09200d4b3c92c1f4546be756a"><div class="ttname"><a href="structjvm_1_1_class_file.html#a50f679f09200d4b3c92c1f4546be756a">jvm::ClassFile::magic</a></div><div class="ttdeci">u4 magic</div><div class="ttdef"><b>Definição</b> <a href="#l00060">class_file.hpp:60</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a626c13dbc9b6f88bfed377d1b3260ff1"><div class="ttname"><a href="structjvm_1_1_class_file.html#a626c13dbc9b6f88bfed377d1b3260ff1">jvm::ClassFile::bytesExtras</a></div><div class="ttdeci">std::size_t bytesExtras</div><div class="ttdef"><b>Definição</b> <a href="#l00073">class_file.hpp:73</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a6b70626a3669744b2529c3c9c7ad9f23"><div class="ttname"><a href="structjvm_1_1_class_file.html#a6b70626a3669744b2529c3c9c7ad9f23">jvm::ClassFile::buscarCampo</a></div><div class="ttdeci">const FieldInfo * buscarCampo(const std::string &amp;nome, const std::string &amp;descritor) const</div><div class="ttdoc">Procura um campo pelo nome e pelo descritor.</div><div class="ttdef"><b>Definição</b> <a href="class__file_8cpp_source.html#l00068">class_file.cpp:68</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a6df52d2075d114af30244232faff258f"><div class="ttname"><a href="structjvm_1_1_class_file.html#a6df52d2075d114af30244232faff258f">jvm::ClassFile::interfaces</a></div><div class="ttdeci">std::vector&lt; u2 &gt; interfaces</div><div class="ttdef"><b>Definição</b> <a href="#l00067">class_file.hpp:67</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a7f674b37fe06b5c30eda4ea8d4f5513e"><div class="ttname"><a href="structjvm_1_1_class_file.html#a7f674b37fe06b5c30eda4ea8d4f5513e">jvm::ClassFile::attributes</a></div><div class="ttdeci">std::vector&lt; AttributeInfo &gt; attributes</div><div class="ttdef"><b>Definição</b> <a href="#l00070">class_file.hpp:70</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a8ff6c740d2776525da10e6d34336da22"><div class="ttname"><a href="structjvm_1_1_class_file.html#a8ff6c740d2776525da10e6d34336da22">jvm::ClassFile::nomeClasse</a></div><div class="ttdeci">std::string nomeClasse() const</div><div class="ttdoc">Nome interno desta classe (this_class resolvido), por exemplo &quot;java/lang/String&quot;.</div><div class="ttdef"><b>Definição</b> <a href="class__file_8cpp_source.html#l00027">class_file.cpp:27</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a91bc8cfcba4f6b5ba8296f69fa36190a"><div class="ttname"><a href="structjvm_1_1_class_file.html#a91bc8cfcba4f6b5ba8296f69fa36190a">jvm::ClassFile::nomeSuperclasse</a></div><div class="ttdeci">std::string nomeSuperclasse() const</div><div class="ttdoc">Nome interno da superclasse (super_class resolvido).</div><div class="ttdef"><b>Definição</b> <a href="class__file_8cpp_source.html#l00033">class_file.cpp:33</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_a93b65468b7631d9515a4f2cc157d2646"><div class="ttname"><a href="structjvm_1_1_class_file.html#a93b65468b7631d9515a4f2cc157d2646">jvm::ClassFile::tamanhoArquivo</a></div><div class="ttdeci">std::size_t tamanhoArquivo</div><div class="ttdef"><b>Definição</b> <a href="#l00072">class_file.hpp:72</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_ab0d54d1e0835e04da2bf1e17ffd332fb"><div class="ttname"><a href="structjvm_1_1_class_file.html#ab0d54d1e0835e04da2bf1e17ffd332fb">jvm::ClassFile::accessFlags</a></div><div class="ttdeci">u2 accessFlags</div><div class="ttdef"><b>Definição</b> <a href="#l00064">class_file.hpp:64</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_adadeac89225a4266a9b240f9f05c1189"><div class="ttname"><a href="structjvm_1_1_class_file.html#adadeac89225a4266a9b240f9f05c1189">jvm::ClassFile::minorVersion</a></div><div class="ttdeci">u2 minorVersion</div><div class="ttdef"><b>Definição</b> <a href="#l00061">class_file.hpp:61</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_af2d752821497a3c93520484281a30649"><div class="ttname"><a href="structjvm_1_1_class_file.html#af2d752821497a3c93520484281a30649">jvm::ClassFile::thisClass</a></div><div class="ttdeci">u2 thisClass</div><div class="ttdef"><b>Definição</b> <a href="#l00065">class_file.hpp:65</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_afed7fae6c40833440fccca61d2416eb7"><div class="ttname"><a href="structjvm_1_1_class_file.html#afed7fae6c40833440fccca61d2416eb7">jvm::ClassFile::origem</a></div><div class="ttdeci">std::string origem</div><div class="ttdef"><b>Definição</b> <a href="#l00074">class_file.hpp:74</a></div></div>
+<div class="ttc" id="astructjvm_1_1_class_file_html_affaa30cefda5693f150aa1cc1649850f"><div class="ttname"><a href="structjvm_1_1_class_file.html#affaa30cefda5693f150aa1cc1649850f">jvm::ClassFile::buscarMetodo</a></div><div class="ttdeci">const MethodInfo * buscarMetodo(const std::string &amp;nome, const std::string &amp;descritor) const</div><div class="ttdoc">Procura um método pelo nome e pelo descritor.</div><div class="ttdef"><b>Definição</b> <a href="class__file_8cpp_source.html#l00062">class_file.cpp:62</a></div></div>
+<div class="ttc" id="astructjvm_1_1_code_attribute_html"><div class="ttname"><a href="structjvm_1_1_code_attribute.html">jvm::CodeAttribute</a></div><div class="ttdoc">Conteúdo decodificado de um atributo Code (JVMS 4.7.3).</div><div class="ttdef"><b>Definição</b> <a href="atributos_8hpp_source.html#l00201">atributos.hpp:201</a></div></div>
+<div class="ttc" id="astructjvm_1_1_member_info_html"><div class="ttname"><a href="structjvm_1_1_member_info.html">jvm::MemberInfo</a></div><div class="ttdoc">Um field_info ou method_info (as duas estruturas têm o mesmo layout, JVMS 4.5/4.6).</div><div class="ttdef"><b>Definição</b> <a href="#l00032">class_file.hpp:32</a></div></div>
+<div class="ttc" id="astructjvm_1_1_member_info_html_a33ea6a1fc88a545af989268d7d7034a5"><div class="ttname"><a href="structjvm_1_1_member_info.html#a33ea6a1fc88a545af989268d7d7034a5">jvm::MemberInfo::offset</a></div><div class="ttdeci">std::size_t offset</div><div class="ttdef"><b>Definição</b> <a href="#l00037">class_file.hpp:37</a></div></div>
+<div class="ttc" id="astructjvm_1_1_member_info_html_a77141fb51482251a65c77930033ae358"><div class="ttname"><a href="structjvm_1_1_member_info.html#a77141fb51482251a65c77930033ae358">jvm::MemberInfo::MemberInfo</a></div><div class="ttdeci">MemberInfo()</div><div class="ttdoc">Cria um membro vazio.</div><div class="ttdef"><b>Definição</b> <a href="class__file_8cpp_source.html#l00015">class_file.cpp:15</a></div></div>
+<div class="ttc" id="astructjvm_1_1_member_info_html_a773d19fdb1e0ae3c3709b3c7e9c6b0f8"><div class="ttname"><a href="structjvm_1_1_member_info.html#a773d19fdb1e0ae3c3709b3c7e9c6b0f8">jvm::MemberInfo::descriptorIndex</a></div><div class="ttdeci">u2 descriptorIndex</div><div class="ttdef"><b>Definição</b> <a href="#l00035">class_file.hpp:35</a></div></div>
+<div class="ttc" id="astructjvm_1_1_member_info_html_a97501072eb0fd220154763d52c574815"><div class="ttname"><a href="structjvm_1_1_member_info.html#a97501072eb0fd220154763d52c574815">jvm::MemberInfo::attributes</a></div><div class="ttdeci">std::vector&lt; AttributeInfo &gt; attributes</div><div class="ttdef"><b>Definição</b> <a href="#l00036">class_file.hpp:36</a></div></div>
+<div class="ttc" id="astructjvm_1_1_member_info_html_aafcc5c07a26d2099e9eebfae773d8fbf"><div class="ttname"><a href="structjvm_1_1_member_info.html#aafcc5c07a26d2099e9eebfae773d8fbf">jvm::MemberInfo::nameIndex</a></div><div class="ttdeci">u2 nameIndex</div><div class="ttdef"><b>Definição</b> <a href="#l00034">class_file.hpp:34</a></div></div>
+<div class="ttc" id="astructjvm_1_1_member_info_html_ace88c85a79a0ca0b068a12dc4cbf5924"><div class="ttname"><a href="structjvm_1_1_member_info.html#ace88c85a79a0ca0b068a12dc4cbf5924">jvm::MemberInfo::accessFlags</a></div><div class="ttdeci">u2 accessFlags</div><div class="ttdef"><b>Definição</b> <a href="#l00033">class_file.hpp:33</a></div></div>
+<div class="ttc" id="atipos_8hpp_html"><div class="ttname"><a href="tipos_8hpp.html">tipos.hpp</a></div><div class="ttdoc">Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="class__file_8hpp.html">class_file.hpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

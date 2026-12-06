@@ -1,0 +1,7 @@
+<map id="jvm::ConfiguracaoJvm" name="jvm::ConfiguracaoJvm">
+<area shape="rect" id="Node000001" title="Opções de execução (vindas da linha de comando)." alt="" coords="5,217,158,244"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="42,97,121,124"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,139,84,217,79,216,79,141"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="19,5,144,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="82,61,84,97,79,96,81,66"/>
+</map>

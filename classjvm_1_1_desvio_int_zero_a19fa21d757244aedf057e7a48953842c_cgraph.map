@@ -1,0 +1,11 @@
+<map id="jvm::DesvioIntZero::DesvioIntZero" name="jvm::DesvioIntZero::DesvioIntZero">
+<area shape="rect" id="Node000001" title="Cria a instrução." alt="" coords="5,23,138,65"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1" title="Cria a instrução." alt="" coords="186,31,352,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="138,41,172,43,167,45,139,47"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="400,5,579,32"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="137,24,185,16,288,10,387,12,382,14,288,15,186,21,139,29"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="412,68,567,95"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="138,58,186,67,295,76,400,82,394,82,295,82,185,72,138,63"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="352,32,387,30,382,31,353,37"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="352,55,400,66,394,66,351,61"/>
+</map>

@@ -1,0 +1,249 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência do Arquivo include/atributos.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('atributos_8hpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência do Arquivo atributos.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Atributos do .class (JVMS 4.7): estruturas tipadas e leitura.  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &lt;memory&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
+<code>#include &quot;<a class="el" href="constant__pool_8hpp_source.html">constant_pool.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="leitor__bytes_8hpp_source.html">leitor_bytes.hpp</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="tipos_8hpp_source.html">tipos.hpp</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependência de inclusões para atributos.hpp:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="atributos_8hpp__incl.svg" width="538" height="336"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div><div class="textblock"><div class="dynheader">
+Este grafo mostra quais arquivos estão direta ou indiretamente relacionados com esse arquivo:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="atributos_8hpp__dep__incl.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+</div>
+<p><a href="atributos_8hpp_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Componentes</h2></td></tr>
+<tr class="memitem:jvm_3A_3AExceptionTableEntry" id="r_jvm_3A_3AExceptionTableEntry"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structjvm_1_1_exception_table_entry.html">jvm::ExceptionTableEntry</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Uma linha da exception_table do atributo Code (JVMS 4.7.3).  <a href="structjvm_1_1_exception_table_entry.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALineNumberEntry" id="r_jvm_3A_3ALineNumberEntry"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structjvm_1_1_line_number_entry.html">jvm::LineNumberEntry</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Uma linha da LineNumberTable (JVMS 4.7.12).  <a href="structjvm_1_1_line_number_entry.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALocalVariableEntry" id="r_jvm_3A_3ALocalVariableEntry"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structjvm_1_1_local_variable_entry.html">jvm::LocalVariableEntry</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Uma linha da LocalVariableTable ou da LocalVariableTypeTable (JVMS 4.7.13/4.7.14).  <a href="structjvm_1_1_local_variable_entry.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AInnerClassEntry" id="r_jvm_3A_3AInnerClassEntry"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structjvm_1_1_inner_class_entry.html">jvm::InnerClassEntry</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Uma linha do atributo InnerClasses (JVMS 4.7.6).  <a href="structjvm_1_1_inner_class_entry.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ABootstrapMethodEntry" id="r_jvm_3A_3ABootstrapMethodEntry"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structjvm_1_1_bootstrap_method_entry.html">jvm::BootstrapMethodEntry</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Um método de bootstrap do atributo BootstrapMethods (JVMS 4.7.23).  <a href="structjvm_1_1_bootstrap_method_entry.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AMethodParameterEntry" id="r_jvm_3A_3AMethodParameterEntry"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structjvm_1_1_method_parameter_entry.html">jvm::MethodParameterEntry</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Um parâmetro do atributo MethodParameters (JVMS 4.7.24).  <a href="structjvm_1_1_method_parameter_entry.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AVerificationTypeInfo" id="r_jvm_3A_3AVerificationTypeInfo"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structjvm_1_1_verification_type_info.html">jvm::VerificationTypeInfo</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Um verification_type_info de um frame da StackMapTable.  <a href="structjvm_1_1_verification_type_info.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AStackMapFrame" id="r_jvm_3A_3AStackMapFrame"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structjvm_1_1_stack_map_frame.html">jvm::StackMapFrame</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Um frame da StackMapTable (JVMS 4.7.4).  <a href="structjvm_1_1_stack_map_frame.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AAttributeInfo" id="r_jvm_3A_3AAttributeInfo"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structjvm_1_1_attribute_info.html">jvm::AttributeInfo</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Um attribute_info com o conteúdo bruto e, se conhecido, decodificado.  <a href="structjvm_1_1_attribute_info.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ACodeAttribute" id="r_jvm_3A_3ACodeAttribute"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structjvm_1_1_code_attribute.html">jvm::CodeAttribute</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Conteúdo decodificado de um atributo Code (JVMS 4.7.3).  <a href="structjvm_1_1_code_attribute.html#details">Mais...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:jvm" id="r_jvm"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html">jvm</a></td></tr>
+<tr class="memdesc:namespacejvm"><td class="mdescLeft">&#160;</td><td class="mdescRight">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador). <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumerações</h2></td></tr>
+<tr class="memitem:a4f1dcc03852655d5abcb0d7197376d06" id="r_a4f1dcc03852655d5abcb0d7197376d06"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06">jvm::TipoAtributo</a> { <br />
+&#160;&#160;<a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06af9f41154d3a877d1ff65a147d0942c34">jvm::ATRIBUTO_DESCONHECIDO</a>
+, <a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06afb35070e90cbc51dae87bf4e80697db2">jvm::ATRIBUTO_CONSTANT_VALUE</a>
+, <a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06aaf51b231421d4197aa0ec5c7418489eb">jvm::ATRIBUTO_CODE</a>
+, <a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06a6d10efa1092dd171d63b79004f85be6a">jvm::ATRIBUTO_STACK_MAP_TABLE</a>
+, <br />
+&#160;&#160;<a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06a8c27283fcbe648fc3acaddda93c52d1d">jvm::ATRIBUTO_EXCEPTIONS</a>
+, <a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06a41e07fe587f1096f270332cbcd5732cd">jvm::ATRIBUTO_INNER_CLASSES</a>
+, <a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06a317212bb95fabd6f45cc382176489216">jvm::ATRIBUTO_ENCLOSING_METHOD</a>
+, <a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06aa8cfcbc468f8c03309a4a12492065703">jvm::ATRIBUTO_SYNTHETIC</a>
+, <br />
+&#160;&#160;<a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06a2eff9b14b9e5ecfb672fdca8ad973f24">jvm::ATRIBUTO_SIGNATURE</a>
+, <a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06a3eee19fd7aa94a54c3476ca6d9e5769b">jvm::ATRIBUTO_SOURCE_FILE</a>
+, <a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06a9fa92e5360c05bc877f9c398f3ce9aa7">jvm::ATRIBUTO_SOURCE_DEBUG_EXTENSION</a>
+, <a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06ad96c8ebafd3d3d74dd5741966081af55">jvm::ATRIBUTO_LINE_NUMBER_TABLE</a>
+, <br />
+&#160;&#160;<a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06a8f826737a34358c597dc4d665e91491f">jvm::ATRIBUTO_LOCAL_VARIABLE_TABLE</a>
+, <a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06a2e3c2c23bb01c3694d2004e8b2f02e75">jvm::ATRIBUTO_LOCAL_VARIABLE_TYPE_TABLE</a>
+, <a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06aeda15c4ce1746104446349a77faa5f12">jvm::ATRIBUTO_DEPRECATED</a>
+, <a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06a6ac0c2d9155db82375a0f2d99dc4bb95">jvm::ATRIBUTO_BOOTSTRAP_METHODS</a>
+, <br />
+&#160;&#160;<a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06abc03bd7887a2bb92ac8284afe8b269b1">jvm::ATRIBUTO_METHOD_PARAMETERS</a>
+<br />
+ }</td></tr>
+<tr class="memdesc:a4f1dcc03852655d5abcb0d7197376d06"><td class="mdescLeft">&#160;</td><td class="mdescRight">Atributos reconhecidos (identificados pelo nome no constant pool).  <a href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06">Mais...</a><br /></td></tr>
+<tr class="memitem:a4095a6ef57af82875f2916be5369137e" id="r_a4095a6ef57af82875f2916be5369137e"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a4095a6ef57af82875f2916be5369137e">jvm::ContextoAtributo</a> { <a class="el" href="namespacejvm.html#a4095a6ef57af82875f2916be5369137ea594a32f005d312e4c3b06c787c4e2c64">jvm::CONTEXTO_CLASSE</a>
+, <a class="el" href="namespacejvm.html#a4095a6ef57af82875f2916be5369137eab5faf9ae3b861ce3f44b7d182b2ef087">jvm::CONTEXTO_CAMPO</a>
+, <a class="el" href="namespacejvm.html#a4095a6ef57af82875f2916be5369137ea321340c28df46f3bb22a60f5347561ed">jvm::CONTEXTO_METODO</a>
+, <a class="el" href="namespacejvm.html#a4095a6ef57af82875f2916be5369137eaf18318145c6759e05069e0a766f927f3">jvm::CONTEXTO_CODE</a>
+ }</td></tr>
+<tr class="memdesc:a4095a6ef57af82875f2916be5369137e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Onde a lista de atributos aparece.  <a href="namespacejvm.html#a4095a6ef57af82875f2916be5369137e">Mais...</a><br /></td></tr>
+<tr class="memitem:a8c0db04cdc3446ed2aa7693592e516b3" id="r_a8c0db04cdc3446ed2aa7693592e516b3"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a8c0db04cdc3446ed2aa7693592e516b3">jvm::TagVerificacao</a> { <br />
+&#160;&#160;<a class="el" href="namespacejvm.html#a8c0db04cdc3446ed2aa7693592e516b3a2eddffd186d1eb0fa1f7edd5d3175d13">jvm::ITEM_Top</a> = 0
+, <a class="el" href="namespacejvm.html#a8c0db04cdc3446ed2aa7693592e516b3a9e49cf6847be5e6972d95408ebf5d63b">jvm::ITEM_Integer</a> = 1
+, <a class="el" href="namespacejvm.html#a8c0db04cdc3446ed2aa7693592e516b3a0b26de8fac771d598fdb4f5c9c6c33ab">jvm::ITEM_Float</a> = 2
+, <a class="el" href="namespacejvm.html#a8c0db04cdc3446ed2aa7693592e516b3a33175512829f622889cda18cdcb66f14">jvm::ITEM_Double</a> = 3
+, <br />
+&#160;&#160;<a class="el" href="namespacejvm.html#a8c0db04cdc3446ed2aa7693592e516b3aa55a1f1158be767f5dabe4a2f6fd96c5">jvm::ITEM_Long</a> = 4
+, <a class="el" href="namespacejvm.html#a8c0db04cdc3446ed2aa7693592e516b3a33b4f9e5a30018d17292a2210765e89f">jvm::ITEM_Null</a> = 5
+, <a class="el" href="namespacejvm.html#a8c0db04cdc3446ed2aa7693592e516b3ab4275aa9db57034dbd91b9f62bd53794">jvm::ITEM_UninitializedThis</a> = 6
+, <a class="el" href="namespacejvm.html#a8c0db04cdc3446ed2aa7693592e516b3ac199c38ab58bbd33392119bda47493f9">jvm::ITEM_Object</a> = 7
+, <br />
+&#160;&#160;<a class="el" href="namespacejvm.html#a8c0db04cdc3446ed2aa7693592e516b3a4dc8f3a3390d97f445cae272481a9b33">jvm::ITEM_Uninitialized</a> = 8
+<br />
+ }</td></tr>
+<tr class="memdesc:a8c0db04cdc3446ed2aa7693592e516b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tags de verification_type_info (JVMS 4.7.4).  <a href="namespacejvm.html#a8c0db04cdc3446ed2aa7693592e516b3">Mais...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:a782bd784befe00640ed915bfe862ef85" id="r_a782bd784befe00640ed915bfe862ef85"><td class="memItemLeft"><a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06">TipoAtributo</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a782bd784befe00640ed915bfe862ef85">jvm::tipoAtributoPorNome</a> (const std::string &amp;nome)</td></tr>
+<tr class="memdesc:a782bd784befe00640ed915bfe862ef85"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converte o nome de um atributo no tipo correspondente.  <br /></td></tr>
+<tr class="memitem:af2b6e0be14e0c968da919a64ac469dda" id="r_af2b6e0be14e0c968da919a64ac469dda"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#af2b6e0be14e0c968da919a64ac469dda">jvm::nomeTipoFrame</a> (<a class="el" href="namespacejvm.html#a1584d41dce862d8ef66d7ecc1eceea75">u1</a> frameType)</td></tr>
+<tr class="memdesc:af2b6e0be14e0c968da919a64ac469dda"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nome do formato de um frame da StackMapTable.  <br /></td></tr>
+<tr class="memitem:af1e0fd53d5aabbc85d97c0e5b686f40f" id="r_af1e0fd53d5aabbc85d97c0e5b686f40f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#af1e0fd53d5aabbc85d97c0e5b686f40f">jvm::lerAtributos</a> (<a class="el" href="classjvm_1_1_leitor_bytes.html">LeitorBytes</a> &amp;leitor, const <a class="el" href="classjvm_1_1_constant_pool.html">ConstantPool</a> &amp;cp, <a class="el" href="namespacejvm.html#a4095a6ef57af82875f2916be5369137e">ContextoAtributo</a> contexto, std::vector&lt; <a class="el" href="structjvm_1_1_attribute_info.html">AttributeInfo</a> &gt; &amp;atributos)</td></tr>
+<tr class="memdesc:af1e0fd53d5aabbc85d97c0e5b686f40f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lê attributes_count e a lista de atributos que vem em seguida.  <br /></td></tr>
+<tr class="memitem:a9e35e252ebf8d4af52a969756e6501bb" id="r_a9e35e252ebf8d4af52a969756e6501bb"><td class="memItemLeft">const <a class="el" href="structjvm_1_1_attribute_info.html">AttributeInfo</a> *&#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html#a9e35e252ebf8d4af52a969756e6501bb">jvm::buscarAtributo</a> (const std::vector&lt; <a class="el" href="structjvm_1_1_attribute_info.html">AttributeInfo</a> &gt; &amp;atributos, <a class="el" href="namespacejvm.html#a4f1dcc03852655d5abcb0d7197376d06">TipoAtributo</a> tipo)</td></tr>
+<tr class="memdesc:a9e35e252ebf8d4af52a969756e6501bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Procura o primeiro atributo de um tipo numa lista.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Atributos do .class (JVMS 4.7): estruturas tipadas e leitura. </p>
+<p>Todo atributo guarda o nome, o tamanho e os bytes crus. Os atributos conhecidos também são decodificados para estruturas tipadas. Se o conteúdo de um atributo conhecido não bater com o attribute_length (faltam bytes, sobram bytes ou há valores impossíveis), o atributo é marcado como malformado e exibido como bytes crus, sem abortar a leitura do arquivo. </p>
+
+<p class="definition">Definição no arquivo <a class="el" href="atributos_8hpp_source.html">atributos.hpp</a>.</p>
+</div></div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="atributos_8hpp.html">atributos.hpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

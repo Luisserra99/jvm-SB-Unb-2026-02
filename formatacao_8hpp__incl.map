@@ -1,0 +1,16 @@
+<map id="include/formatacao.hpp" name="include/formatacao.hpp">
+<area shape="rect" id="Node000001" title="Funções auxiliares de formatação: flags de acesso, versões, hexadecimal, escape de strings e tradução..." alt="" coords="20,5,177,32"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,155,59,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="88,35,61,81,41,141,36,139,56,79,90,30"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="70,80,127,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="100,30,101,65,96,64,98,35"/>
+<area shape="rect" id="Node000004" href="$tipos_8hpp.html" title="Tipos básicos do formato .class (u1, u2, u4) e exceções do projeto." alt="" coords="151,80,225,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="115,30,163,69,158,71,114,35"/>
+<area shape="poly" id="edge7_Node000004_Node000002" title=" " alt="" coords="162,110,74,150,71,146,160,105"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="82,155,147,181"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="178,106,140,146,137,141,173,108"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="171,155,232,181"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="192,105,199,141,194,138,189,109"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="256,155,334,181"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="207,105,266,145,261,146,206,110"/>
+</map>

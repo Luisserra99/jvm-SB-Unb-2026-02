@@ -1,0 +1,254 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>JVM SB UnB: Referência do Arquivo include/instr_conversoes.hpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">JVM SB UnB<span id="projectnumber">&#160;2.0 - leitor-exibidor e interpretador</span>
+   </div>
+   <div id="projectbrief">JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('instr__conversoes_8hpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência do Arquivo instr_conversoes.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Instruções de conversão de tipos (0x85-0x93) e de comparação (0x94-0x98).  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &lt;cstdint&gt;</code><br />
+<code>#include &quot;<a class="el" href="instrucao_8hpp_source.html">instrucao.hpp</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependência de inclusões para instr_conversoes.hpp:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="instr__conversoes_8hpp__incl.svg" width="555" height="411"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div><div class="textblock"><div class="dynheader">
+Este grafo mostra quais arquivos estão direta ou indiretamente relacionados com esse arquivo:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="instr__conversoes_8hpp__dep__incl.svg" width="202" height="112"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="instr__conversoes_8hpp_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Componentes</h2></td></tr>
+<tr class="memitem:jvm_3A_3AI2l" id="r_jvm_3A_3AI2l"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_i2l.html">jvm::I2l</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">i2l (0x85): converte int em long.  <a href="classjvm_1_1_i2l.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AI2f" id="r_jvm_3A_3AI2f"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_i2f.html">jvm::I2f</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">i2f (0x86): converte int em float.  <a href="classjvm_1_1_i2f.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AI2d" id="r_jvm_3A_3AI2d"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_i2d.html">jvm::I2d</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">i2d (0x87): converte int em double.  <a href="classjvm_1_1_i2d.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AL2i" id="r_jvm_3A_3AL2i"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_l2i.html">jvm::L2i</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">l2i (0x88): converte long em int.  <a href="classjvm_1_1_l2i.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AL2f" id="r_jvm_3A_3AL2f"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_l2f.html">jvm::L2f</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">l2f (0x89): converte long em float.  <a href="classjvm_1_1_l2f.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AL2d" id="r_jvm_3A_3AL2d"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_l2d.html">jvm::L2d</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">l2d (0x8A): converte long em double.  <a href="classjvm_1_1_l2d.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AF2i" id="r_jvm_3A_3AF2i"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_f2i.html">jvm::F2i</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">f2i (0x8B): converte float em int.  <a href="classjvm_1_1_f2i.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AF2l" id="r_jvm_3A_3AF2l"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_f2l.html">jvm::F2l</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">f2l (0x8C): converte float em long.  <a href="classjvm_1_1_f2l.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AF2d" id="r_jvm_3A_3AF2d"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_f2d.html">jvm::F2d</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">f2d (0x8D): converte float em double.  <a href="classjvm_1_1_f2d.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AD2i" id="r_jvm_3A_3AD2i"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_d2i.html">jvm::D2i</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">d2i (0x8E): converte double em int.  <a href="classjvm_1_1_d2i.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AD2l" id="r_jvm_3A_3AD2l"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_d2l.html">jvm::D2l</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">d2l (0x8F): converte double em long.  <a href="classjvm_1_1_d2l.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AD2f" id="r_jvm_3A_3AD2f"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_d2f.html">jvm::D2f</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">d2f (0x90): converte double em float.  <a href="classjvm_1_1_d2f.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AI2b" id="r_jvm_3A_3AI2b"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_i2b.html">jvm::I2b</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">i2b (0x91): trunca um int para byte.  <a href="classjvm_1_1_i2b.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AI2c" id="r_jvm_3A_3AI2c"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_i2c.html">jvm::I2c</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">i2c (0x92): trunca um int para char.  <a href="classjvm_1_1_i2c.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AI2s" id="r_jvm_3A_3AI2s"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_i2s.html">jvm::I2s</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">i2s (0x93): trunca um int para short.  <a href="classjvm_1_1_i2s.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ALcmp" id="r_jvm_3A_3ALcmp"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_lcmp.html">jvm::Lcmp</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">lcmp (0x94): compara dois longs.  <a href="classjvm_1_1_lcmp.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AComparacaoFloat" id="r_jvm_3A_3AComparacaoFloat"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_comparacao_float.html">jvm::ComparacaoFloat</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base comum de fcmpl e fcmpg.  <a href="classjvm_1_1_comparacao_float.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFcmpl" id="r_jvm_3A_3AFcmpl"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_fcmpl.html">jvm::Fcmpl</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">fcmpl (0x95): compara dois floats; NaN dá -1.  <a href="classjvm_1_1_fcmpl.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AFcmpg" id="r_jvm_3A_3AFcmpg"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_fcmpg.html">jvm::Fcmpg</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">fcmpg (0x96): compara dois floats; NaN dá 1.  <a href="classjvm_1_1_fcmpg.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3AComparacaoDouble" id="r_jvm_3A_3AComparacaoDouble"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_comparacao_double.html">jvm::ComparacaoDouble</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Base comum de dcmpl e dcmpg.  <a href="classjvm_1_1_comparacao_double.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADcmpl" id="r_jvm_3A_3ADcmpl"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dcmpl.html">jvm::Dcmpl</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dcmpl (0x97): compara dois doubles; NaN dá -1.  <a href="classjvm_1_1_dcmpl.html#details">Mais...</a><br /></td></tr>
+<tr class="memitem:jvm_3A_3ADcmpg" id="r_jvm_3A_3ADcmpg"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjvm_1_1_dcmpg.html">jvm::Dcmpg</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">dcmpg (0x98): compara dois doubles; NaN dá 1.  <a href="classjvm_1_1_dcmpg.html#details">Mais...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:jvm" id="r_jvm"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacejvm.html">jvm</a></td></tr>
+<tr class="memdesc:namespacejvm"><td class="mdescLeft">&#160;</td><td class="mdescRight">Namespace de todo o código do leitor-exibidor (e, no futuro, do interpretador). <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Instruções de conversão de tipos (0x85-0x93) e de comparação (0x94-0x98). </p>
+<p>Família "conversões e comparações" do interpretador (JVMS SE 8, cap. 6):</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Opcode  </th><th class="markdownTableHeadNone">Mnemônico  </th><th class="markdownTableHeadNone">Classe  </th><th class="markdownTableHeadNone">Pilha  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x85  </td><td class="markdownTableBodyNone">i2l  </td><td class="markdownTableBodyNone">I2l  </td><td class="markdownTableBodyNone">..., int -&gt; ..., long  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x86  </td><td class="markdownTableBodyNone">i2f  </td><td class="markdownTableBodyNone">I2f  </td><td class="markdownTableBodyNone">..., int -&gt; ..., float  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x87  </td><td class="markdownTableBodyNone">i2d  </td><td class="markdownTableBodyNone">I2d  </td><td class="markdownTableBodyNone">..., int -&gt; ..., double  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x88  </td><td class="markdownTableBodyNone">l2i  </td><td class="markdownTableBodyNone">L2i  </td><td class="markdownTableBodyNone">..., long -&gt; ..., int  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x89  </td><td class="markdownTableBodyNone">l2f  </td><td class="markdownTableBodyNone">L2f  </td><td class="markdownTableBodyNone">..., long -&gt; ..., float  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x8A  </td><td class="markdownTableBodyNone">l2d  </td><td class="markdownTableBodyNone">L2d  </td><td class="markdownTableBodyNone">..., long -&gt; ..., double  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x8B  </td><td class="markdownTableBodyNone">f2i  </td><td class="markdownTableBodyNone">F2i  </td><td class="markdownTableBodyNone">..., float -&gt; ..., int  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x8C  </td><td class="markdownTableBodyNone">f2l  </td><td class="markdownTableBodyNone">F2l  </td><td class="markdownTableBodyNone">..., float -&gt; ..., long  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x8D  </td><td class="markdownTableBodyNone">f2d  </td><td class="markdownTableBodyNone">F2d  </td><td class="markdownTableBodyNone">..., float -&gt; ..., double  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x8E  </td><td class="markdownTableBodyNone">d2i  </td><td class="markdownTableBodyNone">D2i  </td><td class="markdownTableBodyNone">..., double -&gt; ..., int  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x8F  </td><td class="markdownTableBodyNone">d2l  </td><td class="markdownTableBodyNone">D2l  </td><td class="markdownTableBodyNone">..., double -&gt; ..., long  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x90  </td><td class="markdownTableBodyNone">d2f  </td><td class="markdownTableBodyNone">D2f  </td><td class="markdownTableBodyNone">..., double -&gt; ..., float  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x91  </td><td class="markdownTableBodyNone">i2b  </td><td class="markdownTableBodyNone">I2b  </td><td class="markdownTableBodyNone">..., int -&gt; ..., int (byte)  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x92  </td><td class="markdownTableBodyNone">i2c  </td><td class="markdownTableBodyNone">I2c  </td><td class="markdownTableBodyNone">..., int -&gt; ..., int (char)  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x93  </td><td class="markdownTableBodyNone">i2s  </td><td class="markdownTableBodyNone">I2s  </td><td class="markdownTableBodyNone">..., int -&gt; ..., int (short)  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x94  </td><td class="markdownTableBodyNone">lcmp  </td><td class="markdownTableBodyNone">Lcmp  </td><td class="markdownTableBodyNone">..., long1, long2 -&gt; ..., int  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x95  </td><td class="markdownTableBodyNone">fcmpl  </td><td class="markdownTableBodyNone">Fcmpl  </td><td class="markdownTableBodyNone">..., float1, float2 -&gt; ..., int  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x96  </td><td class="markdownTableBodyNone">fcmpg  </td><td class="markdownTableBodyNone">Fcmpg  </td><td class="markdownTableBodyNone">..., float1, float2 -&gt; ..., int  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">0x97  </td><td class="markdownTableBodyNone">dcmpl  </td><td class="markdownTableBodyNone">Dcmpl  </td><td class="markdownTableBodyNone">..., double1, double2 -&gt; ..., int  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">0x98  </td><td class="markdownTableBodyNone">dcmpg  </td><td class="markdownTableBodyNone">Dcmpg  </td><td class="markdownTableBodyNone">..., double1, double2 -&gt; ..., int  </td></tr>
+</table>
+<p>Nenhuma dessas instruções tem operandos no bytecode nem lança exceções Java. Todas as conversões são escritas sem comportamento indefinido do C++: conversões de ponto flutuante para inteiro saturam antes do cast, e reduções de largura passam por aritmética sem sinal e reinterpretação de bits (std::memcpy). </p>
+
+<p class="definition">Definição no arquivo <a class="el" href="instr__conversoes_8hpp_source.html">instr_conversoes.hpp</a>.</p>
+</div></div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a href="instr__conversoes_8hpp.html">instr_conversoes.hpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

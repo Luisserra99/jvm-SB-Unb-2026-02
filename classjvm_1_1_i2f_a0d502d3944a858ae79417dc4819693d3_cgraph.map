@@ -1,0 +1,9 @@
+<map id="jvm::I2f::I2f" name="jvm::I2f::I2f">
+<area shape="rect" id="Node000001" title="Cria a instrução." alt="" coords="5,31,94,57"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1" title="Cria a instrução." alt="" coords="142,31,308,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,41,128,43,123,45,94,47"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="356,5,535,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="308,32,343,30,338,31,309,37"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="368,56,523,83"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="309,51,355,59,350,59,309,56"/>
+</map>

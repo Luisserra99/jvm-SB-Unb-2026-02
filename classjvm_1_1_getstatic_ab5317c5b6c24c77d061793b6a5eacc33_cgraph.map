@@ -1,0 +1,13 @@
+<map id="jvm::Getstatic::Getstatic" name="jvm::Getstatic::Getstatic">
+<area shape="rect" id="Node000001" title="Cria a instrução." alt="" coords="5,31,170,57"/>
+<area shape="rect" id="Node000002" href="$classjvm_1_1_instrucao_campo.html#a2730fa90fe11a66bf8666e2752514a56" title="Cria a instrução." alt="" coords="218,23,364,65"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="170,41,205,44,200,44,170,47"/>
+<area shape="rect" id="Node000003" href="$classjvm_1_1_instrucao.html#a5138de854dd85963fe1a6e07155742f1" title="Cria a instrução." alt="" coords="412,31,578,57"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="364,41,399,44,394,44,365,47"/>
+<area shape="rect" id="Node000004" href="$classjvm_1_1_instrucao.html#adc9528169fc50acbd4cadbab9051374c" title="Mnemônico da instrução." alt="" coords="626,5,806,32"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="364,24,412,16,514,10,613,13,608,14,514,15,412,21,365,29"/>
+<area shape="rect" id="Node000005" href="$classjvm_1_1_instrucao.html#a09cacce15337821d786f542eedc15a19" title="Opcode da instrução." alt="" coords="639,68,793,95"/>
+<area shape="poly" id="edge6_Node000002_Node000005" title=" " alt="" coords="364,59,412,67,522,76,626,82,621,82,521,81,412,72,364,64"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="579,32,608,31,613,30,579,37"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="578,55,626,66,621,66,578,61"/>
+</map>
