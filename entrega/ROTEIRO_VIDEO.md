@@ -147,6 +147,12 @@ del jvm_*.bin
 **Tela:** README, seção "Opcodes", ou `entrega/ATIVIDADES_MEMBROS.md`, seção "Bytecodes não
 implementados".
 
+Demonstração opcional:
+
+```powershell
+.\bin\jvm.exe -i entrega\demo_video\MonitorNaoSuportado.class
+```
+
 **Fala:**
 > Implementamos 199 instruções, incluindo operações de pilha, lançamento de exceções e verificações
 > de tipo. Não implementamos monitorenter e monitorexit, invokedynamic e as instruções reservadas

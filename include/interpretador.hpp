@@ -317,10 +317,10 @@ private:
      * @brief Garante que a classe está inicializada (executa \<clinit\> das que faltam).
      * @param[in,out] f frame atual (a instrução que provocou a inicialização).
      * @param[in] classe id da classe.
-     * @return true se a classe já estava pronta (a instrução pode continuar); false se
-     *         frames de \<clinit\> foram empilhados (a instrução será re-executada depois deles).
-     * @details Inicializa antes a superclasse (JVMS 5.5). Aplica os ConstantValue dos campos
-     * estáticos. Marca as classes como inicializadas antes de rodar o \<clinit\>.
+     * @return true se a classe está pronta ou em inicialização recursiva; false se falhou
+     *         ou a execução foi encerrada.
+     * @details Inicializa a superclasse antes do corpo de \<clinit\>, executa-o em um
+     * laço limitado aos seus frames e marca falhas para impedir novas tentativas.
      */
     bool garantirInicializada(Frame& f, u2 classe);
     /**

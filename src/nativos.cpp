@@ -16,6 +16,7 @@
 #include <string>
 
 #include "numeros_java.hpp"
+#include "instr_tipos.hpp"
 
 namespace jvm {
 
@@ -1584,8 +1585,18 @@ Resultado tratarSystem(Chamada& c) {
                 o.escreverElemento(dst, static_cast<u4>(dp) + i - 1u, o.lerElemento(src, static_cast<u4>(sp) + i - 1u));
             }
         } else {
+            const bool referencias = o.tipoElemento(dst) == T_REFERENCIA;
+            const std::string destino = referencias ? descritorReferencia(vm, dst).substr(1u) : std::string();
             for (u4 i = 0; i < n; ++i) {
-                o.escreverElemento(dst, static_cast<u4>(dp) + i, o.lerElemento(src, static_cast<u4>(sp) + i));
+                const Value valor = o.lerElemento(src, static_cast<u4>(sp) + i);
+                if (referencias && valor.asReference() != REFERENCIA_NULA &&
+                    !tiposReferenciaCompativeis(vm, descritorReferencia(vm, valor.asReference()), destino)) {
+                    if (!vm.excecaoPendente()) {
+                        vm.lancarExcecao(EXC_ARRAY_STORE, "arraycopy: elemento incompativel");
+                    }
+                    return EXCECAO;
+                }
+                o.escreverElemento(dst, static_cast<u4>(dp) + i, valor);
             }
         }
         return FEITO;

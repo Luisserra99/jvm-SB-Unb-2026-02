@@ -60,8 +60,9 @@ make teste-interpretador     # interpretador: exemplos, programas extras e teste
 
 ### 2. Testar num Windows de verdade (obrigatório antes de enviar)
 
-O professor vai rodar no Windows 10/11. A versão atual foi compilada com GCC 16.2 no Windows
-e passou na bateria do interpretador (29/29). Antes de enviar, repitam os testes na máquina
+O professor vai rodar no Windows 10/11. A versão anterior passou com GCC 16.2 no Windows
+(29/29). Após as correções, a bateria ampliada passou em Linux com GCC 14.2 (32/32).
+Antes de enviar, repitam os testes da versão final na máquina
 usada para gravar, com o MinGW-w64 (WinLibs ou MSYS2):
 
 ```bat

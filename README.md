@@ -94,8 +94,9 @@ chamadas específicas de sistema. Os arquivos de memória gravam os valores em b
 isso têm o mesmo conteúdo nos dois sistemas. Para rodar os testes no Windows, use um terminal
 com `sh` (Git Bash):
 
-Na versão atual, uma compilação nativa com GCC 16.2 no Windows passou na bateria ampliada do
-interpretador (29/29); as comparações de texto normalizam quebras de linha.
+A versão anterior passou em Windows com GCC 16.2 (29/29). Após as correções de inicialização
+e arraycopy, a bateria ampliada foi validada em Linux com GCC 14.2 (32/32); falta repetir
+a validação no Windows. As comparações de texto normalizam quebras de linha.
 
 ```sh
 JVM=bin/jvm.exe sh tests/rodar_interpretador.sh
@@ -279,7 +280,7 @@ main.cpp -> Interpretador::executar
   `ArrayIndexOutOfBoundsException`, `NegativeArraySizeException`, etc. são objetos de verdade:
   - procuradas na `exception_table`, desempilhando frames até achar um handler;
   - sem handler, a mensagem sai no stderr e o código de saída é 1.
-- **Inicialização de classes.** `ConstantValue` e `<clinit>` rodam no primeiro uso, como na JVMS 5.5.
+- **Inicialização de classes.** `ConstantValue` e `<clinit>` são tratados no primeiro uso ativo. Falhas marcam a classe como errônea; usos posteriores lançam `NoClassDefFoundError`.
 - **Herança e interfaces.** `invokevirtual`/`invokeinterface` com busca na hierarquia e métodos
   `default` do Java 8; `invokespecial` para construtores, `super` e métodos privados.
 

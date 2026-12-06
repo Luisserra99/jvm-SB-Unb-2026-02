@@ -8,6 +8,12 @@ Este documento explica as pendências identificadas no código da branch `jvm-mo
 > atribuição a arrays também foi revista. Permanecem as limitações de `invokedynamic`,
 > sincronização e demais itens de escopo amplo descritos mais adiante. Consulte o README e os
 > resultados atuais da bateria para o estado mais recente.
+>
+> Revisão posterior: corrigidos `System.arraycopy` de referências e falhas de `<clinit>`
+> para a JVM de uma thread. Os três novos testes Java passaram no Linux com GCC 14.2.
+> A causa encadeada de `ExceptionInInitializerError`, inicialização de superinterfaces com
+> métodos default e sincronização entre threads não foram implementadas nesta revisão.
+> A versão corrigida ainda precisa ser testada no Windows.
 
 ## 1. Qual é o objetivo?
 

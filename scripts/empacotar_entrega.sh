@@ -54,9 +54,10 @@ cp -R include src Makefile Doxyfile README.md INSTRUCOES_JVM.md CATALOGO_EXEMPLO
       exemplos_leitor_bytecode tests scripts reports contribuicao_frame_jvm "$TMP/$PASTA/"
 mkdir -p "$TMP/$PASTA/fuzz" "$TMP/$PASTA/docs/site" "$TMP/$PASTA/entrega"
 cp -R fuzz/fuzz_classfile.cpp fuzz/classfile.dict fuzz/corpus_seed "$TMP/$PASTA/fuzz/"
-cp docs/mainpage.md "$TMP/$PASTA/docs/"
+cp docs/mainpage.md docs/PENDENCIAS_E_PLANO_JVM.md "$TMP/$PASTA/docs/"
 cp -R docs/site/html "$TMP/$PASTA/docs/site/"
 cp entrega/ATIVIDADES_MEMBROS.md "$TMP/$PASTA/entrega/"
+cp -R entrega/demo_video "$TMP/$PASTA/entrega/"
 # Limpeza: binários, caches e arquivos auxiliares do Doxygen.
 find "$TMP/$PASTA" \( -name '*.o' -o -name '*.exe' -o -name '__pycache__' -o -name '*.pyc' \
       -o -name '*.md5' -o -name 'jvm_frames_*.bin' -o -name 'jvm_objetos_*.bin' \) \

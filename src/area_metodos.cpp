@@ -57,6 +57,7 @@ static const ParSintetico TABELA_SINTETICA[] = {
     {"java/lang/OutOfMemoryError", "java/lang/VirtualMachineError"},
     {"java/lang/LinkageError", "java/lang/Error"},
     {"java/lang/NoClassDefFoundError", "java/lang/LinkageError"},
+    {"java/lang/ExceptionInInitializerError", "java/lang/LinkageError"},
     {"java/lang/UnsatisfiedLinkError", "java/lang/LinkageError"},
     {"java/lang/IncompatibleClassChangeError", "java/lang/LinkageError"},
     {"java/lang/NoSuchMethodError", "java/lang/IncompatibleClassChangeError"},

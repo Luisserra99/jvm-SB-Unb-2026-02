@@ -195,8 +195,6 @@ int Interpretador::executar(const ConfiguracaoJvm& cfg, const std::string& class
                 }
                 if (excecao_ == 0u) {
                     executarLaco(0u);
-                } else {
-                    tratarExcecao(0u);
                 }
                 if (excecao_ != 0u) {
                     imprimirExcecaoNaoTratada(excecao_);
@@ -493,35 +491,40 @@ void Interpretador::aplicarConstantValues(u2 classe) {
 }
 
 bool Interpretador::garantirInicializada(Frame& f, u2 classe) {
-    u2 cadeia[MAX_CLASSES];
-    std::size_t n = 0u;
-    for (u2 c = classe; c != CLASSE_NENHUMA && metodos_.classe(c).estado == CLASSE_CARREGADA && n < MAX_CLASSES;
-         c = metodos_.classe(c).superId) {
-        cadeia[n++] = c;
+    ClasseRuntime& c = metodos_.classe(classe);
+    if (c.estado == CLASSE_ERRONEA) {
+        lancarExcecao(EXC_CLASSE_NAO_ACHADA, c.nome);
+        return false;
     }
-    if (n == 0u) {
+    // A JVM do projeto possui somente uma thread: uma chamada recursiva da
+    // própria inicialização pode prosseguir sem reexecutar <clinit>.
+    if (c.estado == CLASSE_INICIALIZADA || c.estado == CLASSE_INICIALIZANDO) {
         return true;
     }
-    for (std::size_t i = 0; i < n; ++i) {
-        metodos_.classe(cadeia[i]).estado = CLASSE_INICIALIZADA;
-        aplicarConstantValues(cadeia[i]);
+    c.estado = CLASSE_INICIALIZANDO;
+    aplicarConstantValues(classe);
+    if (c.superId != CLASSE_NENHUMA &&
+        (c.arquivo.accessFlags & F_INTERFACE) == 0u && !garantirInicializada(f, c.superId)) {
+        c.estado = CLASSE_ERRONEA;
+        return false;
     }
-    bool empilhou = false;
-    // a subclasse é empilhada primeiro: o <clinit> da superclasse fica no topo e roda antes
-    for (std::size_t i = 0; i < n; ++i) {
-        u2 dona = CLASSE_NENHUMA;
-        u2 m = 0u;
-        if (metodos_.buscarMetodo(cadeia[i], "<clinit>", "()V", false, dona, m)) {
-            if (!empilhou && f.valid()) {
-                f.setPc(f.pcInstrucao());
+    u2 dona = CLASSE_NENHUMA;
+    u2 m = 0u;
+    if (metodos_.buscarMetodo(classe, "<clinit>", "()V", false, dona, m)) {
+        Value retorno;
+        // Executa apenas os frames da inicialização; o frame solicitante
+        // permanece intacto para que seu catch receba eventual exceção.
+        if (!chamarMetodo(dona, m, nullptr, 0u, retorno)) {
+            c.estado = CLASSE_ERRONEA;
+            if (excecao_ != 0u &&
+                !metodos_.ehSubclasse(objetos_.classeDe(excecao_), idClasse("java/lang/Error"))) {
+                lancarExcecao("java/lang/ExceptionInInitializerError", nullptr);
             }
-            if (!empilharMetodo(dona, m, nullptr, 0u)) {
-                return false;
-            }
-            empilhou = true;
+            return false;
         }
     }
-    return !empilhou;
+    c.estado = CLASSE_INICIALIZADA;
+    return true;
 }
 
 // ------------------------------------------------------------------------ constantes e strings
@@ -787,12 +790,12 @@ void Interpretador::invocar(Frame& f, u2 indice, TipoInvocacao tipo) {
             return;
         }
         if (!metodos_.classe(c).sintetica) {
-            if (!garantirInicializada(f, c)) {
-                return;
-            }
             achou = metodos_.buscarMetodo(c, r.nome, r.descritor, true, dona, metodo);
             if (!achou) {
                 lancarExcecao(EXC_METODO_NAO_ACHADO, r.nome);
+                return;
+            }
+            if (!garantirInicializada(f, dona)) {
                 return;
             }
         }

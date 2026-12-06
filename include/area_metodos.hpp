@@ -38,7 +38,9 @@ const std::size_t MAX_INTERFACES = 32u;
 enum EstadoClasse {
     CLASSE_LIVRE,        /**< Entrada sem uso. */
     CLASSE_CARREGADA,    /**< Carregada e preparada (estáticos alocados), sem \<clinit\> executado. */
-    CLASSE_INICIALIZADA  /**< \<clinit\> já foi empilhado (ou não existe). */
+    CLASSE_INICIALIZANDO, /**< Inicialização em curso nesta thread. */
+    CLASSE_INICIALIZADA, /**< Inicialização concluída normalmente. */
+    CLASSE_ERRONEA      /**< Inicialização falhou; novos usos ativos devem falhar. */
 };
 
 /**

@@ -281,7 +281,7 @@ digraph ciclo {
     acessarCampo -> garantirInicializada;
     criarObjeto -> garantirInicializada;
     garantirInicializada -> aplicarConstantValues;
-    garantirInicializada -> empilharMetodo [label="<clinit>"];
+    garantirInicializada -> chamarMetodo [label="<clinit>"];
     invocar -> "AreaMetodos::buscarMetodo";
     invocar -> empilharMetodo;
     invocar -> executarNativo [label="classe da API"];
@@ -311,8 +311,10 @@ digraph ciclo {
    jvm::ErroExecucao fica reservado para erros internos (bytecode inválido, opcode fora do
    escopo).
 4. **Inicialização de classes**: no primeiro `new`, `getstatic`, `putstatic` ou
-   `invokestatic`, os atributos `ConstantValue` são aplicados e o `<clinit>` é empilhado por
-   cima; a instrução que disparou a inicialização é reexecutada depois que ele retorna.
+   `invokestatic`, os atributos `ConstantValue` são aplicados, a superclasse é inicializada e
+   o `<clinit>` executa em um laço limitado aos seus frames. A instrução solicitante só continua
+   em caso de sucesso; se falhar, a classe é marcada como errônea e usos posteriores lançam
+   `NoClassDefFoundError`.
 5. **API Java simulada** (nativos.cpp): só `java/lang/Object` existe como classe base real.
    `System.out/err.print/println`, String, StringBuilder/StringBuffer, as classes
    empacotadoras, Math, Character, System (`arraycopy`, `exit`, `currentTimeMillis`) e
