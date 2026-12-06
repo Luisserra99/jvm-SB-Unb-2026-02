@@ -15,11 +15,11 @@ quem é avaliado.
 
 | Avaliador / Avaliado | Luis Serra | Henrique França | Moisés Gabriel | Michele Nakagomi |
 |---|---:|---:|---:|---:|
-| **Luis Serra** | — | 100 | 100 | 100 |
-| **Henrique França** | 100 | — | 100 | 100 |
-| **Moisés Gabriel** | 100 | 100 | — | 100 |
-| **Michele Nakagomi** | 100 | 100 | 100 | — |
-| **Média recebida** |100 |100 |100 | 100|
+| **Luis Serra** | — | 98 | 99 | 95 |
+| **Henrique França** | 100 | — | 97 | 94 |
+| **Moisés Gabriel** | 98 | 95 | — | 98 |
+| **Michele Nakagomi** | 99 | 97 | 98 | — |
+| **Média recebida** | 99,00 | 96,67 | 98,00 | 95,67 |
 
 ## Justificativas (opcional)
 
