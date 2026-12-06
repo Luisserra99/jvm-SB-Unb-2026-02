@@ -1,8 +1,17 @@
-# jvm-SB-Unb-2026-02 — Leitor-exibidor de arquivos `.class`
+# jvm-SB-Unb-2026-02: JVM em C++11 (leitor-exibidor e interpretador)
 
 Projeto da disciplina **Software Básico (UnB)**: JVM para bytecode **Java 2 a 8** (major 46 a 52)
-em **C++11**. Esta entrega é o **leitor-exibidor**: lê um arquivo `.class`, monta em memória todas
-as estruturas da especificação (JVMS SE 8, cap. 4) e as exibe no estilo do *jclasslib*:
+em **C++11**. O programa tem dois modos.
+
+**Interpretador** (`-i`): executa o `main` de uma classe e das classes que ela usa.
+- A memória da JVM **não fica numa heap em RAM**. A pilha de frames, os objetos, os arrays e
+  os campos estáticos ficam em arquivos binários do sistema operacional, endereçados por offset.
+- Cada opcode é uma **classe** C++ derivada de `jvm::Instrucao`, despachada por uma tabela
+  de 256 ponteiros, sem `switch`.
+- Roda no Linux e no Windows.
+
+**Leitor-exibidor** (`-e`): lê um arquivo `.class`, monta em memória todas as estruturas da
+especificação (JVMS SE 8, cap. 4) e as exibe no estilo do *jclasslib*:
 
 - índices do constant pool acompanhados da constante representada (`#8 <java/lang/Object>`);
 - todas as entradas do pool, com cada campo resolvido (`name_and_type_index : #19 <<init> : ()V>`);
@@ -10,8 +19,7 @@ as estruturas da especificação (JVMS SE 8, cap. 4) e as exibe no estilo do *jc
 - bytecode desmontado com os mnemônicos oficiais e os operandos que apontam para o pool já
   resolvidos (`invokevirtual #4 <java/io/PrintStream.println : (Ljava/lang/String;)V>`).
 
-O interpretador (`-i`) é a próxima entrega; a arquitetura já separa o modelo (`ClassFile`) do
-exibidor para que ele seja reaproveitado.
+O interpretador reaproveita o mesmo modelo (`ClassFile`) que o exibidor.
 
 ## Compilador e opções de compilação
 
@@ -33,6 +41,9 @@ exibidor para que ele seja reaproveitado.
 make            # gera bin/jvm
 make teste      # roda bin/jvm nos 20 exemplos e confere os códigos de saída (shell POSIX)
 make teste-javap # compila, roda os exemplos e compara a saida com o javap (ASAN=1 usa o binario com sanitizers)
+make teste-interpretador  # roda os programas no interpretador e compara com a saida da JVM real (ASAN=1 idem)
+make teste-unitario       # testes de Frame/FrameStack em arquivo (com ASan/UBSan)
+make windows              # compilacao cruzada: bin/jvm.exe com MinGW-w64 (MINGWXX=x86_64-w64-mingw32-g++-posix)
 ```
 
 ### Windows 10/11 (MinGW-w64)
@@ -55,7 +66,7 @@ Se o seu g++ não expandir o curinga `src/*.cpp`, rode o mesmo comando num termi
 MSYS2/Git Bash ou liste os arquivos:
 
 ```bat
-g++ -std=c++11 -O2 -Iinclude -static src\atributos.cpp src\class_file.cpp src\constant_pool.cpp src\desmontador.cpp src\exibidor.cpp src\formatacao.cpp src\leitor_bytes.cpp src\main.cpp src\numeros_java.cpp src\opcodes.cpp src\tipos.cpp src\utf8_modificado.cpp -o jvm.exe
+g++ -std=c++11 -O2 -Iinclude -static src\area_metodos.cpp src\area_objetos.cpp src\atributos.cpp src\class_file.cpp src\constant_pool.cpp src\desmontador.cpp src\exibidor.cpp src\formatacao.cpp src\frame.cpp src\instr_aritmetica.cpp src\instr_arrays.cpp src\instr_constantes.cpp src\instr_conversoes.cpp src\instr_desvios.cpp src\instr_excecoes.cpp src\instr_locais.cpp src\instr_objetos.cpp src\instr_tipos.cpp src\instrucao.cpp src\interpretador.cpp src\leitor_bytes.cpp src\main.cpp src\memoria_arquivo.cpp src\nativos.cpp src\numeros_java.cpp src\opcodes.cpp src\tipos.cpp src\utf8_modificado.cpp src\value.cpp -o jvm.exe
 ```
 
 **Por que `-static`.** Sem ele, o `jvm.exe` depende de DLLs do MinGW (`libstdc++-6.dll`,
@@ -73,19 +84,42 @@ programa não imprimir nada, recompile com `-static`.
 `sh`, como o Git Bash). O código usa só a biblioteca padrão, abre os arquivos em modo binário e
 aceita caminhos com `/` ou `\`.
 
+**Interpretador no Windows.** O `bin/jvm.exe` do interpretador foi gerado por compilação cruzada
+(`make windows`, MinGW-w64 GCC 13 posix, `-static`, sem warnings) e testado com o Wine:
+- os 14 exemplos com `main` e os programas de `tests/java/` dão saída idêntica à do Linux;
+- os arquivos de memória são criados em `%TEMP%` e apagados no fim.
+
+O código do interpretador usa só `fopen`/`fseek`/`fread`/`fwrite` em modo binário, sem
+chamadas específicas de sistema. Os arquivos de memória gravam os valores em big-endian, por
+isso têm o mesmo conteúdo nos dois sistemas. Para rodar os testes no Windows, use um terminal
+com `sh` (Git Bash):
+
+A versão anterior passou em Windows com GCC 16.2 (29/29). Após as correções de inicialização
+e arraycopy, a bateria ampliada foi validada em Linux com GCC 14.2 (32/32); falta repetir
+a validação no Windows. As comparações de texto normalizam quebras de linha.
+
+```sh
+JVM=bin/jvm.exe sh tests/rodar_interpretador.sh
+```
+
 ## Como rodar
 
 ```
-jvm [-e | -i] [-cp <dir>] [-o <arquivo>] <arquivo.class | NomeDaClasse>
+jvm [-e | -i] [-cp <dir>] [-o <arquivo>] [opções do interpretador] <arquivo.class | NomeDaClasse> [args do main]
 ```
 
 | Opção | Significado |
 |---|---|
 | `-e`, `--exibir` | leitor-exibidor (padrão quando nenhum modo é informado) |
-| `-i`, `--interpretar` | interpretador (**ainda não implementado**: avisa no stderr e sai com código 2) |
+| `-i`, `--interpretar` | interpretador: executa o `main`; os argumentos depois da classe vão para o `String[] args` |
 | `-cp`, `--classpath <dir>` | diretório onde ler os `.class`; o argumento pode ser o nome da classe, com ou sem `.class` (`pacote.Classe` vira `<dir>/pacote/Classe.class`) |
 | `-o`, `--saida <arquivo>` | grava a saída num arquivo (útil para os prints dos slides) |
 | `-h`, `--help` | ajuda |
+| `--dir-memoria <dir>` | (`-i`) diretório dos arquivos de memória; padrão `TMPDIR`/`TEMP`/`TMP` |
+| `--manter-arquivos` | (`-i`) não apaga `jvm_frames_*.bin` e `jvm_objetos_*.bin` no fim, para inspeção |
+| `--sem-cache` | (`-i`) toda leitura/escrita da memória vai direto ao arquivo (`fseek`+`fread`/`fwrite`) |
+| `--trace` | (`-i`) imprime no stderr cada instrução: `[prof @offset] Classe.metodo pc: mnemonico sp=N` |
+| `--estatisticas` | (`-i`) imprime no stderr instruções executadas, frames, objetos, pico de memória e acessos ao disco |
 
 Exemplos:
 
@@ -94,6 +128,9 @@ bin/jvm -e exemplos_leitor_bytecode/fatorial.class
 bin/jvm -cp exemplos_leitor_bytecode tableswitch          # mesmo que .../tableswitch.class
 bin/jvm -e -cp exemplos_leitor_bytecode Belote.class -o belote.txt
 bin/jvm exemplos_leitor_bytecode/cafebabe.class           # erro: magic invalido, codigo 1
+bin/jvm -i exemplos_leitor_bytecode/FibonacciRec.class    # executa o main
+bin/jvm -i -cp exemplos_leitor_bytecode Belote            # carrega Carta e Jogador do mesmo diretorio
+bin/jvm -i --estatisticas --sem-cache exemplos_leitor_bytecode/fatorial.class
 ```
 
 No Windows (PowerShell ou `cmd.exe`) o executável é `bin\jvm.exe`:
@@ -101,11 +138,18 @@ No Windows (PowerShell ou `cmd.exe`) o executável é `bin\jvm.exe`:
 ```bat
 bin\jvm.exe -e exemplos_leitor_bytecode\fatorial.class
 bin\jvm.exe -e exemplos_leitor_bytecode\Belote.class -o belote.txt
+bin\jvm.exe -i -cp exemplos_leitor_bytecode Belote
 ```
 
-Códigos de saída: **0** sucesso; **1** erro de formato do `.class` ou de leitura/escrita;
-**2** uso inválido da linha de comando ou funcionalidade não implementada. Mensagens de erro vão
-para o stderr; o stdout recebe só a saída do exibidor.
+Códigos de saída:
+- **0**: sucesso.
+- **1**: erro de formato do `.class`, erro de leitura/escrita, exceção Java não tratada
+  (`Exception in thread "main" java.lang.X: msg` no stderr, como a JVM real) ou erro interno
+  do interpretador.
+- **2**: uso inválido da linha de comando.
+- `System.exit(n)` devolve `n`.
+
+Mensagens de erro vão para o stderr; o stdout recebe só a saída do exibidor ou do programa Java.
 
 ### Exemplo de saída (trechos de `tableswitch.class`)
 
@@ -164,12 +208,27 @@ include/            cabeçalhos (API documentada com Doxygen)
   opcodes.hpp         tabela dos 256 opcodes (mnemônico + formato dos operandos)
   desmontador.hpp     decodificação e formatação das instruções
   exibidor.hpp        displayClassFile(ClassFile, std::ostream&)
+  value.hpp           Value: valor tipado da JVM (int, long, float, double, referência)
+  memoria_arquivo.hpp ArquivoMemoria: região de memória num arquivo binário + cache de páginas
+  frame.hpp           Frame e FrameStack: locais, pilha de operandos e pc no arquivo de frames
+  area_metodos.hpp    AreaMetodos: carga de classes, hierarquia, métodos, campos, estáticos
+  area_objetos.hpp    AreaObjetos: objetos e arrays no arquivo de objetos (referência = offset)
+  instrucao.hpp       Instrucao (base de cada opcode) e TabelaInstrucoes (256 entradas)
+  instr_*.hpp         uma classe por opcode, em 7 famílias (constantes, locais, aritmética,
+                      conversões, desvios, arrays, objetos/invocação)
+  interpretador.hpp   Interpretador: laço, invocação, retorno, exceções, <clinit>
+  nativos.hpp         API Java simulada (System.out, String, StringBuilder, Math, boxes...)
 src/                implementação (um .cpp por cabeçalho) + main.cpp (CLI)
 fuzz/               alvo do libFuzzer (fuzz_classfile.cpp) e instruções do corpus
 docs/mainpage.md    página principal do site (diagramas e estruturas de dados)
 Doxyfile            configuração do site Doxygen
-Makefile            alvos all, debug, asan, fuzz, fuzz-run, cppcheck, docs, teste, clean
+Makefile            alvos all, debug, asan, fuzz, fuzz-run, cppcheck, docs, teste, teste-javap,
+                    teste-interpretador, teste-unitario, windows, clean
 tests/reference/    saídas de referência do javap e da JVM real
+tests/java/         programas extras para o interpretador (fontes, .class e saídas esperadas)
+tests/unit/         testes unitários de Frame/FrameStack
+tests/rodar_interpretador.sh  roda os exemplos e os extras no interpretador e compara
+contribuicao_frame_jvm/       protótipo original de Frame/FrameStack/Value (Henrique França)
 scripts/            setup_tools_local.sh (instala as ferramentas sem sudo)
 ```
 
@@ -199,7 +258,117 @@ As ferramentas extras podem ser instaladas sem sudo com `sh scripts/setup_tools_
 oficial (o que é entregue e avaliado) continua sendo o do **GCC**; o build de fuzzing é separado
 e não altera nenhum fonte.
 
-## O que está implementado
+## Interpretador
+
+### Arquitetura
+
+```
+main.cpp -> Interpretador::executar
+              |- AreaMetodos   carrega .class (ClassFile), monta hierarquia, acha métodos/campos
+              |- FrameStack    frames no arquivo jvm_frames_*.bin
+              |- AreaObjetos   objetos, arrays e estáticos no arquivo jvm_objetos_*.bin
+              '- executarLaco: opcode -> TabelaInstrucoes[opcode]->executar(vm, frame)
+```
+
+- **Uma classe por opcode.** Cada uma das 199 instruções é uma classe C++ (`Iadd`,
+  `Invokevirtual`, `Tableswitch`, ...). As classes são registradas numa tabela de 256 ponteiros e
+  agrupadas em famílias (`instr_constantes`, `instr_locais`, `instr_aritmetica`,
+  `instr_conversoes`, `instr_desvios`, `instr_arrays`, `instr_objetos`, `instr_excecoes` e `instr_tipos`).
+- **Sem recursão em C++ para chamadas Java.** `invoke*` empilha um frame e o laço continua nele;
+  `*return` desempilha. `StackOverflowError` ao passar de 4096 frames.
+- **Exceções Java.** `ArithmeticException` (`/ by zero`), `NullPointerException`,
+  `ArrayIndexOutOfBoundsException`, `NegativeArraySizeException`, etc. são objetos de verdade:
+  - procuradas na `exception_table`, desempilhando frames até achar um handler;
+  - sem handler, a mensagem sai no stderr e o código de saída é 1.
+- **Inicialização de classes.** `ConstantValue` e `<clinit>` são tratados no primeiro uso ativo. Falhas marcam a classe como errônea; usos posteriores lançam `NoClassDefFoundError`.
+- **Herança e interfaces.** `invokevirtual`/`invokeinterface` com busca na hierarquia e métodos
+  `default` do Java 8; `invokespecial` para construtores, `super` e métodos privados.
+
+### Memória em arquivos (sem heap)
+
+O interpretador não usa `new`/`malloc` para o estado de execução. As estruturas em RAM têm
+tamanho fixo e duração estática: tabela de 256 classes, tabela de instruções, tabela de strings
+internadas e um cache de páginas de 256 KiB por região. O resto fica em dois arquivos:
+
+| Arquivo | Conteúdo |
+|---|---|
+| `jvm_frames_XXXXXX.bin` | pilha de frames: cabeçalho de 32 bytes (frame anterior, classe, método, pc, max_locals, max_stack, sp, marca `FRAM`), locais e pilha de operandos em slots de 8 bytes |
+| `jvm_objetos_XXXXXX.bin` | objetos (cabeçalho `O` + slots de 8 bytes), arrays (cabeçalho `A` + elementos no tamanho natural) e o bloco de campos estáticos de cada classe; uma referência Java é o offset do bloco (0 = `null`) |
+
+Detalhes do formato:
+- Os valores são gravados em big-endian.
+- Cada slot guarda a tag do tipo; com ela, o interpretador confere tipos em toda leitura.
+- long/double ocupam dois slots.
+- O cache usa 64 molduras de 4 KiB, mapeamento direto e escrita adiada. `--sem-cache` o
+  desliga: FibonacciRec leva 0,1 s com cache e cerca de 2 s sem.
+- Os arquivos ficam no diretório temporário e são apagados no fim. Com
+  `--manter-arquivos --dir-memoria .` eles ficam para inspeção (por exemplo com `xxd`).
+
+O protótipo de `Frame`, `FrameStack` e `Value` de **Henrique França** (`contribuicao_frame_jvm/`)
+foi a base da implementação. A semântica foi mantida:
+- long/double em dois slots;
+- invalidação de metade de long/double;
+- `max_stack` contado em slots;
+- leitura big-endian dos operandos.
+
+O armazenamento passou para o arquivo, e os testes dele foram adaptados em `tests/unit/test_frame.cpp`.
+
+### Opcodes
+
+**Implementados (199).** Os 187 opcodes marcados em branco/creme em `INSTRUCOES_JVM.md`, mais
+`pop`, `dup`, `dup2`, as demais operações de pilha, `athrow`, `checkcast` e `instanceof`:
+- constantes, `ldc`/`ldc_w`/`ldc2_w`;
+- loads/stores (inclusive `wide`);
+- aritmética int/long/float/double, conversões e comparações;
+- desvios, `goto_w`, `tableswitch`/`lookupswitch`, `jsr`/`ret`;
+- arrays (inclusive `multianewarray`), campos, `new` e os quatro `invoke*` estáticos;
+- todos os `*return`.
+
+**Fora do escopo:**
+- os amarelos `monitorenter` e `monitorexit`;
+- `invokedynamic`;
+- os vermelhos `breakpoint`, `impdep1` e `impdep2`.
+
+Esses opcodes encerram a execução com `opcode 0xNN (mnemonico) nao implementado por esta JVM`
+(código 1).
+
+### API Java simulada
+
+Só `java/lang/Object` é tratada como classe real da API; o resto é simulado dentro da JVM, sobre
+os mesmos objetos em arquivo:
+- `System.out`/`System.err`: `print`/`println`/`flush` de todos os tipos. float e double saem
+  como no Java.
+- `String`: `length`, `charAt`, `equals`, `compareTo`, `substring`, `indexOf`, `concat`, `trim`,
+  `toUpperCase`, `replace`, `toCharArray`, `valueOf` e concatenação com `+`.
+- `StringBuilder`/`StringBuffer`: `append`, `insert`, `reverse`, `toString`, ...
+- `Integer`/`Long`/`Double`/`Float`/`Character`/`Boolean`: boxing, `parseX`, `valueOf`,
+  `toString`.
+- `Math`.
+- `System`: `exit`, `arraycopy`, `currentTimeMillis`, `nanoTime`.
+- `Throwable` e a hierarquia de exceções.
+
+`toString()` de classes do usuário é chamado quando o objeto é impresso ou concatenado.
+
+### Validação
+
+- **Exemplos** (`make teste-interpretador`):
+  - os 14 `.class` com `main` de `exemplos_leitor_bytecode/` dão saída **idêntica, byte a byte**,
+    à do OpenJDK (`tests/reference/run/`), com código 0 e stderr vazio;
+  - os 5 sem `main` e o `cafebabe.class` dão código 1.
+- **Programas extras** (`tests/java/`, compilados com `javac --release 8`; saída esperada gerada
+  pela JVM real). Todos passam:
+  - exceções capturadas, `finally` e exceção não tratada;
+  - herança e interfaces;
+  - strings e StringBuilder;
+  - aritmética de long/float/double com casos-limite;
+  - um método com 300 locais (`wide`), `goto_w`, `ldc_w` e `StackOverflowError`.
+- **Testes unitários** de Frame/FrameStack: com e sem cache.
+- **Outras configurações:** a bateria anterior (26/26) passou com ASan/UBSan
+  (`ASAN=1 make teste-interpretador`), com `OPCOES_JVM=--sem-cache` e com o `jvm.exe` no
+  Windows (Wine).
+- **Build e análise:** `make` sem warnings, `make cppcheck` sem achados.
+
+## O que está implementado no leitor-exibidor
 
 - Leitura completa do `.class` a partir de um buffer em memória, big-endian e independente da
   endianness do computador, com checagem de limites em toda leitura. Arquivo truncado ou
@@ -242,7 +411,10 @@ e não altera nenhum fonte.
 
 ## O que não está implementado
 
-- **Interpretador** (`-i`): será a próxima entrega.
+- **Interpretador**: os opcodes fora do escopo listados acima. Também não há:
+  - threads e sincronização;
+  - coletor de lixo (a área de objetos cresce até o limite de 512 MiB);
+  - reflexão, carregamento de classes da API Java real e verificação de bytecode.
 - Atributos de anotações (`RuntimeVisibleAnnotations` etc.) e `AnnotationDefault` são exibidos
   como atributos desconhecidos (nome, tamanho e hexadecimal).
 - Tags do constant pool fora da tabela 4.4-A da JVMS SE 8 são recusadas como tag desconhecida,
@@ -250,7 +422,7 @@ e não altera nenhum fonte.
 - O exibidor não faz a verificação de bytecode da JVM (tipos na pilha, destinos de desvio
   coerentes etc.); ele apenas aponta destinos fora do code[] e tipos de pool inesperados.
 
-## Projeto lógico do interpretador (próxima entrega)
+## Projeto lógico do interpretador (plano inicial)
 
 O plano de opcodes saiu de uma análise automática dos 19 `.class` válidos de
 `exemplos_leitor_bytecode/` (desmontador próprio, conferido contra o javap: 1616 instruções em 52
@@ -262,3 +434,7 @@ métodos). Relatório completo e scripts: [scripts/analise_opcodes/ANALISE_OPCOD
 | 1 (80%) | 88 | 11 programas com `main`, que cobrem 16 dos 19 `.class` (fora: `method_test`, `vetor2`, `vetor_8`) |
 | 2 (100%) | +22 = 110 | os 19 `.class` válidos |
 | 3 (Java 8) | +81 = 191 | as 188 instruções do Java 8 fora das vermelhas e amarelas de `INSTRUCOES_JVM.md`, mais `pop`, `dup` e `dup2`, que os exemplos usam |
+
+Na implementação o `invokedynamic` ficou fora do escopo (decisão do grupo). Depois foram adicionados
+outros nove opcodes, totalizando **199**. O projeto lógico também previa uma heap em RAM; ela foi substituída
+pelos arquivos de memória descritos acima.

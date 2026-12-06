@@ -3,7 +3,7 @@
  * @brief Decodificação do bytecode (code[]) em instruções e formatação dos mnemônicos.
  *
  * A decodificação é separada da formatação: decodificarInstrucao() produz
- * uma estrutura Instrucao (útil também para o futuro interpretador e para
+ * uma estrutura InstrucaoDecodificada (útil também para o futuro interpretador e para
  * testes), e formatarInstrucao() gera o texto no estilo do jclasslib, com os
  * operandos que apontam para o constant pool já resolvidos.
  */
@@ -45,7 +45,7 @@ struct ParSwitch {
  * (os demais ficam zerados). Os valores com sinal (bipush, sipush, desvios,
  * iinc, switches) já estão convertidos para int32_t.
  */
-struct Instrucao {
+struct InstrucaoDecodificada {
     u4 pc;                        /**< Posição do opcode no code[]. */
     u1 opcode;                    /**< Byte do opcode (para wide: 0xC4). */
     u4 tamanho;                   /**< Tamanho total da instrução em bytes (opcode + operandos + padding). */
@@ -64,14 +64,14 @@ struct Instrucao {
      * @brief Cria uma instrução zerada.
      * @details Zera todos os campos numéricos.
      */
-    Instrucao();
+    InstrucaoDecodificada();
 };
 
 /**
  * @brief Resultado da desmontagem de um code[] inteiro.
  */
 struct ResultadoDesmontagem {
-    std::vector<Instrucao> instrucoes; /**< Instruções decodificadas até o fim ou até o primeiro erro. */
+    std::vector<InstrucaoDecodificada> instrucoes; /**< Instruções decodificadas até o fim ou até o primeiro erro. */
     StatusInstrucao status;            /**< INSTRUCAO_OK se o code[] foi decodificado até o fim. */
     u4 pcErro;                         /**< pc da instrução que não pôde ser decodificada (se status != OK). */
 
@@ -103,7 +103,7 @@ struct ResultadoDesmontagem {
  * Nunca lê fora de [codigo, codigo + tamanhoCodigo).
  */
 StatusInstrucao decodificarInstrucao(const u1* codigo, std::size_t tamanhoCodigo, u4 pc,
-                                     Instrucao& saida);
+                                     InstrucaoDecodificada& saida);
 
 /**
  * @brief Desmonta um code[] inteiro.
@@ -139,7 +139,7 @@ std::string descreverStatus(StatusInstrucao status);
  * "tableswitch 0 to 2" seguido de "0: 28 (+27)" ... "default: 34 (+33)".
  * Índices de pool com tag inesperada recebem o aviso de ConstantPool::referencia().
  */
-std::vector<std::string> formatarInstrucao(const Instrucao& ins, const ConstantPool& cp,
+std::vector<std::string> formatarInstrucao(const InstrucaoDecodificada& ins, const ConstantPool& cp,
                                            std::size_t tamanhoCodigo);
 
 /**

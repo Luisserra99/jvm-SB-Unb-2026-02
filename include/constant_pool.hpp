@@ -224,7 +224,7 @@ public:
     /**
      * @brief Texto "nome : descritor" de um CONSTANT_NameAndType.
      * @param[in] indice índice de um CONSTANT_NameAndType.
-     * @return por exemplo `"<init> : ()V"` ou um marcador de erro.
+     * @return por exemplo `"\<init\> : ()V"` ou um marcador de erro.
      * @details Confere a tag e resolve name_index e descriptor_index.
      */
     std::string resolverNomeETipo(u2 indice) const;

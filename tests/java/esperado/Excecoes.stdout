@@ -1,0 +1,7 @@
+capturou: / by zero
+indice: Index 5 out of bounds for length 3
+propagou: java.lang.ArithmeticException: / by zero
+npe
+finally
+negativo: -2
+long: / by zero
