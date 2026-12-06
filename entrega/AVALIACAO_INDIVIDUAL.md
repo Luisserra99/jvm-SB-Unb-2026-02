@@ -1,29 +1,27 @@
 # JVM em C++11: avaliação individual entre os membros
 
-**Grupo:** PREENCHER (número)
+**Grupo:** Grupo 7
 
-Cada membro dá uma nota de **0 a 100** a cada um dos **outros** membros, pela participação no
-projeto. A nota de participação de cada um é a **média das notas recebidas dos demais**.
-A diagonal fica em branco: ninguém avalia a si mesmo.
+Cada membro atribui uma nota de 0 a 100 aos demais integrantes,
+considerando sua participação no projeto.
+
+A nota individual será a média das notas recebidas dos demais
+membros. Nenhum integrante avalia a si mesmo.
 
 ## Notas
 
-Cada linha é de quem avalia; cada coluna é de quem é avaliado.
+Cada linha representa quem avalia e cada coluna representa
+quem é avaliado.
 
-| Avaliador ↓ / Avaliado → | Luis Serra | Henrique França | Moisés Gabriel | Michele Nakagomi | 
-|---|---|---|---|---|---|
-| **Luis Serra** | —  |     —     | PREENCHER | PREENCHER | PREENCHER |
-| **Henrique França** | PREENCHER |     —     | PREENCHER | PREENCHER |
-| **Moisés Gabriel**  | PREENCHER | PREENCHER |     —     | PREENCHER |
-| **Michele Nakagomi**| PREENCHER | PREENCHER | PREENCHER |     —     |
-
-| **Média recebida**  |           |           |           |           |           
-
-Se o grupo tiver menos de 5 membros, apaguem as linhas e colunas que sobrarem.
+| Avaliador / Avaliado | Luis Serra | Henrique França | Moisés Gabriel | Michele Nakagomi |
+|---|---:|---:|---:|---:|
+| **Luis Serra** | — | 100 | 100 | 100 |
+| **Henrique França** | 100 | — | 100 | 100 |
+| **Moisés Gabriel** | 100 | 100 | — | 100 |
+| **Michele Nakagomi** | 100 | 100 | 100 | — |
+| **Média recebida** |100 |100 |100 | 100|
 
 ## Justificativas (opcional)
-
-Uma ou duas frases por nota ajudam o professor quando as notas divergem.
 
 - **Luis Serra** avalia:
 - **Henrique França** avalia:
@@ -32,9 +30,9 @@ Uma ou duas frases por nota ajudam o professor quando as notas divergem.
 
 ## Alternativa: avaliações separadas
 
-Se o grupo preferir que as notas não fiquem visíveis aos colegas:
-- cada membro salva a sua linha num arquivo próprio em `entrega/avaliacoes/`
-  (por exemplo `avaliacao_luis_serra.pdf`);
-- nesse caso, apaguem a tabela acima.
+Caso o grupo prefira avaliações individuais separadas,
+cada integrante deverá salvar sua avaliação na pasta
+`entrega/avaliacoes/`.
 
-O script de empacotamento copia a pasta `entrega/avaliacoes/` para o zip do vídeo e das avaliações.
+O script de empacotamento inclui essa pasta no ZIP
+do vídeo e das avaliações.

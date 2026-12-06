@@ -10,7 +10,7 @@
 | Nome | Matrícula |
 |---|---|
 | Luis Serra | PREENCHER |
-| Henrique França | PREENCHER |
+| Henrique França | 242039130 |
 | PREENCHER | PREENCHER |
 | PREENCHER | PREENCHER |
 | PREENCHER | PREENCHER |
@@ -75,7 +75,9 @@ interpretador encontrar um desses, ele para com a mensagem
   - `max_stack` contado em slots.
 - Testes isolados do protótipo, adaptados depois para a versão em arquivo
   (`tests/unit/test_frame.cpp`).
-- PREENCHER: outras atividades (slides do projeto lógico, revisão, testes...).
+- Revisão de código.
+- Revisão dos slides.
+- Gravação e edição dos vídeos.
 
 ### PREENCHER (nome)
 
