@@ -13,7 +13,7 @@ Cada linha é de quem avalia; cada coluna é de quem é avaliado.
 | Avaliador ↓ / Avaliado → | Luis Serra | Henrique França | PREENCHER | PREENCHER | PREENCHER |
 |---|---|---|---|---|---|
 | **Luis Serra** | — | PREENCHER | PREENCHER | PREENCHER | PREENCHER |
-| **Henrique França** | PREENCHER | — | PREENCHER | PREENCHER | PREENCHER |
+| **Henrique França** | 100 | — | 100 | 100 | PREENCHER |
 | **PREENCHER** | PREENCHER | PREENCHER | — | PREENCHER | PREENCHER |
 | **PREENCHER** | PREENCHER | PREENCHER | PREENCHER | — | PREENCHER |
 | **PREENCHER** | PREENCHER | PREENCHER | PREENCHER | PREENCHER | — |
