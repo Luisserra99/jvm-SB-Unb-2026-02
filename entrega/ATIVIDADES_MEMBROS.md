@@ -3,7 +3,7 @@
 **Disciplina:** Software Básico (UnB), 2026/2  
 **Grupo:** 7  
 **Repositório:** https://github.com/Luisserra99/jvm-SB-Unb-2026-02  
-**Wiki (site Doxygen):** PREENCHER (link de publicação da documentação).  
+**Documentação técnica (Doxygen):** https://luisserra99.github.io/jvm-SB-Unb-2026-02/ 
 **Versão do código validada:** branch `main`, commit `6ca5927`.
 
 ## Membros
@@ -68,6 +68,7 @@ O leitor-exibidor possui uma tabela de 256 opcodes, incluindo os que não são s
 - Integração das contribuições das branches `jvm-luis` e `jvm-moises`, resolução de conflitos e atualização das avaliações individuais.
 - Criação do Pull Request de integração e consolidação da versão final na branch `main`.
 - Recompilação e validação final da JVM no Windows com GCC 8.1.0 e C++11, incluindo leitor-exibidor, interpretador, testes unitários e tratamento de instruções não implementadas.
+- Gravação do vídeo final.
 
 ### Moisés Gabriel Almeida da Silva
 

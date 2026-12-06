@@ -94,9 +94,15 @@ chamadas específicas de sistema. Os arquivos de memória gravam os valores em b
 isso têm o mesmo conteúdo nos dois sistemas. Para rodar os testes no Windows, use um terminal
 com `sh` (Git Bash):
 
-A versão anterior passou em Windows com GCC 16.2 (29/29). Após as correções de inicialização
-e arraycopy, a bateria ampliada foi validada em Linux com GCC 14.2 (32/32); falta repetir
-a validação no Windows. As comparações de texto normalizam quebras de linha.
+Após as correções de inicialização de classes e arraycopy, a bateria
+ampliada foi validada nos seguintes ambientes:
+
+- Linux, com GCC 14.2: 32/32 testes do interpretador aprovados.
+- Windows, com MinGW GCC 8.1.0: 32/32 testes do interpretador aprovados,
+  20/20 testes de códigos de saída do leitor-exibidor e 19/19
+  comparações estruturais com o javap.
+
+As comparações de texto normalizam quebras de linha.
 
 ```sh
 JVM=bin/jvm.exe sh tests/rodar_interpretador.sh
@@ -241,6 +247,13 @@ void           jvm::displayClassFile(const jvm::ClassFile& cf, std::ostream& out
 ```
 
 ## Ferramentas de análise e documentação
+
+A documentação técnica completa do projeto está disponível online,
+gerada com Doxygen e Graphviz. Contempla as estruturas de dados,
+classes, funções, parâmetros, retornos, dependências e diagramas
+de comunicação entre os componentes da JVM.
+
+**[Acessar a documentação técnica completa](https://luisserra99.github.io/jvm-SB-Unb-2026-02/)**
 
 As ferramentas extras podem ser instaladas sem sudo com `sh scripts/setup_tools_local.sh`
 (instala em `~/.local/opt/jvm-sb-tools`); depois:
