@@ -30,4 +30,6 @@ const std::string& ClassFormatError::descricao() const {
 
 ErroArquivo::ErroArquivo(const std::string& mensagem) : std::runtime_error(mensagem) {}
 
+ErroExecucao::ErroExecucao(const std::string& mensagem) : std::runtime_error(mensagem) {}
+
 } // namespace jvm

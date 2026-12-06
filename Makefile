@@ -1,4 +1,4 @@
-# Makefile do leitor-exibidor de arquivos .class (Software Basico - UnB)
+# Makefile da JVM (leitor-exibidor e interpretador de .class) - Software Basico, UnB
 #
 # Alvos principais:
 #   make            (= make all)  bin/jvm      g++ -std=c++11 -O2 com warnings
@@ -11,6 +11,10 @@
 #   make teste                    roda bin/jvm em todos os exemplos e confere os codigos de saida (shell POSIX)
 #   make teste-javap              tests/rodar_testes.sh: codigos de saida, tests/saidas/*.txt e comparacao
 #                                 com o javap (tests/reference/javap/); com ASAN=1 tambem roda bin/jvm_asan
+#   make teste-interpretador      tests/rodar_interpretador.sh: roda os programas no interpretador (-i) e
+#                                 compara com a JVM real; com ASAN=1 usa bin/jvm_asan
+#   make teste-unitario           testes de Frame/FrameStack (tests/unit/test_frame.cpp) com ASan/UBSan
+#   make windows                  bin/jvm.exe com MinGW-w64 (compilacao cruzada a partir do Linux)
 #   make clean                    apaga bin/, build/ e docs/site/
 #
 # Compilacao direta, sem make:
@@ -20,6 +24,7 @@
 
 CXX      = g++
 CLANGXX  ?= clang++
+MINGWXX  ?= x86_64-w64-mingw32-g++-posix
 CPPCHECK ?= cppcheck
 DOXYGEN  ?= doxygen
 
@@ -72,7 +77,7 @@ OBJ_RELEASE := $(patsubst src/%.cpp,build/release/%.o,$(SRC))
 OBJ_DEBUG   := $(patsubst src/%.cpp,build/debug/%.o,$(SRC))
 OBJ_ASAN    := $(patsubst src/%.cpp,build/asan/%.o,$(SRC))
 
-.PHONY: all debug asan fuzz fuzz-run cppcheck docs teste teste-javap clean help
+.PHONY: all debug asan fuzz fuzz-run cppcheck docs teste teste-javap teste-interpretador teste-unitario windows clean help
 
 all: $(JVM)
 
@@ -132,6 +137,24 @@ teste: $(JVM)
 	    else echo "ok: $$f (codigo $$rc)"; fi; \
 	done; exit $$falhas
 
+# Interpretador: exemplos com main e programas extras, comparados com a saida da JVM real.
+teste-interpretador: $(JVM)
+ifeq ($(ASAN),1)
+	$(MAKE) asan
+	JVM=$(JVM_ASAN) sh tests/rodar_interpretador.sh
+else
+	JVM=$(JVM) sh tests/rodar_interpretador.sh
+endif
+
+teste-unitario: | $(BIN)
+	$(CXX) $(CXXFLAGS_ASAN) $(INCLUDES) tests/unit/test_frame.cpp src/frame.cpp src/value.cpp \
+	    src/memoria_arquivo.cpp src/tipos.cpp -o $(BIN)/test_frame$(EXE)
+	cd $(BIN) && ./test_frame$(EXE)
+
+# Executavel do Windows a partir do Linux (MinGW-w64); no proprio Windows basta "mingw32-make".
+windows: | $(BIN)
+	$(MINGWXX) $(CXXFLAGS_RELEASE) $(INCLUDES) -static $(SRC) -o $(BIN)/jvm.exe
+
 # Regressao completa (exige python3): ver tests/rodar_testes.sh e tests/RELATORIO_TESTES.md.
 teste-javap:
 	ASAN=$(ASAN) sh tests/rodar_testes.sh
@@ -142,4 +165,4 @@ clean:
 	$(call RMDIR,docs/site)
 
 help:
-	@echo "Alvos: all debug asan fuzz fuzz-run cppcheck docs teste teste-javap clean"
+	@echo "Alvos: all debug asan fuzz fuzz-run cppcheck docs teste teste-javap teste-interpretador teste-unitario windows clean"

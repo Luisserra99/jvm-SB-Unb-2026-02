@@ -6,8 +6,8 @@
 # Projeto
 #---------------------------------------------------------------------------
 PROJECT_NAME           = "JVM SB UnB"
-PROJECT_NUMBER         = "1.0 - leitor-exibidor"
-PROJECT_BRIEF          = "Leitor-exibidor de arquivos .class (bytecode Java 2 a 8) em C++11"
+PROJECT_NUMBER         = "2.0 - leitor-exibidor e interpretador"
+PROJECT_BRIEF          = "JVM para bytecode Java 2 a 8 em C++11: leitor-exibidor e interpretador com memória em arquivos"
 OUTPUT_DIRECTORY       = docs/site
 OUTPUT_LANGUAGE        = Brazilian
 INPUT_ENCODING         = UTF-8
@@ -83,6 +83,6 @@ INCLUDE_GRAPH          = YES
 INCLUDED_BY_GRAPH      = YES
 DIRECTORY_GRAPH        = YES
 UML_LOOK               = NO
-DOT_GRAPH_MAX_NODES    = 80
+DOT_GRAPH_MAX_NODES    = 250
 MAX_DOT_GRAPH_DEPTH    = 0
 DOT_MULTI_TARGETS      = YES

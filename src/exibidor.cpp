@@ -451,7 +451,7 @@ static void exibirBytecode(const ConstantPool& cp, const std::vector<u1>& codigo
         codigo.empty() ? 0u : static_cast<unsigned long long>(codigo.size()) - 1u;
     const std::size_t largura = std::max<std::size_t>(3u, digitos(maiorPc));
     for (std::size_t i = 0; i < r.instrucoes.size(); ++i) {
-        const Instrucao& ins = r.instrucoes[i];
+        const InstrucaoDecodificada& ins = r.instrucoes[i];
         const std::vector<std::string> linhas = formatarInstrucao(ins, cp, codigo.size());
         out << espacos(recuo) << alinharDireita(texto(ins.pc), largura) << ": " << linhas[0] << '\n';
         if (linhas.size() > 1) {
@@ -775,7 +775,7 @@ static std::string modificadoresJava(u2 flags, bool ehMetodo) {
  * @param[out] out fluxo de saída.
  * @details Para cada membro: título "[k] nome descritor", name_index,
  * descriptor_index, access_flags (hex + nomes), a declaração equivalente em
- * Java (construtores com o nome da classe e `<clinit>` como "static {}") e os
+ * Java (construtores com o nome da classe e `\<clinit\>` como "static {}") e os
  * atributos.
  */
 static void exibirMembros(const ClassFile& cf, const std::vector<MemberInfo>& membros, bool ehMetodo,

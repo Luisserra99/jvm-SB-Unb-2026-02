@@ -59,21 +59,18 @@ static const MemberInfo* buscarMembro(const ConstantPool& cp, const std::vector<
 }
 
 // API do modelo reservada ao interpretador (fase 2); o exibidor ainda nao a usa.
-// cppcheck-suppress unusedFunction
 const MethodInfo* ClassFile::buscarMetodo(const std::string& nome,
                                           const std::string& descritor) const {
     return buscarMembro(constantPool, methods, nome, descritor);
 }
 
 // API do modelo reservada ao interpretador (fase 2); o exibidor ainda nao a usa.
-// cppcheck-suppress unusedFunction
 const FieldInfo* ClassFile::buscarCampo(const std::string& nome,
                                         const std::string& descritor) const {
     return buscarMembro(constantPool, fields, nome, descritor);
 }
 
 // API do modelo reservada ao interpretador (fase 2); o exibidor ainda nao a usa.
-// cppcheck-suppress unusedFunction
 const CodeAttribute* obterCode(const MethodInfo& metodo) {
     const AttributeInfo* a = buscarAtributo(metodo.attributes, ATRIBUTO_CODE);
     return (a != nullptr) ? a->code.get() : nullptr;

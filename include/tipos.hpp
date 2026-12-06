@@ -82,6 +82,23 @@ public:
 };
 
 /**
+ * @brief Erro interno e fatal do interpretador (bytecode inconsistente, limite excedido, opcode
+ *        não implementado).
+ * @details Não representa exceções Java: estas são objetos na área de objetos e são tratadas
+ * pela exception_table (ver Interpretador::lancarExcecao()). Um ErroExecucao encerra a JVM com
+ * mensagem no stderr e código de saída 1.
+ */
+class ErroExecucao : public std::runtime_error {
+public:
+    /**
+     * @brief Cria o erro.
+     * @param[in] mensagem descrição do problema.
+     * @details Repassa a mensagem para std::runtime_error.
+     */
+    explicit ErroExecucao(const std::string& mensagem);
+};
+
+/**
  * @brief Monta a mensagem completa de um erro de formato.
  * @param[in] mensagem descrição do problema.
  * @param[in] offset posição absoluta no arquivo.

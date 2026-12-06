@@ -9,7 +9,7 @@
 
 namespace jvm {
 
-Instrucao::Instrucao()
+InstrucaoDecodificada::InstrucaoDecodificada()
     : pc(0),
       opcode(0),
       tamanho(0),
@@ -86,7 +86,7 @@ static std::int32_t s1(u1 b) {
  * conferido com o fim do code[] ANTES de alocar o vetor de pares.
  */
 static StatusInstrucao decodificarSwitch(const u1* codigo, std::size_t tamanhoCodigo,
-                                         Instrucao& ins, bool ehTable) {
+                                         InstrucaoDecodificada& ins, bool ehTable) {
     const std::uint64_t pc = ins.pc;
     const std::uint64_t padding = (4u - (pc + 1u) % 4u) % 4u;
     const std::uint64_t base = pc + 1u + padding;
@@ -138,8 +138,8 @@ static StatusInstrucao decodificarSwitch(const u1* codigo, std::size_t tamanhoCo
 }
 
 StatusInstrucao decodificarInstrucao(const u1* codigo, std::size_t tamanhoCodigo, u4 pc,
-                                     Instrucao& saida) {
-    saida = Instrucao();
+                                     InstrucaoDecodificada& saida) {
+    saida = InstrucaoDecodificada();
     saida.pc = pc;
     if (codigo == nullptr || pc >= tamanhoCodigo) {
         return INSTRUCAO_TRUNCADA;
@@ -229,7 +229,7 @@ ResultadoDesmontagem desmontarCodigo(const std::vector<u1>& codigo) {
     const u1* dados = codigo.empty() ? nullptr : &codigo[0];
     std::size_t pc = 0;
     while (pc < codigo.size()) {
-        Instrucao ins;
+        InstrucaoDecodificada ins;
         const StatusInstrucao st = decodificarInstrucao(dados, codigo.size(), static_cast<u4>(pc), ins);
         if (st != INSTRUCAO_OK) {
             r.status = st;
@@ -262,7 +262,7 @@ std::string formatarDestino(u4 pc, std::int32_t offset, std::size_t tamanhoCodig
     return r;
 }
 
-std::vector<std::string> formatarInstrucao(const Instrucao& ins, const ConstantPool& cp,
+std::vector<std::string> formatarInstrucao(const InstrucaoDecodificada& ins, const ConstantPool& cp,
                                            std::size_t tamanhoCodigo) {
     std::vector<std::string> linhas;
     const OpcodeInfo& info = infoOpcode(ins.opcode);

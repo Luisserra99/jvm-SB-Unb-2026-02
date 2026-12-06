@@ -24,3 +24,5 @@ __pycache__/
 *.pyc
 
 arquivos_entrega_1/*
+# Zips da entrega (scripts/empacotar_entrega.sh)
+entrega/saida/

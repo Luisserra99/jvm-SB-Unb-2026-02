@@ -2,15 +2,16 @@
  * @file main.cpp
  * @brief Ponto de entrada: linha de comando do leitor-exibidor (e, no futuro, do interpretador).
  *
- * Uso: `jvm [-e | -i] [-cp <dir>] [-o <arquivo>] <arquivo.class | NomeDaClasse>`.
- * Códigos de saída: 0 sucesso, 1 erro de formato ou de E/S, 2 uso inválido
- * ou funcionalidade não implementada. Mensagens de erro vão para o stderr; o
- * stdout recebe apenas a saída do exibidor.
+ * Uso: `jvm [-e | -i] [opcoes] <arquivo.class | NomeDaClasse> [argumentos do main]`.
+ * Códigos de saída: 0 sucesso, 1 erro de formato, de E/S ou exceção não tratada,
+ * 2 uso inválido. No interpretador, System.exit(n) devolve n. Mensagens de erro
+ * vão para o stderr; o stdout recebe a saída do exibidor ou do programa Java.
  */
 #include <fstream>
 #include <iostream>
 #include <new>
 #include <string>
+#include <vector>
 
 #ifdef _WIN32
 #ifndef WIN32_LEAN_AND_MEAN
@@ -24,6 +25,7 @@
 
 #include "class_file.hpp"
 #include "exibidor.hpp"
+#include "interpretador.hpp"
 
 /** @brief Código de saída: sucesso. */
 static const int SAIDA_SUCESSO = 0;
@@ -38,7 +40,7 @@ static const int SAIDA_USO = 2;
 enum ModoExecucao {
     MODO_PADRAO,      /**< Nenhum modo informado (equivale a MODO_EXIBIR). */
     MODO_EXIBIR,      /**< -e: leitor-exibidor. */
-    MODO_INTERPRETAR  /**< -i: interpretador (ainda não implementado). */
+    MODO_INTERPRETAR  /**< -i: interpretador. */
 };
 
 /**
@@ -49,13 +51,21 @@ struct OpcoesLinhaComando {
     std::string classpath;  /**< Diretório dos .class (-cp); vazio se não informado. */
     std::string saida;      /**< Arquivo de saída (-o); vazio = stdout. */
     std::string alvo;       /**< Arquivo .class ou nome da classe. */
+    std::vector<std::string> argumentosPrograma; /**< Argumentos passados ao main (modo -i). */
+    std::string dirMemoria; /**< --dir-memoria: onde criar os arquivos de memória da JVM. */
+    bool manterArquivos;    /**< --manter-arquivos: não apagar os arquivos de memória. */
+    bool semCache;          /**< --sem-cache: acessar os arquivos de memória sem cache de páginas. */
+    bool rastrear;          /**< --trace: imprimir cada instrução executada. */
+    bool estatisticas;      /**< --estatisticas: imprimir estatísticas de memória no fim. */
     bool ajuda;             /**< true se -h/--help foi pedido. */
 
     /**
      * @brief Cria as opções padrão (modo padrão, sem classpath, saída na tela).
      * @details Inicializa todos os campos.
      */
-    OpcoesLinhaComando() : modo(MODO_PADRAO), ajuda(false) {}
+    OpcoesLinhaComando()
+        : modo(MODO_PADRAO), manterArquivos(false), semCache(false), rastrear(false), estatisticas(false),
+          ajuda(false) {}
 };
 
 /**
@@ -71,7 +81,8 @@ static void imprimirAjuda(std::ostream& out) {
            "  -e, --exibir             leitor-exibidor: mostra as estruturas do .class\n"
            "                           (constant pool, fields, methods, atributos e\n"
            "                           bytecode com mnemonicos). E o modo padrao.\n"
-           "  -i, --interpretar        interpretador (ainda nao implementado nesta versao)\n"
+           "  -i, --interpretar        interpretador: executa o main da classe; os argumentos\n"
+           "                           depois do .class sao passados ao main (String[] args)\n"
            "\n"
            "Opcoes:\n"
            "  -cp, --classpath <dir>   diretorio onde ler os arquivos .class; o argumento\n"
@@ -80,15 +91,26 @@ static void imprimirAjuda(std::ostream& out) {
            "  -o, --saida <arquivo>    grava a saida no arquivo em vez de mostrar na tela\n"
            "  -h, --help               mostra esta ajuda\n"
            "\n"
+           "Opcoes do interpretador (-i):\n"
+           "  --dir-memoria <dir>      diretorio dos arquivos de memoria da JVM (pilha de\n"
+           "                           frames e area de objetos); padrao: TMPDIR/TEMP/TMP\n"
+           "  --manter-arquivos        nao apaga os arquivos de memoria no fim (inspecao)\n"
+           "  --sem-cache              le/escreve os arquivos de memoria sem cache de paginas\n"
+           "  --trace                  imprime no stderr cada instrucao executada\n"
+           "  --estatisticas           imprime no stderr estatisticas de execucao e memoria\n"
+           "\n"
            "Sem -e/-i, o programa assume -e (leitor-exibidor).\n"
            "\n"
            "Exemplos:\n"
            "  jvm -e exemplos_leitor_bytecode/fatorial.class\n"
            "  jvm -cp exemplos_leitor_bytecode fatorial\n"
            "  jvm -e -cp exemplos_leitor_bytecode Belote.class -o belote.txt\n"
+           "  jvm -i exemplos_leitor_bytecode/fatorial.class\n"
+           "  jvm -i -cp exemplos_leitor_bytecode Belote\n"
            "\n"
-           "Codigos de saida: 0 = sucesso; 1 = erro de formato do .class ou de leitura/escrita;\n"
-           "                  2 = uso invalido ou funcionalidade nao implementada.\n";
+           "Codigos de saida: 0 = sucesso; 1 = erro de formato do .class, de leitura/escrita\n"
+           "                  ou excecao Java nao tratada; 2 = uso invalido.\n"
+           "                  No interpretador, System.exit(n) devolve n.\n";
 }
 
 /**
@@ -126,6 +148,22 @@ static bool analisarArgumentos(int argc, char** argv, OpcoesLinhaComando& op, st
             } else {
                 op.saida = valor;
             }
+        } else if (!op.alvo.empty() && op.modo == MODO_INTERPRETAR) {
+            op.argumentosPrograma.push_back(a);  // depois do .class: argumentos do main
+        } else if (a == "--dir-memoria") {
+            if (i + 1 >= argc) {
+                erro = "a opcao --dir-memoria exige um valor";
+                return false;
+            }
+            op.dirMemoria = argv[++i];
+        } else if (a == "--manter-arquivos") {
+            op.manterArquivos = true;
+        } else if (a == "--sem-cache") {
+            op.semCache = true;
+        } else if (a == "--trace") {
+            op.rastrear = true;
+        } else if (a == "--estatisticas") {
+            op.estatisticas = true;
         } else if (a.size() > 1 && a[0] == '-') {
             erro = "opcao desconhecida: " + a;
             return false;
@@ -255,6 +293,66 @@ static int executarExibidor(const OpcoesLinhaComando& op) {
 }
 
 /**
+ * @brief Separa um caminho de .class em diretório (classpath) e nome da classe.
+ * @param[in] op opções da linha de comando.
+ * @param[out] classpath diretório dos .class.
+ * @param[out] classe nome interno da classe (com '/').
+ * @details Com -cp: o alvo é o nome da classe ("pacote.Classe", com ou sem ".class").
+ * Sem -cp: se o alvo é um caminho de arquivo ("dir/fatorial.class"), o classpath é o
+ * diretório dele e a classe é o nome do arquivo sem ".class"; senão o classpath é ".".
+ */
+static void separarClasse(const OpcoesLinhaComando& op, std::string& classpath, std::string& classe) {
+    std::string alvo = op.alvo;
+    if (!op.classpath.empty()) {
+        classpath = op.classpath;
+        if (terminaCom(alvo, ".class")) {
+            alvo.resize(alvo.size() - 6u);
+        }
+    } else {
+        const std::size_t barra = alvo.find_last_of("/\\");
+        if (barra != std::string::npos) {
+            classpath = alvo.substr(0, barra);
+            if (classpath.empty()) {
+                classpath = "/";
+            }
+            alvo = alvo.substr(barra + 1u);
+        } else {
+            classpath = ".";
+        }
+        if (terminaCom(alvo, ".class")) {
+            alvo.resize(alvo.size() - 6u);
+        }
+    }
+    for (std::size_t i = 0; i < alvo.size(); ++i) {
+        if (alvo[i] == '.' || alvo[i] == '\\') {
+            alvo[i] = '/';
+        }
+    }
+    classe = alvo;
+}
+
+/**
+ * @brief Executa o interpretador.
+ * @param[in] op opções da linha de comando.
+ * @return código de saída do programa Java (0, 1 em exceção/erro, ou o de System.exit()).
+ * @details Monta a ConfiguracaoJvm e chama Interpretador::executar(). O interpretador é
+ * estático: ele contém os caches de páginas dos arquivos de memória e a tabela de classes,
+ * que não devem ficar na pilha do C++ nem na heap.
+ */
+static int executarInterpretador(const OpcoesLinhaComando& op) {
+    static jvm::Interpretador vm;
+    jvm::ConfiguracaoJvm cfg;
+    std::string classe;
+    separarClasse(op, cfg.classpath, classe);
+    cfg.dirMemoria = op.dirMemoria;
+    cfg.manterArquivos = op.manterArquivos;
+    cfg.usarCache = !op.semCache;
+    cfg.rastrear = op.rastrear;
+    cfg.estatisticas = op.estatisticas;
+    return vm.executar(cfg, classe, op.argumentosPrograma);
+}
+
+/**
  * @brief Função principal.
  * @param[in] argc quantidade de argumentos.
  * @param[in] argv argumentos da linha de comando.
@@ -262,8 +360,7 @@ static int executarExibidor(const OpcoesLinhaComando& op) {
  * @details No Windows, muda a página de código do console para UTF-8
  * (SetConsoleOutputCP), para que strings não-ASCII do constant pool apareçam
  * corretamente. Depois analisa os argumentos (analisarArgumentos()), mostra
- * a ajuda se pedida e despacha para o exibidor ou para o interpretador (que,
- * por enquanto, só informa que não está implementado).
+ * a ajuda se pedida e despacha para o exibidor ou para o interpretador.
  */
 int main(int argc, char** argv) {
 #ifdef _WIN32
@@ -281,9 +378,11 @@ int main(int argc, char** argv) {
         return SAIDA_SUCESSO;
     }
     if (op.modo == MODO_INTERPRETAR) {
-        std::cerr << "jvm: o interpretador (-i) ainda nao foi implementado nesta versao; "
-                     "use -e para o leitor-exibidor\n";
-        return SAIDA_USO;
+        if (!op.saida.empty()) {
+            std::cerr << "jvm: a opcao -o vale apenas para o leitor-exibidor (-e)\n";
+            return SAIDA_USO;
+        }
+        return executarInterpretador(op);
     }
     return executarExibidor(op);
 }

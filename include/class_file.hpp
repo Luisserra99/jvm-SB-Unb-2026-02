@@ -100,7 +100,7 @@ struct ClassFile {
      * @param[in] descritor descritor (por exemplo "([Ljava/lang/String;)V").
      * @return ponteiro para o method_info, ou nullptr se não existir.
      * @details Busca linear comparando os textos Utf8 exatos (sem escapes).
-     * Pensada para o interpretador (achar main, `<clinit>`, métodos invocados).
+     * Pensada para o interpretador (achar main, `\<clinit\>`, métodos invocados).
      */
     const MethodInfo* buscarMetodo(const std::string& nome, const std::string& descritor) const;
 
